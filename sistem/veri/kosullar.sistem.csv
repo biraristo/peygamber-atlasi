@@ -1,0 +1,19 @@
+kosul_id,ad,taraf,en_erken,en_gec,ayirt_edici,yalniz_kurandan,kaynaklar
+KS-gorev-basi,Görevin başlangıcı,peygamber,610,613,"Çevre çok küçük, çağrı henüz açık değil; örgütlü baskı yok",kismen,tdv-muhammed
+KS-alay,Açık davet sonrası alay ve suçlama,peygamber,613,622,"'Mecnun, şair, büyücü' sözleri. Mekke'nin bütün geri kalanına yayılır, dönem ayırmaz",kismen,tdv-muhammed
+KS-iskence,Güçsüz Müslümanlara işkence,muminler,613,617,Kabilesi korumayan kişilere bedensel baskı,hayir,tdv-muhammed;gorke-motzki-schoeler-2012
+KS-habes,Habeşistan'da sığınma,muminler,615,628,Topluluğun bir kısmı Hristiyan bir hükümdarın korumasında,hayir,tdv-hicret;tdv-etiyopya
+KS-guclenme,Hamza ve Ömer'in katılması,muminler,612,617,"Açıkta namaz kılabilme, güç dengesinin değişmesi",hayir,tdv-hamza;tdv-omer
+KS-boykot,Boykot,hepsi,616,620,"Hâşimoğullarıyla alışveriş ve evliliğin kesilmesi, mahallede açlık",hayir,tdv-muhammed;senyayla-2024
+KS-himayesiz,Koruyucunun kaybı ve Tâif,peygamber,619,621,"Eşin ve koruyan amcanın ölümü, başka bir kentte reddedilme",hayir,tdv-senetul-huzn;tdv-ebu-talib;tdv-muhammed
+KS-yurt-arayisi,Yeni yurt arayışı,peygamber,620,622,Yesriblilerle gizli görüşme ve davet sözü,hayir,tdv-akabe-biatlari
+KS-oldurme-plani,Öldürme planı ve Mekke'den çıkış,peygamber,622,622,"Öldürme kararı, gece çıkışı, saklanma",hayir,tdv-hicret
+KS-medine-kurulus,Medine'de kuruluş,muminler,622,624,"Muhacirlerin yerleşmesi, Kudüs'e dönük namaz, Yahudilerle ilk komşuluk",kismen,tdv-muhammed;tdv-kible
+KS-yahudi-tartisma,Medine Yahudileriyle tartışma,ehl-i-kitap,622,628,"Tevrat'ı bilen bir muhatapla yüz yüze tartışma, sonunda silahlı çatışma",kismen,tdv-muhammed
+KS-savas,Kureyş'le savaş yılları,muminler,624,627,"Savaşa çağrı, geri duranlar, ganimet ve esir",kismen,tdv-muhammed
+KS-uhud,Uhud yenilgisi,muminler,625,626,"Kayıp, emir dinlememe, moral bozukluğu",kismen,tdv-muhammed
+KS-ic-gerilim,Medine'de iç gerilim,munafiklar,625,631,"Görünüşte inananların muhalefeti, Peygamber'i ve ailesini inciten sözler",kismen,tdv-muhammed
+KS-kusatma,Hendek kuşatması,muminler,627,627,Kentin kuşatılması,kismen,tdv-muhammed
+KS-baris,Hudeybiye barışı,muminler,628,630,"Savaşsızlık, düşman tarafta kalan akrabalar",kismen,tdv-hudeybiye-antlasmasi;tdv-muhammed
+KS-fetih,Mekke'ye dönüş,hepsi,630,630,Yenen tarafın eski düşmanlarıyla karşılaşması,hayir,tdv-muhammed
+KS-hristiyan,Hristiyan heyetleriyle görüşme,ehl-i-kitap,630,632,Hz. Îsâ'nın konumu üzerine yüz yüze tartışma,kismen,tdv-necran;tdv-muhammed

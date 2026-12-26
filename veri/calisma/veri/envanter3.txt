@@ -1,0 +1,84 @@
+B|2|122-123|Mûsâ|yankı|İsrâiloğullarına nimet hitabının tekrarı
+B|2|213|Adsız nebîler|genel|İnsanlar tek ümmetken nebîlerin gönderilmesi
+B|2|214|Adsız elçiler|genel|Öncekilerin sarsılması, "Allah'ın yardımı ne zaman?"
+B|2|285|Bütün elçiler|genel|Elçiler arasında ayrım yapmama
+B|3|137|Adsız kavimler|genel|Yalanlayanların sonuna bakma çağrısı
+B|3|187|Mûsâ+Îsâ|yankı|Kitap verilenlerden alınan açıklama sözü
+B|4|150-152|Bütün elçiler|genel|Elçiler arasında ayrım yapanlar ve yapmayanlar
+B|5|19|Adsız elçiler|genel|Elçilerin arasının kesildiği dönem
+B|5|41-43|Mûsâ|yankı|Yanlarında Tevrat varken seni hakem yapmaları
+B|5|101-102|Adsız kavimler|adsız-tartışmalı|Sizden önce bir topluluğun sorup sonra inkâr etmesi
+B|5|109|Bütün elçiler|genel|Elçilerin toplanıp sorgulanacağı gün
+B|6|6|Adsız kavimler|genel|Önceki nesillerin yok edilmesi
+B|6|48|Adsız elçiler|genel|Elçiler müjdeci ve uyarıcıdır
+B|6|112-113|Adsız nebîler|genel|Her nebîye insan ve cin şeytanlarından düşman
+B|6|124|Adsız elçiler|genel|"Allah'ın elçilerine verilen bize de verilsin"
+B|6|130|Adsız elçiler|genel|Cin ve insan topluluğuna gelen elçiler
+B|6|155-157|Mûsâ+Îsâ|yankı|"Kitap yalnız bizden önceki iki topluluğa indirildi"
+B|7|4-6|Adsız elçiler|genel|Yok edilen kasabalar, elçilerin de sorgulanması
+B|7|31-32|Âdem|hitap|"Ey Âdemoğulları" hitabı: ziynet
+B|7|35-36|Âdem|hitap|"Ey Âdemoğulları" hitabı: içinizden elçiler
+B|8|38|Adsız kavimler|genel|Öncekilere uygulanan yasa
+B|9|69|Adsız kavimler|genel|Öncekiler gibi dalıp gidenler
+B|10|19|Adsız kavimler|genel|İnsanların tek ümmetken ayrılığa düşmesi
+B|10|39|Adsız kavimler|genel|Öncekilerin yalanlaması
+B|10|47|Adsız elçiler|genel|Her ümmetin bir elçisi
+B|10|102-103|Adsız elçiler|genel|Elçilerin ve inananların kurtarılması
+B|11|116-117|Adsız kavimler|genel|Önceki nesillerde bozgunculuğa engel olanlar
+B|13|6-7|Adsız elçiler|genel|Önceki ibretlik cezalar, her kavmin yol göstericisi
+B|13|30|Adsız kavimler|genel|Önceki ümmetler gibi bir ümmete gönderilme
+B|13|42|Adsız kavimler|genel|Öncekilerin tuzakları
+B|16|33-34|Adsız kavimler|genel|Öncekilerin bekleyişi ve başlarına gelen
+B|16|63|Adsız elçiler|genel|Önceki ümmetlere elçiler
+B|16|112-113|Adsız elçiler|adsız-tartışmalı|Güven içindeki kasaba örneği ve elçiyi yalanlaması
+B|17|15-16|Adsız elçiler|genel|Elçi gönderilmeden azap edilmemesi
+B|17|56-57|Îsâ+Üzeyr|adsız-tartışmalı|Yalvardıklarınızın kendileri de Rablerine yol arar
+B|17|70|Âdem|hitap|Âdemoğullarının üstün kılınması
+B|18|55-59|Adsız elçiler|genel|Öncekilere uygulanan yasa ve yok edilen kasabalar
+B|19|74|Adsız kavimler|genel|Daha varlıklı önceki nesiller
+B|19|98|Adsız kavimler|genel|Yok edilen nesillerin sessizliği
+B|20|128|Adsız kavimler|genel|Yurtlarında gezilen eski nesiller
+B|21|11-15|Adsız kavimler|genel|Kırıp geçirilen kasabalar
+B|22|34|Adsız kavimler|genel|Her ümmete kurban ibadeti
+B|22|75|Bütün elçiler|genel|Allah'ın meleklerden ve insanlardan elçi seçmesi
+B|24|34|Adsız kavimler|genel|Öncekilerden örnek
+B|26|208-209|Adsız kavimler|genel|Uyarıcısız kasaba yok edilmedi
+B|27|59|Adsız elçiler|genel|Seçilen kullara selam
+B|27|76|Mûsâ|yankı|İsrâiloğullarının ayrılığa düştüğü konular
+B|28|58-59|Adsız elçiler|genel|Refahla şımaran kasabalar
+B|29|2-3|Adsız kavimler|genel|Öncekilerin de sınanması
+B|30|20|Âdem|adsız|Topraktan yaratılış
+B|30|42|Adsız kavimler|genel|Öncekilerin sonuna bakma çağrısı
+B|32|26|Adsız kavimler|genel|Yurtlarında gezilen eski nesiller
+B|33|38-39|Adsız nebîler|genel|Önceki nebîlere uygulanan yasa, Allah'tan başkasından korkmayanlar
+B|33|62|Adsız kavimler|genel|Öncekilere uygulanan yasa
+B|33|72-73|Âdem|adsız-tartışmalı|Emaneti insanın yüklenmesi
+B|34|15-21|Süleymân|kavim|Sebe halkı ve Arim seli (Süleymân anlatımının hemen ardından)
+B|35|42-44|Adsız kavimler|genel|Öncekilere uygulanan yasa ve sonları
+B|36|60-62|Âdem|hitap|"Ey Âdemoğulları" hitabı: şeytana tapmayın
+B|37|69-74|Adsız elçiler|genel|Önceki uyarıcılar ve uyarılanların sonu
+B|37|171-173|Adsız elçiler|genel|Gönderilen kullara verilen yardım sözü
+B|37|181|Bütün elçiler|genel|Elçilere selam
+B|38|3|Adsız kavimler|genel|Yok edilen nesillerin feryadı
+B|38|7|Îsâ|adsız-tartışmalı|"Son dinde bunu işitmedik"
+B|39|25-26|Adsız kavimler|genel|Öncekilerin yalanlaması ve azap
+B|39|50|Adsız kavimler|genel|Öncekilerin aynı sözü söylemesi
+B|40|67|Âdem|adsız|Topraktan yaratılış
+B|40|82-85|Adsız elçiler|genel|Daha güçlü öncekilerin sonu
+B|41|29|Âdem|adsız-tartışmalı|Bizi saptıran cin ve insan
+B|42|51|Mûsâ|adsız-tartışmalı|Vahyin yolları, perde arkasından konuşma
+B|46|9|Adsız elçiler|genel|Elçilerin ilki değilim
+B|50|36|Adsız kavimler|genel|Yok edilen nesiller
+B|52|1|Mûsâ|adsız-tartışmalı|Tûr'a yemin
+B|53|32|Âdem|adsız|Yerden yaratılış
+B|54|43-45|Adsız kavimler|genel|"Sizin inkârcılarınız onlardan iyi mi?"
+B|54|51|Adsız kavimler|genel|Benzerlerinizin yok edilmesi
+B|57|16|Mûsâ+Îsâ|yankı|Kalpleri katılaşan kitap verilmişler
+B|57|25|Adsız elçiler|genel|Elçilerle kitap ve ölçü, demirin indirilmesi
+B|64|5-6|Adsız elçiler|genel|Önceki inkârcıların haberi
+B|65|8-10|Adsız elçiler|genel|Rabbinin emrine başkaldıran kasabalar
+B|67|18|Adsız kavimler|genel|Öncekilerin yalanlaması
+B|76|1-2|Âdem|adsız-tartışmalı|İnsanın anılmaya değer bir şey olmadığı süre
+B|77|16-18|Adsız kavimler|genel|Öncekilerin yok edilmesi
+B|90|3|Âdem+İbrâhîm|adsız-tartışmalı|Doğurtana ve doğana yemin
+B|92|3|Âdem|adsız-tartışmalı|Erkeği ve dişiyi yaratana yemin

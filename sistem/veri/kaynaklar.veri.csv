@@ -1,0 +1,26 @@
+kaynak_id,ad,yazar,vefat_hicri,yil,dil,tur,adres,erisim,okuma,telif,not
+taberi-tefsir,Câmiu'l-beyân,Taberî,310,923,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/ar-tafsir-al-tabari/,tam-metin,ilgili-bolumler,kamu-mali,
+zemahseri-kessaf,el-Keşşâf,Zemahşerî,538,1144,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/al-kashshaf-al-zamakhshari/,tam-metin,ilgili-bolumler,kamu-mali,
+ibn-atiyye-muharrer,el-Muharrerü'l-vecîz,İbn Atıyye,541,1147,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/al-muharrar-al-wajiz-ibn-atiyyah/,tam-metin,ilgili-bolumler,kamu-mali,
+razi-tefsir,Mefâtîhu'l-gayb,Fahreddin er-Râzî,606,1210,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/tafsir-al-razi/,tam-metin,ilgili-bolumler,kamu-mali,
+kurtubi-tefsir,el-Câmi' li-ahkâmi'l-Kur'ân,Kurtubî,671,1273,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/ar-tafseer-al-qurtubi/,tam-metin,ilgili-bolumler,kamu-mali,
+bikai-nazm,Nazmü'd-dürer,Bikâî,885,1480,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/nazam-al-durar-al-biqa-i/,tam-metin,ilgili-bolumler,kamu-mali,
+ebussuud-tefsir,İrşâdü'l-akli's-selîm,Ebüssuûd Efendi,982,1574,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/tafsir-abi-al-su-ood/,tam-metin,ilgili-bolumler,kamu-mali,
+sevkani-feth,Fethu'l-kadîr,Şevkânî,1250,1834,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/fath-al-qadir-al-shawkani/,tam-metin,ilgili-bolumler,kamu-mali,
+alusi-ruh,Rûhu'l-meânî,Âlûsî,1270,1854,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/tafsir-al-alusi/,tam-metin,ilgili-bolumler,kamu-mali,
+ibn-asur-tahrir,et-Tahrîr ve't-tenvîr,İbn Âşûr,1393,1973,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/ar-tafseer-tahrir-al-tanwir/,tam-metin,ilgili-bolumler,telifli,Kullanılan metinde her surenin girişi bir önceki surenin son ayet dosyasının sonunda duruyor
+ibn-kesir-tefsir,Tefsîru'l-Kur'âni'l-azîm,İbn Kesîr,774,1373,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/ar-tafsir-ibn-kathir/,tam-metin,ilgili-bolumler,kamu-mali,
+suyuti-durr,ed-Dürrü'l-mensûr,Süyûtî,911,1505,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/al-durr-al-manthur/,tam-metin,ilgili-bolumler,kamu-mali,Kamer 41-42 metni neredeyse boş
+vahidi-esbab,Esbâbü'n-nüzûl (İngilizce çeviri),Vâhidî,468,1076,en,esbab-i-nuzul,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/en-asbab-al-nuzul-by-al-wahidi/,tam-metin,ilgili-bolumler,telifli,Tefsir verisinde 31 sure yok (kaynakta dosya bulunmuyor)
+sefi-maarif,Maârifü'l-Kur'ân (İngilizce çeviri),Müftî Muhammed Şefî',1396,1976,en,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/en-tafsir-maarif-ul-quran/,tam-metin,ilgili-bolumler,telifli,
+mevsuat-mesur,Mevsûatü't-tefsîri'l-me'sûr,Merkezü'd-Dirâsât ve'l-Ma'lûmâti'l-Kur'âniyye,,2017,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/mawsoo-at-al-tafsir-al-ma-thoor/,tam-metin,ilgili-bolumler,telifli,Rivayetleri kaynak ve sıhhat notuyla derler; kendi başına yeni tanık değildir. Mukātil b. Süleyman'ın (ö. 150) tefsirini de içerir
+maverdi-nuket,en-Nüket ve'l-uyûn,Mâverdî,450,1058,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/tafsir-al-mawardi/,tam-metin,ilgili-bolumler,kamu-mali,
+ibnulcevzi-zad,Zâdü'l-mesîr,İbnü'l-Cevzî,597,1201,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/tafsir-ibn-al-jawzi/,tam-metin,ilgili-bolumler,kamu-mali,
+begavi-mealim,Meâlimü't-tenzîl,Begavî,516,1122,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/ar-tafsir-al-baghawi/,tam-metin,ilgili-bolumler,kamu-mali,
+vahidi-basit,et-Tefsîrü'l-basît,Vâhidî,468,1076,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/al-basit/,tam-metin,ilgili-bolumler,kamu-mali,
+semerkandi-bahr,Bahrü'l-ulûm,Semerkandî,373,983,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/tafsir-al-samarqandi/,tam-metin,ilgili-bolumler,kamu-mali,
+ebu-hayyan-bahr,el-Bahrü'l-muhît,Ebû Hayyân,745,1344,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/al-bahr-al-muhit/,tam-metin,ilgili-bolumler,kamu-mali,
+kasimi-mehasin,Mehâsinü't-te'vîl,Kāsımî,1332,1914,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/mahasin-al-ta-wil-al-qasimi/,tam-metin,ilgili-bolumler,kamu-mali,
+sinkiti-edva,Edvâü'l-beyân,Şinkītî,1393,1973,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/adwa-al-bayan/,tam-metin,ilgili-bolumler,telifli,
+ibn-ebi-hatim-tefsir,Tefsîru'l-Kur'âni'l-azîm,İbn Ebû Hâtim,327,938,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/tafsir-ibn-abi-hatim/,tam-metin,ilgili-bolumler,kamu-mali,
+mukatil-tefsir,Tefsîru Mukātil b. Süleyman,Mukātil b. Süleyman,150,767,ar,tefsir,https://raw.githubusercontent.com/spa5k/tafsir_api/main/tafsir/mawsoo-at-al-tafsir-al-ma-thoor/,ikinci-elden,ilgili-bolumler,kamu-mali,Mevsûatü't-tefsîri'l-me'sûr içindeki aynen alıntılardan okundu

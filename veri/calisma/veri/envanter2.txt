@@ -1,0 +1,238 @@
+B|17|2-8|Mûsâ+Nûh@3|kıssa|Mûsâ'ya kitap, Nûh'la taşınanların soyu, iki bozgunculuk
+S|2-3|Mûsâ'ya kitap, Nûh'la taşınanların soyu|Mûsâ, Nûh
+S|4-8|İsrâiloğullarının iki bozgunculuğu|İsrâiloğulları
+B|17|17|Nûh|değinme|Nûh'tan sonra helak edilen nesiller
+B|17|55|Dâvûd|değinme|Nebîlerin derece farkı, Dâvûd'a Zebûr
+B|17|59|Sâlih|değinme|Semûd'a verilen deve; mucize gönderilmemesinin gerekçesi
+B|17|61-65|Âdem|kıssa|Secde ve İblis'in tehdidi
+B|17|76-77|Adsız elçiler|genel|Yurttan çıkarma ve önceki elçilere uygulanan yasa
+B|17|94-95|Adsız elçiler|genel|"Allah insan mı elçi gönderdi?"
+B|17|101-104|Mûsâ|kıssa|Dokuz âyet, Firavun'un boğulması, yurda yerleşme
+B|18|50|Âdem|değinme|Secde ve İblis'in cinlerden oluşu
+B|18|60-82|Mûsâ+Hızır@65-82|kıssa|Bilge kul ile yolculuk
+S|60-64|Balık ve iki denizin birleştiği yer|genç yardımcısı (Yûşa' denmiştir)
+S|65-70|Bilge kulla buluşma ve şart|âlim kul
+S|71-77|Gemi, çocuk, duvar|âlim kul
+S|78-82|Olayların açıklaması|âlim kul
+B|18|83-98|Zülkarneyn|kıssa|Batı ve doğu yolculuğu, Ye'cûc ve Me'cûc seddi
+B|19|2-15|Zekeriyyâ@2-11+Yahyâ@7-15+Ya'kûb@6|kıssa|Gizli yakarış, Yahyâ müjdesi, Yahyâ'ya hikmet
+S|2-11|Zekeriyyâ'nın duası ve müjde|Zekeriyyâ
+S|12-15|Yahyâ'nın nitelikleri|Yahyâ
+B|19|16-40|Îsâ+Hârûn@28|kıssa|Meryem'in gebeliği, doğum, beşikte konuşma, ayrılık
+S|16-21|Ruhun Meryem'e gelişi|Meryem
+S|22-26|Doğum ve hurma dalı|Meryem
+S|27-33|Kavminin suçlaması ve beşikteki söz|Meryem, kavmi
+S|34-40|Îsâ hakkında ayrılık|gruplar
+B|19|41-50|İbrâhîm+İshâk@49-50+Ya'kûb@49-50|kıssa|Babasıyla konuşması, ayrılma, armağan edilen oğullar
+B|19|51-53|Mûsâ+Hârûn@53|değinme|Tûr'dan seslenme, Hârûn'un yardımcı verilmesi
+B|19|54-55|İsmâîl|değinme|Sözünde duran elçi
+B|19|56-57|İdrîs|değinme|Doğru sözlü nebî, yüce makam
+B|19|58-59|Âdem+Nûh+İbrâhîm+Ya'kûb|liste|Nimet verilen nebîlerin soyu ve sonraki kötü nesil
+B|20|9-98|Mûsâ+Hârûn@29-94|kıssa|Ateş, görev, dua, çocukluk, büyücüler, deniz, buzağı
+S|9-16|Ateş ve kutsal vadi|ailesi
+S|17-23|Asa ve el|
+S|24-36|Göğsün açılması duası, Hârûn'un yardımcı olması|Hârûn
+S|37-41|Çocukluğun hatırlatılması|annesi, kız kardeşi
+S|42-48|Firavun'a gönderiliş, "korkmayın"|Hârûn
+S|49-56|Firavun'la tartışma|Firavun
+S|57-76|Büyücüler: yarış, iman ve tehdit|büyücüler
+S|77-79|Denizden geçiş|Firavun
+S|80-82|Nimet hatırlatması|İsrâiloğulları
+S|83-98|Sâmirî ve buzağı|Sâmirî, Hârûn
+B|20|99|Bütün kıssalar|genel|Geçmişin haberlerinden anlatma
+B|20|115-123|Âdem|kıssa|Ahdi unutma, secde, ağaç, seçilme ve iniş
+B|20|133|Mûsâ+İbrâhîm|yankı|İlk sahifelerdeki açık belge
+B|21|3-9|Adsız elçiler|genel|Önceki elçiler de insandı
+B|21|25|Adsız elçiler|genel|Her elçiye tevhid vahyi
+B|21|41|Adsız elçiler|genel|Önceki elçilerle alay edilmesi
+B|21|48-50|Mûsâ+Hârûn|değinme|Furkân, ışık ve öğüt verilmesi
+B|21|51-73|İbrâhîm+Lût@71+İshâk@72-73+Ya'kûb@72-73|kıssa|Putları kırma, ateş, kurtuluş, armağan edilen oğullar
+S|51-57|Babası ve kavmiyle tartışma|babası, kavmi
+S|58-67|Putların kırılması ve sorgu|kavmi
+S|68-70|Ateş|kavmi
+S|71-73|Bereketli toprağa kurtarılma, İshâk ve Ya'kûb|Lût
+B|21|74-75|Lût|değinme|Hüküm, ilim ve kurtuluş
+B|21|76-77|Nûh|değinme|Dua ve kurtuluş
+B|21|78-82|Dâvûd@78-80+Süleymân|kıssa|Ekin davası, dağlar ve kuşlar, zırh, rüzgâr, şeytanlar
+B|21|83-84|Eyyûb|değinme|Zarar dokunması, dua ve kurtuluş
+B|21|85-86|İsmâîl+İdrîs+Zülkifl|liste|Sabredenler
+B|21|87-88|Yûnus|değinme|Zünnûn'un öfkeyle gidişi ve karanlıklardaki duası
+B|21|89-90|Zekeriyyâ+Yahyâ|değinme|"Beni tek bırakma" duası ve Yahyâ
+B|21|91-94|Îsâ|değinme|Irzını koruyan kadın ve oğlu
+B|21|98-103|Îsâ+Üzeyr|adsız-tartışmalı|Tapılanların cehennem yakıtı oluşu; Îsâ ve Üzeyr itirazı rivayeti
+B|21|105|Dâvûd|yankı|Zebûr'da yazılan: yeryüzüne iyi kullar mirasçı olur
+B|22|5|Âdem|adsız|Topraktan yaratılış
+B|22|26-33|İbrâhîm|kıssa|Evin yeri, hac çağrısı, kurban
+B|22|42-46|Nûh@42-44+Hûd@42-44+Sâlih@42-44+İbrâhîm@43-44+Lût@43-44+Şuayb@44+Mûsâ@44+Adsız@45|liste|Yalanlanan elçiler listesi, terk edilmiş kuyular
+B|22|52|Adsız elçiler|genel|Her elçi ve nebînin temennisine şeytanın karışması
+B|22|78|İbrâhîm|değinme|Babanız İbrâhîm'in yolu
+B|23|12|Âdem|adsız|Çamur özünden yaratılış
+B|23|23-30|Nûh|kıssa|Çağrı, "delilik" suçlaması, gemi
+B|23|31-41|Adsız elçi (Hûd veya Sâlih denmiştir)|kıssa|Nûh'tan sonraki nesil ve çığlık
+B|23|42-44|Adsız elçiler|genel|Peş peşe gönderilen elçiler
+B|23|45-49|Mûsâ+Hârûn|değinme|Firavun'un büyüklenmesi, "bizim gibi iki insana mı inanalım?"
+B|23|50|Îsâ|değinme|Meryem oğlu ve annesi, yüksekçe yer
+B|23|51-53|Bütün elçiler|genel|"Ey elçiler" hitabı ve tek ümmet
+B|24|55|Adsız kavimler|yankı|Öncekilerin halife kılınması
+B|25|20|Adsız elçiler|genel|Önceki elçiler de yemek yer, çarşıda gezerdi
+B|25|31|Adsız nebîler|genel|Her nebîye suçlulardan bir düşman
+B|25|35-40|Mûsâ@35-36+Hârûn@35-36+Nûh@37+Hûd@38-39+Sâlih@38-39+Adsız@38-39+Lût@40|liste|Yalanlayan kavimler
+S|35-36|Mûsâ ve Hârûn|Firavun kavmi
+S|37|Nûh kavmi|
+S|38-39|Âd, Semûd, Ress halkı|
+S|40|Kötü yağmura tutulan kasaba (Lût kavmi)|
+B|26|10-68|Mûsâ+Hârûn@12-48|kıssa|Görev, Firavun'la tartışma, büyücüler, deniz
+S|10-17|Görev, yalanlanma korkusu, Hârûn|Hârûn
+S|18-33|Firavun'la tartışma, asa ve el|Firavun
+S|34-51|Büyücüler|büyücüler
+S|52-68|Gece çıkışı, denizin yarılması|Firavun, İsrâiloğulları
+B|26|69-104|İbrâhîm|kıssa|Putlara itiraz, Rabbini anlatması, dua
+S|69-82|Babası ve kavmiyle tartışma|babası, kavmi
+S|83-89|Dua|babası
+S|90-104|Kıyamet sahnesi ve pişmanlık|
+B|26|105-122|Nûh|kıssa|"Aşağı tabaka" itirazı, taşlama tehdidi, gemi
+B|26|123-140|Hûd|kıssa|Âd'ın yapıları, uyarı, helak
+B|26|141-159|Sâlih|kıssa|Semûd, deve, pişmanlık
+B|26|160-175|Lût|kıssa|Kavmine itirazı, kurtuluş, yağmur
+B|26|176-191|Şuayb|kıssa|Eyke halkı, ölçü ve tartı, gölge günü
+B|26|192-197|Mûsâ|yankı|Öncekilerin kitapları ve İsrâiloğulları bilginlerinin bilmesi
+B|27|7-14|Mûsâ|kıssa|Ateş, asa, el, dokuz âyet, inkâr
+B|27|15-44|Süleymân+Dâvûd@15-16|kıssa|Kuş dili, karınca, hüdhüd, Sebe kraliçesi
+S|15-16|Dâvûd ve Süleymân'a ilim|Dâvûd
+S|17-19|Ordular ve karınca|karınca
+S|20-28|Hüdhüd ve mektup|hüdhüd
+S|29-37|Kraliçenin danışması ve hediye|Sebe kraliçesi
+S|38-44|Taht, saray ve teslim oluş|Sebe kraliçesi
+B|27|45-53|Sâlih|kıssa|Dokuz kişinin öldürme yemini ve tuzak
+B|27|54-58|Lût|kıssa|Kavmine itirazı, sürgün isteği, yağmur
+B|28|3-46|Mûsâ+Hârûn@34-35|kıssa|Bebeklik, adam öldürme, Medyen, görev, Firavun'un sonu
+S|3-6|Firavun'un baskısı ve ezilenlere vaat|Firavun
+S|7-13|Annesine vahiy, nehir, saraya alınış|annesi, kız kardeşi, Firavun'un karısı
+S|14-21|Kavga, öldürme ve şehirden kaçış|kıptî, haber veren adam
+S|22-28|Medyen, iki kadın ve evlilik|yaşlı adam ve kızları
+S|29-35|Ateş, görev ve Hârûn'un istenmesi|Hârûn
+S|36-42|Firavun'un kulesi ve sonu|Firavun, Hâmân
+S|43-46|Kitap verilmesi ve "sen orada değildin"|Hz. Muhammed'e hitap
+B|28|47-51|Mûsâ|değinme|"Mûsâ'ya verilen gibisi ona da verilseydi"
+B|28|76-82|Mûsâ|kıssa|Kārûn'un serveti ve yere batırılışı
+B|29|14-15|Nûh|değinme|Dokuz yüz elli yıl ve tufan
+B|29|16-27|İbrâhîm+Lût@26+İshâk@27+Ya'kûb@27|kıssa|Kavmine çağrısı, ateş, hicret, armağan edilen oğullar
+B|29|28-35|Lût+İbrâhîm@31-32|kıssa|Kavmine itirazı, meleklerin gelişi, azap
+B|29|36-37|Şuayb|değinme|Medyen ve sarsıntı
+B|29|38-40|Hûd@38+Sâlih@38+Mûsâ@39-40|liste|Âd, Semûd, Kārûn, Firavun, Hâmân ve sonları
+B|30|9-10|Adsız elçiler|genel|Önceki güçlü kavimlerin sonu
+B|30|47|Adsız elçiler|genel|Önceki elçiler ve inananlara yardım
+B|31|12-19|Lokmân|kıssa|Lokmân'ın oğluna öğütleri
+B|32|7|Âdem|adsız|Yaratılışın çamurdan başlaması
+B|32|23-25|Mûsâ|değinme|Mûsâ'ya kitap, sabreden önderler
+B|33|7-8|Nûh+İbrâhîm+Mûsâ+Îsâ|liste|Nebîlerden alınan ağır söz
+B|33|69|Mûsâ|değinme|Mûsâ'yı incitenler gibi olmayın
+B|34|10-14|Dâvûd@10-13+Süleymân@12-14|kıssa|Dağlar ve kuşlar, zırh, rüzgâr, cinler, Süleymân'ın ölümü
+S|10-11|Dâvûd: dağlar, kuşlar, demir|Dâvûd
+S|12-14|Süleymân: rüzgâr, bakır, cinler, ölümü|Süleymân
+B|34|34-35|Adsız elçiler|genel|Şımaranların her uyarıcıyı reddetmesi
+B|34|43-45|Adsız elçiler|genel|Öncekilerin yalanlaması
+B|35|4|Adsız elçiler|genel|Önceki elçilerin yalanlanması
+B|35|11|Âdem|adsız|Topraktan yaratılış
+B|35|24-26|Adsız elçiler|genel|Her ümmete uyarıcı, önceki yalanlayanlar
+B|36|13-32|Üç elçi (adsız)|kıssa|Kasaba halkına gelen üç elçi ve koşarak gelen adam
+B|36|41-44|Nûh|adsız-tartışmalı|Soylarının dolu gemide taşınması
+B|37|11|Âdem|adsız|Yapışkan çamurdan yaratılış
+B|37|75-82|Nûh|değinme|Yakarış, kurtuluş, "Nûh'a selam"
+B|37|83-113|İbrâhîm+İsmâîl@99-111+İshâk@112-113|kıssa|Putlar, ateş, kurban, İshâk müjdesi
+S|83-98|Yıldızlara bakış, putları kırma, ateş|kavmi
+S|99-111|Oğul müjdesi ve kurban|kurban edilecek oğul (adı geçmiyor, İsmâîl ve İshâk denmiştir)
+S|112-113|İshâk müjdesi|İshâk
+B|37|114-122|Mûsâ+Hârûn|değinme|Kurtuluş, kitap, "selam"
+B|37|123-132|İlyâs|kıssa|Ba'l'e tapanlara itiraz
+B|37|133-138|Lût|değinme|Kurtuluş, geride kalan kadın, "yanlarından geçiyorsunuz"
+B|37|139-148|Yûnus|kıssa|Kaçış, kura, balık, yüz bin kişi
+B|38|12-15|Nûh+Hûd+Mûsâ+Sâlih+Lût+Şuayb|liste|Yalanlayan topluluklar
+B|38|17-26|Dâvûd|kıssa|Dağlar ve kuşlar, davacılar, bağışlanma, halifelik
+S|17-20|"Sabret, Dâvûd'u an": dağlar, kuşlar, hükümranlık|
+S|21-25|Mihraba tırmanan davacılar, doksan dokuz koyun|davacılar
+S|26|Halife kılınma ve hevese uymama uyarısı|
+B|38|30-40|Süleymân+Dâvûd@30|kıssa|Atlar, tahttaki ceset, rüzgâr ve şeytanlar
+B|38|41-44|Eyyûb|kıssa|Yakarış, su, ailesi, yemin
+B|38|45-47|İbrâhîm+İshâk+Ya'kûb|liste|Güç ve basiret sahipleri
+B|38|48|İsmâîl+Elyesa'+Zülkifl|liste|Seçkinler
+B|38|71-85|Âdem|kıssa|Çamurdan insan, secde, İblis'in kovulması
+B|39|6|Âdem|adsız|Tek nefisten yaratılış
+B|39|65|Adsız nebîler|genel|Önceki nebîlere de vahyedilen uyarı
+B|40|5-6|Nûh|kavim|Nûh kavmi ve sonraki grupların elçilerini yakalamak istemesi
+B|40|21-22|Adsız elçiler|genel|Önceki güçlü kavimlerin yakalanması
+B|40|23-46|Mûsâ+Nûh@31+Hûd@31+Sâlih@31+Yûsuf@34|kıssa|Öldürme isteği, imanını gizleyen adam, Firavun'un kulesi
+S|23-27|Öldürme kararı ve Mûsâ'nın sığınması|Firavun, Hâmân, Kārûn
+S|28-33|İmanını gizleyen adamın savunması ve uyarısı|inanan adam; Nûh, Âd, Semûd kavimleri
+S|34-35|Yûsuf'un hatırlatılması|Yûsuf
+S|36-37|Kule|Hâmân
+S|38-46|İnanan adamın çağrısı ve korunması, Firavun ailesinin azabı|inanan adam
+B|40|51|Adsız elçiler|genel|Elçilere ve inananlara yardım sözü
+B|40|53-55|Mûsâ|değinme|Mûsâ'ya hidayet, "sabret"
+B|40|78|Adsız elçiler|genel|Anlatılan ve anlatılmayan elçiler
+B|41|13-18|Hûd+Sâlih|kavim|Âd ve Semûd'un yıldırımı
+B|41|43|Adsız elçiler|genel|Önceki elçilere söylenenler
+B|41|45|Mûsâ|değinme|Mûsâ'ya kitap ve ayrılığa düşülmesi
+B|42|3|Adsız elçiler|genel|Öncekilere vahyedildiği gibi vahiy
+B|42|13-15|Nûh@13+İbrâhîm@13+Mûsâ@13+Îsâ@13|liste|Ortak din, ayrılığa düşmeme
+B|43|6-8|Adsız nebîler|genel|Önceki nebîlerle alay edilmesi
+B|43|22-25|Adsız elçiler|genel|"Atalarımızı bir yol üzerinde bulduk"
+B|43|26-28|İbrâhîm|değinme|Babasının taptıklarından uzaklaşma, kalıcı söz
+B|43|45|Adsız elçiler|genel|Önceki elçilere sor
+B|43|46-56|Mûsâ|kıssa|Alay, Mısır mülküyle övünme, boğulma
+B|43|57-65|Îsâ|kıssa|Meryem oğlu örnek verilince kavmin tepkisi, Îsâ'nın çağrısı
+B|44|17-33|Mûsâ|kıssa|Adsız "değerli elçi", gece çıkışı, deniz, geride kalan bahçeler
+B|44|37|Tübba' kavmi|adsız-tartışmalı|Tübba' kavmi
+B|45|16-17|Mûsâ|yankı|İsrâiloğullarına kitap, hüküm ve nebîlik
+B|46|10|Mûsâ|adsız-tartışmalı|İsrâiloğullarından bir tanık
+B|46|12|Mûsâ|değinme|Önder ve rahmet olan Mûsâ'nın kitabı
+B|46|21-28|Hûd|kıssa|Âd'ın kardeşi, Ahkāf, bulut ve rüzgâr
+B|46|29-32|Mûsâ|değinme|Cinlerin "Mûsâ'dan sonra indirilen kitap" sözü
+B|46|35|Azim sahibi elçiler|genel|Azim sahibi elçiler gibi sabret
+B|47|10-13|Adsız kavimler|genel|Seni çıkaran kasabadan güçlü nice kasabalar
+B|48|29|Mûsâ+Îsâ|yankı|Tevrat'taki ve İncil'deki örnek
+B|49|13|Âdem|adsız|Bir erkek ve bir dişiden yaratılış
+B|50|12-14|Nûh@12+Sâlih@12+Hûd@13+Mûsâ@13+Lût@13+Şuayb@14+Adsız@12-14|liste|Yalanlayan topluluklar
+B|51|24-37|İbrâhîm@24-34+Lût@31-37|kıssa|Ağırlanan konuklar, oğul müjdesi, Lût kavminin sonu
+S|24-30|Konuklar ve bilgin oğul müjdesi|karısı
+S|31-37|Lût kavmine gönderilen elçiler|Lût (adı geçmiyor)
+B|51|38-40|Mûsâ|değinme|Firavun'un "büyücü veya deli" sözü
+B|51|41-42|Hûd|kavim|Âd ve kısır rüzgâr
+B|51|43-45|Sâlih|kavim|Semûd ve yıldırım
+B|51|46|Nûh|kavim|Nûh kavmi
+B|51|52-53|Adsız elçiler|genel|Her elçiye "büyücü veya deli" denmesi
+B|53|36-54|Mûsâ@36-49+İbrâhîm@37-49+Hûd@50+Sâlih@51+Nûh@52+Lût@53-54|değinme|Mûsâ ve İbrâhîm'in sayfaları, helak edilen kavimler
+S|36-37|Mûsâ ve sözünü tutan İbrâhîm'in sayfaları|Mûsâ, İbrâhîm
+S|38-49|Sayfaların içeriği|
+S|50-54|Âd, Semûd, Nûh kavmi, altüst edilen kent|
+B|54|9-17|Nûh|kıssa|"Deli" denmesi, "yenildim" duası, tufan
+B|54|18-22|Hûd|kavim|Âd ve uğursuz günün kasırgası
+B|54|23-32|Sâlih|kıssa|Semûd, deve, tek çığlık
+B|54|33-40|Lût|kıssa|Taş yağdıran fırtına, seher vakti kurtuluş
+B|54|41-42|Mûsâ|kavim|Firavun ailesinin bütün âyetleri yalanlaması
+B|55|14|Âdem|adsız|İnsanın kuru çamurdan yaratılması
+B|57|26-27|Nûh@26+İbrâhîm@26+Îsâ@27|değinme|Soylarına nebîlik, Îsâ'ya İncil, ruhbanlık
+B|60|4-6|İbrâhîm|değinme|Kavminden uzaklaşmada güzel örnek, istiğfar istisnası
+B|61|5|Mûsâ|değinme|"Beni niçin incitiyorsunuz?"
+B|61|6|Îsâ|değinme|Tevrat'ı doğrulama ve "Ahmed" müjdesi
+B|61|14|Îsâ|değinme|Havariler: "Allah'ın yardımcıları"
+B|62|5|Mûsâ|yankı|Tevrat yüklenip taşımayanlar
+B|66|10|Nûh+Lût|değinme|Nûh'un ve Lût'un karıları
+B|66|11|Mûsâ|değinme|Firavun'un karısı
+B|66|12|Îsâ|değinme|İmrân kızı Meryem
+B|68|48-50|Yûnus|değinme|Balık sahibi gibi olma
+B|69|4-8|Sâlih+Hûd|kavim|Semûd ve Âd'ın helaki
+B|69|9-10|Mûsâ+Lût|kavim|Firavun, öncekiler ve altüst edilen kentler
+B|69|11-12|Nûh|adsız|Sizi gemide taşıdık
+B|71|1-28|Nûh|kıssa|Nûh'un çağrısı, yakınması ve bedduası
+S|1-4|Görev ve çağrı|kavmi
+S|5-20|Gece gündüz çağrının Rabbe anlatılması|
+S|21-25|Kavmin putlarına tutunması ve boğulma|kavmi
+S|26-28|Beddua ve bağışlanma isteği|ana babası
+B|73|15-16|Mûsâ|adsız|Firavun'a gönderilen elçi ve Firavun'un yakalanması
+B|79|15-26|Mûsâ|kıssa|Kutsal vadi, Firavun'a çağrı, "en yüce rabbiniz benim"
+B|85|17-18|Mûsâ+Sâlih|kavim|Firavun ve Semûd orduları
+B|87|18-19|İbrâhîm+Mûsâ|değinme|İbrâhîm ve Mûsâ'nın sayfaları
+B|89|6-14|Hûd@6-8+Sâlih@9+Mûsâ@10-14|kavim|Âd, Semûd ve Firavun'un sonu
+B|91|11-15|Sâlih|adsız|Semûd, "Allah'ın elçisi" ve deve
+B|95|1-3|Îsâ+Mûsâ+İbrâhîm|adsız-tartışmalı|İncir, zeytin, Sînâ dağı, güvenli belde

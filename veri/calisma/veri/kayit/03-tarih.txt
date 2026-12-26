@@ -1,0 +1,126 @@
+# Surelerin iniş zamanı: İbn Âşûr girişleri + Mevsûa mukaddimeleri
+R|R-tarih-0001|Câbir b. Zeyd'in (ö. 93) İbn Abbas'tan aldığı söylenen sure iniş listesi; İbn Âşûr her surenin sırasını bundan verir|AS@68:0@وهذه السورة عدها جابر بن زيد ثانية السور نزولا|Câbir b. Zeyd|tabiin|kopuk|hukum-bulunamadi||tarih-bildirir||Listelerin karşılaştırması sıralama kolunda; burada tek kök sayılır; Sure listesi olduğu için ayetin önüyle ardıyla uyumu (siyak) aranmaz
+R|R-tarih-0002|İbn Mes'ûd İsrâ, Kehf ve Meryem için "İlk eski surelerdendir, en baştan öğrendiklerimdendir" dedi|MM@17:1@أنه قال في بني إسرائيل، والكهف، ومريم: إنهن من العتاق >> الأول، وهن من تلادي|İbn Mes'ûd|olayin-tanigi-sahabi|kesintisiz|sahih|Buhârî (4708, 4739)|tarih-bildirir||Mekke döneminin başına ya da ortasına işaret; tam yıl vermez|uyumlu|yok
+R|R-tarih-0003|Ca'fer b. Ebû Tâlib Habeşistan'da Necâşî'ye Meryem suresinin başını okudu; Necâşî "Bu, Mûsâ'nın getirdiğiyle aynı ışıktan çıkıyor" dedi|MM@19:1@فقرأ عليه صدرا من >> ليخرج من مشكاة واحدة|Ümmü Seleme|olayin-tanigi-sahabi|kesintisiz|hukum-bulunamadi||tarih-bildirir|Habeşistan'a göç|Ümmü Seleme orada bulunanlardandı; Ahmed b. Hanbel ve Beyhakī aktarır. Ayetler bu görüşmeden önce inmiş olmalı|uyumlu|yok
+R|R-tarih-0004|Ömer b. Hattâb, kız kardeşinin evinde Tâhâ suresinin yazılı olduğu sayfayı okuyunca Müslüman oldu|AS@20:0@خرج عمر متقلدا بسيف|Enes b. Mâlik (Dârekutnî); İbn İshak|tanik-olmayan-sahabi|bilinmiyor|hukum-bulunamadi||tarih-bildirir|Ömer'in Müslüman oluşu|Başka rivayet o sayfada Hadîd suresinin olduğunu söyler (bk. 57. sure)|uyumlu|yok
+R|R-tarih-0005|Rifâa b. Râfi' ve Muâz b. Afrâ, altı Ensarlıdan önce Mekke'ye gelip Peygamber'den Yûsuf ve Alak surelerini öğrendi|MM@12:1@وهذا قبل خروج الستة من الأنصار، فأتيا النبي ﷺ|Rifâa b. Râfi' ez-Zürakī|olayin-tanigi-sahabi|bilinmiyor|hukum-bulunamadi||tarih-bildirir|Akabe öncesi görüşme|Doğruysa Yûsuf suresi 620'den önce inmiştir|uyumlu|yok
+R|R-tarih-0006|Ömer daha Müslüman olmadan Peygamber'in namazda Hâkka suresini okuduğunu duydu|MM@69:1@خرجت أتعرض لرسول الله ﷺ قبل أن أسلم >> فاستفتح سورة الحاقة|Ömer b. Hattâb|olayin-tanigi-sahabi|bilinmiyor|hukum-bulunamadi||tarih-bildirir|Ömer'in Müslüman oluşu|Hâkka'nın 616 dolayından önce indiğini gösterir|uyumlu|yok
+R|R-tarih-0007|Ali b. Hüseyin'e göre Mekke'de inen son sure Mü'minûn'dur, Ankebût diyen de vardır|MM@23:1@آخر سورة نزلت على رسول الله ﷺ بمكة: المؤمنون. ويقال: العنكبوت|Ali b. Hüseyin (Zeynelâbidîn)|tabiin|kopuk|hukum-bulunamadi||tarih-bildirir||Vâhidî, Esbâb|uyumlu|yok
+R|R-tarih-0008|Berâ b. Âzib: "Bütün olarak inen son sure Berâe'dir"|MM@9:1@وآخر سورة نزلت تامة براءة|Berâ b. Âzib|olayin-tanigi-sahabi|kesintisiz|sahih|Buhârî (4364, 4605)|tarih-bildirir|||uyumlu|yok
+R|R-tarih-0009|Âişe: "Mâide inen son suredir"|MM@5:1@أما إنها آخر سورة نزلت|Âişe|olayin-tanigi-sahabi|kesintisiz|hukum-bulunamadi||tarih-bildirir||Hâkim ve Nesâî aktarır; Berâ'nın sözüyle çelişir|uyumlu|yok
+R|R-tarih-0010|Fetih suresi baştan sona Hudeybiye olayı üzerine, Mekke ile Medine arasında indi|MM@48:1@نزلت سورة الفتح بين مكة والمدينة، في شأن الحديبية من أولها إلى آخرها|Misver b. Mahreme, Mervân b. Hakem|tanik-olmayan-sahabi|kesintisiz|hukum-bulunamadi||olay-uzerine-indi|Hudeybiye|Hâkim ve Beyhakī aktarır; Mücemmi' b. Câriye de dönüş yolunda okunduğunu gördüğünü söyler|uyumlu|yok
+R|R-tarih-0011|Esmâ, müşrikler dinlerken Peygamber'in Kâbe yanında namazda Rahmân suresini okuduğunu duydu|MM@55:1@قبل أن يصدع بما يؤمر والمشركون يسمعون|Esmâ bint Ebû Bekir|olayin-tanigi-sahabi|kesintisiz|ihtilafli|Süyûtî: senedi hasen; Heysemî: İbn Lehîa zayıf|tarih-bildirir||Medenî sayan sıralamalara karşı güçlü kanıt|uyumlu|yok
+R|R-tarih-0012|Peygamber Mekke'de sabah namazında Mü'minûn'u okudu, Mûsâ ile Hârûn'un ya da Îsâ'nın anıldığı yere gelince öksürüp rükûa gitti|MM@23:1@صلى النبي ﷺ الصبح بمكة، فاستفتح سورة المؤمنين، حتى إذا جاء ذكر موسى وهارون|Abdullah b. Sâib|olayin-tanigi-sahabi|kesintisiz|sahih|Müslim (455)|olayda-okundu|Mekke'nin fethi günü (Nesâî rivayeti)|İniş değil okuma anıdır; Mekke'de okunduğunu bildirir|uyumlu|yok
+R|R-tarih-0013|İbn Abbas'a bağlanan Atâ el-Horasânî listesi: her sureyi bir öncekinin ardına koyar|MM@42:1@مكية، وذكرها باسم: حم عسق، وأنها نزلت بعد حم السجدة|İbn Abbas (Atâ el-Horasânî yoluyla)|tanik-olmayan-sahabi|kopuk|zayif|Mevsûa: Ömer b. Hârûn metrûk, Osman b. Atâ zayıf (3:1 notu)|tarih-bildirir||İbnü'd-Dureys, Fezâilü'l-Kur'ân; Sure listesi olduğu için ayetin önüyle ardıyla uyumu (siyak) aranmaz
+D|2|AS|k.|فتكون سورة البقرة نزلت في السنة الأولى من الهجرة في أواخرها أو في الثانية|Bakara, hicretin birinci yılının sonunda ya da ikinci yılında indi|Oruç ayetlerinden ve Hz. Âişe'nin evliliğinden çıkarıyor
+D|2|AS|k~|ينبئ بأنها استمر نزولها إلى سنة خمس وسنة ست|Hac ve savaş hükümleri, inişinin beşinci ve altıncı yıla kadar sürdüğünü gösterir|Sure tek bir güne bağlanamaz
+D|2|AS|c.|وقد عدت سورة البقرة السابعة والثمانين في ترتيب نزول السور|İniş sırasında seksen yedinci sayılmıştır|
+D|3|AS|k.|نزلت سورة آل عمران بعد سورة الأنفال، وكان نزولها في وقعة أحد، أي شوال سنة ثلاث، وهذا أقرب|Âl-i İmrân, Enfâl'den sonra, Uhud sırasında, hicretin üçüncü yılı şevvalinde indi; bu daha yakındır|Uhud ayetleri (121) için; başı ayrı olabilir
+D|3|AS|a.|نزل بسبب وفد نجران، وهو وفد السيد والعاقب، أي سنة اثنتين من الهجرة|Surenin başı Necran heyeti dolayısıyla, hicretin ikinci yılında indi|Vâhidî'den aktarıyor; heyetin yılı tartışmalı
+D|3|IK|k-|وكان قدومهم في سنة تسع من الهجرة|Heyetin gelişi hicretin dokuzuncu yılındadır|İlk 83 ayet için; İbn Âşûr'un verdiği ikinci yılla çelişir
+D|4|AS|k.|فيتعين أن تكون سورة النساء نزلت بعدها|Nisâ suresinin Âl-i İmrân'dan, dolayısıyla Uhud'dan sonra inmiş olması gerekir|
+D|4|AS|a~|ومن العلماء من قال: نزلت سورة النساء عند الهجرة|Bilginlerden "Nisâ hicret sırasında indi" diyen de var|İbn Âşûr katılmıyor
+D|5|AS|n.|روي أنها نزلت منصرف رسول الله ﷺ من الحديبية، بعد سورة الممتحنة|Hudeybiye dönüşünde, Mümtehine'den sonra indiği rivayet edildi|
+D|5|MM|R-tarih-0009.|أما إنها آخر سورة نزلت|Bilin ki o, inen son suredir|Hz. Âişe
+D|5|AS|n.|نزلت يوم عرفة في عام حجة الوداع|3. ayet Veda haccı yılında Arefe günü indi|Kıssa ayetlerini doğrudan bağlamaz
+D|6|AS|n.|نزل في مدة حياة أبي طالب، أي قبل سنة عشر من البعثة، فإذا صح كان ضابطا لسنة نزول هذه السورة|52. ayet Ebû Tâlib'in sağlığında, peygamberliğin onuncu yılından önce indi; doğruysa surenin yılını belirler|
+D|6|AS|a~|أن ست آيات منها نزلت بالمدينة، ثلاثا من قوله: وما قدروا الله حق قدره|Altı ayeti Medine'de indi; üçü "Allah'ı gereği gibi tanımadılar" (91-93)|Kelbî, İbn Abbas'tan; 91. ayetteki Mûsâ geçişini etkiler
+D|6|AS|a-|لا يصح نقل في شيء نزل من الأنعام في المدينة|En'âm'dan bir şeyin Medine'de indiğine dair hiçbir aktarım sağlam değildir|İbnü'l-Hassâr
+D|9|MM|R-tarih-0008.|وآخر سورة نزلت تامة براءة|Bütün olarak inen son sure Berâe'dir|
+D|10|AS|k.|وأحسب أنها نزلت سنة إحدى عشرة بعد البعثة|Peygamberliğin on birinci yılında indiğini sanıyorum|21. ayetteki kıtlık ve ferahlıktan çıkarıyor
+D|10|AS|c.|وهي السورة الحادية والخمسون في ترتيب نزول السور|İniş sırasında elli birinci suredir|
+D|11|AS|c.|وقد عدت الثانية والخمسين في ترتيب نزول السور|İniş sırasında elli ikinci sayılmıştır|
+D|11|AS|k.|والأصح أنها كلها مكية وأن ما روي من أسباب النزول في بعض آيها توهم|Doğrusu tamamının Mekkî oluşudur; bazı ayetleri için aktarılan sebepler yanılgıdır|
+D|12|MM|R-tarih-0005.|وهذا قبل خروج الستة من الأنصار، فأتيا النبي ﷺ|Bu, altı Ensarlı yola çıkmadan önceydi; ikisi Peygamber'e geldiler|Yûsuf suresini orada öğrendiler
+D|12|AS|a.|أن أبا رافع بن مالك أول من قدم المدينة بسورة يوسف، يعني بعد أن بايع النبي ﷺ يوم العقبة|Medine'ye Yûsuf suresini ilk getiren Râfi' b. Mâlik'tir; Akabe'de söz verdikten sonra|İbn İshak
+D|12|AS|c.|وهي السورة الثالثة والخمسون في ترتيب نزول السور على قول الجمهور|Çoğunluğa göre iniş sırasında elli üçüncü suredir|
+D|14|AS|c.|وقد عدت السبعين في ترتيب السور في النزول|İniş sırasında yetmişinci sayılmıştır|
+D|14|MM|a~|قوله تعالى: ألم تر إلى الذين بدلوا نعمة الله كفرا إلى فبئس القرار|İki ayeti (28-29) Medine'de indi|Katâde; Mûsâ ve İbrâhim ayetlerini kapsamaz
+D|15|AS|k.|وقد نزلت عند خروج النبيء ﷺ من دار الأرقم في آخر السنة الرابعة من بعثته|94. ayet, Peygamber Erkam'ın evinden çıkarken, peygamberliğin dördüncü yılının sonunda indi|Listedeki elli dördüncü sırayla çelişiyor
+D|15|AS|c.|عدت الرابعة والخمسين في عدد نزول السور|İniş sırasında elli dördüncü sayılmıştır|
+D|16|AS|c.|وقد عدت الثانية والسبعين في ترتيب نزول السور|İniş sırasında yetmiş ikinci sayılmıştır|
+D|16|MK|k~|فإن هذه الآيات مدنيات|Bu ayetler (41, 75, 106, 110, 126-128) Medenîdir|
+D|16|AS|a~|فهو مدني إلى آخر السورة|41. ayetten sonuna kadar Medenîdir|Katâde ve Câbir b. Zeyd; 120-123'teki İbrâhim ayetlerini Medenî yapar
+D|17|AS|k.|تكون قد نزلت في حدود سنة اثنتي عشرة بعد البعثة، وهي سنة اثنتين قبل الهجرة|İsrâ'dan hemen sonra indiyse peygamberliğin on ikinci yılı dolayındadır; hicretten iki yıl önce|Kendisi de "sonra inmiş olabilir" diyor
+D|17|MM|R-tarih-0002~|أنه قال في بني إسرائيل، والكهف، ومريم: إنهن من العتاق >> الأول، وهن من تلادي|"İsrâ, Kehf ve Meryem ilk eski surelerdendir, en baştan öğrendiklerimdendir"|İsrâ olayından önce inmiş olabileceğini düşündürür
+D|17|AS|c.|وعدت السورة الخمسين في تعداد نزول سورة القرآن|İniş sırasında ellinci sayılmıştır|
+D|18|AS|c.|وهي الثامنة والستون في ترتيب نزول السور عند جابر بن زيد|Câbir b. Zeyd'e göre altmış sekizinci suredir|İsrâ'dan sonra
+D|19|MM|R-tarih-0003.|فقرأ عليه صدرا من|Ca'fer ona Meryem suresinin başını okudu|Sure Habeşistan göçünden önce ya da göç sırasında inmiş olmalı
+D|19|AS|k.|فيكون نزول هذه السورة أثناء سنة أربع من البعثة|Buna göre bu sure peygamberliğin dördüncü yılı içinde inmiştir|Tâhâ'dan önce inmesinden çıkarıyor
+D|19|AS|c.|وهي السورة الرابعة والأربعون في ترتيب النزول|İniş sırasında kırk dördüncü suredir|
+D|20|AS|k.|فتكون هذه السورة قد نزلت في سنة خمس أو أواخر سنة أربع من البعثة|Buna göre sure peygamberliğin beşinci yılında ya da dördüncü yılın sonunda inmiştir|Ömer'in Müslüman oluşundan
+D|20|AS|R-tarih-0004.|ونزلت قبل إسلام عمر بن الخطاب|Ömer b. Hattâb'ın Müslüman oluşundan önce indi|
+D|20|AS|c.|وهذه السورة هي الخامسة والأربعون في ترتيب النزول نزلت بعد سورة مريم وقبل سورة الواقعة|İniş sırasında kırk beşincidir; Meryem'den sonra, Vâkıa'dan önce indi|
+D|21|AS|k.|فتكون من أواخر السور النازلة قبل الهجرة|Hicretten önce inen son surelerdendir|Yetmiş birinci sırada
+D|21|AS|n~|المثل الذي ضربه ابن الزبعرى لما نزل قوله تعالى: إنكم وما تعبدون من دون الله حصب جهنم|İbnü'z-Ziba'râ'nın 98. ayet inince verdiği örnek|Zuhruf 57 ona cevapsa Enbiyâ Zuhruf'tan önce inmiş olur; listeyle çelişir
+D|22|AS|a.|وقال الجمهور هذه السورة بعضها مكي وبعضها مدني وهي مختلطة|Çoğunluk: Bir kısmı Mekkî, bir kısmı Medenîdir, iç içedir|
+D|22|AS|k.|فإنه صريح في أنه نزل في شأن الهجرة|39. ayet açıkça hicret hakkında inmiştir|42-44'teki kavimler dizisi hemen ardındadır
+D|23|MM|R-tarih-0007.|آخر سورة نزلت على رسول الله ﷺ بمكة: المؤمنون|Mekke'de inen son sure Mü'minûn'dur|
+D|23|MM|R-tarih-0012.|صلى النبي ﷺ الصبح بمكة، فاستفتح سورة المؤمنين، حتى إذا جاء ذكر موسى وهارون|Peygamber Mekke'de sabah namazında Mü'minûn'a başladı, Mûsâ ile Hârûn'un anıldığı yere gelince|Okuma anı, iniş değil
+D|23|AS|c.|وهي السورة السادسة والسبعون في عداد نزول سور القرآن|İniş sırasında yetmiş altıncı suredir|
+D|25|AS|c.|وهي السورة الثانية والأربعون في ترتيب النزول|İniş sırasında kırk ikinci suredir|
+D|25|AS|k.|وأسلوب السورة وأغراضها شاهدة بأنها مكية|Surenin üslubu ve konuları Mekkî olduğunu gösterir|
+D|26|AS|k.|وأحسب أنها نزلت إثر طلب المشركين أن يأتيهم الرسول بخوارق|Müşriklerin elçiden olağanüstü işler istemesinin ardından indiğini sanıyorum|Olay değil, tefsircinin tahmini
+D|26|AS|c.|وهي السورة السابعة والأربعون في عداد نزول السور|İniş sırasında kırk yedinci suredir|
+D|27|AS|c.|وهي السورة الثامنة والأربعون في عداد نزول السور|İniş sırasında kırk sekizinci suredir|
+D|28|AS|c.|وهي السورة التاسعة والأربعون في عداد نزول سور القرآن، نزلت بعد سورة النمل وقبل سورة الإسراء|İniş sırasında kırk dokuzuncudur; Neml'den sonra, İsrâ'dan önce indi|
+D|28|MK|k~|نزلت بالحجفة أثناء الهجرة|85. ayet hicret sırasında Cuhfe'de indi|Mûsâ kıssası (3-46) Mekkî; 52-55 için "Medenî" der
+D|29|AS|k.|فتكون من أخريات السور المكية بحيث لم ينزل بعدها بمكة إلا سورة المطففين|Son Mekkî surelerdendir; ardından Mekke'de yalnız Mutaffifîn indi|İbn Âşûr'un "hicretten önce on birinci yıl" sözü listeyle uyuşmuyor, büyük olasılıkla "peygamberliğin on birinci yılı"
+D|29|MM|a~|وهؤلاء الآيات العشر مدنيات، وسائرها مكي|İlk on ayet Medenî, gerisi Mekkîdir|Katâde; Nûh, İbrâhim, Lût ayetleri (14 ve sonrası) Mekkî kalır
+D|30|AS|c.|وهي السورة الرابعة والثمانون في تعداد نزول السور|İniş sırasında seksen dördüncü suredir|
+D|31|AS|c.|وهذه السورة هي السابعة والخمسون في تعداد نزول السور|İniş sırasında elli yedinci suredir|
+D|32|AS|k.|والذي نعول عليه أن السورة كلها مكية|Dayandığımız görüş surenin tamamının Mekkî olduğudur|
+D|32|AS|c.|وقد عدت الثالثة والسبعين في النزول|İniş sırasında yetmiş üçüncü sayılmıştır|Nûh suresi için de aynı sıra veriliyor
+D|33|AS|a.|وكان نزولها على قول ابن إسحاق أواخر سنة خمس من الهجرة|İbn İshak'a göre hicretin beşinci yılının sonunda indi|
+D|33|AS|a~|أنها كانت سنة أربع وهي سنة غزوة الأحزاب|Mâlik'e göre dördüncü yılda, Hendek savaşı yılında|
+D|34|AS|k~|فاقتضى أن سورة سبأ نزلت قبل سورة الإسراء وهو خلاف ترتيب جابر بن زيد|Bu, Sebe'nin İsrâ'dan önce indiğini gerektirir; Câbir b. Zeyd'in sırasına aykırıdır|İsrâ 92'nin Sebe 9'a gönderme yapmasından
+D|34|AS|c.|وهي السورة الثامنة والخمسون في عداد السور|Sıralamada elli sekizinci suredir|
+D|35|AS|c.|وهذه السورة هي الثالثة والأربعون في ترتيب نزول سور القرآن|İniş sırasında kırk üçüncü suredir|
+D|36|AS|c.|وهي السورة الحادية والأربعون في ترتيب النزول في قول جابر بن زيد|Câbir b. Zeyd'e göre kırk birinci suredir|
+D|37|AS|c.|وهي مكية بالاتفاق وهي السادسة والخمسون في تعداد نزول السور|Görüş birliğiyle Mekkîdir, elli altıncı suredir|
+D|38|AS|k.|فتكون هذه السورة قد نزلت في سنة ثلاث قبل الهجرة|Buna göre bu sure hicretten üç yıl önce inmiştir|Ebû Tâlib'in ölüm hastalığından çıkarıyor
+D|38|AS|c~|وهي السورة الثامنة والثلاثون في عداد نزول السورة|İniş sırasında otuz sekizinci suredir|Listeye göre Meryem ve Tâhâ'dan önce; hicretten üç yıl önceye uymaz
+D|39|AS|k.|أنها نزلت قبيل هجرة المؤمنين إلى الحبشة، أي: في سنة خمس قبل الهجرة|10. ayet Habeşistan göçünden biraz önce, hicretten beş yıl önce indi|
+D|39|AS|c.|وهي السورة التاسعة والخمسون في ترتيب النزول على المختار|Seçilen görüşe göre elli dokuzuncu suredir|
+D|40|AS|k.|وقد كانت هذه السورة مقروءة عقب وفاة أبي طالب، أي سنة ثلاث قبل الهجرة|Bu sure Ebû Tâlib'in ölümünün hemen ardından, hicretten üç yıl önce okunuyordu|Ebû Bekir'in 28. ayeti okumasından
+D|40|AS|c.|وهذه السورة جعلت الستين في عداد ترتيب نزول السور|İniş sırasında altmışıncı sayılmıştır|
+D|41|AS|c.|وعدت الحادية والستين في ترتيب نزول السور|İniş sırasında altmış birinci sayılmıştır|
+D|42|MM|R-tarih-0013.|مكية، وذكرها باسم: حم عسق، وأنها نزلت بعد حم السجدة|Mekkîdir; Fussilet'ten sonra indi|İbn Âşûr'un bu sureye girişi eldeki metinde yok
+D|43|AS|c.|وهي معدودة السورة الثانية والستين في ترتيب نزول السور|İniş sırasında altmış ikinci sayılır|
+D|44|AS|c.|وهي السورة الثالثة والستون في عد نزول السور في قول جابر بن زيد|Câbir b. Zeyd'e göre altmış üçüncü suredir|
+D|45|AS|c.|وهي السورة الرابعة والستون في ترتيب نزول السور عند جابر بن زيد|Câbir b. Zeyd'e göre altmış dördüncü suredir|
+D|46|AS|c.|وهذه السورة معدودة الخامسة والستين في عداد نزول السور|İniş sırasında altmış beşinci sayılır|
+D|46|AS|a~|فاصبر كما صبر أولو العزم من الرسل|"Kararlı elçiler gibi sabret" (35) ayetini Medenî sayanlar var|İbn Atıyye'den aktarıyor
+D|48|AS|k.|ونزولها سنة ست بعد الهجرة منصرف النبيء ﷺ من الحديبية وقبل غزوة خيبر|Hicretin altıncı yılında, Hudeybiye dönüşünde, Hayber'den önce indi|
+D|48|MM|R-tarih-0010.|نزلت سورة الفتح بين مكة والمدينة، في شأن الحديبية من أولها إلى آخرها|Fetih suresi baştan sona Hudeybiye hakkında, Mekke ile Medine arasında indi|
+D|50|AS|c.|وهي السورة الرابعة والثلاثون في ترتيب نزول السور عند جابر بن زيد|Câbir b. Zeyd'e göre otuz dördüncü suredir|
+D|51|AS|c.|وقد عدت السورة السادسة والستين في ترتيب نزول السور عند جابر بن زيد|Câbir b. Zeyd'e göre altmış altıncı sayılmıştır|
+D|52|AS|c.|وهي السورة الخامسة والسبعون في ترتيب نزول السور|İniş sırasında yetmiş beşinci suredir|
+D|55|MM|R-tarih-0011.|قبل أن يصدع بما يؤمر والمشركون يسمعون|Açıkça bildirmesi emredilmeden önce, müşrikler dinlerken|
+D|57|AS|k~|أن صدرها مكي كما توسمه ابن عطية|Surenin başı Mekkîdir|9. ayete kadar; 26-27'deki Nûh, İbrâhim, Îsâ ayetleri için kesin söz yok
+D|57|AS|a.|فقال الجمهور: مدنية|Çoğunluk Medenî dedi|
+D|60|AS|a.|نزلت هذه السورة سنة ست|Bu sure altıncı yılda indi|İbn Atıyye
+D|60|AS|c.|قد عدت الثانية والتسعين في تعداد نزول السور|İniş sırasında doksan ikinci sayılmıştır|
+D|61|AS|k.|وهي مدنية عند الجمهور كما يشهد لذلك حديث عبد الله بن سلام|Çoğunluğa göre Medenîdir; Abdullah b. Selâm'ın sözü de bunu gösterir|
+D|61|AS|a~|وعن ابن عباس ومجاهد وعطاء أنها مكية|İbn Abbas, Mücâhid ve Atâ'dan Mekkî olduğu aktarılır|
+D|62|AS|k.|ويظهر أنها نزلت سنة ست وهي سنة خيبر|Altıncı yılda, Hayber yılında indiği anlaşılıyor|Ebû Hüreyre'nin orada bulunmasından
+D|66|AS|k.|أنها نزلت بعد سورة المائدة|Mâide suresinden sonra indi|2. ayetin yemin keffaretine göndermesinden
+D|66|AS|c.|وهي معدودة الخامسة بعد المائة في عداد نزول سور القرآن|İniş sırasında yüz beşinci sayılır|
+D|68|AS|a~|ومن قوله فاصبر لحكم ربك إلى قوله من الصالحين مدني|48-50. ayetler (balık arkadaşı Yûnus) Medenîdir|İbn Abbas ve Katâde, Mâverdî aktarıyor; Yûnus geçişini doğrudan etkiler
+D|68|AS|c.|وهذه السورة عدها جابر بن زيد ثانية السور نزولا|Câbir b. Zeyd ikinci inen sure saymıştır|
+D|69|AS|k.|أنها نزلت في السنة الخامسة قبل الهجرة|Hicretten önceki beşinci yılda indi|Ömer'in dinleme haberinden
+D|69|MM|R-tarih-0006.|قبل أن أسلم >> فاستفتح سورة الحاقة|Müslüman olmadan önce karşısına çıktım; Hâkka suresine başladı|
+D|69|AS|c~|وقد عدت هذه السورة السابعة والسبعين في عداد ترتيب النزول|İniş sırasında yetmiş yedinci sayılmıştır|Ömer'in haberiyle çelişir: liste çok daha geçe koyuyor
+D|71|AS|c.|وعدت الثالثة والسبعين في ترتيب نزول السور، نزلت بعد نزول أربعين آية من سورة النحل|İniş sırasında yetmiş üçüncü sayılmıştır; Nahl'in kırk ayetinden sonra indi|
+D|79|AS|c.|وهي معدودة الحادية والثمانين في ترتيب النزول|İniş sırasında seksen birinci sayılır|
+D|85|AS|c.|ومعدودة السابعة والعشرين في تعداد نزول السور|İniş sırasında yirmi yedinci sayılır|
+D|89|AS|c.|وقد عدت العاشرة في عداد نزول السور|İniş sırasında onuncu sayılmıştır|
+D|91|AS|c.|وعدت السادسة والعشرين في عدد نزول السور|İniş sırasında yirmi altıncı sayılmıştır|
+D|95|AS|c.|وعدت الثامنة والعشرين في ترتيب نزول السور|İniş sırasında yirmi sekizinci sayılmıştır|
+D|8|AS|a.|أنها نزلت في غزوة بدر|Bilginlerin hepsine göre Bedir savaşı sırasında indi|Hicretin ikinci yılı ramazanı; Firavun ailesi benzetmesi (52, 54) bu bağlamda
+D|24|AS|k.|وهذا يقتضي أن هذه السورة نزلت منجمة متفرقة في مدة طويلة|Bu, surenin uzun bir sürede parça parça indiğini gerektirir|İkinci yıldan dokuzuncu yıla
+D|49|AS|k.|وكان نزول هذه السورة سنة تسع|Bu sure dokuzuncu yılda indi|
+D|76|AS|k.|والأصح أنها مكية فإن أسلوبها ومعانيها جارية على سنن السور المكية|Doğrusu Mekkî oluşudur; üslubu ve anlamları Mekkî surelerin yolundadır|
+D|76|AS|c~|وعدها جابر بن زيد الثامنة والتسعين في ترتيب نزول السور|Câbir b. Zeyd doksan sekizinci sayar, yani Medenî|
+D|90|AS|c.|وقد عدت الخامسة والثلاثين في عدد نزول السور|İniş sırasında otuz beşinci sayılmıştır|
+D|92|MM|R-tarih-0013.|وأنها نزلت بعد سبح اسم ربك الأعلى|A'lâ suresinden sonra indi|İbn Âşûr'un bu sureye girişi eldeki metinde yok

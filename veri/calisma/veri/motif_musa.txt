@@ -1,0 +1,513 @@
+2 40 ni ah
+2 41 ah or
+2 42 ah ih
+2 43 ah
+2 44 it ah
+2 45-46 ah ak
+2 47 ni
+2 48 ak
+2 49 te ku ni
+2 50 he ku ni be
+2 51 it
+2 52 ni
+2 53 ki
+2 54 it
+2 55 it
+2 56 ni
+2 57 ni it
+2 58 ni ah
+2 59 it
+2 60 be ni
+2 61 it
+2 62 ak or
+2 63 ah ki
+2 64 it
+2 65-66 it
+2 67-71 it
+2 72 it
+2 73 be ak
+2 74 it
+2 83 ah it
+2 84 ah
+2 85 it ih
+2 86 it ak
+2 87 ki it
+2 88 it
+2 89 it or
+2 90 it
+2 91 it or
+2 92 be it
+2 93 ah it
+2 108 it
+2 122 ni
+2 123 ak
+2 135 ih or
+2 136 or
+2 137 ih or
+2 138 yt
+2 139 ak
+2 140 ih
+2 141 ak
+2 211 be ni
+2 246 it
+2 247 it
+2 248 be
+2 253 or ih
+3 3-4 ki or
+3 11 ya he
+3 84 or
+3 93 ah
+3 187 ah ih
+4 47 or
+4 153 it be ah
+4 154 ah
+4 155 it
+4 160-161 it ah
+4 163 or
+4 164 or cg
+4 165 or
+5 12 ah de
+5 13 it ih
+5 20 ni
+5 21 ah
+5 22 it
+5 23 sa
+5 24 it
+5 25 ko it
+5 26 it de
+5 41-42 it
+5 43 it ki
+5 44 ki ah
+5 45 ah
+5 60 it
+5 66 ki
+5 67 cg
+5 68 ki it
+6 84-86 or
+6 87 or
+6 88 or
+6 89 ki or
+6 90 or
+6 91 ki ih
+6 92 or
+6 146 ah it
+6 154 ki
+6 155 or
+6 156-157 or
+7 103 cg be ya he
+7 104 hc cg
+7 105 hc be
+7 106 hc
+7 107-108 be
+7 109-110 ya
+7 111-112 te
+7 113-114 hc
+7 115 hc
+7 116 hc ya
+7 117 be de
+7 118-119 be
+7 120-122 sa
+7 123-124 te
+7 125-126 sa
+7 127 te
+7 128 sa
+7 129 sa te
+7 130 he
+7 131 ya
+7 132 ya
+7 133 be he bu
+7 134-135 hc ya
+7 136 he
+7 137 ku sa he
+7 138 ku it
+7 139 it
+7 140 it ni
+7 141 ni ku te
+7 142 cg ad
+7 143 cg ha
+7 144 cg
+7 145 ki ah
+7 146 ya bu
+7 147 ya ak
+7 148 it
+7 149 it
+7 150 it ad
+7 151 ha
+7 152 it
+7 153 it
+7 154 ki
+7 155 it ko
+7 156 ko ah
+7 157 or
+7 158 or yt
+7 159 sa
+7 160 ni be
+7 161 ah
+7 162 it
+7 163 it
+7 164 sa it
+7 165 it ku
+7 166 it
+7 167 it
+7 168 it
+7 169 it ih ah
+7 170 sa
+7 171 ah ki
+8 52 ya he
+8 53 ni
+8 54 ya he
+9 111 or
+10 75 cg bu ya
+10 76 ya
+10 77 hc
+10 78 ya
+10 79 te
+10 80 hc
+10 81-82 hc
+10 83 sa te
+10 84 sa
+10 85-86 sa
+10 87 cg ah
+10 88 ko
+10 89 de
+10 90 ku he
+10 91-92 he
+10 93 ni ih
+10 94 or
+10 95 ya
+11 17 or ki
+11 96-97 cg be bu
+11 98-99 he
+11 110 ki ih
+14 5 cg be
+14 6 ni ku te
+14 7 ni
+14 8 hc
+16 118 ah it
+16 124 ah ih
+17 2 ki
+17 3 ni
+17 4 it
+17 5 it
+17 6 ni
+17 7 it ak
+17 8 it
+17 101 be ya
+17 102 hc be
+17 103 te he
+17 104 ku ak
+18 60-82 ao
+19 51 cg
+19 52 cg
+19 53 ad
+20 9 cg
+20 10 cg
+20 11 cg
+20 12 cg
+20 13 cg
+20 14 cg yt
+20 15-16 ak
+20 17-18 be
+20 19-20 be
+20 21 be de
+20 22-23 be
+20 24 cg
+20 25-28 ko
+20 29-32 ad ko
+20 33-35 ko
+20 36 de
+20 37 de
+20 38 ao de
+20 39 ao de
+20 40 ao ad de
+20 41 cg
+20 42 cg ad
+20 43 cg
+20 44 cg
+20 45 ko
+20 46 de
+20 47 hc be
+20 48 hc ak
+20 49 hc
+20 50 hc yt
+20 51-52 hc
+20 53-54 yt
+20 55 yt ak
+20 56 be ya
+20 57 ya
+20 58 hc
+20 59 hc
+20 60 te
+20 61 hc
+20 62 hc
+20 63 ya
+20 64 te
+20 65 hc
+20 66 hc
+20 67 ko
+20 68 de
+20 69 de be
+20 70 sa
+20 71 te
+20 72 sa
+20 73 sa
+20 74 ak
+20 75-76 ak
+20 77 cg ku de
+20 78 he
+20 79 he
+20 80 ni ku
+20 81 ni ah
+20 82 ah
+20 83 cg
+20 84 cg
+20 85 it
+20 86 it
+20 87 it
+20 88 it
+20 89 it
+20 90 it ad
+20 91 it
+20 92-93 it ad
+20 94 ad it
+20 95-96 it
+20 97 it
+20 98 yt
+20 133 be or
+21 48 ki
+21 49 ak
+21 50 or
+22 44 ya he
+23 45 cg be ad
+23 46 bu
+23 47 ya bu
+23 48 ya he
+23 49 ki
+25 35 ki ad
+25 36 cg ya he
+26 10-11 cg
+26 12-13 ko
+26 14 ko
+26 15 de cg
+26 16 cg hc
+26 17 hc
+26 18-19 hc ao
+26 20 hc ha
+26 21 hc cg
+26 22 hc
+26 23 hc
+26 24 hc yt
+26 25 ya
+26 26 hc yt
+26 27 ya
+26 28 hc yt
+26 29 te bu
+26 30-31 hc
+26 32-33 be
+26 34-35 ya
+26 36-37 te
+26 38-40 hc
+26 41-42 hc
+26 43 hc
+26 44 hc
+26 45 be
+26 46-48 sa
+26 49 te
+26 50-51 sa
+26 52 cg ku
+26 53-56 te bu
+26 57-58 he
+26 59 ku
+26 60 te
+26 61 sa
+26 62 de
+26 63 be ku
+26 64 he
+26 65 ku
+26 66 he
+26 67 ya
+26 68 de
+26 192-195 or
+26 196 or
+26 197 or
+27 7 cg
+27 8 cg
+27 9 cg
+27 10 be ko de
+27 11 de ha
+27 12 be cg
+27 13 ya
+27 14 ya bu he
+27 76 ih or
+28 3 ao
+28 4 bu te
+28 5 ku
+28 6 ku he
+28 7 ao ad de
+28 8 ao
+28 9 ao
+28 10 ao ad
+28 11 ao ad
+28 12 ao ad
+28 13 ao ad
+28 14 ao cg
+28 15 ao ha
+28 16 ha
+28 17 ha
+28 18-19 ao
+28 20 ao te
+28 21 ao ko
+28 22-24 ao
+28 25 ao
+28 26-28 ao ad
+28 29 cg
+28 30 cg
+28 31 be ko de
+28 32 be cg
+28 33 ko
+28 34 ko ad
+28 35 de ad
+28 36 ya
+28 37 hc
+28 38 bu ya
+28 39 bu
+28 40 he
+28 41-42 he
+28 43 ki
+28 44 or cg
+28 45-46 or
+28 47 or
+28 48 ya or
+28 49 or
+28 50 ya
+28 51 or
+28 76 bu it
+28 77 bu
+28 78 bu
+28 79 bu
+28 80 sa
+28 81 he
+28 82 he
+29 39 be bu he
+29 40 he
+32 23 ki
+32 24 sa
+32 25 ih ak
+33 7 or
+33 8 ak
+33 69 it ku
+37 114 ku
+37 115 ku
+37 116 ku
+37 117 ki
+37 118 ku
+37 119-120 ku
+37 121-122 ku
+38 12-13 ya
+38 14 ya he
+38 15 he
+40 23 cg be
+40 24 ya
+40 25 te
+40 26 te
+40 27 hc ko
+40 28 sa
+40 29 sa bu
+40 30-31 sa he
+40 32-33 sa ak
+40 34 sa ya
+40 35 ya bu
+40 36 bu
+40 37 bu ya
+40 38 sa
+40 39 sa ak
+40 40 sa ak
+40 41-42 sa
+40 43 sa ak
+40 44 sa
+40 45 ku he
+40 46 he
+40 53 ki
+40 54 ki
+40 55 de
+41 45 ki ih
+42 13 or ih
+42 51 cg
+43 46 cg
+43 47 ya
+43 48 be he
+43 49 ya hc
+43 50 ya
+43 51 bu
+43 52 bu ya
+43 53 ya
+43 54 bu
+43 55 he
+43 56 he
+44 17 cg
+44 18 hc
+44 19 hc be
+44 20 hc ko
+44 21 hc
+44 22 ko
+44 23 cg ku
+44 24 he
+44 25-27 he
+44 28 he ku
+44 29 he
+44 30-31 ku
+44 32 ni
+44 33 be ni
+45 16 ki ni
+45 17 ih
+46 10 or
+46 12 ki or
+46 29 or
+46 30 or
+46 31 or
+46 32 or
+48 29 or
+50 13 ya
+51 38 cg be
+51 39 ya
+51 40 he
+52 1 cg
+53 36 ki or
+53 37 or
+53 38 ak
+53 39 ak
+53 40-41 ak
+53 42 ak
+53 43 yt
+53 44 yt
+53 45-46 yt
+53 47 ak
+53 48-49 yt
+54 41 cg
+54 42 ya he be
+57 16 it
+61 5 it
+62 5 ih
+66 11 aa sa
+69 9 ya
+69 10 ya he
+73 15 cg
+73 16 ya he
+79 15 cg
+79 16 cg
+79 17 cg
+79 18-19 hc
+79 20 be
+79 21 ya
+79 22-23 te
+79 24 bu
+79 25 he
+79 26 he
+85 17-18 he
+87 18 or
+87 19 or ki
+89 10 bu
+89 11-12 bu
+89 13 he
+89 14 he
+95 1-3 cg

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+# CSV dosyalarından bir komutla yeniden kurulur: python3 sistem/araclar/sistem.py kur
+sistem/atlas.sqlite
+# İndirilen kitap ve tefsir metinleri depoya konmaz (büyük ve bir kısmı telifli)
+ham-metin/

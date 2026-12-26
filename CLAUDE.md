@@ -1,0 +1,35 @@
+# Peygamber atlası: çalışma kuralları
+
+Önce `DEVAM.md` dosyasını oku: durum, kalan işler ve sıradaki adım orada. Sonra `vahiy-zaman-cizgisi-proje.md` ve `sistem/yontem/yontem.md`.
+
+## Proje
+
+Bu projede Kur'an'daki peygamber kıssalarını iniş sırasına göre inceliyoruz. Amaç, her kıssanın indiği dönemde kime ne söylediğini bulmak ve aynı peygamberin farklı yıllardaki anlatımlarını karşılaştırmak.
+
+## Proje sahibinin istekleri
+
+- Bulunabilen bütün mushaf ve iniş sıralamaları, kitaplar, makaleler ve siteler kapsamda. Kolaya kaçma, acele etme.
+- Bütün içerik Türkçe olacak. Sade ve kısa yaz.
+- Konuyla ilgili kitapları okuyup yararlı olanı sisteme ekle. Eksik kitapları proje sahibinden isteme, onda yok ve satın alamıyor. Yasal açık kopyalarını sen ara.
+- O istemeden tasarıma veya siteye geçme.
+
+## Araştırma kuralları
+
+- Önce tarih belirlenip kilitlenir, sonra bağ aranır. Tarih kıssanın konusundan çıkarılmaz.
+- Tarih ve bağ için ayrı güven notu yazılır.
+- Bütün iniş listeleri kapsamdadır, her bağımsız soyun tek oyu vardır. Mushaf tertipleri oy kullanmaz.
+- On tefsirin aynı sözü on kanıt değildir, bağımsız kök sayılır.
+- Tarih ve rivayet uydurma. Bulamadığını ve okumadığını açıkça yaz.
+- Yorumu kaynaktan ayır. Tutmayan bağları silme, nedeniyle birlikte göster.
+- "Bulunamadı" kayıtlarının çoğunda bölümün tamamı okunmadı. Onları "bağ yok" diye değil, "taramada görülmedi" diye oku.
+- Önemli sonuçlar bir tefsir uzmanına gösterilmeden kesin sayılmaz.
+
+## Dosya kuralları
+
+- Kayıtların biçimi `sistem/sema/sema.md` dosyasındadır. Bu belge `sema.json` dosyasından `sistem.py belge` ile üretilir, elle değiştirilmez.
+- `sistem/veri/` içindeki her dosyanın uzantısı onu dolduran kolu gösterir: `.sistem`, `.veri`, `.yayin`, `.siralama`, `.hesap`. Bir kol başka kolun dosyasını değiştirmez.
+- Veri değişince `python3 sistem/araclar/sistem.py denetle` çalıştır. Hatalı kayıt bırakma.
+- `sistem/atlas.sqlite` depoda yok. `python3 sistem/araclar/sistem.py kur` ile kurulur.
+- `siralama/` ile `sistem/` yan yana durmalı, betikler birbirini öyle buluyor.
+- Eski notlarda ve betiklerde `/mnt/project-files/` geçen yerler bu deponun kök klasörü demektir. `/root/...` yolları eski çalışma ortamına aittir, kullanmadan önce değiştir.
+- İndirilen kitap ve tefsir metinlerini depoya koyma. `ham-metin/` klasörü bunun için ayrıldı, git onu görmez.

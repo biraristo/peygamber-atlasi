@@ -1,0 +1,78 @@
+3|1|83|medine|Necran heyeti gelince|Kurtubî ve siyerciler|"Seksen kadar ayet" denir, sınır yaklaşıktır; İbn Âşûr heyetin 9. yılda değil, hicretin ilk yıllarında geldiğini savunur
+5|2|2|mekke-fethi|Mekke'nin fethi günü|adı verilmez|"Sizi Mescid-i Harâm'dan çevirdiler" sözü için
+5|3|3|mekke-fethi|Mekke'nin fethi günü|Mücâhid|"Bugün inkârcılar dininizden umudunu kesti" sözünden sonrası; yaygın görüş Veda haccıdır
+6|91|93|medine||Kelbî, İbn Abbas'tan|Sure bütün olarak Mekke'de indi denir
+6|151|153|medine||Kelbî, İbn Abbas'tan|Sure bütün olarak Mekke'de indi denir
+7|163|163|medine||Katâde|
+7|163|172|medine||Mukātil b. Süleyman|
+9|113|114|mekke|Ebû Tâlib'in ölümü|Saîd b. Müseyyeb'in babasından gelen anlatım|İbn Âşûr: Sure o olaydan çok sonra indi, anlatım çürüktür
+10|1|40|mekke|İlk kırk ayet Mekke, kalanı Medine|adı verilmeyen bir grup (İbn Atıyye)|İbn Âşûr: Kitap ehliyle tartışma yalnız Medine'de olur sanmaktan doğan yanlış
+10|40|40|medine|Yahudiler hakkında|Kelbî|İbn Âşûr karşı çıkar
+10|94|95|medine||Mukātil|İbn Âşûr karşı çıkar
+10|94|97|medine||İbn Abbas (Kurtubî)|İbn Âşûr karşı çıkar
+11|12|12|medine||adı verilmez (İbn Atıyye)|İbn Âşûr: Mekkî olduğu açık
+11|17|17|medine|Abdullah b. Selâm hakkında|adı verilmez (İbn Atıyye)|İbn Âşûr: Bütün sure Mekkî, sonradan delil getirilmesi iniş sanıldı
+11|114|114|medine|Ebü'l-Yeser olayı|İbn Abbas, İbnü'z-Zübeyr, Katâde|İbn Âşûr aynı gerekçeyle karşı çıkar
+13|12|13|medine|Âmir b. Tufeyl ile Erbed|Süyûtî'nin uzlaştırması|Surenin tümünün yeri de tartışmalı
+13|43|43|medine||Süyûtî'nin uzlaştırması|Surenin tümünün yeri de tartışmalı
+14|28|30|medine|Bedir'de öldürülen müşrikler|Katâde|
+15|24|24|medine|Namaz sıraları|Süyûtî (Tirmizî'deki anlatımla)|
+15|87|87|medine||Hasan-ı Basrî|İbn Âşûr: Doğru değil, Fâtiha Mekkî'dir
+15|90|91|medine|Kitap ehli|adı verilmez|
+16|41|128|medine|İlk kırk ayet Mekke, kalanı Medine|Katâde, Câbir b. Zeyd|İbn Âşûr surenin karışık olduğunu düşünür
+16|126|128|medine|Uhud dönüşü, Hamza|adı verilmez|
+17|73|74|medine||adı verilmez|İbn Âşûr: Hüküm bildirdiği için Medenî sanıldı
+17|60|60|medine||adı verilmez|İbn Âşûr karşı çıkar
+17|73|80|medine||adı verilmez|İbn Âşûr karşı çıkar
+17|107|111|medine||adı verilmez|İbn Âşûr karşı çıkar
+17|26|26|medine||adı verilmez|İbn Âşûr karşı çıkar
+17|32|33|medine||adı verilmez|İbn Âşûr karşı çıkar
+17|57|57|medine||adı verilmez|İbn Âşûr karşı çıkar
+17|78|78|medine||adı verilmez|İbn Âşûr karşı çıkar
+18|1|8|medine||Ferkad|İbn Atıyye ve İbn Âşûr: Zayıf
+18|28|29|medine||adı verilmez|İbn Âşûr: Zayıf
+18|107|110|medine||adı verilmez|İbn Âşûr: Zayıf
+19|58|58|medine||Mukātil|İbn Âşûr: Önceki ayetlere bağlı olduğu için uzak görüş
+19|71|71|medine||Süyûtî (kime ait olduğunu söylemez)|
+20|130|130|medine||Süyûtî|
+20|131|131|medine|Yahudi'den ödünç un istenmesi|Süyûtî (Ebû Râfi' anlatımıyla)|
+21|44|44|medine||Süyûtî (kime ait olduğunu söylemez)|İbn Âşûr: "Kentlerin fethi" yorumundan çıkarılmış olabilir
+22|19|22|medine|Sure Mekke, yalnız bunlar Medine|İbn Abbas, Mücâhid, Atâ|Çoğunluk: Sure karışıktır, hangisi nerede indi bilinmez
+22|52|55|mekke|Sure Medine, yalnız bunlar Mekke|İbn Abbas, Dahhâk, Katâde, Hasan|Çoğunluk: Sure karışıktır, hangisi nerede indi bilinmez
+25|1|3|mekke|Sure Medine, yalnız bunlar Mekke|Dahhâk|İbn Âşûr: Üslup surenin Mekkî olduğunu gösterir
+25|68|70|medine||İbn Abbas|Buhârî'deki sahih anlatıma göre İbn Abbas bunları Mekkî sayar
+26|197|197|medine|İsrâiloğulları bilginleri|Mukātil|İbn Âşûr: Bu tür delil Mekke'de de getirildi
+26|224|227|medine|Hassân, İbn Revâha, Kâ'b b. Mâlik|İbn Abbas|İbn Âşûr: Mekke'de de müslüman şairler vardı
+28|52|55|medine||Mukātil, İbn Abbas|
+28|85|85|hicret-yolu|Cuhfe'de, hicret yolunda|adı verilmez|Mekkî sayılmasına engel değildir
+29|1|3|medine|Hicret etmeden Müslüman olanlar|Şa'bî|Sure için bütünüyle Medenî diyen de var
+29|10|11|medine|Mekke'de baskıyla dönenler|İkrime, İbn Abbas'tan|
+29|60|60|hicret-oncesi|Hicret buyruğu|Süyûtî|
+31|4|4|medine|Namaz ve zekât|Kevâşî'nin aktardığı görüş|İbn Âşûr: Kişisel görüş, senedi yok
+31|27|28|medine||Katâde|
+31|27|29|medine||İbn Abbas (Nehhâs)|
+32|16|17|medine||adı verilmez|İbn Âşûr: Zayıf
+32|18|20|medine|Ali ile Velîd b. Ukbe, Bedir|İbn Abbas'tan bir anlatım|İbn Âşûr çürütür
+34|6|6|medine||Mukātil|İbn Âşûr: "Bilgi verilenler" sahabedir, kitap ehli değil
+35|29|29|medine||Hasan-ı Basrî|İbn Âşûr: Başkasında görmedim
+35|32|32|medine||Hasan-ı Basrî|İbn Âşûr: Başkasında görmedim
+39|10|10|medine||adı verilmez|İbn Âşûr: Sure bütünüyle Mekkî
+39|23|23|medine||İbn Abbas|İbn Âşûr: Sure bütünüyle Mekkî
+39|53|55|medine|Vahşî; ya da Hişâm b. Âs ile Ayyâş|İbn Abbas; Ömer b. Hattâb|İbn Âşûr: Bu olaylarda okunması iniş sebebi sanıldı
+40|55|55|medine|Beş vakit namaz|Hasan-ı Basrî|
+42|23|26|medine||İbn Abbas, Katâde|
+42|27|27|medine|Suffe ehli|Mukātil|
+44|15|15|medine||Zemahşerî (kime ait olduğunu söylemez)|İbn Atıyye: Mekkî oluşunda ayrılık bilmiyorum
+45|14|14|medine||İbn Abbas, Katâde|Başka bir anlatıma göre Mekke'de, Ömer hakkında
+46|10|10|medine|Abdullah b. Selâm'ın Müslüman oluşu|İbn Atıyye'nin aktardığı görüş|Mesrûk: Sure Mekkî, tanık Mûsâ'dır
+46|15|18|medine||Süyûtî|
+46|35|35|medine||İbn Atıyye'nin aktardığı görüş|
+50|38|38|medine|Yahudilerin "yedinci gün dinlendi" sözü|İbn Abbas, Katâde, Dahhâk|
+53|32|32|medine|Yahudiler ve küçük çocuklar|İbn Abbas, Katâde|İbn Âşûr: Senedi zayıf
+54|44|46|medine|Bedir günü|Mukātil|İbn Âşûr: Peygamber ayeti o gün okudu; Âişe Mekke der
+57|1|9|mekke||İbn Atıyye, İbn Âşûr|Çoğunluk bütün sureyi Medenî sayar
+57|16|16|mekke|Bi'setin dördüncü yılı dolayları|İbn Mes'ûd (Müslim)|Enes ile İbn Abbas'a göre 13. ya da 14. yıl
+73|20|20|medine||Çoğunluk (İbn Atıyye)|Âişe: Surenin başından bir yıl sonra
+76|24|31|mekke|Kalanı Medine|Hasan, İkrime, Kelbî|İbn Âşûr: Tuhaf bir görüş
+87|14|15|medine|Bayram namazı ve fitre|İbn Ömer, İbn Abbas|
+90|5|20|medine|İlk dört ayet Mekke|Süyûtî'nin aktardığı görüş|İbn Âşûr yanıtlar: Zamirler dördüncü ayete bağlı

@@ -1,0 +1,1286 @@
+# Mûsâ'nın kalan durakları, sonra öteki peygamberler. "=" satırı bölümü, sayılı satır özet dosyasındaki cümleyi gösterir
+=2:40-48
+1:فإن يهود المدينة أول بني إسرائيل خوطبوا بالقرآن>>من كفر به من جنسهم|k+|Medine Yahudileri, İsrâiloğulları içinde Kur'an'ın ilk seslendiği topluluktur; onların inkârı bu soyun ilk inkârıdır|
+2:أنه قد سبقهم أهل مكة للكفر لأن آية البقرة في خطاب اليهود نزلت في المدينة|t.|Mekkeliler inkârda onlardan öndeydi, çünkü Bakara'nın Yahudilere seslenen ayeti Medine'de indi|
+3:أن يكون المقصود التعريض بالمشركين وأنهم أشد من اليهود كفرا|b~|Amaç, inkârı Yahudilerden ağır olan müşriklere dokundurmak olabilir|"İlk inkâr eden siz olmayın" sözü için ikinci yorum
+4<R-kissa-0001:نزلت هذه الآية في شأن اليهود الذين كانوا حوالي المدينة، وهم بنو قريظة والنضير|s.|Bu ayet, Medine çevresindeki Yahudiler, Kurayza ve Nadîr hakkında indi|44. ayet için
+R|R-kissa-0001|Medine Yahudileri Evs ve Hazrec'i yeni peygambere inanmaya çağırıyordu; gelince kendileri inkâr etti, "İnsanlara iyiliği emredip kendinizi unutur musunuz?" indi|SK@2:44@وكانوا ينتظرون خروج النبي ﷺ >> فنزلت هذه الآية|Belirsiz (Semerkandî senetsiz veriyor)|belirsiz|senetsiz|hukum-bulunamadi||olay-uzerine-indi|||uyumlu|yok
+=2:49-74
+1#rz2:في تسلية النبي ﷺ مما كان يشاهد من مشركي العرب واليهود والنصارى بالخلاف عليه>>كما صبر موسى عليه الصلاة والسلام في هذه الواقعة النكدة|b+|Arap müşriklerinden, Yahudilerden ve Hristiyanlardan gördüğü karşı çıkışa karşı Peygamber'e teselli; Mûsâ bu acı olayda nasıl sabrettiyse o da sabretsin|Buzağı olayı (51)
+2:فيه تسلية للنبي ﷺ مما كان يلاقي منهم وتثبيت لقلبه على الصبر كما صبر أولو العزم من الرسل|b+|Onlardan gördüklerine karşı Peygamber'e teselli ve kalbini sabırda pekiştirme|55 için
+3@adiyla:والآية احتجاج على مشركي العرب الذين كفروا بالبعث|b+|Ayet, dirilişi inkâr eden Arap müşriklerine karşı kanıttır|Zeccâc'ın (ö. 311) sözü; 56 için
+4@adiyla:إخبارا عن الموجودين في زمن النبي ﷺ|b+|Peygamber zamanında yaşayanlar hakkında haber|İbn Abbas'a (Atâ yoluyla) bağlanıyor; 57 için
+10#tb2:وإنما احتج جل ذكره بذلك على مشركي العرب، وهم قوم أميون لا كتاب لهم>>ليتعرفوا علم من قبلهم|b+|Bunu kitabı olmayan Arap müşriklerine kanıt gösterdi; bunu bilen İsrâiloğulları aralarındaydı ve ayetler onlar hakkında indi|Öldürülen kişinin diriltilmesi (73)
+12:فالتفت إلى المؤمنين يؤيسهم من فلاحهم تسلية للنبي ﷺ عما كان يشتد حرصه عليه من طلب إيمانهم|b+|Müminlere dönüp onlardan umut kestirdi; inanmalarını çok isteyen Peygamber'e teselli olarak|75. ayete geçiş
+6<R-kissa-0002:نزلت في أصحاب سلمان الفارسي|s.|Selmân-ı Fârisî'nin arkadaşları hakkında indi|Yalnız 62 için
+R|R-kissa-0002|Selmân, dindar eski arkadaşlarını anlattı; "İnananlar, Yahudiler, Hristiyanlar, Sâbiîler" ayeti (2:62) indi|IK@2:62@بينا هو يحدث النبي ﷺ إذ ذكر أصحابه، فأخبره خبرهم|Süddî; Mücâhid de aktarır|tabiin|kopuk|hukum-bulunamadi||olay-uzerine-indi||Selmân Medine'de Müslüman oldu, ayeti Medine'ye bağlar|tartismali|yok
+=2:83-86
+2@adiyla:عنى الله جل ثناؤه بقوله: وأنتم معرضون ، اليهود الذين كانوا على عهد رسول الله ﷺ، وعنى بسائر الآية أسلافهم|b+|"Siz yüz çeviriyorsunuz" ile Peygamber zamanındaki Yahudileri, ayetin gerisiyle atalarını kastetti|Taberî "bazıları dedi" diye veriyor; 83 için
+3:أنه خطاب لمن كان في عصر النبي ﷺ من اليهود، يعني أعرضتم بعد ظهور المعجزات كإعراض أسلافكم|b+|Peygamber çağındaki Yahudilere sesleniştir: atalarınız gibi siz de mucizelerden sonra yüz çevirdiniz|İkinci yorum
+5#ik84:منكرا على اليهود الذين كانوا في زمان رسول الله ﷺ بالمدينة، وما كانوا يعانونه من القتال مع الأوس والخزرج|b+|Peygamber zamanında Medine'de olan Yahudileri, Evs ve Hazrec'le birlikte savaşa girdikleri için kınıyor|84-85
+8<R-kissa-0003:ففي ذلك من فعلهم مع الأوس والخزرج -فيما بلغني- نزلت هذه القصة|s.|Bana ulaşana göre bu bölüm, onların Evs ve Hazrec'le yaptıkları hakkında indi|İbn İshak'ın sözü
+R|R-kissa-0003|Medine'de Kaynukā Hazrec'le, Nadîr ve Kurayza Evs'le birlikte savaşır, birbirini sürer, sonra Tevrat hükmüyle esirleri fidye verip kurtarırdı; 2:84-85 bunun hakkında indi|IK@2:84@وكانت يهود المدينة ثلاث قبائل|İbn Abbas (İbn İshak yoluyla)|tanik-olmayan-sahabi|bilinmiyor|hukum-bulunamadi||hakkinda-indi||Medine'nin hicretten önceki savaşlarını anlatıyor; ayet hicretten sonradır|uyumlu|yok
+=2:87-91
+1:والقائلون هم الموجودون في عصر النبي صلى الله تعالى عليه وسلم|b+|"Kalplerimiz kılıflı" diyenler Peygamber çağında yaşayanlardır|88 için|musa
+4<R-kissa-0004:كانت اليهود تستنصر بمحمد ﷺ على مشركي العرب|s.|Yahudiler Arap müşriklerine karşı Muhammed'in gelişiyle yardım dilerdi|89 için|musa
+R|R-kissa-0004|Yahudiler "Beklenen peygamber gelsin, müşrikleri yensin" diye dua ederdi; peygamber Araplardan çıkınca kıskanıp inkâr ettiler, 2:89 indi|TB@2:89@كانت اليهود تستنصر بمحمد ﷺ >> كفروا به حسدا للعرب|Ebü'l-Âliye|tabiin|kopuk|hukum-bulunamadi||hakkinda-indi|||uyumlu|yok
+=2:92-93
+1:لما حكى طريقة اليهود في زمان محمد ﷺ ووصفهم بالعناد والتكذيب ومثلهم بسلفهم في قتلهم الأنبياء|b+|Muhammed zamanındaki Yahudilerin tutumunu anlattı, inat ve yalanlamayla niteledi, peygamber öldüren atalarına benzetti|Buzağının yeniden anılmasının sebebi
+2:والقصد منه تعليم الانتقال في المجادلة معهم إلى ما يزيد إبطال دعواهم|b+|Amaç, onlarla tartışmada "bize indirilene inanıyoruz" iddiasını çürüten bir adıma geçmeyi öğretmek|91'deki iddiaya cevap
+=2:108-108
+1@adiyla:إن رافع بن حريملة اليهودي سأل النبي ﷺ تفجير عيون وغير ذلك|s~|Yahudi Râfi' b. Hureymile Peygamber'den pınarlar fışkırtmasını istedi|İbn Atıyye beş ayrı anlatı sayıyor
+2<R-kissa-0005:دخل جماعة من كفار قريش فيهم أبو جهل وغيره >>فنزلت الآية|s.|İçinde Ebû Cehil'in de bulunduğu bir Kureyş topluluğu geldi, "Perdeyi aç da Allah'ı açıkça görelim" dediler, ayet indi|
+3<R-kissa-0006:نزلت هذه الآية في عبد الله بن أبي أمية ورهط من قريش، قالوا: يا محمد، اجعل لنا الصفا ذهبا|s.|Bu ayet Abdullah b. Ebû Ümeyye ve bir Kureyş grubu hakkında indi: "Bize Safâ'yı altın yap" dediler|
+5<R-kissa-0005:سألت العرب محمدا ﷺ أن يأتيهم بالله فيروه جهرة، فنزلت هذه الآية|s.|Araplar Muhammed'den Allah'ı getirip açıkça göstermesini istedi, bu ayet indi|Süddî
+R|R-kissa-0005|Kureyş'ten bir topluluk Allah'ı açıkça görmek istedi; "Mûsâ'ya sorulduğu gibi mi soruyorsunuz?" indi|MM@2:108@سألت العرب محمدا ﷺ أن يأتيهم بالله فيروه جهرة، فنزلت هذه الآية|Dahhâk ve Süddî|tabiin|kopuk|hukum-bulunamadi||olay-uzerine-indi||Olay Mekke'yi, sure Medine'yi gösteriyor|tartismali|tartismali
+R|R-kissa-0006|Kureyş'ten bir grup Safâ tepesinin altın olmasını ve pınarlar istedi|MM@2:108@نزلت هذه الآية في عبد الله بن أبي أمية ورهط من قريش|İbn Abbas (senetsiz)|tanik-olmayan-sahabi|senetsiz|hukum-bulunamadi||hakkinda-indi||Olay Mekke'yi, sure Medine'yi gösteriyor|tartismali|tartismali
+=2:122-123
+2:أعيد نداء بني إسرائيل نداء التنبيه والإنذار والتذكير على طريقة التكرير في الغرض الذي سيق الكلام الماضي لأجله|m.|İsrâiloğullarına seslenişin yinelenmesi: önceki sözün amacını tekrar ederek uyarma ve hatırlatma|47-48'in tekrarı; konuyu kapatır
+=2:135-141
+1#al135<R-kissa-0007:أنها نزلت في رؤوس يهود المدينة كعب بن الأشرف>>كل فرقة تزعم أنها أحق بدين الله من غيرها|s.|Medine Yahudilerinin ileri gelenleri ve Necran Hristiyanları hakkında indi; her biri Allah'ın dinine kendisinin daha layık olduğunu ileri sürüyordu||*
+R|R-kissa-0007|Medine Yahudilerinin önderleri ile Necran Hristiyanları Müslümanlarla din üzerine tartıştı; "Yahudi ya da Hristiyan olun" sözü ve cevabı indi|BG@2:135@نزلت في رؤساء يهود المدينة كعب بن الأشرف >> خاصموا المسلمين في الدين|İbn Abbas (senetsiz)|tanik-olmayan-sahabi|senetsiz|hukum-bulunamadi||hakkinda-indi||Necran heyeti 9-10 (630-631) yıllarında geldi, Kâ'b b. Eşref ise 3 (624) yılında öldürüldü; ikisi bir araya gelemez|uyumlu|var
+=2:211-211
+3@adiyla:سل بني إسرائيل يعني: يهود المدينة|b+|"İsrâiloğullarına sor", yani Medine Yahudilerine|Mukātil b. Süleyman
+4@adiyla:ويدخل في اللفظ أيضا كفار قريش الذين بعث محمد منهم نعمة عليهم، فبدلوا قبولها والشكر عليها كفرا|b~|Söze Kureyş inkârcıları da girer: Muhammed onlara nimet olarak gönderildi, onlar nimeti inkârla değiştirdi|İbn Cerîr ve İbn Atıyye'nin yorumu
+2:وقد دل بكل احتمال على تعريض بفرق ذوي غرور وتماد في الكفر وقلة انتفاع بالآيات البينات|b+|Her durumda, açık ayetlerden yararlanmayan ve inkârda direnen gruplara dokundurur|Bir önceki ayete kanıt sayıyor
+=2:246-252
+1#eh246:لما أمر المؤمنين بالقتال في سبيل الله>>على سبيل التشجيع والتثبيت للمؤمنين|b+|Müminlere savaş emredince, yurtlarından çıkanların kıssasını onları yüreklendirmek ve sağlamlaştırmak için anlattı||*
+3#bk246:ولما كان الصحابة رضوان الله تعالى عليهم يتمنون في مكة المشرفة الإذن في مقارعة الكفار>>تحذيرا من مثل حالهم|b+|Sahâbe Mekke'de inkârcılarla savaşmaya izin istiyordu; savaşı isteyip sonra dönen İsrâiloğullarının hâlini, onlara benzemesinler diye anlattı||*
+2:سيق مساق الاستدلال لجملة وقاتلوا في سبيل الله>>وتعريض بالتوبيخ|b+|"Allah yolunda savaşın" buyruğuna kanıt olarak getirildi; savaştan geri durmayı kınar||*
+4:والمقصود: التعريض بتحذير المسلمين من الاختلاف على رسولهم|b+|Amaç, Müslümanları peygamberlerine karşı ayrılığa düşmekten üstü kapalı sakındırmaktır|"Mûsâ'dan sonra" sözü için|musa
+=2:253-253
+3#rz253:فلا تحزن على ما ترى من قومك>>فالمقصود من هذا الكلام تسلية الرسول ﷺ على إيذاء قومه له|b+|Kavminden gördüklerine üzülme; bu sözün amacı, kavminin eziyetine karşı elçiye tesellidir||*
+2:للرد على اليهود الذين أنكروا رسالته ومعجزاته، وللرد على النصارى الذين غلوا فزعموا ألوهيته|b+|Elçiliğini inkâr eden Yahudilere ve onu ilah sayan Hristiyanlara cevap||isa
+4:تسلية لنبيه ﷺ|b+|Peygamber'ine teselli olarak||*
+=3:3-4
+2<R-kissa-0008:ونزلت هذه الآية إلى نيف وثمانين آية من السورة في وفد نجران من النصارى|s.|Bu ayetten başlayarak surenin seksen küsur ayeti Necran Hristiyanlarının heyeti hakkında indi||*
+3<R-kissa-0008:نزلت هذه الآية في وفد نجران، قدموا على رسول الله ﷺ|s.|Bu ayet Necran heyeti hakkında indi|Kelbî'nin sözü|*
+4@adiyla:منيع شديد الانتقام من أهل مكة|b~|Mekkelilerden öcü ağırdır|Mukātil bu tehdidi Mekkelilere yöneltiyor|musa
+6:أن بعض المفسرين خصص ذلك بالنصارى، فقصر اللفظ العام على سبب نزوله|b~|Bazı müfessirler bunu Hristiyanlara özgü saydı, genel sözü iniş sebebiyle sınırladı|Râzî genel anlamı yeğliyor
+R|R-kissa-0008|Necran Hristiyan heyeti Peygamber'le Îsâ üzerine tartıştı; Âl-i İmrân'ın başından seksen küsur ayet bunun üzerine indi|DM@3:1@فأنزل الله في ذلك من قولهم واختلاف أمرهم كله، صدر سورة ”آل عمران“ إلى بضع وثمانين آية منها|Muhammed b. Ca'fer b. Zübeyr (İbn İshak yoluyla); Rebî' b. Enes de aktarır|tabiin|kopuk|hukum-bulunamadi||olay-uzerine-indi|Necran heyeti|Heyet 9-10 (630-631); surenin bir kısmı Uhud'a (625) bağlı, bu yüzden bölümün geç indiği düşünülür|uyumlu|tartismali
+=3:93-97
+1<R-kissa-0009:فقالت اليهود: كل شيء أصبحنا اليوم نحرمه>>فأنزل الله ذلك تكذيبا لهم|s.|Yahudiler "Bugün haram saydıklarımız Nûh'a ve İbrâhim'e de haramdı" dedi, Allah onları yalanlayarak indirdi||*
+2:هذا يرتبط بالآي السابقة في قوله تعالى ما كان إبراهيم يهوديا ولا نصرانيا|b+|Bu, "İbrâhim ne Yahudi ne Hristiyandı" ayetine bağlanır|İbrâhim'e sahip çıkma tartışmasının devamı|*
+7:وذلك تعريض بالمشركين من أهل مكة بأنه لا اعتداد بحجهم عند الله|b~|Mekkeli müşriklere dokundurma: onların haccı Allah katında sayılmaz|97 "kim inkâr ederse" için|ibrahim
+R|R-kissa-0009|Yahudiler Peygamber'e "Hem İbrâhim'in yolundayım diyorsun hem deve eti yiyorsun" dedi; "İbrâhim'e helaldi" cevabı üzerine 3:93 indi|EH@3:93@فقال ﷺ: ”ذلك حلال لأبي إبراهيم، ونحن نحله“ >> فأنزل الله ذلك تكذيبا لهم|Kelbî, Ebû Revk (senetsiz)|daha-gec|senetsiz|hukum-bulunamadi||olay-uzerine-indi||Medineli muhatap, Medenî sure|uyumlu|yok
+=3:187-187
+3@adiyla:نزلت في يهود المدينة، أخذ الله ميثاقهم في التوراة، ليبينن شأن محمد ﷺ|s.|Medine Yahudileri hakkında indi: Tevrat'ta Muhammed'i açıklayacaklarına söz vermişlerdi|Vâhidî İbn Abbas, Süddî ve Kelbî'ye bağlıyor|musa
+5:تسلية لهم عما سيلقونه من الكفرة والفسقة|b+|Karşılaşacakları eziyete karşı Peygamber'e ve ümmetine teselli|Bir önceki ayet (186) için; Uhud sonrası bağlam|*
+=4:47-47
+5:أقبل على خطاب أهل الكتاب الذين أريد بهم اليهود بعد أن ذكر من عجائب ضلالهم|b+|Sapkınlıklarını andıktan sonra kendilerinden Yahudilerin kastedildiği Ehl-i kitaba seslenmeye döndü|
+=4:153-155
+2<R-kissa-0010:نزلت في أحبار اليهود حين قالوا لرسول الله ﷺ: إن كنت نبيا فأتنا بكتاب من السماء جملة كما أتى به موسى|s.|Yahudi bilginleri "Peygambersen Mûsâ gibi gökten toplu bir kitap getir" deyince indi|
+4#as153:والمقصود من هذا إظهار تأصلهم في اللجاج والعناد، من عهد أنبيائهم، تسلية للنبيء ﷺ على ما لقي منهم|b+|Amaç, inadın peygamberleri zamanından beri köklü olduğunu göstermek; onlardan gördüklerine karşı Peygamber'e teselli|
+5<R-kissa-0010:جاء أناس من اليهود إلى رسول الله ﷺ >>فأتنا بالألواح من عند الله حتى نصدقك|s.|Yahudilerden bazıları gelip "Mûsâ levhaları getirdi, sen de levha getir ki inanalım" dedi|Muhammed b. Kâ'b el-Kurazî
+R|R-kissa-0010|Yahudiler Peygamber'den Mûsâ'nın levhaları gibi gökten yazılı bir kitap istedi; 4:153 ve ardı indi|TB@4:153@جاء أناس من اليهود إلى رسول الله ﷺ >> فأتنا بالألواح من عند الله حتى نصدقك|Muhammed b. Kâ'b el-Kurazî; Süddî ve İbn Cüreyc de benzerini aktarır|tabiin|kopuk|hukum-bulunamadi||olay-uzerine-indi||İsteği ayetin kendisi de söylüyor|uyumlu|yok
+=4:160-161
+1:فحرمنا على اليهود الذين نقضوا ميثاقهم الذي واثقوا ربهم>>عقوبة لهم بظلمهم|m.|Sözlerini bozan, ayetleri inkâr eden ve peygamberlerini öldüren Yahudilere, haksızlıklarının cezası olarak helal yiyecekleri haram kıldık|
+=4:163-165
+2#tb163<R-kissa-0011:لأن بعض اليهود لما فضحهم الله بالآيات>>فأنزل الله هذه الآيات، تكذيبا لهم|s.|Ayetler bazı Yahudilerin ayıbını ortaya çıkarınca "Allah Mûsâ'dan sonra kimseye bir şey indirmedi" dediler; onları yalanlayarak indi||*
+3#as163:استأنفت هذه الآيات الرد على سؤال اليهود أن ينزل عليهم كتابا من السماء|b+|Bu ayetler, Yahudilerin gökten kitap istemesine verilen cevabın devamıdır: Muhammed'e vahiy yeni bir şey değildir||*
+R|R-kissa-0011|Bazı Yahudiler (Sükeyn, Adî b. Zeyd) "Mûsâ'dan sonra Allah'ın bir insana bir şey indirdiğini bilmiyoruz" dedi; 4:163 indi|SV@4:160@أن بعض اليهود قال: يا محمد ما نعلم الله أنزل على بشر من شيء بعد موسى، فأنزل الله|İbn Abbas (İbn İshak yoluyla)|tanik-olmayan-sahabi|bilinmiyor|hukum-bulunamadi||olay-uzerine-indi||4:153 ile aynı tartışma|uyumlu|yok
+=5:12-13
+6#tb12:لا تعجبن من هؤلاء اليهود الذين هموا أن يبسطوا أيديهم إليك وإلى أصحابك>>فإن ذلك من عاداتهم وعادات سلفهم|b+|Sana ve arkadaşlarına el uzatmaya kalkan ve sözünü bozan bu Yahudilere şaşma; bu onların ve atalarının alışkanlığıdır|11. ayetteki suikast girişimine bağlıyor
+1#rz12:أن هذه الآية نزلت في اليهود، وأنهم أرادوا إيقاع الشر برسول الله ﷺ>>كانوا مواظبين على نقض العهود والمواثيق|b+|11. ayet Allah'ın elçisine kötülük etmek isteyen Yahudiler hakkında indi; ardından sözlerini hep bozduklarını anlattı|
+2#as12:ناسب ذكر ميثاق بني إسرائيل عقب ذكر ميثاق المسلمين من قوله: وميثاقه الذي واثقكم به تحذيرا من أن يكون ميثاقنا كميثاقهم|b~|Müslümanların sözünden (7) sonra İsrâiloğullarının sözünü anmak yerindedir: bizim sözümüz onlarınki gibi olmasın diye uyarı|Hedef Yahudiler değil, Müslümanlar
+5@adiyla:وذلك مثل نقض قريظة عهد رسول الله ﷺ، وخروج كعب بن الأشرف إلى أهل مكة للتحريض على رسول الله ﷺ|k.|Bu, Kurayza'nın Peygamber'le anlaşmasını bozması ve Kâ'b b. Eşref'in Mekke'ye gidip kışkırtması gibidir|İbn Abbas'a bağlanıyor; "hainliklerini görürsün" (13) için
+4:وقد نقض يهود المدينة عهدهم مع رسول الله والمسلمين فظاهروا المشركين في وقعة الأحزاب|k.|Medine Yahudileri Peygamber'le sözlerini bozup Hendek'te müşriklere arka çıktı|
+=5:20-26
+1#kr20:تبيين من الله تعالى أن أسلافهم تمردوا على موسى وعصوه، فكذلك هؤلاء على محمد عليه السلام، وهو تسلية له|b+|Ataları Mûsâ'ya karşı geldi, bunlar da Muhammed'e karşı geliyor; bu ona tesellidir|
+3<kr20:بأن أسلاف اليهود الموجودين في عصر محمد>>وفي ذلك تسلية له|b+|Muhammed çağındaki Yahudilerin ataları Mûsâ'ya karşı geldi, bunlar da bizim peygamberimize; bunda ona teselli var|Kurtubî'nin sözünü yineliyor
+4:وهذه القصة تضمنت تقريع اليهود وبيان فضائحهم>>فيما أمرهم به من الجهاد|b+|Bu kıssa Yahudileri azarlar; Allah'ın buyurduğu savaştan kaçtıklarını ortaya koyar|
+6#as20:فلا تظنن من ذلك أن هذه الآية كانت مقروءة بينهم يوم بدر، لأن سورة المائدة من آخر ما نزل|t.|Bu ayetin Bedir günü okunmakta olduğunu sanma; Mâide en son inenlerdendir|Mikdâd'ın Bedir'deki "Mûsâ'nın kavmi gibi demeyiz" sözü üzerine
+7:والمقصود من هذه القصة شرح خلاف هؤلاء اليهود وشدة بغضهم وغلوهم في المنازعة مع أنبياء الله تعالى منذ كانوا|b+|Bu kıssanın amacı, Yahudilerin baştan beri peygamberlerle çekiştiğini anlatmaktır|
+=5:41-43
+5#kr41<R-kissa-0012:إنها نزلت في زنى اليهوديين وقصة الرجم، وهذا أصح الأقوال، رواه الأئمة مالك والبخاري ومسلم والترمذي وأبو داود|s.|Zina eden iki Yahudi ve recm olayı hakkında indi; en doğru görüş budur, Mâlik, Buhârî, Müslim, Tirmizî ve Ebû Dâvûd aktardı|
+4@adiyla:بل نزلت في رجل من اليهود سأل رجلا من المسلمين يسأل رسول الله ﷺ عن حكمه في قتيل قتله|s~|Hayır, öldürdüğü kişi için Peygamber'in hükmünü bir Müslümana sordurtan bir Yahudi hakkında indi|Taberî ikinci görüş olarak veriyor
+7:فإنه تقريع منه لليهود الذين نزلت فيهم هذه الآية|b+|Peygamber'e hitap olsa da, haklarında indiği Yahudilere azardır|
+R|R-kissa-0012|Yahudiler zina eden iki kişi için Peygamber'in hükmünü istedi, Tevrat'taki recm hükmünü gizlediler; Mâide 41 ve ardı indi|TB@5:41@فأتوا رسول الله ﷺ فسألوه، فقال: الرجم >> حين حرفوا الرجم فجعلوه جلدا|Berâ b. Âzib, İbn Ömer, Ebû Hüreyre (olay); inişi Berâ ve Süddî söyler|olayin-tanigi-sahabi|kesintisiz|sahih|Buhârî ve Müslim (Kurtubî 5:41)|olay-uzerine-indi|Yahudi zina davası|Olay Medine'de, Yahudiler oradayken|uyumlu|yok
+=5:44-47
+5:وكتبنا على هؤلاء اليهود الذين يحكمونك، يا محمد، وعندهم التوراة فيها حكم الله|b+|Ey Muhammed, yanlarında Tevrat varken seni hakem yapan bu Yahudilere yazdık|45 için|musa
+2:فيجوز أن يكون الخطاب بقوله: فلا تخشوا الناس ليهود زمان نزول الآية|b+|"İnsanlardan korkmayın" sözü ayetin indiği zamanın Yahudilerine olabilir|44 için|musa
+4<R-kissa-0012:اللهم إني أول من أحيى أمرك إذ أماتوه>>فأولئك هم الكافرون|s.|"Allahım, onlar öldürmüşken buyruğunu ilk dirilten benim" dedi; ayetler indi|Berâ rivayeti|musa
+7:وإن نزلت في أهل الكتاب- فليست مختصة بهم، بل هي عامة لكل من لم يحكم بما أنزل الله|b~|Ehl-i kitap hakkında inse de onlara özgü değildir, Allah'ın indirdiğiyle hükmetmeyen herkesi kapsar||*
+=5:60-60
+4:إنما قصد بهذا الخبر إخبار اليهود الذين وصف صفتهم في الآيات قبل هذه، بقبيح فعالهم وذميم أخلاقهم|b+|Bu haberle, önceki ayetlerde anlatılan Yahudilere kötü işlerini bildirmeyi amaçladı|
+2<R-kissa-0013:فلما ذكر عيسى جحدوا نبوته، وقالوا: لا نؤمن بعيسى ولا نؤمن بمن آمن به|s.|Îsâ'yı anınca "Ne ona ne ona inanana inanırız" dediler|59 için
+R|R-kissa-0013|Ebû Yâsir b. Ahtab, Râfi' b. Ebû Râfi' ve başka Yahudiler Peygamber'e kimlere inandığını sordu; Îsâ'yı sayınca reddettiler, 5:59 indi|SV@5:57@فلما ذكر عيسى جحدوا نبوته >> فأنزل الله فيهم|İbn Abbas (İbn İshak yoluyla)|tanik-olmayan-sahabi|bilinmiyor|hukum-bulunamadi||olay-uzerine-indi|||uyumlu|yok
+=5:66-68
+3:فلو أن هذه الآية نزلت في أول مدة البعثة لقلنا هي تثبيت للرسول وتخفيف لأعباء الوحي عنه|t~|Bu ayet peygamberliğin başında inseydi elçiyi güçlendirme derdik; ama Mâide en son inen surelerdendir|67. ayetin yerini "çözülmesi güç" sayıyor
+7:تسلية للنبي ﷺ يقول: لا تحزن على أهل الكتاب إن كذبوك|b+|Peygamber'e teselli: Ehl-i kitap seni yalanlarsa üzülme|68 için|*
+6<R-kissa-0014:قالوا: فإنا نأخذ بما في أيدينا، فإنا على الحق والهدى، ولا نؤمن بك، ولا نتبعك|s.|"Elimizdekini tutarız, doğru yoldayız, sana inanmayız" dediler|68 için|*
+R|R-kissa-0014|Râfi' b. Hârise, Sellâm b. Mişkem ve başkaları "Biz Tevrat'a uyuyoruz" dedi; "Tevrat'ı ayakta tutmadıkça bir temeliniz olmaz" (5:68) indi|TB@5:68@وكتمتم منها ما أمرتم أن تبينوه للناس، وأنا بريء من أحداثكم|İbn Abbas (İbn İshak yoluyla)|tanik-olmayan-sahabi|bilinmiyor|hukum-bulunamadi||olay-uzerine-indi|||uyumlu|yok
+=6:84-90
+1#as84:وفيه أيضا إبطال للشرك، ودمغ لقريش ومشركي العرب|b+|Bunda ortak koşmayı çürütme, Kureyş'i ve Arap müşriklerini susturma da var|"Ortak koşsalardı yaptıkları boşa giderdi" (88) için|*
+3#bk89:فقال تسلية عن المصيبة بطعن الطاعنين فيها وإعراض الجاهلين عنها|b+|Dil uzatanların ve yüz çevirenlerin verdiği acıya karşı teselli olarak söyledi|89 için|*
+2<R-kissa-0015:أهل مكة كفار قريش فقد وكلنا بها قوما ليسوا بها بكافرين|m.|"Bunlar inkâr ederse" (89): Mekkeliler, Kureyş'in inkârcıları|Katâde|*
+R|R-kissa-0015|Katâde: 6:89'daki "bunlar" Mekkeli Kureyş'tir, "inkâr etmeyen topluluk" kıssası anlatılan on sekiz peygamberdir|DM@6:89@أهل مكة كفار قريش|Katâde|tabiin|kopuk|hukum-bulunamadi||hakkinda-indi||Sebep değil, muhatap açıklaması. Başka görüş "topluluk"u Medineliler sayar|uyumlu|yok
+=6:91-92
+2<R-kissa-0016:ثم قال: ما أنزل الله على بشر من شيء، قاله ابن عباس وابن جبير وعكرمة|s.|Mâlik b. Sayf öfkelenip "Allah hiçbir insana bir şey indirmedi" dedi; İbn Abbas, İbn Cübeyr ve İkrime böyle söyler|Yahudi bilgini olayı
+2@adiyla:أو في مشركي العرب، قاله مجاهد وغيره، وبعضهم خصه عنه بمشركي قريش|s~|Ya da Arap müşrikleri hakkındadır; Mücâhid ve başkaları böyle der, kimisi ondan Kureyş müşrikleri diye aktarır|Mekkî sureye daha uygun
+1#rz91:يكون بعضه خطابا مع كفار مكة وبقيته يكون خطابا مع اليهود والنصارى، فهذا ما يحضرنا في هذا البحث الصعب|b~|Sözün bir kısmı Mekkelilere, kalanı Yahudi ve Hristiyanlara olabilir; bu zor konuda aklımıza gelen budur|Râzî muhatabın belirsizliğini açıkça söylüyor
+4:ومعلوم ما كان بين قريش ويهود المدينة من التعارف، وتسليم قريش أنهم أهل كتاب|k+|Kureyş ile Medine Yahudilerinin tanışıklığı ve Kureyş'in onları Kitap ehli sayması bilinir|"Mûsâ'nın kitabını kim indirdi?" sorusunun Kureyş'e nasıl kanıt olduğunu açıklıyor
+6@adiyla:قال مقاتل: نزلت هذه الآية بالمدينة، وسائر السور بمكة|t~|Mukātil: Bu ayet Medine'de, surenin gerisi Mekke'de indi|91 için
+R|R-kissa-0016|Yahudi bilgini Mâlik b. Sayf Peygamber'le tartışırken öfkelenip "Allah hiçbir insana bir şey indirmedi" dedi; 6:91 indi|TB@6:91@جاء رجل من اليهود يقال له مالك بن الصيف يخاصم النبي ﷺ|Saîd b. Cübeyr; İkrime|tabiin|kopuk|hukum-bulunamadi||olay-uzerine-indi||Medine'de geçer; sure Mekkî. Taberî Kureyş görüşünü seçer|tartismali|var
+=6:146-146
+4#kr146:لما في ذلك من تكذيبهم في قولهم: إن الله لم يحرم علينا شيئا|b+|Yahudilerin "Allah bize bir şey haram kılmadı, İsrâil'in haram saydığını biz de sayıyoruz" sözünü yalanlamak için|
+3<kr146:وتكذيبا لليهود في قولهم: لم يحرم الله علينا شيئا|b+|Yahudilerin "Allah bize bir şey haram kılmadı" sözünü yalanlamak için|
+=6:154-154
+1:وهذا تعريض بأهل مكة ومن إليهم من العرب، فكذلك كان سلفهم على هدى وصلاح|b+|Bu, Mekkelilere ve çevrelerindeki Araplara dokundurmadır: onların ataları da doğru yoldaydı|
+2:وتمهيدا لما يعقبه من ذكر إنزال القرآن المجيد|b.|Ardından gelecek Kur'an'ın indirilişine hazırlık|
+=6:155-157
+4#ic156<R-kissa-0017:أن كفار مكة قالوا: قاتل الله اليهود والنصارى، كيف كذبوا أنبياءهم|s.|Mekkeliler "Allah Yahudi ve Hristiyanları kahretsin, peygamberlerini nasıl yalanladılar!" dedi|156 için|*
+6<R-kissa-0017:فوالله، لو جاءنا نذير وكتاب لكنا أهدى منهم|s.|"Vallahi bize bir uyarıcı ve kitap gelse onlardan daha doğru yolda olurduk"|Mukātil|*
+7:وأطبق المفسرون على أن الغرض بهذه الجملة إقامة الحجة على مشركي العرب وقطع احتجاجهم|b+|Tefsirciler amacın Arap müşriklerine kanıt getirmek ve bahanelerini kesmek olduğunda birleşir|157 için|*
+R|R-kissa-0017|Mekkeliler Yahudi ve Hristiyanları peygamberlerini yalanladıkları için kınadı, "Bize kitap gelse daha doğru yolda olurduk" dedi; 6:156-157 bununla ilgilidir|MM@6:156@قاتل الله اليهود والنصارى كيف كذبوا أنبياءهم! فوالله، لو جاءنا نذير وكتاب لكنا أهدى منهم|Mukātil b. Süleyman|daha-gec|senetsiz|hukum-bulunamadi||olay-uzerine-indi||Aynı sözü 35:42 Kur'an'ın kendisi aktarır|uyumlu|yok
+=9:111-111
+2<R-kissa-0018:نزلت في البيعة الثانية وهي بيعة العقبة الكبرى، وهي التي أناف فيها رجال الأنصار على السبعين|s.|İkinci Akabe'de, Ensar erkeklerinin yetmişi aştığı büyük sözleşmede indi||*
+6:وليس في قصة العقبة ما يدل على أنها سبب نزول الآية|s-|Akabe olayında ayetin iniş sebebi olduğunu gösteren bir şey yoktur||*
+5<R-kissa-0019:نزلت هذه الآية على رسول الله ﷺ وهو في المسجد|t~|Bu ayet Peygamber mesciddeyken indi|Câbir; Medine'ye koyar, Akabe rivayetine uymaz|*
+R|R-kissa-0018|Akabe'de Abdullah b. Revâha "Rabbin ve kendin için ne şart koşarsan koş" dedi, "Kazancımız ne?" sorusuna "Cennet" cevabı verildi; 9:111 indi|TB@9:111@اشترط لربك ولنفسك ما شئت|Muhammed b. Kâ'b el-Kurazî|tabiin|kopuk|hukum-bulunamadi||olay-uzerine-indi|İkinci Akabe sözleşmesi|Olay hicretten önce, sure Tebük sonrası; Şevkânî karşı çıkar|tartismali|var
+R|R-kissa-0019|Ayet Peygamber mesciddeyken indi, cemaat tekbir getirdi, bir Ensarlı "Kârlı alışveriş" dedi|MM@9:111@نزلت هذه الآية على رسول الله ﷺ وهو في المسجد|Câbir b. Abdullah|olayin-tanigi-sahabi|bilinmiyor|hukum-bulunamadi||tarih-bildirir||Mescid Medine'dedir|uyumlu|yok
+=10:75-93
+3#bk83:تسلية للنبي ﷺ وفطما عن طلب الإجابة للمقترحات|b+|Peygamber'e teselli ve müşriklerin istediği mucizelerin verilmesini istemekten vazgeçirme|"Mûsâ'ya ancak az kişi inandı" (83) için|musa
+4#as83:لأن ذلك محل تمثيل أعمالهم بحال مشركي أهل مكة|b+|Yüz çevirmekte direnmeleri, Mekke müşriklerinin durumuna benzetilen yerdir|83 için|musa
+2:وتخويفهم المسوق له الآيات قاض بأن المقصود هنا شرح أحوالهم|b+|Ayetlerin Mekkelileri öğütleyip korkutmak için gelmesi, amacın onların durumunu açıklamak olmasını gerektirir|Âlûsî görüşü tartışmaya açık sayıyor|musa
+6#rz92:وخاطب به محمدا - عليه الصلاة والسلام - فيكون ذلك زاجرا لأمته عن الإعراض عن الدلائل|b+|Muhammed'e seslenmesi, ümmetini kanıtlardan yüz çevirmekten alıkoymak içindir|92 için|musa
+9<R-kissa-0020:هم اليهود الذين كانوا في زمن النبيء محمد ﷺ كانوا قبل مبعثه مقرين بنبيء يأتي|b.|"Ayrılığa düşenler" (93) Muhammed'in zamanındaki Yahudilerdir; gelmeden önce bir peygamber bekliyorlardı|
+11@adiyla:وذهب قوم إلى أنه أراد الذين كانوا في زمن موسى فمن بعدهم|b~|Bir grup, Mûsâ'nın zamanındakilerin ve sonrakilerin kastedildiğini söyler|93 için; Dahhâk
+R|R-kissa-0020|İbn Abbas: 10:93'teki İsrâiloğulları Kurayza, Nadîr ve Kaynukā'dır; bekledikleri bilgi gelince ayrılığa düştüler|AS@10:93@هم قريظة والنضير وبنو قينقاع|İbn Abbas|tanik-olmayan-sahabi|bilinmiyor|hukum-bulunamadi||hakkinda-indi||Mekkî sureyi Medine Yahudilerine bağlar|tartismali|tartismali
+=10:94-95
+1#as94:تفريع على سياق القصص التي جعلها الله مثلا لأهل مكة وعظة بما حل بأمثالهم|b+|Allah'ın Mekkelilere örnek ve öğüt kıldığı kıssaların devamı ve sonucudur|Nûh ve Mûsâ kıssaları için de geçerli
+2<R-kissa-0021:أن كفار قريش، قالوا: إن هذا الوحي يلقيه إليه الشيطان، فأنزل الله تعالى|s.|Kureyş "Bu vahyi ona şeytan veriyor" dedi, Allah indirdi|
+4:ما يقوي قلبه في صحة القرآن والنبوة|b+|Kur'an'ın ve peygamberliğin doğruluğu konusunda yüreğini güçlendiren söz|
+R|R-kissa-0021|Mekkeliler "Bu vahyi Muhammed'in diline Rey adlı bir şeytan koyuyor" dedi; 10:94 indi|MM@10:94@إنما ألقى هذا الوحي على لسان محمد شيطان يقال له: الرس|Mukātil b. Süleyman|daha-gec|senetsiz|hukum-bulunamadi||olay-uzerine-indi||Semerkandî ondan alır|uyumlu|yok
+=11:17-17
+1#as17:ولكن لما كان المراد التعريض بالذين أنكروا الوحي قدم إليهم احتجاج سبق الوحي لموسى|b+|Amaç vahyi inkâr edenlere dokundurmak olduğundan, önce Mûsâ'ya da vahyedildiği kanıtı öne sürüldü|
+4<R-kissa-0021:أن كفار قريش قالوا: ليس القرآن من الله، إنما تقوله محمد|s.|Kureyş "Kur'an Allah'tan değil, Muhammed uyduruyor, ona şeytan veriyor" dedi|Mukātil; 10:94 ile aynı iddia
+2:يجوز أن يكونوا النصارى فقط فإنهم كانوا منتشرين في العرب ويعرف أهل مكة كثيرا منهم|k.|Yalnız Hristiyanlar kastedilmiş olabilir; Araplar arasında yayılmışlardı, Mekkeliler çoğunu tanırdı|
+=11:96-99
+5#bk97:التثبيت في المكافحة بإبلاغ الإنذار وإن اشتدت كراهية المبلغين وقل المتبع منهم|b+|Bu kıssaların amacı, dinleyenler hoşlanmasa ve uyan az olsa da uyarıyı bildirmekte Peygamber'i güçlendirmektir|Sadece Firavun ve kavminin anılmasını bununla açıklıyor
+2:والآية بجملتها متضمنة التخويف وضرب المثل للحاضرين من أهل مكة وغيرهم|b+|Ayet bütünüyle Mekkelileri ve başkalarını korkutma ve onlara örnek verme içerir|100 için
+3:لقرب ما بين زمنيهما، ولشدة الصلة بين النبيين|b.|Medyen kıssasından sonra Mûsâ gelir; zamanları yakın, bağları güçlüdür|Güncel olaya değil, kıssaların sırasına bağlar
+=11:110-110
+2#ia110:تسلية لمحمد ﷺ، وذكر قصة موسى مثل له|b+|Muhammed'e teselli; Mûsâ kıssası ona örnektir: seni yalanlayan gözünde büyümesin|
+3:اعتراض لتثبيت النبي ﷺ وتسليته بأن أهل الكتاب>>فلا تأس من اختلاف قومك عليك|b+|Peygamber'i güçlendirme ve teselli: Kitap ehli bile ayrılığa düştü, kavminin ayrılığına üzülme|
+5@adiyla:يعزي النبي ﷺ، يعني أن هذا تسلية للنبي ﷺ|b+|İbn Abbas: Peygamber'i teselli ediyor|Senedi verilmiyor
+1:بين تعالى أن هؤلاء الكفار كانوا على هذه السيرة الفاسدة مع كل الأنبياء|b+|İnkârcıların her peygambere karşı aynı yolu tuttuğunu açıkladı|
+=14:5-8
+Ç|Önünde Kitabın Peygamber'e "insanları karanlıklardan aydınlığa çıkarman için" indirildiği ve her elçinin kendi kavminin diliyle gönderildiği söylenir (1-4). Mûsâ aynı görev cümlesiyle anılır. Ardında söz muhataplara döner: "Nûh kavminin, Âd'ın, Semûd'un haberi size gelmedi mi?" (9).
+2#bk14:وتسلية للنبي صلى الله عليه وعلى آله وسلم، وتثبيتا وتصبيرا على أذى قومه|b+|Peygamber'e teselli, kavminin eziyetine karşı güçlendirme ve sabır|
+3:أعقب الرد بالتمثيل بالنظير وهو إرسال موسى - عليه السلام - إلى قومه بمثل ما أرسل به محمد|b+|Kur'an'ı inkâr edenlere cevabın ardından benzer örnek verildi: Mûsâ da Muhammed gibi kavmine gönderildi|
+1<R-kissa-0022:سبب نزولها أن قريشا قالوا: ما بال الكتب كلها أعجمية وهذا عربي|s.|Kureyş "Bütün kitaplar yabancı dilde, bu neden Arapça?" dedi|4. ayet için
+R|R-kissa-0022|Kureyş "Bütün kitaplar Arapça olmayan dillerde, bu neden Arapça?" dedi; "Her elçiyi kavminin diliyle gönderdik" (14:4) indi|EH@14:4@سبب نزولها أن قريشا قالوا: ما بال الكتب كلها أعجمية وهذا عربي|Belirsiz (Ebû Hayyân senetsiz veriyor)|belirsiz|senetsiz|hukum-bulunamadi||olay-uzerine-indi||Kıssadan hemen önceki ayet|uyumlu|yok
+=16:118-118
+Ç|Önünde leş, kan, domuz eti ve Allah'tan başkası adına kesilen dışında yasak olmadığı söylenir, "Şu helal, bu haram diye uydurmayın" diye uyarılır (115-117). Ardında bilmeden kötülük işleyip tövbe edenlere bağışlama vaadi (119) ve "İbrâhim başlı başına bir önderdi" gelir (120).
+5:لما شنع على المشركين أنهم حرموا على أنفسهم ما لم يحرمه الله، وحذر المسلمين من تحريم أشياء على أنفسهم|b+|Müşrikleri, Allah'ın yasaklamadığını kendilerine yasakladıkları için kınadı, Müslümanları da bundan sakındırdı; örneği bunun için verdi|
+3:بإبطال ما يخالفه من فرية اليهود، وتكذيبهم في ذلك|b~|Yahudilerin iddiasını çürütmek ve yalanlamak için|Muhatabı Mekkeliler değil Yahudiler sayıyor
+=16:124-124
+Ç|Önünde İbrâhim'in müşriklerden olmadığı ve "Onun dinine uy" emri vardır (120-123). Ardında "Rabbinin yoluna hikmetle, güzel öğütle çağır" emri gelir (125), sonra karşılık verme ve sabır (126-127).
+5:لأن اليهود كانوا مخالطين العرب في بلادهم، فأهل مكة كانوا يتصلون باليهود في أسفارهم، وأسواقهم|k.|Yahudiler Arapların yurdunda onlarla iç içeydi; Mekkeliler yolculuklarda ve pazarlarda onlarla görüşürdü|Mekke'de neden Yahudilerden söz edildiğini açıklıyor
+2:مشير إلى حال تبرئ إبراهيم عليه السلام من حال مشركي العرب ومشركي اليهود، إذ كلهم ادعاه|b+|İbrâhim'in, kendisini sahiplenen Arap ve Yahudi müşriklerden uzak olduğuna işaret|123 için
+=17:2-8
+Ç|Önünde tek ayette Peygamber'in gece Mescid-i Aksâ'ya götürülüşü vardır (1). Ardında "Bu Kur'an en doğru yola iletir" sözü ve ahirete inanmayanlara azap haberi gelir (9-10). 8. ayetin sonunda söz doğrudan muhataplara döner: "Siz dönerseniz biz de döneriz."
+2:الله أسرى بعبده محمد وآتى موسى الكتاب، فهما منتان عظيمتان على جزء عظيم من البشر|b+|Allah kulu Muhammed'i geceleyin yürüttü, Mûsâ'ya kitap verdi; ikisi büyük birer lütuftur|musa
+4:لمناسبة ذكر المسجد الأقصى، فإن أطوار المسجد الأقصى تمثل ما تطور به حال بني إسرائيل|b+|Mescid-i Aksâ anıldığı için: onun geçirdiği dönemler İsrâiloğullarının durumunu gösterir|musa
+9:وهذا تعريض بالتهديد لقريش|b+|Bu, Kureyş'e dokundurma yoluyla tehdittir|7 için|musa
+8:أو يكون خطابا لمشركي قريش على هذا الوجه|b.|Ya da buna göre Kureyş müşriklerine seslenmedir|7 için; Kurtubî bir ihtimal olarak veriyor|musa
+12@adiyla:وقد عادوا بتكذيب النبي ﷺ وقصدهم قتله فعاد الله تعالى بتسليطه عليه الصلاة والسلام عليهم|b~|Peygamber'i yalanlayıp öldürmek isteyerek döndüler; Allah da onu üzerlerine saldı (Kurayza, Nadîr)|Hasan ve Katâde'ye bağlanıyor; Mekkî ayeti Medine olaylarına uyguluyor|musa
+=17:101-104
+Ç|Önünde Mekkelilerin "Yerden pınar fışkırtmadıkça, göğü parça parça düşürmedikçe sana inanmayız" istekleri vardır (90-100). Ardında "Kur'an'ı gerçekle indirdik, sen yalnız müjdeci ve uyarıcısın" denir, "Ona ister inanın ister inanmayın" diye sürer (105-107). Kıssanın hemen önünde Peygamber'in yurdundan çıkarılmak istendiği de geçer (76).
+3#vb17:فيكون في ذلك تشبيها لحال هؤلاء المشركين بحاله وتسلية للنبي|b+|Firavun'un açık mucizeleri inkârı, bu müşriklerin durumunu onunkine benzetir ve Peygamber'i teselli eder|
+6#vb17b:قصة فرعون، وما هم به من استفزاز موسى وبني إسرائيل من أرض مصر|b+|Kavmi onu yalanlayıp yurdundan çıkarmaya niyetlenince, Mûsâ'yı Mısır'dan sürmek isteyen Firavun'un kıssasını anlattı|103 ile 17:76 aynı sözcüğü kullanır (istifzâz)
+7:إنذارا للمشركين بأن عاقبة مكرهم وكيدهم ومحاولاتهم صائرة إلى ما صار إليه مكر فرعون وكيده|b+|Müşrikleri uyarır: düzenlerinin sonu Firavun'un düzeni gibi olacak|
+5:فليس عدم الاستجابة لما طلبوه من الآيات إلا لعدم المصلحة في استئصالهم إن لم يؤمنوا بها|b+|İstedikleri mucizelerin verilmemesi, inanmazlarsa yok edilmelerinde yarar olmadığındandır|Kureyş'in mucize isteklerine bağlıyor
+1<R-kissa-0023:أن يهوديا من يهود المدينة قال لآخر: سر بنا إلى هذا النبي نسأله عن آيات موسى|b~|Medineli bir Yahudi ötekine "Şu peygambere gidip Mûsâ'nın dokuz ayetini soralım" dedi|Ayetin iniş sebebi değil, sonradan açıklanması
+R|R-kissa-0023|İki Medineli Yahudi Peygamber'e Mûsâ'nın dokuz ayetini sordu; o da "Ortak koşmayın, çalmayın…" diye on emre benzer buyrukları saydı|IA@17:101@أن يهوديا من يهود المدينة قال لآخر: سر بنا إلى هذا النبي نسأله عن آيات موسى|Safvân b. Assâl|olayin-tanigi-sahabi|kesintisiz|ihtilafli|Tirmizî sahih der; İbn Kesîr ravisi Abdullah b. Seleme'yi zayıf bulur (17:101)|dogrudan-soz-yok||Medine'de geçer, ayet Mekkî|uyumlu|yok
+=18:60-82
+Ç|Önünde "Rabbinin ayetleri hatırlatılıp yüz çevirenden daha zalimi kim?" sözü ve hemen azap etmeyip süre tanıyan Rabbin anılması vardır (57-59). Ardında "Sana Zülkarneyn'i soruyorlar" sorusu gelir (83).
+1#rz18:أن اليهود قالوا لكفار مكة: إن أخبركم محمد عن هذه القصة، فهو نبي وإلا فلا|b.|Yahudiler Mekkelilere "Muhammed bu kıssayı bilirse peygamberdir" dedi|Ashâb-ı Kehf kıssası için; Râzî Hızır kıssasını buna cevap sayıyor: Mûsâ bile her şeyi bilmiyordu|musa
+2:أما نفع هذه القصة في الرد على الكفار الذين افتخروا على فقراء المسلمين بكثرة الأموال والأنصار|b+|Bu kıssa, yoksul Müslümanlara mal ve adam çokluğuyla övünen inkârcılara cevaptır|Mûsâ'nın bilgisine rağmen alçakgönüllü oluşundan|musa
+3:وفي خلال ذلك تعليم وتنويه بشأن العلم والهدى، وتربية للمتقين|b.|Bilgiyi ve doğru yolu yüceltir, sakınanları eğitir|Güncel olay göstermiyor|musa
+=19:51-53
+Ç|Önünde İbrâhim'in babasından ve putlardan ayrılıp gidişi, ona İshâk ile Ya'kûb'un verilmesi vardır (41-50). Ardında "Kitapta İsmâîl'i, İdrîs'i an" diye sürer (54-57); dizi "Ardlarından namazı bırakan bir nesil geldi" ile biter (59). Her anış "Kitapta … an" diye Peygamber'e seslenir.
+2:واذكر يا محمد في كتابنا الذي أنزلناه إليك موسى بن عمران، واقصص على قومك أنه كان مخلصا|b+|Ey Muhammed, Mûsâ'yı an ve kavmine onun seçilmiş biri olduğunu anlat||musa
+4#sd19@adiyla:اذكر لأهل مكة أمر موسى، أي: اقرأه عليهم|b+|Mekkelilere Mûsâ'nın durumunu an, yani onlara oku|Süddî|musa
+1:أفضت مناسبة ذكر إبراهيم ويعقوب إلى أن يذكر موسى في هذا الموضع لأنه أشرف نبيء من ذرية إسحاق ويعقوب|b.|İbrâhim ve Ya'kûb anılınca, soylarının en değerli peygamberi olduğu için Mûsâ anıldı|Dizinin iç düzeni; güncel olay yok|musa
+=20:9-98
+Ç|Önünde "Kur'an'ı sana sıkıntı çekesin diye indirmedik" denir, Allah'ın gizliyi bildiği söylenir (2-8), kıssa Peygamber'e "Mûsâ'nın haberi sana geldi mi?" sorusuyla açılır. Ardında yine ona "Geçmiş haberleri sana böyle anlatıyoruz" denir ve yüz çevirene kıyamet uyarısı gelir (99-101).
+1#vb20@adiyla:تسلية للنبي -ﷺ- مما ناله من أذى قومه، وتثبيت بالصبر على ذلك، كما صبر أخوه موسى|b+|Kavminden gördüğü eziyete karşı Peygamber'e teselli ve kardeşi Mûsâ gibi sabretmesi için güçlendirme|"Meânî bilginleri" diye aktarıyor|musa
+2#as20k:ليتأسى به في الصبر على تحمل أعباء الرسالة ومقاساة المصاعب|b+|Elçilik yükünü taşımakta ve güçlüklere katlanmakta onu örnek alsın diye||musa
+4#rz20k:لأن المحنة والفتنة الحاصلة له كانت أعظم ليسلي قلب الرسول ﷺ بذلك ويصبره|b+|Mûsâ ile başladı; onun sınavı daha büyüktü, Peygamber'in yüreği bununla avunsun, sabretsin||musa
+18#bk20s:وفي هذا تسلية للصحابة رضوان الله عليهم فيما كان يفعل بهم عند نزول هذه السورة إذ كانوا مستضعفين|k+|Bunda, sure indiği sırada ezilen ve kendilerine kötülük edilen sahabeye teselli var|76 için; büyücülerin çarmıh tehdidine karşı inancı. Surenin koşulunu açıkça bildiren tanık|musa
+6#bk20y:إتماما لتبكيت اليهود على تعليمهم قريشا أن يسألوا النبي ﷺ عن الروح|b~|Kureyş'e "ona ruhu sorun" diye akıl veren Yahudileri susturmayı tamamlamak için|Muhatabı Yahudiler sayıyor|musa
+19@kendi:خوطب بها معاصرو رسول الله ﷺ، المعنى: هذا فعلنا بأسلافكم|b~|80. ayetin sözü Peygamber'in çağdaşlarına olabilir: "Atalarınıza böyle yaptık"|Kendisi ilk anlamı daha açık buluyor|musa
+9:وتسلية له بأن الذين كذبوه سيكون جزاؤهم جزاء من سلفهم من المكذبين|b+|Onu yalanlayanların cezası öncekilerinki gibi olacak diye teselli||musa
+=21:48-50
+Ç|Önünde "Ben sizi yalnız vahiyle uyarıyorum" sözü ve kıyametteki teraziler vardır (45-47). Ardında "Daha önce İbrâhim'e de doğruyu verdik" diye put kırma kıssası başlar (51). 50. ayet muhataplara döner: "Bu kutlu bir öğüttür, onu inkâr mı ediyorsunuz?"
+3:وأنه ما كان بدعا من الرسل في دعوته إلى التوحيد|b+|Peygamber'in Allah'ın birliğine çağırmakta ilk elçi olmadığını gösterir|
+2:ولما ذكر ما أتى به رسوله ﷺ من الذكر وحال مشركي العرب معه|b+|Elçisine verdiği öğüdü ve Arap müşriklerinin tutumunu anlattıktan sonra, peygamberlere hep böyle olduğunu belirtti|
+5#mk21:أفأنتم يا أهل مكة له منكرون|b+|"Ey Mekkeliler, onu inkâr mı ediyorsunuz?"|50 için; Mukātil
+=22:42-46
+Ç|Önünde savaş açılanlara, "Rabbimiz Allah'tır" dedikleri için yurtlarından çıkarılanlara izin verilir (39-41). Ardında "Senden azabı çabuk istiyorlar" denir (47) ve "Ey insanlar, ben size yalnız açık bir uyarıcıyım" emri gelir (49).
+3#rz22:أردفه بما يجري مجرى التسلية للرسول ﷺ في الصبر على ما هم عليه من أذيته وأذية المؤمنين بالتكذيب وغيره|b+|Müminlerin yurtlarından çıkarılışını ve savaş iznini anlattıktan sonra, elçiyi sabırda teselli edecek sözü ekledi|Hicret bağlamına doğrudan bağlıyor|*
+2#as22:فقصد من ذلك تسلية الرسول ”عليه الصلاة والسلام“ وتمثيلهم بأمثال الأمم التي استأصلها الله|b+|Amaç elçiyi teselli etmek ve onları Allah'ın yok ettiği topluluklara benzetmektir||*
+5:يقول لرسوله ﷺ تسلية له: لست بأوحدى في التكذيب|b+|Elçisine teselli için "Yalanlanan yalnız sen değilsin" diyor||*
+=23:45-49
+Ç|Önünde Nûh'tan sonra birbiri ardınca gelen elçilerin yalanlandığı ve kavimlerin "efsane" yapıldığı söylenir (42-44). Ardında Meryem oğlu ile annesinin sığınağa yerleştirilmesi (50) ve elçilere "Temiz şeylerden yiyin, bu sizin tek ümmetinizdir" sözü gelir (51-52).
+3:وفي هذا تعريض بتهديد قريش على تكذيبهم رسولهم ﷺ|b+|Bunda, elçilerini yalanladıkları için Kureyş'e dokundurma yoluyla tehdit var|48 için|musa
+2:وزاد في التسلية بقوله: وأخاه هارون|b+|"Ve kardeşi Hârûn" diyerek teselliyi artırdı||musa
+5:مشيرا إلى حالهم في ضلالهم تسلية للنبي ﷺ|b+|Kurtarılan kavmin sapkınlığına işaret ederek Peygamber'i teselli etti|49 için|musa
+=25:35-40
+Ç|Önünde inkârcıların "Kur'an ona bir kerede indirilseydi ya!" itirazı ve "Kalbini onunla güçlendirmek için böyle yaptık" cevabı vardır (32-34). Ardında "Seni görünce alaya alıyorlar: Allah bunu mu elçi gönderdi?" sözü gelir (41-42).
+1#as25:عطف على ذلك تمثيلهم بالأمم المكذبين رسلهم ليحصل من ذلك موعظة هؤلاء وزيادة تسلية الرسول|b+|Tehdit ve teselliden sonra onları elçilerini yalanlayan topluluklara benzetti; onlara öğüt, elçiye daha çok teselli olsun diye||*
+3:عطف على عامل”لنثبت“تسلية له وتخويفا لهم|b+|"Kalbini güçlendirmek için" sözüne bağladı; ona teselli, onlara korkutma olsun diye|32. ayetle bağ|musa
+2:تعريضا بالمشركين في تكذيبهم محمدا ﷺ|b+|Muhammed'i yalanlayan müşriklere dokundurma||musa
+=26:10-68
+Ç|Önünde Peygamber'e "İnanmıyorlar diye neredeyse kendini tüketeceksin" denir, dilense gökten bir belirti indirileceği söylenir (3-9). Ardında "Onlara İbrâhim'in haberini oku" gelir (69). Kıssa "Bunda belirti var, ama çoğu inanmadı; Rabbin güçlüdür, merhametlidir" nakaratıyla kapanır (67-68).
+1#eh26:ليكون ذلك مسلاة لما كان يلقاه - عليه الصلاة والسلام - من كفار قريش|b+|Kureyş inkârcılarından gördüklerine karşı avuntu olsun diye|Kureyş'in yalanlamasının (5-6) hemen ardından|musa
+3#ia26:وسوق هذه القصة تمثيل لكفار قريش لتكذيبهم محمدا ﷺ|b+|Bu kıssanın getirilişi, Muhammed'i yalanlayan Kureyş inkârcılarına örnektir||musa
+2#bk26:وكانت التسلية بموسى وإبراهيم عليهما السلام أتم، لما لهما من القرب، والمشاركة في الهجرة|b+|Mûsâ ve İbrâhim'le teselli daha tamdır; yakınlıkları ve hicrette ortaklıkları vardır|Hicret ortaklığını özellikle söylüyor|musa
+12#rz26:فإنه قال عقيب ذلك: وما كان أكثرهم مؤمنين وفي ذلك تسلية له فقد كان يغتم بتكذيب قومه مع ظهور المعجزات عليه|b+|Ardından "Çoğu inanmadı" dedi; bunda ona teselli var, çünkü mucizelere rağmen kavminin yalanlamasına üzülüyordu|67 için; 3. ayetle bağ|musa
+13#tb26:لدلالة بينة يا محمد لقومك من قريش على أن ذلك سنتي فيمن سلك سبيلهم من تكذيب رسلي|b+|Ey Muhammed, kavmin Kureyş için açık bir kanıttır: elçilerimi yalanlayanlara yolum budur|67 için|musa
+=26:192-197
+Ç|Önünde yedi kıssa Şuayb kavminin gölge günü azabıyla biter (176-191). Bu ayetler Kur'an'ı Güvenilir Ruh'un indirdiğini söyler. Ardında "Onu yabancı birine indirseydik yine inanmazlardı" gelir (198-201).
+3<R-kissa-0024:أن أهل مكة بعثوا إلى أحبار يثرب يسألونهم عن النبي ﷺ فقالوا: هذا زمانه|s.|Mekkeliler Yesrib bilginlerine Peygamber'i sormaları için adam gönderdi; "Bu onun zamanıdır" dediler|Ebû Hayyân bunun ayeti Mekkî gösterdiğini ekliyor
+2@adiyla:كان علماء بني إسرائيل يعلمونه، كعبد الله بن سلام ونحوه، قاله ابن عباس ومجاهد|b~|İsrâiloğulları bilginleri onu biliyordu, Abdullah b. Selâm gibi; İbn Abbas ve Mücâhid|Abdullah hicretten sonra Müslüman oldu; bu yüzden ayeti Medenî sayan var
+R|R-kissa-0024|Mekkeliler Medine Yahudilerine adam gönderip Peygamber'i sordu; "Bu onun zamanı, Tevrat'ta niteliğini buluyoruz" dediler; 26:197 indi|EH@26:192@أن أهل مكة بعثوا إلى أحبار يثرب يسألونهم عن النبي ﷺ >> فنزلت الآية في ذلك|İbn Abbas (Sa'lebî aktarır)|tanik-olmayan-sahabi|bilinmiyor|hukum-bulunamadi||olay-uzerine-indi||Kehf suresinin üç soru rivayetiyle aynı yolculuk olabilir|uyumlu|yok
+=27:7-14
+Ç|Önünde ahirete inanmayanlara ağır azap haberi ve Peygamber'e "Bu Kur'an sana bilge ve bilen birinden veriliyor" sözü vardır (4-6). Ardında Dâvûd ile Süleymân'a verilen bilgi gelir (15).
+5#as27:ومناسبة موقعها إفادة تنظير تلقي النبيء ﷺ القرآن بتلقي موسى عليه السلام كلام الله|b+|Buraya konması, Peygamber'in Kur'an'ı alışını Mûsâ'nın Allah'ın sözünü alışına benzetmek içindir|6. ayetle bağ
+6:فهذه القصة مثل ضربه الله لحال رسول الله ﷺ مع قومه|b+|Bu kıssa, Allah'ın elçisinin kavmiyle durumu için verdiği örnektir|
+9:وفي هذا تمثيل لكفار قريش إذ كانوا مفسدين مستعلين|b+|Bunda, bozguncu ve büyüklenen Kureyş inkârcılarına benzetme var|14 için
+=27:76-76
+Ç|Önünde Rabbin insanlara lütfu, ama çoğunun şükretmediği ve gizliyi bildiği söylenir (73-75). Ardında Kur'an'ın inananlara yol gösterici olduğu ve Peygamber'e "Allah'a güven, sen açık gerçek üzerindesin" sözü gelir (77-79).
+2:إبطال لقول الذين كفروا إن هذا إلا أساطير الأولين|b+|İnkârcıların "Bunlar öncekilerin masalları" (68) sözünü çürütme|
+=28:3-46
+Ç|Önünde yalnız "Mûsâ ile Firavun'un haberini inanan bir topluluk için sana okuyacağız" duyurusu vardır (1-3). Ardında söz Mekkelilere döner: "Mûsâ'ya verilenin benzeri ona da verilseydi ya!" dediler (47-48). Surenin sonunda Peygamber'e "Seni dönülecek yere döndürecek" vaadi yer alır (85).
+1#sk28<R-kissa-0025:أن أصحاب رسول الله ﷺ كان المشركون يؤذونهم، فيشكون إلى رسول الله ﷺ، فنزلت هذه السورة في شأنهم|s+|Müşrikler Peygamber'in arkadaşlarına eziyet ediyor, onlar da ona yakınıyordu; bu sure onların durumu üzerine indi|İsrâiloğulları gibi sabretsinler, onlar gibi kurtulsunlar diye|musa
+2#kr28:واحتج على مشركي قريش، وبين أن قرابة قارون من موسى لم تنفعه مع كفره، وكذلك قرابة قريش لمحمد|b+|Kureyş müşriklerine kanıt getirdi: Kārûn'a Mûsâ'nın akrabası olması yaramadı, Kureyş'e de Muhammed'in akrabalığı yaramaz||musa
+7:ليكون ذلك عبرة لجبابرة المشركين من أهل مكة|b+|Mekkeli zorba müşriklere ibret olsun diye|Firavun'un büyüklenmesi hakkında|musa
+15@adiyla:لم تكن -يا محمد- مقيما بمدين، فتعلم كيف كان أمرهم، فتخبر أهل مكة بشأنهم|b+|Ey Muhammed, Medyen'de oturmuyordun ki durumlarını bilip Mekkelilere anlatasın|45 için; Süddî. Kıssa peygamberlik kanıtı olarak|musa
+R|R-kissa-0025|Müşrikler sahabeye eziyet ediyordu, Peygamber'e yakındılar; Kasas suresi İsrâiloğulları gibi sabretsinler ve kurtulacaklarını bilsinler diye indi|SK@28:1@أن أصحاب رسول الله ﷺ كان المشركون يؤذونهم >> فنزلت هذه السورة في شأنهم|Belirsiz (Semerkandî senetsiz veriyor)|belirsiz|senetsiz|hukum-bulunamadi||hakkinda-indi||Kıssayı bir döneme bağlayan az sayıdaki açık sözden biri; ama geç ve senetsiz|uyumlu|yok
+=28:47-51
+Ç|Önünde Peygamber'e üç kez "Sen orada değildin, bunlar sana Rabbinden bildirildi" denir (44-46). Ardında daha önce kitap verilenlerden buna inananlar ve iki kat ödülleri anlatılır (52-54). Söz Mekkelilerin itirazını aktarır: "Mûsâ'ya verilenin benzeri ona da verilseydi ya!"
+1<R-kissa-0026:إن مشركي مكة بعثوا رهطا إلى يهود المدينة ليسألهم عن محمد وشأنه|s.|Mekke müşrikleri Muhammed'i sormaları için Medine Yahudilerine bir topluluk gönderdi|
+2#rz28:فهؤلاء قبل البعثة يتعلقون بشبهة، وبعد البعثة يتعلقون بأخرى|b+|Elçi gelmeden bir bahaneye, geldikten sonra başka bir bahaneye sarılıyorlar|
+R|R-kissa-0026|Mekkeliler Medine Yahudilerine sordu, "Onu Tevrat'ta niteliğiyle buluyoruz" cevabını alınca "Mûsâ da büyücüydü, Muhammed de" dediler; 28:48|RZ@28:48@إن مشركي مكة بعثوا رهطا إلى يهود المدينة ليسألهم عن محمد وشأنه >> أولم يكفروا بما أوتي موسى|Kelbî|daha-gec|senetsiz|hukum-bulunamadi||olay-uzerine-indi||26:197 ve Kehf rivayetleriyle aynı yolculuk olabilir|uyumlu|yok
+T|028-047-051-musa|bag|EH|28:48|kendi|kendi|destekler|وهذه المقالة التي قالوها هي من تعليم اليهود لقريش|Söyledikleri bu söz, Yahudilerin Kureyş'e öğrettiğidir: "Mûsâ'nın mucizeleri gibi göz alıcı bir mucize getirmeyecek mi?"|Kureyş'in neden Mûsâ'yı örnek gösterdiğini açıklıyor
+=28:76-82
+Ç|Önünde kıyamet günü müşriklere "Ortaklarım dedikleriniz nerede?" sorusu vardır (74-75), daha önce Mekkelilerin "Sana uyarsak yurdumuzdan atılırız" sözü ve geçimiyle şımaran kasabalar geçer (57-60). Ardında "Ahiret yurdunu yeryüzünde büyüklük istemeyenlere veririz" denir (83).
+2#as28k:ضربت مثلا لحال بعض كفار مكة وهم سادتهم مثل الوليد بن المغيرة وأبي جهل بن هشام|b+|Bu kıssa, Velîd b. Mugīre ve Ebû Cehil gibi Mekke ileri gelenlerinin durumuna örnek verildi|Ad veren en açık bağlardan; ama 20. yüzyılda söylenmiş
+5:اعتزازهم بأموالهم|k+|İnkârcı önderlerin yüz çevirmekte direnmesinin sebeplerinden biri, mallarıyla övünmeleriydi|
+3:تخويفا لمن كذب النبي ﷺ، لا سيما من نسبه إلى السحر، وإعلاما بأن الأنبياء عليهم الصلاة والسلام يقاطعون الأشقياء وإن كانوا أقرب الأقرباء|b+|Peygamber'i yalanlayanları, hele ona büyücü diyenleri korkutma; peygamberlerin, en yakın akraba da olsa kötülerle bağı kestiğini bildirme|
+=29:38-40
+Ç|Önünde Nûh, İbrâhim, Lût ve Şuayb kıssaları vardır; Medyen halkı bir sarsıntıyla yok edilir (14-37). Ardında "Allah'tan başkasını dost edinenler örümceğe benzer" örneği gelir (41). 38. ayet muhataplara döner: "Oturdukları yerlerden bu size belli olmuştur."
+3:وقد تبين لكم يا أهل مكة من مساكنهم|m+|Ey Mekkeliler, oturdukları yerlerden size belli olmuştur|Mukātil|*
+4:يخوف كفار مكة بمثل عذاب الأمم الخالية|b+|Mekkeli inkârcıları önceki toplulukların azabıyla korkutuyor|Mukātil|*
+=32:23-25
+Ç|Önünde Rabbinin ayetleri hatırlatılınca yüz çeviren suçlulardan öç alınacağı söylenir (20-22). Ardında "Yurtlarında dolaştıkları nice kuşakları yok ettik, bu onlara yol göstermedi mi?" sorusu (26) ve "Bu fetih ne zaman?" alayı gelir (28).
+2#as32:استطرد إلى تسلية النبيء ﷺ بأن ما لقي من قومه هو نظير ما لقيه موسى من قوم فرعون|b+|Peygamber'i teselliye geçti: kavminden gördüğü, Mûsâ'nın Firavun'un kavminden gördüğüne benzer|
+1:ذكر بحالة تسلية وتأسية لمن أقبل وتهديدا لمن أعرض|b+|Yönelene teselli ve örnek, yüz çevirene tehdit olsun diye onun durumunu anlattı|
+4:وهو تعريض بكفرة أهل مكة|b+|Bu, Mekkeli inkârcılara dokundurmadır|"Ayetlerimize kesin inanıyorlardı" (24) için
+=33:7-8
+Ç|Önünde evlatlıkların öz oğul sayılmaması ve Peygamber'in müminlere yakınlığı hükümleri vardır (4-6); sure "İnkârcılara ve ikiyüzlülere uyma, Allah'a dayan" diye başlar (1-3). Ardında Hendek savaşının anlatımı gelir: "Üzerinize ordular gelmişti" (9-11).
+3:وفي تعقيب أمر الرسول ﷺ بالتقوى ومخالفة الكافرين والمنافقين والتثبيت على اتباع ما يوحي إليه|b.|Elçiye Allah'tan sakınma, inkârcılara ve ikiyüzlülere uymama ve vahye uymada direnme buyruğunun ardından getirildi|Peygamberlerden alınan söz bu buyruğu pekiştiriyor|*
+2:نزلت في شأن غزوة الخندق وما اتصل بها من أمر بني قريظة|s.|9-28. ayetler Hendek savaşı ve ona bağlı Kurayza olayı hakkında indi|Hemen ardındaki bölüm için, 7-8 için değil|*
+=33:69-69
+Ç|Önünde Peygamber'i incitenlere lanet ve ateşte "Keşke elçiye uysaydık" diyenler vardır (57-68). Ardında "Doğru söz söyleyin" buyruğu gelir (70-71). Surenin ortasında Zeyd ile Zeyneb'in boşanması ve Peygamber'in Zeyneb'le evlenmesi anlatılır (37-40).
+1#ks33:تعريضا بمن صدر منهم شيء من الأذى في قصة زيد وزينب، التي سيقت السورة لأجلها|s+|Surenin kendisi için geldiği Zeyd ve Zeyneb olayında incitici söz söyleyenlere dokundurma|
+3#bk33:من أذى رسول الله ﷺ بقولهم: تزوج امرأة ابنه|s+|Bütün bu tehdidin sebebi, "Oğlunun karısıyla evlendi" diyerek Allah'ın elçisini bile bile incitmeleriydi|
+4@adsiz:قيل: نزلت في شأن زيد وزينب، وما سمع فيه من قالة الناس|s+|Zeyd ile Zeyneb ve insanların dedikodusu hakkında indi, denildi|Zemahşerî'den; söyleyeni belirtilmiyor
+2:حذر المؤمنين مما يؤذي الرسول ﷺ|b+|Elçiyi incitenlere tehdit bitince, müminleri onu incitecek şeylerden sakındırdı|
+T|033-069-069-musa|bag|IK|33:69|rivayet|R-kissa-0027|destekler|رحمة الله على موسى، فقد أوذي بأكثر من هذا فصبر|Allah Mûsâ'ya acısın, bundan daha çok incitildi ama sabretti|Peygamber'in kendi durumunu Mûsâ'ya benzettiği sahih söz
+R|R-kissa-0027|Peygamber bir mal bölüştürürken biri "Bunda Allah'ın rızası gözetilmedi" dedi; Peygamber kızardı ve "Allah Mûsâ'ya acısın, bundan daha çok incitildi, sabretti" dedi|IK@33:69@قسم رسول الله ﷺ ذات يوم قسما >> فقد أوذي بأكثر من هذا فصبر|Abdullah b. Mes'ûd|olayin-tanigi-sahabi|kesintisiz|sahih|Buhârî ve Müslim (İbn Kesîr 33:69)|dogrudan-soz-yok|Huneyn ganimeti (başka kaynaklara göre)|Ayetin iniş sebebi değil; Peygamber'in Mûsâ'yı kendisine örnek aldığını gösterir|uyumlu|yok
+=37:114-122
+Ç|Önünde İbrâhim'in oğlunu kurban etmeye götürüşü ve İshâk müjdesi vardır (100-113). Ardında İlyâs'ın kavmine "Ba'l'e mi yalvarıyorsunuz?" sözü gelir (123-126). Her kıssa "Ona selam olsun, iyi davrananları böyle ödüllendiririz" nakaratıyla biter.
+7:عبرة مثل كامل للنبيء ﷺ في رسالته وإنزال القرآن عليه وهدايته وانتشار دينه وسلطانه بعد خروجه من ديار المشركين|b+|Mûsâ ile Hârûn kıssası, Peygamber'in elçiliği, kitabı ve müşriklerin yurdundan çıktıktan sonra dininin yayılması için tam bir örnektir|Hicret sonrasına işaret; 20. yüzyıl yorumu|musa
+6:فاحذروا يا معشر قريش والعرب من مثل ذلك|b+|Ey Kureyş ve Araplar, bunun benzerinden sakının|116 için|musa
+=38:12-15
+Ç|Önünde Mekke ileri gelenlerinin "Aramızdan ona mı indirildi?" itirazı ve "Bozguna uğrayacak bir ordudur" sözü vardır (8-11). Ardında "Rabbimiz, payımızı çabuk ver" alayı ve Peygamber'e "Söylediklerine sabret, kulumuz Dâvûd'u an" emri gelir (16-17).
+2#kr38:ذكرها تعزية للنبي ﷺ وتسلية له، أي هؤلاء من قومك يا محمد جند من الأحزاب المتقدمين الذين تحزبوا على أنبيائهم|b+|Peygamber'i avutmak için andı: kavminden bunlar, peygamberlerine karşı birleşen öncekilerin ordusundandır||*
+1#as38:تسلية للنبيء ﷺ ووعدا له بالنصر وتعريضا بوعيد مكذبيه|b+|Peygamber'e teselli, yardım vaadi ve onu yalanlayanlara dokundurma yoluyla tehdit|11. ayet için; 12-14 bunun açıklaması|*
+3:إشارة إلى كفار قريش|m+|"Bunlar" (15) Kureyş inkârcılarıdır||*
+=40:23-46
+Ç|Önünde "Yeryüzünde gezip öncekilerin sonunu görmediler mi?" sorusu vardır (21-22); surenin başında Allah'ın ayetleri üzerinde tartışanlar ve elçisini yakalamaya kalkışan her topluluk anılır (4-5). Ardında ateşte güçsüzlerle büyüklenenlerin çekişmesi (47-50) ve "Elçilerimize yardım ederiz" vaadi gelir (51).
+1#ia40:وهي قصة فيها للنبي ﷺ تسلية وأسوة، وفيها لقريش والكفار به وعيد ومثال|b+|Bu kıssada Peygamber'e teselli ve örnek, Kureyş'e tehdit ve benzetme, müminlere yardım umudu var||musa
+3<ia40:تسلية للرسول - عليه الصلاة والسلام - ووعيدا لقريش أن يحل بهم ما حل بفرعون وقومه|b+|Elçiye teselli, Kureyş'e Firavun'un başına gelenle tehdit|İbn Atıyye'nin sözünü yineliyor|musa
+4:عبرة بكيد المكذبين وعنادهم ثم هلاكهم، وعبرة بصبر المؤمنين وثباتهم ثم نصرهم|b+|İki ibret: yalanlayanların tuzağı ve yok oluşu; müminlerin sabrı ve kurtuluşu||musa
+7:تعريضا بمشركي قريش|b+|Kureyş müşriklerine dokundurma|34-35 için|musa
+T|040-023-046-musa|bag|SV|40:28|rivayet|R-kissa-0028|destekler|أتقتلون رجلا أن يقول ربي الله|"Rabbim Allah'tır diyor diye bir adamı öldürecek misiniz?"|Ebû Bekir'in Kâbe'de söylediği söz, 28. ayetin aynısı
+T|040-023-046-musa|kosul|AS|40:28|kendi|R-kissa-0028|destekler|وقد شابه مقام أبي بكر الصديق مقام مؤمن آل فرعون|Ebû Bekir'in durumu, Firavun ailesinden inanan adamın durumuna benzedi|
+R|R-kissa-0028|Ukbe b. Ebû Muayt Kâbe'de Peygamber'in boğazını elbisesiyle sıktı; Ebû Bekir onu itip "Rabbim Allah'tır diyor diye bir adamı öldürecek misiniz?" dedi|SV@40:28@بينا رسول الله - صلى الله عليه وآله وسلم - يصلي بفناء الكعبة إذ أقبل عقبة بن أبي معيط >> وقد جاءكم بالبينات من ربكم|Abdullah b. Amr b. Âs|olayin-tanigi-sahabi|kesintisiz|sahih|Buhârî (Şevkânî 40:28)|olayda-okundu|Kâbe'de Peygamber'e saldırı|Ayet mi önce, söz mü önce, rivayet söylemez. İbn Âşûr surenin o gün okunduğunu varsayıp hicretten üç yıl önceye koyar|uyumlu|yok
+=40:53-55
+Ç|Önünde "Elçilerimize ve inananlara dünyada da yardım ederiz" vaadi vardır (51-52). 55. ayet doğrudan Peygamber'e döner: "Sabret, Allah'ın vaadi gerçektir." Ardında kanıtsız tartışanların yüreğindeki büyüklenme anlatılır (56).
+1#ia40b:تأنيسا لمحمد ﷺ، وضرب أسوة، وتذكيرا لما كانت العرب تعرفه من أمر موسى|b+|Muhammed'i yatıştırmak, örnek vermek ve Arapların Mûsâ hakkında bildiğini hatırlatmak için|Arapların Mûsâ'yı bildiğini söylüyor
+5<R-kissa-0029:فقالوا للنبي ﷺ: متى يكون هذا الذي تعدنا؟|s.|Peygamber'e alay ederek "Bize söz verdiğin bu ne zaman olacak?" dediler|55 için; Mukātil
+6<R-kissa-0029:فأنزل الله يعزي نبيه ﷺ ليصبر على تكذيبهم إياه بالعذاب|s+|Allah, azabı yalanlamalarına sabretsin diye Peygamber'ini avutarak indirdi|
+R|R-kissa-0029|Mekkeliler azap vaadi için alayla "Ne zaman?" dedi; "Sabret, Allah'ın vaadi gerçektir" (40:55) indi|MM@40:55@متى يكون هذا الذي تعدنا؟|Mukātil b. Süleyman|daha-gec|senetsiz|hukum-bulunamadi||olay-uzerine-indi||Mûsâ'ya verilen yol göstericiliğin (53) hemen ardı|uyumlu|yok
+=41:45-45
+Ç|Önünde "Sana söylenen, senden önceki elçilere söylenenden başka değildir" ve "Onu yabancı dilde yapsaydık itiraz ederlerdi" sözleri vardır (43-44). Ardında "Kim iyi iş yaparsa kendinedir" denir (46).
+2#as41:اعتراض بتسلية للنبيء ﷺ على تكذيب المشركين وكفرهم بالقرآن بأنه ليس بأوحد في ذلك|b+|Müşriklerin Kur'an'ı yalanlamasına karşı Peygamber'e teselli: bunda yalnız değil, Mûsâ'nın kitabında da ayrılığa düşüldü|
+6:وهذا الكلام داخل في إتمام التسلية للرسول ﷺ والمؤمنين في استبطاء النصر|k+|Yardımın geciktiğini düşünen elçiyi ve müminleri teselliyi tamamlıyor|
+=42:13-15
+Ç|Önünde "Ayrılığa düştüğünüz her şeyin hükmü Allah'ındır" sözü vardır (10-12). 15. ayet Peygamber'e "Çağır, dosdoğru ol, onların isteklerine uyma" der. Ardında kabul edildikten sonra Allah hakkında tartışanların kanıtının boş olduğu söylenir (16).
+1:للتنويه بدين الإسلام وللتعريض بالكفار الذين أعرضوا عنه|b+|İslam dinini yüceltmek ve ondan yüz çeviren inkârcılara dokundurmak için||*
+4:عظم على مشركي مكة ما تدعوهم إليه|m+|Çağırdığın şey Mekke müşriklerine ağır geldi|13 için; Mukātil|*
+6@kendi:لأن المقصود أهل الكتاب الموجودون في زمن نزول الآية|b~|Çünkü amaçlanan, ayetin indiği zamandaki Kitap ehlidir|14 için; muhatap yalnız müşrikler değil|*
+=42:51-51
+Ç|Önünde Allah'ın dilediğine kız, dilediğine erkek çocuk verdiği söylenir (49-50). Ardında söz Peygamber'e döner: "Sana da böylece buyruğumuzdan bir ruh vahyettik, sen kitap nedir bilmezdin" (52-53).
+2#ia42<R-kissa-0030:نزلت بسبب خوض كان للكفار في معنى تكليم الله تعالى موسى عليه السلام|s+|İnkârcıların, Allah'ın Mûsâ ile konuşmasının anlamı üzerinde söze dalmaları yüzünden indi|Kureyş ve Yahudiler
+6<R-kissa-0030:ألا تكلم الله وتنظر إليه إن كنت نبيا صادقا كما كلمه موسى ونظر إليه|s+|"Doğru bir peygambersen, Mûsâ gibi Allah'la konuşup O'na baksana!"|Yahudilerin sözü; Nakkāş'tan
+R|R-kissa-0030|Yahudiler Peygamber'e "Mûsâ gibi Allah'la konuşup O'na baksana" dedi, "Mûsâ O'na bakmadı" cevabı üzerine 42:51 indi|MV@42:51@أن اليهود قالوا للنبي ﷺ ألا تكلم الله وتنظر إليه إن كنت نبيا صادقا كما كلمه موسى ونظر إليه؟|Nakkāş (ö. 351) aktarır, ilk söyleyen belirsiz|belirsiz|senetsiz|hukum-bulunamadi||olay-uzerine-indi||Yahudilerle konuşma Medine'yi düşündürür, sure Mekkî|uyumlu|tartismali
+=43:46-56
+Ç|Önünde Mekkelilerin "Bu Kur'an iki şehrin birinden büyük bir adama indirilseydi ya!" itirazı (31-32) ve "Sana vahyedilene sarıl, senden önceki elçilere sor" emri vardır (43-45). Ardında "Meryem oğlu örnek verilince kavmin gülüp yaygarayı bastı" gelir (57-58).
+6#rz43:تقرير الكلام الذي تقدم، وذلك لأن كفار قريش طعنوا في نبوة محمد ﷺ بسبب كونه فقيرا عديم المال والجاه|b+|Önceki sözü pekiştirmek için: Kureyş, yoksul ve malsız makamsız olduğu için Muhammed'in peygamberliğine dil uzattı|"Mısır'ın mülkü benim değil mi?" (51) ile aynı itiraz
+5<rz43:وهي قولهم لولا نزل هذا القرآن على رجل من القريتين عظيم وقد أوردها بعينها فرعون على موسى|b+|"İki şehrin büyüğüne indirilseydi" itirazını Firavun da aynen Mûsâ'ya yöneltmişti|31. ayetle bağ; metindeki en açık benzerliklerden
+3#ia43:هذه آية ضرب مثل وأسوة لمحمد بموسى صلى الله عليهما، ولكفار قريش بقوم فرعون وملائه|b+|Bu ayet Muhammed'e Mûsâ'yı, Kureyş'e Firavun'un kavmini örnek verir; onlar da Kureyş gibi gülüyordu|
+1#tb43:وهذا تسلية من الله عز وجل نبيه ﷺ عما كان يلقى من مشركي قومه|b+|Bu, kavminin müşriklerinden gördüklerine karşı Allah'ın Peygamber'ine tesellisidir|
+=44:17-33
+Ç|Önünde göğün duman getireceği gün, "Azabı kaldır, inanıyoruz" diyenler ve "Belletilmiş bir deli" diyerek elçiden yüz çevirenler vardır (10-16). Ardında "Yalnız ilk ölümümüz var, babalarımızı getirin" diyen inkârcılar gelir (34-36).
+2#as44:مثلا لحال المشركين مع النبيء ﷺ والمؤمنين به، وجعل ما حل بهم إنذارا بما سيحل بالمشركين من القحط والبطشة|b+|Firavun kavminin kıssasını, müşriklerin Peygamber ve müminlerle durumuna örnek kıldı; başlarına geleni kıtlık ve büyük çarpışla uyarı yaptı|10-16'daki kıtlığa ve Bedir'e bağlar
+4:لما بين أن كفار مكة مصرون على كفرهم، بين أن كثيرا من المتقدمين أيضا كانوا كذلك|b+|Mekkelilerin inkârda direndiğini söyleyince, öncekilerin çoğunun da öyle olduğunu anlattı|
+1:يا محمد قبل مشركي قومك مثال هؤلاء قوم فرعون من القبط|b+|Ey Muhammed, kavminin müşriklerinden önce onlara benzeyen Firavun kavmini sınadık|
+T|044-017-033-musa|sebep|AS|44:17|kendi|kendi|bilgi-verir|بما سيحل بالمشركين من القحط والبطشة|Müşriklerin başına gelecek kıtlık ve çarpış|Duman ayetinin kıtlık rivayeti (İbn Mes'ûd, Buhârî) 10-16 içindir, kıssaya değil öncesine aittir
+=45:16-17
+Ç|Önünde müminlere "Allah'ın günlerini ummayanları bağışlayın" emri vardır (14). Ardında söz Peygamber'e döner: "Sonra seni de bir yol üzere kıldık, ona uy, bilmeyenlerin isteklerine uyma" (18-19).
+7#as45:لما فيه من تسلية النبيء ﷺ على مخالفة قومه دعوته|b+|Kavminin çağrısına karşı çıkması konusunda Peygamber'e teselli içerdiği için|
+6:تأكيدا للمؤمنين بأن الله يقضي بينهم وبين المشركين كشأنه فيما حدث بين بني إسرائيل|b+|Allah'ın, İsrâiloğulları arasındaki gibi, onlarla müşrikler arasında da hüküm vereceğini müminlere pekiştirme|
+2<R-kissa-0031:أن ناسا من أصحاب رسول الله ﷺ من أهل مكة كانوا في أذى شديد من المشركين قبل أن يؤمروا بالقتال، فشكوا ذلك|k.|Savaş emrinden önce Mekkeli bazı sahabeler ağır eziyet görüyordu, bundan yakındılar|Hemen önceki 14. ayet için
+R|R-kissa-0031|Mekke'de eziyet gören müminler Peygamber'e yakındı; "Allah'ın günlerini ummayanları bağışlasınlar" (45:14) indi|IC@45:14@أن ناسا من أصحاب رسول الله ﷺ من أهل مكة كانوا في أذى شديد من المشركين >> فنزلت هذه الآية|Muhammed b. Kâ'b el-Kurazî, Süddî|tabiin|kopuk|hukum-bulunamadi||olay-uzerine-indi||Başka rivayetler Ömer'e sövülmesini ya da Medine'deki bir olayı söyler|uyumlu|yok
+=46:10-10
+Ç|Önünde "Onu uydurdu diyorlar" itirazı ve "Ben elçilerin ilki değilim, bana ve size ne yapılacağını bilmem" sözü vardır (8-9). Ardında inkârcıların "Bu iyi bir şey olsaydı onlar bizi geçemezdi" sözü gelir (11).
+5<R-kissa-0032:والله ما نزلت في عبد الله بن سلام، ما أنزلت إلا بمكة، وما أسلم عبد الله إلا بالمدينة|t-|Vallahi Abdullah b. Selâm hakkında inmedi; Mekke'de indi, Abdullah ise Medine'de Müslüman oldu|Mesrûk
+5<R-kissa-0032:فالتوراة مثل القرآن، وموسى مثل محمد ﷺ، فآمنوا بالتوراة وبرسولهم، وكفرتم|b+|Tevrat Kur'an gibi, Mûsâ Muhammed gibidir; onlar Tevrat'a ve elçilerine inandı, siz inkâr ettiniz|Tanığın Mûsâ olduğu görüşü
+3#tb46:أن الذي قاله مسروق في تأويل ذلك أشبه بظاهر التنزيل|b+|Mesrûk'un söylediği, ayetin görünen anlamına daha uygundur|Taberî bağlama göre bunu seçer, ama çoğunluğun Abdullah görüşünü de anar
+T|046-010-010-musa|sebep|DM|46:10|rivayet|R-kissa-0033|farkli-gorus|وفيه نزلت: وشهد شاهد من بني إسرائيل على مثله|"İsrâiloğullarından bir tanık" onun hakkında indi|Abdullah b. Selâm; bu görüşe göre tanık Mûsâ değildir
+R|R-kissa-0032|Mesrûk: 46:10 Mekke'de, Peygamber'in kavmiyle tartışması hakkında indi; tanık Mûsâ'dır, Abdullah b. Selâm değildir|TB@46:10@والله ما نزلت في عبد الله بن سلام، ما أنزلت إلا بمكة|Mesrûk b. Ecda'|tabiin|kopuk|hukum-bulunamadi||hakkinda-indi||Şa'bî de aynı görüşte|uyumlu|yok
+R|R-kissa-0033|Sa'd b. Ebû Vakkās: "İsrâiloğullarından bir tanık" (46:10) Abdullah b. Selâm hakkında indi|DM@46:10@ما سمعت رسول الله ﷺ يقول لأحد يمشي على وجه الأرض إنه من أهل الجنة >> وشهد شاهد من بني إسرائيل على مثله|Sa'd b. Ebû Vakkās|olayin-tanigi-sahabi|kesintisiz|ihtilafli|Buhârî ve Müslim'de; ayetle ilgili ek söz ravinin mi, tartışmalı|hakkinda-indi||Sure Mekkî, Abdullah Medine'de Müslüman oldu|tartismali|var
+=46:12-12
+Ç|Önünde inkârcıların "Bu eski bir uydurma" sözü vardır (11). Ardında "Rabbimiz Allah'tır deyip dosdoğru gidenlere korku yok" gelir (13).
+5@adiyla:نزلت في مشركي مكة، قالوا: لو كان ما يدعونا إليه محمد خيرا ما سبقنا إليه فلان وفلان|s.|Mekke müşrikleri hakkında indi: "Muhammed'in çağırdığı iyi bir şey olsaydı falanlar bizden önce davranmazdı"|11 için; Katâde. Mûsâ'nın kitabı buna cevabın parçası
+=46:29-32
+Ç|Önünde Âd'ın yok oluşu ve çevredeki kasabaların yıkılışı vardır (21-28). Ardında "Ölüleri diriltmeye gücü yetmez mi?" sorusu (33) ve Peygamber'e "Kararlı elçiler gibi sabret" emri gelir (35).
+4#as46c:والمقصود من نزول القرآن بخبر الجن توبيخ المشركين|b+|Cinlerin haberinin inmesindeki amaç müşrikleri azarlamaktır: cinler inandı, onlar inanmadı|
+5<as46c:هذا توبيخ لمشركي قريش، أي إن الجن سمعوا القرآن فآمنوا به|b+|Bu, Kureyş müşriklerini azarlamadır: cinler Kur'an'ı duyup inandı|
+T|046-029-032-musa|sebep|DM|46:29|rivayet|R-kissa-0034|bilgi-verir|هبطوا على النبي ﷺ وهو يقرأ القرآن ببطن نخلة|Peygamber Nahle vadisinde Kur'an okurken cinler onun yanına indi|İbn Mes'ûd
+T|046-029-032-musa|metin|MM|46:30|adiyla|kendi|farkli-gorus|كان دينهم اليهودية|Dinleri Yahudilikti; onun için "Mûsâ'dan sonra indirilen kitap" dediler|Atâ b. Yesâr; İncil'in neden anılmadığını açıklıyor
+R|R-kissa-0034|Peygamber Batn-ı Nahle'de Kur'an okurken dokuz cin onu dinledi; 46:29-32 indi|DM@46:29@هبطوا على النبي ﷺ وهو يقرأ القرآن ببطن نخلة|İbn Mes'ûd; İbn Abbas ve Zübeyr de anlatır|olayin-tanigi-sahabi|kesintisiz|sahih|Hâkim sahih der (Süyûtî 46:29)|olay-uzerine-indi|Nahle'de cinlerin dinlemesi|Olay Ukâz yoluna ya da Tâif dönüşüne konur; ikisi farklı yıl verir. Müslim'deki Hacûn gecesi ayrı olay olabilir|uyumlu|tartismali
+=48:29-29
+Ç|Önünde Hudeybiye'de "Muhammed Allah'ın elçisidir" yazılmasına karşı çıkanların kibri, Mescid-i Harâm'a girme rüyası ve "Elçisini doğru yolla gönderdi" sözü vardır (26-28). Sure bu ayetle biter.
+3#rz48:وهذا مما يسلي قلب المؤمنين فإنهم تأذوا من رد الكفار عليهم العهد المكتوب، وقالوا: لا نعلم أنه رسول الله|b+|Bu, müminlerin yüreğini avutur; inkârcılar yazılı anlaşmada "Allah'ın elçisi olduğunu bilmiyoruz" diye itiraz edince üzülmüşlerdi|28 için; 29 "Muhammed Allah'ın elçisidir" diye başlar|*
+=50:12-14
+Ç|Önünde Mekkelilerin "Aramızdan bir uyarıcı mı? Ölüp toprak olunca mı?" şaşkınlığı (2-5), ardından gök, yer ve yağmurla ölü toprağın dirilişi anlatılır (6-11). Ardında "İlk yaratışta yorulduk mu?" sorusu gelir (15).
+2#as50:والمقصود تسلية رسول الله ﷺ، والتعريض بالتهديد لقومه المكذبين أن يحل بهم ما حل بأولئك|b+|Amaç Allah'ın elçisini teselli ve yalanlayan kavmini onların başına gelenle tehdittir||*
+4#tb50:ترهيبا منه بذلك مشركي قريش وإعلاما منه لهم|b+|Kureyş müşriklerini korkutmak ve yalanlamaktan dönmezlerse aynı azabın geleceğini bildirmek için||*
+1:استئناف وارد لتقرير حقية البعث ببيان اتفاق كافة الرسل عليهم الصلاة والسلام عليها وتكذيب منكريها|b~|Dirilişin gerçek olduğunu, bütün elçilerin bunda birleştiğini göstererek pekiştirmek için geldi|Tesellinin yanında ikinci amaç|*
+=51:38-40
+Ç|Önünde İbrâhim'in konukları ve Lût kavminden geriye bırakılan belirti vardır (24-37). Ardında Âd, Semûd ve Nûh kavmi kısaca sayılır (41-46). Dizinin sonucu 52. ayettedir: "Öncekilere gelen her elçiye de büyücü ya da deli dediler."
+2#sv51:تسلية لرسول الله ﷺ ببيان أن هذا شأن الأمم المتقدمة|b+|Büyücü ya da deli denmesi konusunda elçiye teselli: önceki topluluklar da böyle yaptı|52 için; Firavun'un sözüyle (39) aynı sözcükler
+=52:1-1
+Ç|Sure bununla başlar: Tûr'a, yazılı kitaba, ma'mûr eve, yükseltilmiş tavana ve denize yemin edilir. Ardında yeminin sonucu gelir: "Rabbinin azabı kesinlikle gerçekleşecek" (7).
+1:أن هذه الأشياء المقسم بها من شئون بعثة موسى عليه السلام إلى فرعون وكان هلاك فرعون ومن معه من جراء تكذيبهم|b+|Üzerine yemin edilenler Mûsâ'nın Firavun'a gönderilişiyle ilgilidir; Firavun yalanladığı için yok oldu|Azap yeminiyle bağ kuruyor
+=57:16-16
+Ç|Önünde kıyamette ikiyüzlülerin müminlerden ışık istemesi vardır (13-15). Ayet müminlere seslenir: "Yüreklerin yumuşama zamanı gelmedi mi? Daha önce kitap verilenler gibi olmasınlar." Ardında ölümünden sonra dirilen toprak ve sadaka verenler gelir (17-18).
+T|057-016-016-musa|tarih|MM|57:16|rivayet|R-kissa-0035|bilgi-verir|ما كان بين إسلامنا وبين أن عاتبنا الله بهذه الآية|Müslüman oluşumuzla Allah'ın bizi bu ayetle azarlaması arasında ancak dört yıl vardı|İbn Mes'ûd; ayeti Mekke dönemine koyar
+2<R-kissa-0036:أن المؤمنين كانوا مجدبين بمكة فلما هاجروا أصابوا الرزق والنعمة وفتروا عما كانوا عليه فنزلت|s.|Müminler Mekke'de yokluk içindeydi; hicret edince bolluğa kavuşup gevşediler, bunun üzerine indi||*
+1@adiyla:نزلت في المنافقين بعد الهجرة بسنة وذلك أنهم سألوا سلمان الفارسي ذات يوم فقالوا: حدثنا عن التوراة|s~|Hicretten bir yıl sonra ikiyüzlüler hakkında indi; Selmân'a "Bize Tevrat'tan anlat" dediler|Kelbî ve Mukātil|*
+R|R-kissa-0035|İbn Mes'ûd: "Müslüman oluşumuzla bu ayetle azarlanmamız arasında yalnız dört yıl vardı"|MM@57:16@ما كان بين إسلامنا وبين أن عاتبنا الله بهذه الآية|İbn Mes'ûd|olayin-tanigi-sahabi|kesintisiz|sahih|Müslim (İbn Kesîr 57:16)|tarih-bildirir||Ayeti Mekke'nin ilk yıllarına koyar; Medenî sayan rivayetlerle çelişir|tartismali|var
+R|R-kissa-0036|Müminler Mekke'de yoksuldu, hicretten sonra bolluğa kavuşup gevşediler; 57:16 indi|ES@57:16@أن المؤمنين كانوا مجدبين بمكة فلما هاجروا أصابوا الرزق والنعمة وفتروا عما كانوا عليه فنزلت|Belirsiz; A'meş'e de bağlanır|belirsiz|senetsiz|hukum-bulunamadi||olay-uzerine-indi||İbn Mes'ûd'un dört yıl sözüyle uyuşmaz|uyumlu|var
+=61:5-5
+Ç|Önünde "Yapmayacağınızı niçin söylüyorsunuz?" azarı ve sıra hâlinde savaşanların övülmesi vardır (2-4). Ardında Îsâ'nın Ahmed müjdesi (6) ve "Allah'ın ışığını ağızlarıyla söndürmek istiyorlar" sözü gelir (8).
+4#ik61:وفي هذا تسلية لرسول الله ﷺ فيما أصاب من الكفار من قومه وغيرهم، وأمر له بالصبر|b+|Bunda, kavminin inkârcılarından ve başkalarından gördüklerine karşı elçiye teselli ve sabır buyruğu var|
+2#kr61:لما ذكر أمر الجهاد بين أن موسى وعيسى أمرا بالتوحيد وجاهدا في سبيل الله، وحل العقاب بمن خالفهما|b~|Savaş buyruğunu anınca Mûsâ ile Îsâ'nın da Allah yolunda çabaladığını, karşı çıkanların cezalandığını açıkladı|Teselli değil, savaş konusuyla bağ
+T|061-005-005-musa|sebep|SV|61:1|rivayet|R-kissa-0037|bilgi-verir|فقرأ علينا هذه السورة، يعني سورة الصف كلها|Bize bu sureyi, yani Saff'ın tamamını okudu|Abdullah b. Selâm; Mûsâ ayetini de kapsar
+R|R-kissa-0037|Sahabeden bir grup "Allah'a en sevgili işi bilsek yapardık" dedi; Peygamber onları toplayıp Saff suresinin tamamını okudu|SV@61:1@فلم يقم أحد منا، فأرسل رسول الله ﷺ إلينا رجلا رجلا فجمعنا، فقرأ علينا هذه السورة|Abdullah b. Selâm|olayin-tanigi-sahabi|kesintisiz|hukum-bulunamadi||olay-uzerine-indi||Ahmed b. Hanbel ve Tirmizî aktarır; surenin tamamı tek seferde okunmuş|uyumlu|yok
+=62:5-5
+Ç|Önünde okuma yazma bilmeyenlere kendilerinden bir elçi gönderildiği ve bunun Allah'ın lütfu olduğu söylenir (2-4). Ardında "Ey Yahudiler, yalnız siz Allah'ın dostuysanız ölümü isteyin" meydan okuması gelir (6-8).
+2#as62:فالمراد اليهود الذين قاوموا دعوة محمد ﷺ وظاهروا المشركين|b+|Kastedilen, Muhammed'in çağrısına direnen ve müşriklere arka çıkan Yahudilerdir|
+4<R-kissa-0038:روي أنها نزلت بسبب أن يهود المدينة لما ظهر رسول الله ﷺ خاطبوا يهود خيبر في أمره|s.|Medine Yahudilerinin, Peygamber ortaya çıkınca onun hakkında Hayber Yahudileriyle yazışması yüzünden indiği rivayet edildi|6. ayet için
+R|R-kissa-0038|Medine Yahudileri Peygamber için Hayberlilere yazdı; "Biz İbrâhim'in soyundanız, peygamberlik ne zaman Araplarda oldu?" cevabı geldi, 62:6 indi|IA@62:5@أن يهود المدينة لما ظهر رسول الله ﷺ خاطبوا يهود خيبر في أمره|Belirsiz (İbn Atıyye "rivayet edildi" diyor)|belirsiz|senetsiz|hukum-bulunamadi||olay-uzerine-indi||İbn Âşûr sureyi Hayber yılına koyar|uyumlu|yok
+=66:11-11
+Ç|Önünde Peygamber'in iki eşine "Tövbe ederseniz…" uyarısı (1-5), inkârcılara ve ikiyüzlülere karşı savaşma buyruğu (9) ve hainlik eden iki kadın, Nûh ile Lût'un karıları vardır (10). Ardında İmrân kızı Meryem örneği gelir ve sure biter (12).
+1#zm66@adsiz:وفي طي هذين التمثيلين تعريض بأمي المؤمنين المذكورتين في أول السورة|b+|Bu iki örneğin içinde, surenin başında anılan iki mümin annesine (Âişe ve Hafsa) dokundurma var|Zemahşerî'nin sözü; Ebû Hayyân aktarıyor
+T|066-011-011-musa|bag|AS|66:10|adiyla|kendi|karsi-cikar|وفي هذا بعد لأن النص أنه للكفار يبعد هذا|İbn Atıyye: Bu uzak bir yorumdur; metin örneğin inkârcılar için olduğunu söylüyor, bu da onu uzaklaştırır|10. ayet; İbn Âşûr karşı çıkıyor: dokundurma açık sözle çelişmez
+2@kendi:تسلية للأرامل وتطييبا لقلوبهن|b~|Kocası olanla olmayanı birlikte anması, dullara teselli ve gönül almadır|
+4:فكذلك كفار مكة، وإن كانوا أقرباء النبي ﷺ، لا ينفعهم صلاح النبي ﷺ|b~|Mekkeli inkârcılar da Peygamber'in akrabası olsalar bile onun iyiliği onlara yaramaz|10 için; Semerkandî
+=69:9-10
+Ç|Önünde Semûd ile Âd'ın kıyameti yalanladıkları için yok edilişi vardır (4-8). Ardında Nûh tufanında gemiyle taşınma hatırlatılır (11-12), sonra kıyamet sahnesi başlar (13).
+2#sv69:زجر هذه الأمة عن الاقتداء بهم في معصية الرسول|b+|Toplulukların kıssalarının anılmasındaki amaç, bu ümmeti elçiye karşı gelmekte onlara benzemekten alıkoymaktır||*
+=79:15-26
+Ç|Önünde dirilişle alay edenlerin "Öyleyse bu zararlı bir dönüş" sözü vardır (10-14). Kıssa Peygamber'e "Mûsâ'nın haberi sana geldi mi?" diye açılır. Ardında söz inkârcılara döner: "Sizi yaratmak mı zor, göğü mü?" (27).
+1#rz79:وكان ذلك يشق على محمد -ﷺ- فذكر قصة موسى عليه السلام|b+|Dirilişi alaya almaları Muhammed'e ağır geliyordu; bunun için Mûsâ'nın kıssasını andı|musa
+5#as79:وموعظة للمشركين وأئمتهم، مثل: أبي جهل،، وأمية بن خلف، وأضرابهما|b+|Elçiye teselli; müşriklere ve Ebû Cehil, Ümeyye b. Halef gibi önderlerine öğüt|Ad veren bağ; rivayet değil, 20. yüzyıl yorumu
+8:يخوف كفار مكة لئلا يكذبوا محمدا ﷺ فيجازيهم مثل ما حل بقوم فرعون من العذاب|b+|Mekkeli inkârcıları, Muhammed'i yalanlarlarsa Firavun kavmi gibi cezalandırılmakla korkutuyor|Mukātil; sekizinci yüzyıl
+=85:17-18
+Ç|Önünde hendek sahiplerinin müminleri yakması ve müminlere eziyet edenlere cehennem haberi vardır (4-10), "Rabbinin yakalaması çetindir" denir (12). Ardında "İnkârcılar yalanlamayı sürdürüyor, Allah onları çepeçevre kuşatmıştır" gelir (19-20).
+3#sn85:تسلية للمؤمنين وتثبيتا لهم، وزجرا للمشركين وردعا لهم|b+|Müminlere teselli ve güç, müşriklere gözdağı|Eziyet gören müminler bağlamı (10)|*
+5@adiyla:يريد تعزية النبي -ﷺ|b+|İbn Abbas: Peygamber'i avutmak istiyor|Vâhidî senet vermiyor|*
+2:متضمن لتسليته عليه الصلاة والسلام بالإشعار بأنه سيصيب قومه ما أصاب الجنود|b+|Kavmine de o orduların başına gelenin geleceğini sezdirerek onu teselli eder||*
+=89:6-14
+Ç|Önünde tan vaktine, on geceye, çifte ve teke yemin edilir (1-5). Ardında "Rabbin gözetlemektedir" sözünün ardından malı artınca övünen, azalınca yakınan insan (15-16) ve yetime bakmayanlar gelir (17-20).
+3#as89:والمخاطب به النبيء ﷺ تثبيتا له ووعدا بالنصر، وتعريضا للمعاندين بالإنذار بمثله|b+|Seslenilen Peygamber'dir: ona güç ve yardım vaadi, direnenlere de aynısıyla uyarı||*
+2#bg89:يخوف أهل مكة، يعني: كيف أهلكهم، وهم كانوا أطول أعمارا وأشد قوة من هؤلاء|b+|Mekkelileri korkutuyor: onlar daha uzun ömürlü ve daha güçlüydü, yine de yok edildi||*
+=95:1-3
+Ç|Sure bununla başlar: incire, zeytine, Sînâ dağına ve "bu güvenli beldeye" yemin edilir. Ardında "İnsanı en güzel biçimde yarattık" sözü gelir (4).
+3:ولأن نزول السورة في ذلك البلد فهو حاضر بمرأى ومسمع من المخاطبين|k+|Sure o beldede indiği için orası dinleyenlerin gözü önündedir|"Bu güvenli belde" (3) için; Mekke'de inişe kanıt|*
+1:لأن اليهود والنصارى والمسلمين ومشركي قريش كل واحد منهم يعظم بلدة من هذه البلاد|b~|Yahudiler, Hristiyanlar, Müslümanlar ve Kureyş müşriklerinin her biri bu yerlerden birini yüceltir|Yeminlerin yer adı olduğu görüşü|*
+# ---- Musa dışındaki kıssalar ----
+=2:30-39
+Ç|Önünde söz bütün insanlaradır: "Siz ölüyken sizi dirilten Allah'ı nasıl inkâr edersiniz? Yerdekilerin hepsini sizin için yarattı" (28-29). Ardında söz Medine Yahudilerine döner: "Ey İsrâiloğulları, nimetimi hatırlayın, onu ilk inkâr eden siz olmayın" (40-41).
+2:انتقالا بهم في الاستدلال على أن الله واحد وعلى بطلان شركهم|b+|Allah'ın bir olduğuna ve ortak koşmalarının boşluğuna kanıt getirirken göklerin yaratılışından ilk insanın yaratılışına geçti|Muhatap müşrikler
+5:وكان ممن تكبر عن الخضوع لأمر الله>>اليهود الذين كانوا بين ظهراني مهاجر رسول الله ﷺ، وأحبارهم|b+|Allah'ın buyruğuna boyun eğmeyip büyüklenenlerden biri de elçinin göç ettiği yerdeki Yahudiler ve bilginleriydi|34 için
+4:أن الله أراد بقصة إبليس تقريع أشباهه من بني آدم، وهم اليهود الذين كفروا بمحمد ﷺ مع علمهم بنبوته|b+|Taberî'ye göre Allah İblis kıssasıyla ona benzeyen insanları, bile bile Muhammed'i inkâr eden Yahudileri azarlamak istedi|İbn Atıyye aktarıyor
+3:تسلية النبي ﷺ، عن تكذيب الناس، ومحاجتهم في النبوة بغير برهان|b+|İnsanların onu yalanlaması ve kanıtsız tartışması karşısında Peygamber'e teselli|Kāsımî kıssanın yararlarını sayarken
+9:والمقصود من هذا التذييل تهديد المشركين|b~|Bu bitişin amacı müşrikleri tehdittir|39 için; Taberî'nin Yahudi muhatabına karşı
+=2:102-102
+Ç|Önünde Allah katından elçi gelince Kitap verilenlerden bir bölümünün kitabı arkasına atması anlatılır (99-101). Ardında müminlere "Râinâ demeyin" uyarısı (104) ve Kitap ehliyle müşriklerin size iyilik gelmesini istemediği sözü gelir (105).
+5<R-kissa-0039:ألا تعجبون لمحمد! يزعم أن سليمان بن داود كان نبيا! والله ما كان إلا ساحرا|s+|"Muhammed'e şaşmaz mısınız? Süleymân'ı peygamber sanıyor, oysa o yalnızca bir büyücüydü" dediler|
+3:أن ذلك توبيخ من الله لأحبار اليهود الذين أدركوا رسول الله ﷺ، فجحدوا نبوته|b+|Bu, elçiye yetişip peygamberliğini inkâr eden Yahudi bilginlerini azarlamadır|Taberî, bağlamdan
+7:أم هم اليهود الذين كانوا على عهد سليمان|b~|Yoksa Süleymân zamanındaki Yahudiler mi kastediliyor?|Tartışmanın öteki tarafı
+R|R-kissa-0039|Peygamber Süleymân'ı elçiler arasında sayınca Medineli Yahudiler "O yalnızca büyücüydü" dedi; 2:102 indi|TB@2:102@قال بعض أحبار اليهود: ألا تعجبون من محمد!|İbn İshak ("bana ulaştığına göre")|daha-gec|senetsiz|hukum-bulunamadi||olay-uzerine-indi||Taberî Süddî ve Rebî'den ona yakın rivayetler de verir|uyumlu|yok
+=2:124-134
+Ç|Önünde İsrâiloğullarına son kez "Nimetimi hatırlayın" denir (122-123). Ardında "Yahudi ya da Hristiyan olun" sözüne "Hayır, İbrâhim'in dinine uyarız" cevabı (135-137) ve kıblenin değişmesi gelir (142-150).
+4:والمقصود من ذكر قصة إبراهيم موعظة المشركين ابتداء وبني إسرائيل تبعا له|b+|İbrâhim kıssasının anılmasındaki amaç, önce müşriklere, ardından İsrâiloğullarına öğüttür|Araplar onun soyundan ve evinin bekçisi|ibrahim
+2:الذين يزعمون يومئذ أنهم أولى الناس بإبراهيم وهم أهل الكتاب ومشركو العرب هم الذين يحرمون من دعوته|b+|O gün İbrâhim'e en yakın olduğunu ileri sürenler, yani Kitap ehli ve Arap müşrikleri, onun duasından yoksun kalanlardır|"Sözüm zalimlere ulaşmaz" (124)|ibrahim
+6:وتنبيه ثالث لمشركي مكة يومئذ ليتذكروا دعوة أبيهم إبراهيم|b+|O günün Mekke müşriklerine, ataları İbrâhim'in duasını hatırlatan üçüncü uyarı|126 için|ibrahim
+=2:243-243
+Ç|Önünde dul ve boşanmış kadınların hakları vardır (240-242). Ardında "Allah yolunda savaşın" buyruğu (244), Allah'a güzel ödünç verme (245) ve Tâlût kıssası gelir (246).
+1:استئناف ابتدائي للتحريض على الجهاد، والتذكير بأن الحذر لا يؤخر الأجل|b+|Savaşa isteklendirmek ve sakınmanın eceli ertelemeyeceğini hatırlatmak için yeni bir söz|Sureyi Hudeybiye dönemine, Mekke'nin fethi hazırlığına koyuyor
+2:واحتجاجا على اليهود والنصارى بإنبائه ﷺ بما لا يدفعون صحته|b~|Yahudi ve Hristiyanların yadsıyamayacağı bir haberi bildirerek onlara kanıt|Okuma yazma bilmeyen birinin bilmesi
+=2:258-258
+Ç|Önünde "Dinde zorlama yoktur, Allah inananların dostudur, onları karanlıklardan aydınlığa çıkarır" sözü vardır (256-257). Ardında ölümden sonra dirilişle ilgili iki örnek daha gelir (259-260).
+4:والمقصود من هذا تمثيل حال المشركين في مجادلتهم النبيء ﷺ في البعث بحال الذي حاج إبراهيم في ربه|b+|Amaç, müşriklerin diriliş konusunda Peygamber'le tartışmasını, İbrâhim'le Rabbi hakkında tartışana benzetmektir|
+1:ساق ثلاثة شواهد على ذلك هذا أولها وأجمعها|b~|Allah'ın müminleri aydınlığa çıkardığına üç tanık getirdi; bu ilki ve en kapsamlısıdır|İç bağlam: 257. ayete örnek
+=2:259-259
+Ç|Önünde İbrâhim'le tartışan hükümdar vardır (258). Ardında İbrâhim'in "Ölüleri nasıl dirilttiğini göster" isteği (260) ve malını Allah yolunda harcayanlar örneği gelir (261).
+3:وإنما المقصود بها تعريف المنكرين قدرة الله على إحيائه خلقه بعد مماتهم>>من قريش، ومن كان يكذب بذلك من سائر العرب|b+|Amaç o kişinin adını bildirmek değil, Kureyş'ten ve öteki Araplardan dirilişi inkâr edenlere Allah'ın gücünü tanıtmaktır|Kişinin kim olduğunu bilerek açık bırakıyor
+4:فكان معلوما بذلك عند أهل الكتاب من اليهود الذين كانوا بين ظهراني مهاجره، أن محمدا ﷺ لم يعلم ذلك إلا بوحي|b+|Medine'deki Yahudiler böylece Muhammed'in bunu ancak vahiyle bildiğini anlardı|
+=2:260-260
+Ç|Önünde yüz yıl ölü bırakılıp diriltilen kişi vardır (259). Ardında yedi başak veren tohum örneğiyle Allah yolunda harcama anlatılır (261).
+5:فإن إبراهيم لفرط محبته الوصول إلى مرتبة المعاينة في دليل البعث رام الانتقال من العلم النظري البرهاني إلى العلم الضروري|b.|İbrâhim dirilişin kanıtını gözle görmeyi çok istediği için, düşünceyle bilmekten görerek bilmeye geçmek istedi|Güncel olay göstermiyor
+1:ولما كان الإيمان بالبعث بل الإيقان من المقاصد العظمى في هذه السورة|b.|Dirilişe kesin inanmak bu surenin büyük amaçlarından olduğu için|
+=3:33-34
+Ç|Önünde Peygamber'e "Allah'ı seviyorsanız bana uyun, Allah'a ve elçiye boyun eğin de" emri vardır (31-32). Ardında İmrân'ın karısının adağı ve Meryem'in doğumu gelir (35-37).
+1:شرع في تحقيق رسالته وكونه من أهل بيت النبوة القديمة|b+|Elçiye uymayı şart koşunca, onun elçiliğini ve eski bir peygamber ailesinden olduğunu göstermeye başladı||*
+3:إلى قصة عيسى عليه الصلاة والسلام الذي نزلت هذه الآيات كلها في المجادلة في أمره|s+|Bütün bu ayetler Îsâ hakkındaki tartışma için indi; söz onun kıssasına döndü|Necran heyeti|*
+=3:35-41
+Ç|Önünde Âdem, Nûh, İbrâhim ailesi ve İmrân ailesinin seçildiği söylenir (33-34). Ardında meleklerin Meryem'e seslenişi ve "Bunlar sana vahyettiğimiz görünmeyen haberlerdendir, sen yanlarında değildin" sözü gelir (42-44).
+2:ولما كان جل المقصود هنا بيان الكرامات في آل عمران لا سيما في الولادة|b.|Burada asıl amaç İmrân ailesine verilen üstünlükleri, özellikle doğumdakileri açıklamaktır|Güncel olay göstermiyor; Îsâ'nın doğumuna hazırlık|zekeriyya
+=3:42-63
+Ç|Önünde Zekeriyyâ'nın Yahyâ ile müjdelenmesi vardır (38-41). Ardında Kitap ehline ortak söz çağrısı gelir: "Yalnız Allah'a kulluk edelim, birbirimizi rab edinmeyelim" (64).
+9<R-kissa-0040:كان أهل نجران أعظم قوم من النصارى في عيسى قولا فكانوا يجادلون النبي ﷺ|s+|Necranlılar Hristiyanlar içinde Îsâ için en ileri sözü söyleyenlerdi, Peygamber'le tartışıyorlardı|Şa'bî (Âmir)|isa
+4:احتجاجا على الذين حاجوا رسول الله ﷺ في عيسى من وفد نجران بأن عيسى لم يقتل ولم يصلب كما زعموا|b+|Allah'ın elçisiyle Îsâ hakkında tartışan Necran heyetine karşı kanıttır: Îsâ öldürülmedi, çarmıha gerilmedi|55 için|isa
+11:والذي يظهر لي أن الآية نزلت في وفد نجران، لكن لفظ أهل الكتاب يعمهم وسواهم من النصارى واليهود|s+|Bana göre ayet Necran heyeti hakkında indi, ama "Kitap ehli" sözü onları da öteki Hristiyan ve Yahudileri de kapsar|64 için|isa
+13@adiyla:فقال قتادة: ذكر لنا أن رسول الله ﷺ: دعا يهود المدينة إلى الكلمة السواء|s~|Katâde: Elçinin ortak söze Medine Yahudilerini çağırdığı bize anlatıldı|64 için|isa
+3:لم تطلع أنت، يا محمد، عليها ولا قومك، ولم يعلمها إلا قليل من أحبار أهل الكتابين|b+|Ey Muhammed, bunu ne sen ne kavmin biliyordu; ancak az sayıda Kitap ehli bilgini bilirdi|44 için; kıssa peygamberlik kanıtı|isa
+R|R-kissa-0040|Necranlı Hristiyanlar gelip Îsâ hakkında Peygamber'le tartıştı; Âl-i İmrân'ın başı lanetleşme ayetine (61) kadar bunun üzerine indi|IK@3:59@وكان سبب نزول هذه المباهلة وما قبلها من أول السورة إلى هنا في وفد نجران >> فأنزل الله صدر هذه السورة ردا عليهم|İbn İshak; Şa'bî, Muhammed b. Ca'fer b. Zübeyr, İbn Abbas da benzerini söyler|tabiin|kopuk|hukum-bulunamadi||olay-uzerine-indi|Necran heyeti|Heyetin gelişi ve lanetleşme çağrısı Buhârî ve Müslim'de geçer; inişle bağı kopuk senetlidir. Yıl: 2, 9 ya da 10|uyumlu|var
+=3:65-68
+Ç|Önünde Kitap ehline ortak söz çağrısı vardır (64). Ardında Kitap ehlinden bir bölümün müminleri saptırmak istediği ve gerçeği gizlediği söylenir (69-71).
+3<R-kissa-0041:أن اليهود والنصارى اجتمعوا عند رسول الله ﷺ، فتنازعوا في أمره فقالت اليهود: ما كان إلا يهوديا|s+|Yahudi ve Hristiyanlar elçinin yanında toplanıp İbrâhim üzerine çekişti; Yahudiler "O ancak Yahudi'ydi" dedi|
+2:إلى الإنكار عليهم محاجتهم الباطلة للمسلمين في دين إبراهيم|b+|İbrâhim'in dini konusunda Müslümanlarla boş tartışmalarını kınamaya geçti|
+6:لييأس مشركو العرب من أن يكونوا على ملة إبراهيم|b+|Arap müşrikleri, İbrâhim'in dininde olduklarını sanmaktan umut kessin diye|67 için
+R|R-kissa-0041|Necranlı Hristiyanlar ile Yahudi bilginleri Peygamber'in yanında İbrâhim'in hangi dinden olduğu üzerine çekişti; 3:65-68 indi|MM@3:65@يا أهل الكتاب لم تحاجون في إبراهيم وما أنزلت التوراة والإنجيل إلا من بعده إلى قوله: والله ولي المؤمنين|İbn Abbas (İbn İshak yoluyla)|tanik-olmayan-sahabi|bilinmiyor|hukum-bulunamadi||olay-uzerine-indi|Necran heyeti|Yahudi bilginleri ile Necranlıların aynı toplantıda bulunması heyeti hicretin ilk yıllarına çeker; 9. yıl tarihiyle çelişir|uyumlu|var
+=3:79-80
+Ç|Önünde Kitaptan sanılsın diye dillerini eğip bükenler vardır (77-78). Ardında peygamberlerden alınan "Gelecek elçiye inanacaksınız" sözü gelir (81).
+1<R-kissa-0042:يا محمد إنما تريد أن نعبدك ونتخذك إلها كما عبدت النصارى عيسى|s+|"Ey Muhammed, Hristiyanların Îsâ'ya taptığı gibi sana tapmamızı mı istiyorsun?"|Ebû Râfi' el-Kurazî
+7:أن من جملة ما حرفوه ما زعموا أن عيسى - عليه السلام - كان يدعي الإلهية|b+|Bozdukları şeylerden biri de Îsâ'nın tanrılık ileri sürdüğü iddiasıydı|
+6:إن سبب نزول الآية استئذان من استأذن النبي صلى الله عليه وآله وسلم من المسلمين في أن يسجدوا له|s~|İniş sebebi, Müslümanlardan bazılarının Peygamber'e secde etmek için izin istemesidir|Îsâ ile ilgisi olmayan açıklama
+R|R-kissa-0042|Yahudi Ebû Râfi' ile Necranlı reis, Peygamber'e "Sana tapmamızı mı istiyorsun?" dedi; 3:79 indi|IA@3:79@إنما تريد أن نعبدك ونتخذك إلها كما عبدت النصارى عيسى|İbn Abbas (İbn İshak ve Kelbî yoluyla)|tanik-olmayan-sahabi|bilinmiyor|hukum-bulunamadi||olay-uzerine-indi|Necran heyeti||uyumlu|yok
+=4:1-1
+Ç|Sure "Ey insanlar, sizi tek bir kişiden yaratan Rabbinizden sakının" sözüyle başlar. Ardında yetimlerin malları, evlilik ve mehir hükümleri gelir (2-4).
+4:فدعاهم الله إلى التذكر بأن أصلهم واحد|b+|Sonraki buyruklar mümin inkârcı herkesi ilgilendirdiği için bütün insanlara seslenip köklerinin bir olduğunu hatırlattı|Yetim ve akrabalık hükümlerine giriş
+8@adiyla:الخطاب لأهل مكة|m~|İbn Abbas: Söz Mekkelileredir|Medenî surede Mekkelilere hitap; Râzî genel anlamı doğru bulur
+=4:54-55
+Ç|Önünde puta ve şeytana inanıp müşriklere "Bunlar müminlerden daha doğru yolda" diyen Kitap ehli vardır (51-53). Ardında inkârcıların ateşi ve müminlerin cenneti gelir (56-57).
+2<R-kissa-0043:انظروا إلى هذا الذي يقول: إنه بعث بالتواضع، وإنه لا يملأ بطنه طعاما، ليس همه إلا في النساء|s+|Yahudiler Arap inkârcılarına "Alçakgönüllülükle gönderildiğini söyleyen şuna bakın, tek derdi kadınlar" dedi|Cevap: Dâvûd ile Süleymân'a da büyük hükümranlık verildi
+5:إن الله عاتب اليهود الذين وصف صفتهم في هذه الآيات>>أهدى من محمد وأصحابه سبيلا|b+|Allah, müşriklere "Siz Muhammed'den daha doğru yoldasınız" diyen Yahudileri azarladı: onları kıskanıyor musunuz?|
+1:أن رؤساء اليهود قدموا مكة بعد قتال أحد، ونقضوا العهد، وبايعوا المشركين|t.|Yahudi önderleri Uhud'dan sonra Mekke'ye gidip anlaşmayı bozdu, müşriklerle anlaştı|51 için; olayı Uhud sonrasına koyar
+R|R-kissa-0043|Kitap ehli "Alçakgönüllülük verildiğini söylüyor ama dokuz karısı var, bundan büyük hükümranlık mı olur?" dedi; 4:54 indi|DM@4:54@قال أهل الكتاب: زعم محمد أنه أوتي ما أوتي في تواضع وله تسع نسوة|İbn Abbas (Avfî yoluyla); Atıyye, Dahhâk|tanik-olmayan-sahabi|kesintisiz|hukum-bulunamadi||olay-uzerine-indi||Dokuz eş sözü hicretin yedinci yılından sonrasına uyar, sure ondan önce inmiş sayılır|uyumlu|tartismali
+=4:125-125
+Ç|Önünde "İş sizin ya da Kitap ehlinin kuruntusuyla olmaz, kötülük yapan cezasını görür" sözü vardır (123-124). Ardında yetim kızlar ve kadınlar hakkındaki fetva gelir (127).
+2<R-kissa-0044:نحن أولى بالله منكم نبينا خاتم النبيين، وكتابنا يقضي على الكتب التي كانت قبله|s+|Müslümanlar "Biz Allah'a daha yakınız, peygamberimiz sonuncudur" dedi; bu ve sonraki ayetler indi|
+5@adiyla:بل الخطاب لكفار قريش|m~|Mücâhid ve İbn Zeyd: Hayır, söz Kureyş inkârcılarınadır|123 için
+R|R-kissa-0044|Müslümanlarla Kitap ehli "Bizim dinimiz, bizim peygamberimiz önce" diye övündü; 4:123 ve "İbrâhim'in dinine uyandan daha güzel dinli kim?" (125) indi|IK@4:123@نحن أولى بالله منكم نبينا خاتم النبيين >> واتبع ملة إبراهيم حنيفا|Katâde; Süddî ve Mesrûk da aktarır|tabiin|kopuk|hukum-bulunamadi||olay-uzerine-indi|||uyumlu|yok
+=4:156-159
+Ç|Önünde Kitap ehlinin gökten kitap istemesi ve İsrâiloğullarının sözlerini bozması vardır (153-155). Ardında Yahudilere helal yiyeceklerin haram kılınması ve faiz alanlar gelir (160-161).
+2:فاجتمع من ذلك توبيخ خلفهم المعاصرين لمحمد|b+|Bütün bunlar, onların Muhammed'in çağdaşı olan ardıllarını azarlamada birleşir|
+4:الأول: أنهم قالوه على وجه الاستهزاء كقول فرعون>>وكقول كفار قريش لمحمد|b.|"Allah'ın elçisi" sözünü alay için söylediler; Firavun'un ve Kureyş'in sözü gibi|157 için
+=4:171-173
+Ç|Önünde bütün insanlara "Elçi size gerçeği getirdi, inanın" denir (170). Ardında yine "Ey insanlar, size Rabbinizden kanıt geldi" sözü gelir (174); sure miras hükmüyle kapanır (176).
+3@adiyla:قيل نزلت في نصارى نجران قاله مقاتل|m+|Necran Hristiyanları hakkında indiği söylendi; bunu Mukātil söyler|
+4<R-kissa-0045:يا محمد لم تعيب صاحبنا؟ قال: ومن صاحبكم؟ قالوا عيسى|s+|"Ey Muhammed, neden bizim adamımızı ayıplıyorsun?" "Adamınız kim?" "Îsâ" dediler|
+R|R-kissa-0045|Necran heyeti "Îsâ'ya Allah'ın kulu diyerek onu ayıplıyorsun" dedi; 4:172 indi|AL@4:172@أن وفد نجران قالوا لنبينا >> تقول: إنه عبد الله ورسوله|adı verilmez (Kelbî'den aktarıldığı söylenir)|belirsiz|senetsiz|hukum-bulunamadi||olay-uzerine-indi|Necran heyeti||uyumlu|tartismali
+=5:14-14
+Ç|Önünde İsrâiloğullarından alınan söz ve bozdukları için lanetlenmeleri vardır (12-13). Ardında "Ey Kitap ehli, elçimiz gizlediklerinizin çoğunu açıklıyor" sözü gelir (15-16).
+3:لقصد الحصر|b.|Söz alınanlar öne alındı, ama yalnız onlardan söz alındığı anlamında değil|Güncel olay göstermiyor
+=5:17-17
+Ç|Önünde Kitap ehline "Size bir ışık ve açık bir kitap geldi" denir (15-16). Ardında "Biz Allah'ın oğulları ve sevgilileriyiz" sözü reddedilir (18).
+2:نزلت في نصارى نجران الماريعقوبيين، منهم السيد والعاقب وغيرهما|s+|Necran'ın Ya'kūbî Hristiyanları hakkında indi; Seyyid ve Âkıb da onlardandı|Mukātil
+3:كان أعظم ضلال النصارى ادعاؤهم إلهية عيسى عليه السلام|b+|Hristiyanların en büyük sapması Îsâ'nın tanrı olduğunu ileri sürmeleriydi|
+=5:27-32
+Ç|Önünde İsrâiloğullarının kutsal toprağa girmeyi reddetmesi ve kırk yıl dolaşmaları vardır (20-26). Ardında Allah ve elçisiyle savaşıp bozgunculuk yapanların cezası gelir (33-34).
+2:إن هم هؤلاء اليهود بالفتك بك يا محمد فقد قتلوا قبلك الأنبياء، وقتل قابيل هابيل، والشر قديم|b+|Ey Muhammed, bu Yahudiler seni öldürmeye kalktıysa, senden önce de peygamberleri öldürdüler, Kābil de Hâbil'i öldürdü; kötülük eskidir|Suikast girişimine bağlar
+1:لما هم قوم من اليهود أن يمكروا به وأن يوقعوا به آفة ومحنة|b+|Yahudilerden bir topluluk ona tuzak kurmaya kalkınca bu kıssalar elçiye teselli olarak anıldı|5:11'deki olay
+5:اتل يا محمد على أهل مكة|m~|Mukātil: Ey Muhammed, bunu Mekkelilere oku|Medenî surede Mekkelilere hitap; Yahudi muhatabına aykırı
+3:ليكون مقدمة للتحذير من قتل النفس والحرابة والسرقة|b~|Cana kıyma, yol kesme ve hırsızlıktan sakındıran hükümlere giriş olsun diye|Suikastı değil, ardından gelen hükümleri esas alır
+=5:72-77
+Ç|Önünde İsrâiloğullarının kendilerine gelen peygamberleri yalanlayıp öldürmesi vardır (70-71). Ardında onların Dâvûd ve Îsâ'nın diliyle lanetlenmesi gelir (78).
+1:استئناف ابتدائي لإبطال ما عليه النصارى، يناسب الانتهاء من إبطال ما عليه اليهود|b+|Yahudilerin tutumu çürütüldükten sonra Hristiyanlarınkini çürütmek için yeni söz|
+4:والآية خطاب للذين كانوا في عصر النبي ﷺ|m+|Ayet Peygamber çağında yaşayanlara seslenir; atalarının uydurduklarına uymaları yasaklandı|77 için
+=5:78-79
+Ç|Önünde Kitap ehline "Dininizde haksız yere aşırı gitmeyin" denir (77). Ardında onlardan çoğunun inkârcıları dost edindiği söylenir (80-81).
+2:قل لهؤلاء النصارى الذين وصف تعالى ذكره صفتهم|m+|Taberî: Ey Muhammed, bu Hristiyanlara, Yahudilerin Îsâ için dediğini demeyin de||isa
+3:يعني: اليهود يتولون الذين كفروا من مشركي العرب|b.|Mukātil: Yahudiler Arap müşriklerinden inkâr edenleri dost edinir|80 için; lanet anlatısının hemen ardı|davud
+=5:110-120
+Ç|Önünde Allah'ın elçileri toplayıp "Size ne cevap verildi?" diye sorması vardır (109). Bu bölüm surenin sonudur; ardında yeni bir sure başlar.
+3:وأشد الأمم افتقارا إلى التوبيخ والملامة النصارى|b+|Azarlanmaya en çok muhtaç topluluk, Îsâ'ya uyduğunu söyleyen Hristiyanlardır|
+2:خزي اليهود الذين زعموا أنه ساحر مفسد|b+|Bundan, Îsâ'yı bozguncu büyücü sayan Yahudilerin utanması da çıkar|
+12:وباقتراب وفاة رسول الله ﷺ|t.|Sonu, elçinin ölümünün yaklaştığını da sezdirir|120 için
+=6:2-2
+Ç|Önünde gökleri ve yeri yaratan Allah'a övgü ve inkârcıların başkalarını ona denk tutması vardır (1). Ardında kendilerine gelen ayetlerden yüz çevirmeleri ve alay etmeleri gelir (4-5).
+4:للتعجيب من حال المشركين إذ أنكروا البعث|b+|Dirilişi inkâr eden müşriklerin durumuna şaşılsın diye yeni bir amaç|
+6:تشكون في البعث، يعني: كفار مكة|m+|Mukātil: Siz dirilişten kuşku duyuyorsunuz, yani Mekke inkârcıları|
+=6:74-83
+Ç|Önünde müşriklere "Bize yararı da zararı da olmayanı mı çağıralım?" denir (71-73). Ardında on yedi peygamberin adı sayılır (84-86) ve "Onların yoluna uy" denir (90).
+2:واذكر، يا محمد = لحجاجك الذي تحاج به قومك، وخصومتك إياهم في آلهتهم|b+|Ey Muhammed, tanrıları konusunda kavminle tartışmana kanıt olsun diye İbrâhim'in tartışmasını an|
+9:فأتس، يا محمد، في نفسك وقومك المكذبيك، والمشركين، بأبيك خليلي إبراهيم|b+|Seni yalanlayan kavmine karşı atan İbrâhim'i örnek al ve onun gibi sabret|83 için
+1:ولما كان العرب معترفين بفضله لا جرم جعل الله تعالى مناظرته مع قومه حجة على مشركي العرب|b+|Araplar İbrâhim'in üstünlüğünü kabul ettiği için onun tartışması Arap müşriklerine karşı kanıt yapıldı|
+7:وذلك من أعظم التسلية لهذا النبي العربي الكريم|b+|Kavminin onu tanrılarıyla korkutması, Arap Peygamber için en büyük tesellidir|80 için
+=6:98-98
+Ç|Önünde taneyi yaran, sabahı ağartan, yıldızları yol göstersin diye koyan Allah'ın kanıtları sayılır (95-97). Ardında yağmur, bitkiler ve Allah'a cinleri ortak koşmaları gelir (99-100).
+3:هذا نوع رابع من دلائل وجود الإله وكمال قدرته وعلمه|b.|Tanrı'nın varlığına dördüncü tür kanıt: insanın kendi durumu|Güncel olay göstermiyor
+=6:161-163
+Ç|Önünde dinlerini parçalayanlarla ilgin yok (159) ve iyiliğe on kat karşılık (160) sözleri vardır. Ardında "Allah'tan başka rab mi arayayım?" (164) gelir ve sure biter.
+4:وتزعم كفار قريش أنهم على دينه، فرد تعالى عليهم بقوله|b+|Kureyş inkârcıları onun dininde olduklarını sanıyordu; Allah "O müşriklerden değildi" diye karşılık verdi|
+2:غلقا لباب المجادلة مع المعرضين|b+|Yüz çevirenlerle tartışma kapısını kapatmak için, elçiye verilen buyruğun özeti|
+3:ردا على الذين يدعون أنهم على ملته عليه السلام من أهل مكة|b+|Onun dininde olduğunu söyleyen Mekkelilere, Yahudilere ve Hristiyanlara karşılık|
+=7:11-27
+Ç|Önünde "Sizi yeryüzüne yerleştirdik, az şükrediyorsunuz" sözü vardır (10). Ardında çirkin iş yapınca "Atalarımızı böyle bulduk, Allah bize böyle buyurdu" diyenler gelir (28).
+3:وهم المشركون المكذبون محمدا ﷺ فهم المقصود من هذا الكلام كيفما تفننت أساليبه|b+|Bu kıssayla öğüt verilmek istenenler, Muhammed'i yalanlayan müşriklerdir|
+6@adiyla:نزلت في الحمس من قريش|s+|İkrime: Kureyş'in Hums topluluğu ve onların yolunu tutan kabileler hakkında indi|26 için; çıplak tavafla ilgili
+2:لأن المقصود من القصة في هذه السورة التذكير بعداوة الشيطان|b.|Bu surede kıssanın amacı şeytanın düşmanlığını hatırlatmaktır; bu yüzden tövbe anılmadı|Aynı kıssanın başka surelerden farkı
+=7:31-32
+Ç|Önünde "Rabbim adaleti emretti, her secde yerinde yüzünüzü ona çevirin" sözü vardır (29). Ardında Allah'ın asıl haram kıldıkları sayılır (33).
+1@adiyla:كان حي من أهل اليمن يطوفون بالبيت وهم عراة|s+|Katâde: Yemen'den bir kabile Kâbe'yi çıplak dolaşırdı, ancak bir Mekkeliden örtü ödünç alırsa giyinirdi|
+2:وكانوا لا يأكلون في أيام حجهم دسما|s+|Câhiliye halkı çıplak tavaf eder, hac günlerinde yağlı yemezdi; bunun üzerine indi|
+4:أنها أنزلت في الصلاة في النعال|s~|Enes'ten: Ayakkabıyla namaz kılmak hakkında indirildi|Farklı açıklama
+R|R-kissa-0046|Araplar Kâbe'yi çıplak dolaşırdı; "Kim bana bir örtü ödünç verir?" diyen kadın üzerine 7:31 indi|IK@7:31@كانوا يطوفون بالبيت عراة، الرجال والنساء|İbn Abbas (Müslim, Nesâî)|tanik-olmayan-sahabi|kesintisiz|sahih|Müslim'in Sahîh'i|olay-uzerine-indi||Kıssaya değil, Âdem kıssasından sonraki hitaba ilişkin|uyumlu|yok
+=7:35-36
+Ç|Önünde her topluluğun bir süresi olduğu söylenir (34). Ardında ayetleri yalanlayanların ölüm anı ve ateşteki çekişmeleri gelir (37-39).
+2@adiyla:مشركي العرب وبالرسل محمدا ﷺ وحده|m+|Mukātil: Âdemoğulları Arap müşrikleridir, elçiler de yalnız Muhammed'dir|
+3:ومثل المشركين من أهل مكة إذ كذبوا رسالة محمد ﷺ بأنه بشر|b+|"İçinizden" sözü, insan olduğu için Muhammed'i yalanlayan Mekkelilere karşılıktır|
+=7:59-64
+Ç|Önünde yağmurla dirilen toprak ve "Ölüleri de böyle çıkarırız" sözü vardır (57-58). Ardında Âd kavmine gönderilen Hûd'un kıssası gelir (65-72).
+1:تنظير أحوال الأمم المكذبة رسلها بحال مشركي العرب في تكذيبهم رسالة محمد ﷺ|b+|Bu haberlerin amacı, elçilerini yalanlayan toplulukları Arap müşriklerine benzetmektir|
+2:أولا غير مستجيبين له ولا مصدقين لما جاء به عن الله قص تعالى عليه أحوال الرسل|b+|Kavmi ona olumlu karşılık vermeyince Allah önceki elçilerin durumunu teselli olsun diye anlattı|
+3:وتتبع هذا الاعتبار أغراض أخرى: وهي تسلية الرسول ﷺ|b+|Bu öğüdü başka amaçlar izler: elçiyi teselli, ümmetine geçmişi öğretme|
+=7:65-72
+Ç|Önünde Nûh'u yalanlayanların boğulması vardır (64). Ardında Semûd'a gönderilen Sâlih'in kıssası gelir (73-79).
+6:تعريضا بمشركي قريش، ولموعظتهم ذكرت هذه القصص|b+|Kureyş müşriklerine dokundurmadır; bu kıssalar onlara öğüt için anıldı|72 için
+2:ووصفوا تسلية لهذا النبي الكريم فيما يرى من جفاء قومه بأن مثل ذلك كان لإخوانه من الأنبياء|b+|Kavminin kabalığına karşı Peygamber'e teselli: kardeşi olan peygamberler de böylesini yaşadı|"Seni beyinsiz görüyoruz" sözü için
+=7:73-79
+Ç|Önünde Hûd ile yanındakilerin kurtulup Âd'ın kökünün kesilmesi vardır (72). Ardında Lût'un kavmine sözü gelir (80-84).
+1:ففي هذه القصص توبيخهم وتهديدهم أن يصيبهم مثل ما أصاب أولئك|b+|Bu kıssalarda onları azarlama ve ötekilerin başına gelenle tehdit vardır|Hûd ile Sâlih kıssasının Araplarca bilindiğini de söyler
+7:وكما حكى عن كفار قريش بقوله|b+|Semûd ileri gelenlerinin güçsüzleri küçümsemesi, Kureyş'in "Bu iyi olsaydı onlar bizi geçemezdi" sözüyle aynıdır|75 için, 46:11'e gönderir
+=7:80-84
+Ç|Önünde Sâlih'in "Öğüt verenleri sevmiyorsunuz" deyip kavminden ayrılması vardır (79). Ardında Medyen'e gönderilen Şuayb'ın kıssası gelir (85-93).
+1:لأن من أعظم المقاصد بسياق هذه القصص تسلية النبي ﷺ في مخالفة قومه له وعدم استجابتهم وشدة أذاهم|b+|Bu kıssaların en büyük amaçlarından biri, kavminin karşı çıkması ve sert eziyeti karşısında Peygamber'i teselli etmektir|
+5:والمراد ببيان الإسراع في هذا تسلية النبي ﷺ من رد قومه لكلامه|b+|"Onları kentinizden çıkarın" cevabının anılması, sözünü reddeden kavmi karşısında Peygamber'e tesellidir|82 için
+=7:85-93
+Ç|Önünde Lût kavminin üzerine yağmur yağdırılması vardır (84). Ardında genel kural gelir: Hangi kente peygamber gönderildiyse halkı önce darlıkla sınandı (94-96).
+1:وفي هذا الكلام تعريض بالوعد للمسلمين وبالتسلية لهم على ما يلاقونه من مفسدي أهل الشرك|b+|Bu sözde, müşriklerden çektiklerine karşı Müslümanlara üstü kapalı bir söz verme ve teselli vardır|"Azdınız, sizi çoğalttı" (86) sözü için
+7:وإيقاظ السامعين، وهم مشركو العرب، ليتقوا عاقبة أمثالهم في الشرك والتكذيب|b+|Yineleme, dinleyen Arap müşriklerini uyarmak içindir; benzerlerinin sonundan sakınsınlar|90-92 için
+=7:172-174
+Ç|Önünde Tûr dağının İsrâiloğullarının üstüne kaldırılıp söz alınması vardır (171). Ardında ayetler verildiği hâlde onlardan sıyrılan kişinin haberi gelir (175-177).
+2:فهذا انتقال بالكلام إلى محاجة المشركين من العرب، وهو المقصود من السورة ابتداء ونهاية|b+|Söz burada Arap müşrikleriyle tartışmaya döner; surenin baştan sona amacı budur|
+3:إذ نتقنا مسوق للاحتجاج على اليهود بتذكير الميثاق العام|b~|Bu, genel sözü hatırlatarak Yahudilere karşı kanıt getirmek içindir|Muhatabı Yahudiler sayar
+=7:175-177
+Ç|Önünde Âdemoğullarının "Evet, Rabbimizsin" sözü ve "Atalarımız ortak koştu" özrünün kapatılması vardır (172-174). Ardında kalbi, gözü, kulağı olup kullanmayanlar gelir (179).
+4:على قومك من قريش|m+|Ey Muhammed, bu kıssayı ve öteki toplulukların haberlerini Kureyş'ten olan kavmine anlat ki düşünsünler|176 için
+2:هو أمية بن أبي الصلت، وكان قد قرأ الكتب|s+|O kişi Ümeyye b. Ebü's-Salt'tır; kitapları okumuştu, elçinin kendisi olacağını umuyordu, Peygamber'i kıskanıp inkâr etti|Çağdaş kişi; Ebüssuûd ilk açıklamayı (İsrâiloğulları bilgini) yeğler
+5@adiyla:أهل مكة كانوا يتمنون هاديا يهديهم وداعيا يدعوهم إلى طاعة الله|m+|İbn Abbas: Kastedilen Mekkelilerdir; bir yol gösterici isterlerdi, gelince yalanladılar|
+R|R-kissa-0047|Abdullah b. Amr: Ayetlerden sıyrılan kişi "adamınız" Ümeyye b. Ebü's-Salt'tır|IK@7:175@هو صاحبكم أمية بن أبي الصلت|Abdullah b. Amr b. Âs|tanik-olmayan-sahabi|kesintisiz|sahih|İbn Kesîr ("ona kadar sahihtir")|hakkinda-indi||İbn Kesîr: "Ona benzediğini söylemek istemiştir". İbn Abbas'a göre kişi eski zamanın Bel'am'ıdır|uyumlu|yok
+T|007-175-177-adsiz|sebep|IK|7:175|rivayet|R-kissa-0047|destekler|هو صاحبكم أمية بن أبي الصلت|O, sizin adamınız Ümeyye b. Ebü's-Salt'tır|Tâifli şair, Peygamber'in çağdaşı
+=7:189-190
+Ç|Önünde kıyametin vaktini soranlara cevap ve "Ben yalnızca uyarıcıyım" sözü vardır (187-188). Ardında hiçbir şey yaratamayan putlara ortaklık verilmesi eleştirilir (191-194).
+2:أن يكون الخطاب لقريش الذين كانوا في عهد رسول الله ﷺ، وهم آل قصى|m+|Hitap, elçinin çağındaki Kureyş'e, yani Kusayy soyuna olabilir|Tek kişiyi Âdem değil Kusayy sayar; kıssa olmaktan çıkar
+5@adiyla:في مشركي العرب خاصة، وأنها مفصولة عن قصة آدم وحواء|m+|Süddî: "Allah ortak koştuklarından yücedir" sözü yalnız Arap müşrikleri içindir, Âdem ile Havvâ kıssasından ayrıdır|
+3:وهذا الشرك لا يخلو عنه أحد من الكفار في العرب، وبخاصة أهل مكة|b+|Çocuk için ortak koşma Arap inkârcılarının, özellikle Mekkelilerin hepsinde vardı|Çocuklarına Abdüluzzâ, Abdüşems gibi adlar verirlerdi
+=9:30-31
+Ç|Önünde Kitap ehlinden inanmayanlarla cizye verinceye kadar savaşma buyruğu vardır (29). Ardında "Allah'ın ışığını ağızlarıyla söndürmek istiyorlar" sözü gelir (32-33).
+2<R-kissa-0048:أنه جاء رسول الله ﷺ ناس منهم، وهم سلام بن مشكم، ونعمان بن أوفى، وشاس بن قيس، ومالك بن الصيف، فقالوا ذلك|s+|Sellâm b. Mişkem, Nu'mân b. Evfâ, Şâs b. Kays ve Mâlik b. Sayf elçiye gelip bunu söyledi|
+3:تشنيعا على قائليهما من أهل الكتاب بأنهم بلغوا في الكفر غايته حتى ساووا المشركين|b+|Kitap ehlinden bunu söyleyenlerin müşriklerle eşitlendiğini göstererek kınamak için|Önceki savaş buyruğunun gerekçesi
+R|R-kissa-0048|Medineli dört Yahudi "Kıblemizi bıraktın, Üzeyr'in Allah'ın oğlu olduğunu da söylemiyorsun, sana nasıl uyalım?" dedi; 9:30 indi|DM@9:30@أتى رسول الله ﷺ سلام بن مشكم ونعمان بن أوفى أبو أنس، وشاس بن قيس، ومالك بن الصيف|İbn Abbas (İbn İshak yoluyla)|tanik-olmayan-sahabi|bilinmiyor|hukum-bulunamadi||olay-uzerine-indi|kıblenin değişmesi|Kıble 2. yılda değişti; sure 9. yılda indi sayılır|uyumlu|var
+=9:70-70
+Ç|Önünde ikiyüzlülere "Siz, sizden önce daha güçlü ve daha varlıklı olanlar gibisiniz" denir (69). Ardında mümin erkeklerle kadınların birbirine dost olduğu söylenir (71).
+4:احتج الله -عز وجل- على الكفار والمنافقين بالكفار الماضية|b+|Allah, inkârcılara ve ikiyüzlülere geçmiş inkârcıları kanıt gösterdi: bunlar onların başına gelenden nasıl güvende olur?||*
+1:كانوا أشد من هؤلاء المنافقين والكفار المعاصرين للنبي|b+|Onlar, Peygamber'in çağdaşı olan bu ikiyüzlü ve inkârcılardan daha güçlüydü|69 için|*
+=9:113-114
+Ç|Önünde canlarını ve mallarını cennet karşılığı satan müminlerin nitelikleri sayılır (111-112). Ardında Allah'ın yol gösterdiği topluluğu saptırmayacağı (115) ve Tebük seferinin güç saatinde tövbelerin kabulü gelir (117).
+4<R-kissa-0050:فقال أصحابه: لنستغفرن لآبائنا كما استغفر النبي ﷺ لعمه|s+|Arkadaşları "Peygamber amcası için dilediğine göre biz de atalarımız için bağışlanma dileyelim" dedi|
+3<R-kissa-0049:نزلت في شأن أبي طالب حين احتضر|s+|Ebû Tâlib can çekişirken onun hakkında indi|
+1@adsiz:إنما نزلت بسبب قول رسول الله ﷺ في المنافقين: "والله لأزيدن على السبعين"|s~|Bir topluluğa göre elçinin ikiyüzlüler için "Yetmişten çok dilerim" sözü üzerine indi|
+R|R-kissa-0049|Ebû Tâlib ölürken Peygamber "Lâ ilâhe illallah de" dedi, Ebû Cehil engel oldu; Peygamber "Yasaklanmadıkça senin için bağışlanma dileyeceğim" dedi, 9:113 indi|IK@9:113@لما حضرت أبا طالب الوفاة دخل عليه النبي ﷺ|Müseyyeb b. Hazn (Buhârî, Müslim)|tanik-olmayan-sahabi|kesintisiz|sahih|Buhârî ve Müslim|olay-uzerine-indi|Ebû Tâlib'in ölümü|Ebû Tâlib hicretten önce öldü, sure 9. yılda indi; bilginler ayetin sonradan indiğini ya da yeniden okunduğunu söyler|tartismali|var
+R|R-kissa-0050|Ali: Müşrik ana babası için bağışlanma dileyen birine karşı çıktım, "İbrâhim babası için dilemedi mi?" dedi; bunu Peygamber'e anlatınca 9:113-114 indi|IK@9:113@سمعت رجلا يستغفر لأبويه، وهما مشركان|Ali b. Ebû Tâlib (Ahmed, Tirmizî)|olayin-tanigi-sahabi|kesintisiz|hasen|Tirmizî|olay-uzerine-indi||İbrâhim'in neden anıldığını doğrudan açıklayan rivayet budur|uyumlu|yok
+T|009-113-114-ibrahim|sebep|IK|9:113|rivayet|R-kissa-0050|destekler|أيستغفر الرجل لأبويه وهما مشركان؟ فقال: أو لم يستغفر إبراهيم لأبيه؟|"İnsan müşrik ana babası için bağışlanma diler mi?" dedim, "İbrâhim babası için dilemedi mi?" dedi|Ayet bu soruya cevap verir
+=10:71-73
+Ç|Önünde "Allah çocuk edindi" diyenlere "Bir kanıtınız yok" denir ve kısa bir geçinmeden sonra azap duyurulur (68-70). Ardında Nûh'tan sonra gelen elçiler ve Mûsâ kıssası gelir (74-75).
+2:والنبيء ﷺ قد دعا أهل مكة سنين وقت نزول هذه السورة ثم حاورهم وجادلهم|b+|Bu sure indiğinde Peygamber Mekkelileri yıllardır çağırıyor, onlarla tartışıyordu; Nûh'un son sözü de uzun çağrıdan sonradır|Sureyi çağrının geç yıllarına koyan ipucu
+3:وليعلم المتلو عليهم هذا القصص عاقبة من كذب الأنبياء|b+|Elçiye teselli olsun, kendilerine bu kıssa okunanlar da yalanlayanların sonunu bilsin diye|
+7:والضمير في عليهم عائد على أهل مكة الذين تقدم ذكرهم|m+|"Onlara oku" sözündeki "onlar", önce anılan Mekkelilerdir|
+=10:98-98
+Ç|Önünde "Azap sözü kesinleşenler, acı azabı görünceye kadar inanmazlar" denir (96-97). Ardında "Rabbin dileseydi herkes inanırdı, insanları inanmaya sen mi zorlayacaksın?" gelir (99).
+2:والغرض من ذكر أهل القرى التعريض بالمقصود، وهم أهل مكة فإنهم أهل قرية|b+|Kent halklarının anılması Mekkelilere dokundurmak içindir; onlar da bir kent halkıdır|
+4:وذلك تعريض بتحريض أهل مكة على الإيمان قبل نزول العذاب|b+|Azap inmeden önce inanmaya Mekkelileri üstü kapalı isteklendirme|
+=11:25-49
+Ç|Önünde iki topluluk, kör ve sağır ile gören ve işitene benzetilir (24). Ardında Âd'a gönderilen Hûd'un kıssası gelir (50-60). Kıssanın içinde "Yoksa onu uydurdu mu diyorlar?" (35) sözüyle bir an Muhammed'e dönülür.
+4:هذه آية قصص فيه تمثيل لقريش وكفار العرب|b+|Bu kıssa Kureyş ve Arap inkârcıları için örnektir; Muhammed'in ilk elçi olmadığını bildirir|
+6@adsiz:أنهم قالوا: افترى القرآن وافترى هذه القصة على نوح، فنزلت الآية في ذلك|s+|Taberî ve başkalarına göre Kureyş "Kur'an'ı da Nûh kıssasını da uydurdu" dedi, 35. ayet bunun üzerine indi|Yalnız 35 için; İbn Atıyye bunun Nûh kavminin sözü de olabileceğini söyler
+11:على تكذيب كفار مكة، وعلى أذاهم|b+|Mukātil: Mekke inkârcılarının yalanlamasına ve eziyetine sabret|49 için
+2:وتسلية وتأييدا وتعزية لهذا النبي الكريم لئلا يضيق صدره بشيء مما أمر بإبلاغه|b+|Buyrulanı duyururken göğsü daralmasın diye Peygamber'e teselli ve destek|Surenin 12. ayetine bağlar
+=11:50-60
+Ç|Önünde "Bunlar görünmeyen haberlerdendir, sabret" sözüyle Nûh kıssası biter (49). Ardında Semûd'a gönderilen Sâlih'in kıssası gelir (61-68).
+7:فيكون تعريضا بالمشركين من العرب|b+|Elçilerine sırt çevirdikleri için "Hûd'un kavmi" diye anılmaları, Arap müşriklerine dokundurmadır|60 için
+1@adsiz:هو عائد على كفار قريش، وهو من تلوين الخطاب|m+|Tebrîzî: "Yüz çevirirlerse" sözü Kureyş inkârcılarına döner|57 için; çoğunluk Hûd kavmi der
+8:وفي تكرارها أيضا تجديد تسلية رسول الله ﷺ وتصبيره على أذى المشركين|b+|Kıssaların yinelenmesi, müşriklerin eziyetine karşı elçiyi yeniden teselli etmektir|
+=11:61-68
+Ç|Önünde "Hûd'un kavmi Âd uzak olsun" sözü vardır (60). Ardında elçi meleklerin İbrâhim'e gelişi anlatılır (69-76).
+7:وفيه تعريض بمشركي أهل مكة بالتحذير من أن يصيبهم مثل ما أصاب أولئك لأنهم ظالمون أيضا|b+|Mekke müşriklerine, onlar da zalim olduğu için aynısının başlarına gelebileceği uyarısı vardır|
+5:ونظير هذا التعجب ما حكاه الله تعالى عن كفار مكة|b+|"Kuşku içindeyiz" sözünün benzerini Mekke inkârcıları da söylemişti|62 için; 38:5'e gönderir
+=11:69-76
+Ç|Önünde Semûd'un çığlıkla yok edilmesi vardır (67-68). Ardında aynı elçilerin Lût'a gelişi ve kavminin baskını gelir (77-83).
+1:والغرض من هذه القصة هو الموعظة بمصير قوم لوط إذ عصوا رسول ربهم|b+|Amaç, elçilerine karşı gelen Lût kavminin sonuyla öğüt vermektir; İbrâhim'in tartışması bile onlara yaramadı|İbrâhim bölümü Lût kıssasına giriştir|*
+2:من التنبيه لمن تعنت بطلب إنزال الملائكة في قولهم: ﴿أو جاء معه ملك﴾|b+|"Yanında bir melek gelse ya" diye direnenlere uyarı: melek inişi Allah'a zor değildir|Surenin 12. ayetindeki isteğe bağlar|*
+=11:77-83
+Ç|Önünde İbrâhim'in Lût kavmi için meleklerle tartışması ve "Bundan vazgeç" cevabı vardır (74-76). Ardında Medyen'e gönderilen Şuayb'ın kıssası gelir (84-95).
+7:يقول تعالى ذكره متهددا مشركي قريش: وما هذه الحجارة التي أمطرتها على قوم لوط، من مشركي قومك، يا محمد، ببعيد|m+|Allah Kureyş müşriklerini tehdit ediyor: Ey Muhammed, Lût kavmine yağdırdığım taşlar kavminin müşriklerinden uzak değildir|83 için
+2@adiyla:يرهب قريشا، المعنى: ما الحجارة من ظالمي قومك يا محمد ببعيد|m+|Mücâhid: Kureyş'i korkutuyor|83 için
+8@adsiz:كفار قريش، خوفهم الله بها، قاله الأكثرون|m+|Çoğunluğa göre buradaki zalimler Kureyş inkârcılarıdır|
+T|011-077-083-lut|bag|IA|11:83|kendi|kendi|farkli-gorus|وقيل: يريد عموم كل من اتصف بالظلم، وهذا هو الأصح|Zulüm yapan herkes kastedilir; en doğrusu budur|"Kureyş" açıklamasına karşı geneli yeğler
+=11:84-95
+Ç|Önünde Lût kavmine yağan taşlar için "Bunlar zalimlerden uzak değildir" denir (83). Ardında Mûsâ'nın Firavun'a gönderilişi kısaca anılır (96-99).
+5:أتبعت أقرب القصص الشهيرة إليها في الزمن|b.|Zamanca ona en yakın ünlü kıssa ardından getirildi|Bu bölüme özel bir olay göstermiyor
+=12:3-111
+Ç|Önünde "Bu, apaçık kitabın ayetleridir; onu anlayasınız diye Arapça bir Kur'an olarak indirdik" denir (1-2). Kıssa surenin sonuna kadar sürer; bitince söz Peygamber'e döner: "Sen ne kadar istesen de insanların çoğu inanmaz" (102-103).
+1<R-kissa-0051:ويروى أن اليهود سألوا رسول الله ﷺ عن قصة يوسف فنزلت السورة بسبب ذلك|s+|Yahudilerin elçiye Yûsuf kıssasını sorduğu, surenin bu yüzden indiği aktarılır|
+1:سبب نزولها تسلية رسول الله ﷺ عما يفعله به قومه بما فعل إخوة يوسف بيوسف|s+|İniş sebebi, kardeşlerinin Yûsuf'a yaptığını anarak elçiyi kavminin yaptıklarına karşı teselli etmektir|İbn Atıyye üç açıklamayı yan yana verir
+10:تسلية له بذلك مما يلقى من أدانيه وأقاربه من مشركي قريش|b+|Allah bu sureyi, müşrik Kureyş'ten yakın akrabasından çektiklerine karşı ona teselli olsun diye indirdi|7 için
+11:وبين أن إخوة يوسف بالغوا في إيذائه لأجل الحسد، وبالآخرة فإن الله تعالى نصره وقواه وجعلهم تحت يده ورايته|b+|Mekkelilerin çoğu elçinin akrabasıydı, kıskançlıktan düşmanlık ediyorlardı; kardeşleri de Yûsuf'a kıskançlıktan eziyet etti, sonunda Allah onu üstün kıldı|7 için
+2<R-kissa-0052:قالوا: يا رسول الله، لو قصصت علينا؟|s+|"Ey Allah'ın elçisi, bize kıssa anlatsan" dediler, "En güzel kıssayı anlatıyoruz" indi|
+7@adsiz:لا يصح هذا، لأن سلمان أسلم بالمدينة، وهذه السورة مكية|s-|Selmân'ın sorduğu rivayeti doğru olmaz: Selmân Medine'de Müslüman oldu, sure Mekke'de indi|Semerkandî
+8@adsiz:كانت اليهود تفاخروا بأن لهم قصة يوسف مذكورة في التوراة|s~|Yahudiler Yûsuf kıssası Tevrat'ta var diye övünürdü, sure bu övünmeyi giderdi|
+T|012-003-111-yusuf|bag|AS|12:0|kendi|kendi|destekler|وتسلية النبي ﷺ بما لقيه يعقوب ويوسف >> أشد ما لقيه من بعداء كفار قومه، مثل عمه أبي لهب|Peygamber'e teselli: yakınlarından, uzaktakilerden daha çok eziyet gördü; amcası Ebû Leheb, Nadr b. Hâris ve Ebû Süfyân b. Hâris gibi|Adı verilen akrabalar kıssayı belli kişilere bağlar
+T|012-003-111-yusuf|sebep|AS|12:7|kendi|kendi|karsi-cikar|وهذا لا يستقيم لأن السورة مكية ولم يكن لليهود مخالطة للمسلمين بمكة|Soranların Yahudiler olması tutarlı değildir: sure Mekke'de indi, orada Yahudiler Müslümanlarla görüşmüyordu|Yahudi sorusu rivayetine karşı
+R|R-kissa-0051|Yahudiler (ya da onların yönlendirdiği Mekkeliler) Peygamber'e "İsrâiloğulları Mısır'a nasıl geldi, Yûsuf'un kıssası nedir?" diye sordu; Yûsuf suresi indi|IA@12:1@ويروى أن اليهود أمروا كفار مكة أن يسألوا رسول الله ﷺ عن السبب الذي أحل بني إسرائيل بمصر|adı verilmez; Dahhâk'ın İbn Abbas'tan aktardığı söylenir|belirsiz|senetsiz|hukum-bulunamadi||olay-uzerine-indi||İbn Âşûr Yahudi sorusunu Mekke için uygun bulmaz|uyumlu|tartismali
+R|R-kissa-0052|Sahabe Peygamber'den kıssa anlatmasını istedi; "Sana kıssaların en güzelini anlatıyoruz" (12:3) indi|TB@12:3@قالوا: يا رسول الله، لو قصصت علينا؟|Sa'd b. Ebû Vakkās; İbn Abbas ve Avn b. Abdullah da aktarır|olayin-tanigi-sahabi|kesintisiz|hasen|İbn Hibbân ve Hâkim kitaplarına aldı|olay-uzerine-indi||Neden Yûsuf olduğunu açıklamaz, yalnız kıssa istendiğini söyler|uyumlu|yok
+=14:9-17
+Ç|Önünde Mûsâ'nın "Şükrederseniz artırırım; hepiniz nankörlük etseniz de Allah'ın kimseye gereksinimi yok" sözü vardır (7-8). Ardında inkârcıların işleri fırtınada savrulan küle benzetilir (18).
+2:رجع به الخطاب إلى المشركين من العرب على طريقة الالتفات|m+|Söz burada yeniden Arap müşriklerine döner|"Size haber gelmedi mi?" (9)|*
+5:وكل ذلك كان من الله وعيدا وتهددا لمشركي قوم نبينا محمد ﷺ على كفرهم به، وجرأتهم على نبيه، وتثبيتا لمحمد ﷺ|b+|Bütün bunlar kavminin müşriklerine tehdit, Muhammed'e de sabır ve destek içindir|13 için: "Sizi yurdumuzdan çıkarırız"|*
+4:وفيه ما لا يخفى من البعد|m-|Sözün Peygamber çağındaki inkârcılara olması uzak bir yorumdur|Ebüssuûd, sözü Mûsâ'nın kavmine sayar|*
+=14:35-41
+Ç|Önünde Allah'ın gökten, denizden, gece ve gündüzden verdiği nimetler sayılır, "İnsan çok zalim, çok nankördür" denir (32-34). Ardında "Allah'ı zalimlerin yaptığından habersiz sanma" sözü gelir (42-43).
+3:يذكر تعالى في هذا المقام محتجا على مشركي العرب|b+|Allah burada Arap müşriklerine karşı kanıt getiriyor: Mekke yalnız Allah'a kulluk için kuruldu, İbrâhim başkasına tapandan uzak durdu||ibrahim
+2:وبدلوا اقتداءهم بسلفهم الصالح اقتداء بأسلافهم من أهل الضلالة|b+|Allah'ın nimetini nankörlükle değiştirdikleri gibi, iyi ataları İbrâhim'in yolunu da sapmış atalarının yoluyla değiştirdiler|14:28'deki "nimeti nankörlükle değiştirenler" sözüne bağlar|ibrahim
+1:والتعريض بذريته من المشركين|b+|Mekkelilere özgü nimetler İbrâhim'in ağzından anlatıldı; hem onu övmek hem soyundan gelen müşriklere dokundurmak için||ibrahim
+=15:26-44
+Ç|Önünde öldüren ve diriltenin Allah olduğu, herkesi bir araya toplayacağı söylenir (23-25). Ardında sakınanların cenneti gelir (45-48).
+2:ومنه يتخلص إلى التذكير بعداوة الشيطان للبشر ليأخذوا حذرهم منه|b.|Yaratma kanıtı tamamlanır, oradan insanın sakınması için şeytanın düşmanlığına geçilir|
+3:استدلال على عظيم القدرة والحكمة وعلى إمكان البعث|b.|Dirilişin olabileceğine kanıt|Güncel olay göstermiyor
+=15:51-60
+Ç|Önünde "Kullarıma bildir: bağışlayan benim, ama azabım da acıdır" sözü vardır (49-50). Ardında aynı elçilerin Lût'un ailesine gelişi anlatılır (61-77).
+6:والمقصود: اعتبارهم بما جرى على إبراهيم عليه الصلاة والسلام مع أهله من البشرى في تضاعيف الخوف|b+|Amaç, İbrâhim'e korku içinde gelen müjdeden ve Lût kavminin azabından ders almalarıdır|Önceki "bağışlayan ama azabı acı" sözüne örnek|ibrahim
+7:بين موعظة قريش بما حل ببعض الأمم المكذبين|b+|Hem İbrâhim'in üstünlüğünü hem yalanlayanların başına geleni anlatarak Kureyş'e öğüt verir||ibrahim
+=15:61-77
+Ç|Önünde meleklerin İbrâhim'e "Suçlu bir topluluğa gönderildik" demesi vardır (57-60). Ardında Eyke halkı (78-79) ve Hicr halkı (80-84) kısaca anılır. 72. ayette Peygamber'in yaşamına yemin edilir.
+11:فلقومك يا محمد في قوم لوط، وما حل بهم من عذاب الله حين كذبوا رسولهم، وتمادوا في غيهم، وضلالهم، معتبر|b+|Ey Muhammed, Kureyş'ten olan kavmin için Lût kavminin başına gelende ders vardır|75 için
+13:يعني: قرى لوط التي أهلكت بطريق مستقيم، يعني: واضح مقيم، يمر عليها أهل مكة وغيرهم|b+|Lût'un kentleri Mekkelilerin de geçtiği açık yol üzerindedir|76 için; ticaret yolunda görülen kanıt
+7:وحياتك يا محمد، إن قومك من قريش|m+|Yaşamına yemin olsun ey Muhammed, Kureyş'ten kavmin sapkınlık içinde bocalıyor|72 için
+10:واستبعده ابن عطية وغيره لعدم مناسبة السباق والسياق|m-|İbn Atıyye ve başkaları, önü ve ardı uymadığı için "Kureyş" açıklamasını uzak bulur|72 için
+=15:78-79
+Ç|Önünde Lût'un kentinin yol üstünde durduğu söylenir (76-77). Ardında Hicr halkının elçileri yalanlaması gelir (80-84).
+7:لأن أهل مكة يشاهدون ديار هذه الأمم الثلاث|b+|Eyke ve Hicr halkının anılması, Mekkeliler bu üç topluluğun yurdunu gözleriyle gördüğü içindir|
+=15:80-84
+Ç|Önünde Eyke halkından öç alındığı ve iki kentin de açık yol üstünde olduğu söylenir (78-79). Ardında "Yumuşak davran" (85), "Sana yedi ikilileri ve büyük Kur'an'ı verdik" (87) ve "Buyrulanı açıkça söyle" (94) gelir.
+4:أي: فلا تهتم يا محمد بأعمال قومك|b+|Kazandıkları onlara yaramadı; ey Muhammed, sen de kavminin yaptıklarını dert etme|84-85 için
+5:عطف عليهم من هم على طريق أخرى من متاجرهم إلى الشام|b+|Hicr halkı, Mekkelilerin Şam'a giden öteki ticaret yolu üzerindedir|
+=16:26-26
+Ç|Önünde "Rabbiniz ne indirdi?" diye sorulunca "Öncekilerin masalları" diyenler vardır (24-25). Ardında kıyamette rezil edilmeleri gelir (27).
+6:أتبع بالتهديد بأن يقع لهم ما وقع فيه أمثالهم في الدنيا من الخزي والعذاب|b+|Soranları Kur'an'dan çevirdikleri için, benzerlerinin başına gelenle tehdit edildiler|
+7:يعني: قبل كفار مكة، يعني: نمروذ بن كنعان الجبار|b+|Mukātil: Mekke inkârcılarından öncekiler, yani Nemrûd|Tuzakçıyı Nemrûd sayan görüş
+1:والأولى أن الآية عامة في جميع المبطلين من المتقدمين|b~|Doğrusu, ayet eskilerin bütün tuzakçılarını kapsar|Belli kişiyi kabul etmez; ama çağdaş inkârcılara tehdit olduğunu söyler
+5<R-kissa-0053:أن النضر بن الحارث سافر عن مكة إلى الحيرة|s+|Nadr b. Hâris Hîre'ye gitti, tarih kitapları aldı, "Muhammed eskilerin masallarını anlatıyor, benimki daha güzel" dedi|24 için
+R|R-kissa-0053|Nadr b. Hâris Hîre'den Rüstem, İsfendiyâr, Kelîle ve Dimne öyküleri getirdi; Kur'an kıssaları için "Eskilerin masalları" dedi; 16:24 indi|EH@16:24@أن النضر بن الحارث سافر عن مكة إلى الحيرة|adı verilmez; İbn İshak da Nadr'ı anlatır|daha-gec|senetsiz|hukum-bulunamadi||hakkinda-indi||Kureyş'in doğrudan kıssalara söylediği sözdür; bütün kıssaların arka planını gösterir|uyumlu|yok
+=16:112-113
+Ç|Önünde eziyetten sonra hicret edip savaşanlar (110) ve herkesin kendi derdine düşeceği gün (111) vardır. Ardında helal rızıktan yemek ve haram olanlar gelir (114-115).
+4:نازلة في أهل مكة وما امتحنوا به من الخوف والجوع، بعد الأمن والنعمة|s+|Tefsircilerin çoğuna göre Mekkeliler ve güvenden sonra uğradıkları korku ile açlık hakkında indi|
+3:وإن كان التمثيل بمدينة قديمة غير معينة|b~|Örnek adı verilmeyen eski bir kent de olabilir; o zaman elçi de onların elçisidir|
+6:إن كان التمثيل بمكة وكانت الآية مدنية، وإن كانت مكية فهو الجوع فقط|t.|Ayet Medenî ise azap açlık ve Bedir'dir, Mekkî ise yalnız açlıktır|İnişi Mekke kıtlığına ya da Bedir sonrasına bağlar
+T|016-112-113-adsiz|bag|TB|16:112|adiyla|kendi|farkli-gorus|والذي نفسي بيده إنها القرية، تعني المدينة|Hafsa, Osman'ın öldürüldüğünü duyunca "O kent budur" dedi, Medine'yi kastetti|Sonraki bir olaya uygulama; iniş bilgisi değil
+=16:120-123
+Ç|Önünde Yahudilere haram kılınanlar (118) ve tövbe edenlerin bağışlanması (119) vardır. Ardında cumartesi yasağı (124) ve "Rabbinin yoluna hikmetle çağır" gelir (125).
+2|b+|İslâm dinini övmeye geçiş; İbrâhim'i övmek buna giriştir, amaç "Sana İbrâhim'in dinine uy diye vahyettik" sözüdür|
+3:وأما كفار قريش وسائر العرب فلا فخر لهم إلا به|b+|Kureyş inkârcılarının ve öteki Arapların İbrâhim'den başka övüncü yoktu|
+4:لا ردا على كفار قريش فقط في قولهم نحن على ملة أبينا إبراهيم، بل عليهم وعلى اليهود المشركين|b+|"O müşriklerden değildi" sözü yalnız Kureyş'e değil, Yahudilere de karşılıktır|
+=17:17-17
+Ç|Önünde "Bir kenti yok etmek istersek varlıklılarına buyururuz, onlar da yoldan çıkar" sözü vardır (16). Ardında dünyayı isteyenle ahireti isteyenin karşılığı gelir (18-19).
+2:وهذا وعيد من الله تعالى ذكره مكذبي رسوله محمد ﷺ من مشركي قريش|b+|Bu, elçisi Muhammed'i yalanlayan Kureyş müşriklerine Allah'ın tehdididir|
+4:يقول تعالى منذرا كفار قريش في تكذيبهم رسوله محمدا ﷺ|b+|Kureyş inkârcılarını, elçisini yalanladıkları için uyarıyor|
+=17:55-55
+Ç|Önünde "Kullarıma söyle, en güzel sözü söylesinler, şeytan aralarını bozar" buyruğu vardır (53-54). Ardında "Allah'tan başka tanrı sandıklarınızı çağırın, sıkıntınızı gideremezler" gelir (56).
+4:هو رد على أهل مكة في إنكارهم واستبعادهم أن يكون يتيم أبى طالب نبيا|b+|"Ebû Tâlib'in yetimi nasıl peygamber olur? Çıplak ve aç arkadaşları nasıl öne geçer?" diyen Mekkelilere karşılıktır|Suheyb, Bilâl ve Habbâb'ı anar
+T|017-055-055-davud|bag|AS|17:55|kendi|kendi|destekler|فعلم أن طعنهم في نبوة محمد ﷺ طعن مكابرة وحسد|Muhammed'in peygamberliğine dil uzatmaları inat ve kıskançlıktandır|Peygamberler arasında üstünlüğün Allah'ın yasası olduğunu söyler
+=17:56-57
+Ç|Önünde peygamberlerin derece farkı ve Dâvûd'a Zebur verilmesi vardır (55). Ardında kıyametten önce her kentin yok edileceği ya da azap göreceği söylenir (58).
+4<R-kissa-0054:ابتلى الله قريشا وأهل مكة بالقحط سنين، فشكوا إلى رسول الله|s+|Allah Kureyş'i yıllarca kıtlıkla sınadı, elçiye yakındılar, "Tanrı sandıklarınızı çağırın" indi|
+3:ولعل هذه الآية نزلت في مدة إصابة القحط قريشا بمكة، وهي السبع السنون|t+|Bu ayet belki de Kureyş'in Mekke'de kıtlık çektiği yedi yıl içinde indi|İbn Âşûr'un tahmini
+6<R-kissa-0055:هي في عبدة شياطين كانوا في عهد رسول الله ﷺ، فأسلم أولئك الشياطين|s-|İbn Mes'ûd: Elçi zamanında cinlere tapanlar hakkındadır; o cinler Müslüman oldu, onlar tapmayı sürdürdü|Îsâ ve Üzeyr açıklamasına karşı
+R|R-kissa-0054|Kureyş yıllarca kıtlık çekti, Peygamber'e yakındı; "Tanrı sandıklarınızı çağırın" (17:56) indi|VB@17:56@ابتلى الله قريشا وأهل مكة بالقحط سنين|"tefsirciler" diye aktarılır|belirsiz|senetsiz|hukum-bulunamadi||olay-uzerine-indi|Mekke kıtlığı||uyumlu|yok
+R|R-kissa-0055|İbn Mes'ûd: Bazı Araplar cinlere tapıyordu; cinler Müslüman oldu, tapanların haberi olmadı; 17:57 indi|IK@17:57@نزلت في نفر من العرب، كانوا يعبدون نفرا من الجن|Abdullah b. Mes'ûd (Buhârî, Müslim)|olayin-tanigi-sahabi|kesintisiz|sahih|Buhârî ve Müslim|hakkinda-indi||Bu doğruysa ayet Îsâ ve Üzeyr'le ilgili değildir|uyumlu|yok
+=17:59-59
+Ç|Önünde kıyametten önce kentlerin yok edileceği söylenir (58). Ardında Peygamber'e gösterilen görüntü ile lanetlenmiş ağacın insanlara sınav yapıldığı anlatılır (60).
+4<R-kissa-0056:سأل أهل مكة النبي ﷺ أن يجعل لهم الصفا ذهبا، وأن ينحي عنهم الجبال|s+|Mekkeliler Peygamber'den Safâ'yı altın yapmasını, dağları uzaklaştırmasını istedi|Semûd'un devesi "istenen mucize gelip yalanlanınca yok edildiler" örneğidir
+5:ولما كانت كفار قريش تكرر اقتراحهم للآيات بعد أن اشتد أذاهم|b+|Kureyş inkârcıları eziyeti artırdıktan sonra durmadan mucize istiyordu|
+6:والأظهر أن هذا تثبيت لأفئدة المؤمنين|b~|En açık anlamı, bunun müminlerin yüreğini sağlamlaştırmak için olduğudur|"Neden mucize gelmiyor?" diye sarsılmasınlar
+R|R-kissa-0056|Mekkeliler "Safâ tepesini altın yap, dağları kaldır da ekin ekelim" dedi; "İstersen verelim ama inkâr ederlerse yok olurlar" denince Peygamber beklemeyi seçti; Semûd'un devesini anan 17:59 indi|IK@17:59@سأل أهل مكة النبي ﷺ أن يجعل لهم الصفا ذهبا|İbn Abbas (Ahmed, Nesâî)|tanik-olmayan-sahabi|kesintisiz|sahih|Hâkim ve Zehebî sahih saydı|olay-uzerine-indi|mucize isteği|Kıssayı doğrudan olaya bağlayan en sağlam rivayetlerden|uyumlu|yok
+=17:61-65
+Ç|Önünde Peygamber'e gösterilen görüntü ve lanetlenmiş ağaçla insanların sınandığı, uyarının azgınlıklarını artırdığı söylenir (60). Ardında denizde gemileri yürüten Allah'a sıkışınca yalvarıp sonra yüz çevirenler gelir (66-67).
+5:والمقصود من هذا تذكير النبيء ﷺ بما لقي الأنبياء قبله من معاندة الأعداء والحسدة من عهد آدم حين حسده إبليس على فضله|b+|Amaç, Âdem'i İblis'in kıskandığı günden beri peygamberlerin düşman ve kıskançlardan çektiğini Peygamber'e hatırlatmaktır|
+1:اقترحوا من رسول الله ﷺ إظهار معجزات عظيمة قاهرة|b.|Kureyş inkârcıları elçiden büyük mucizeler göstermesini istedi|58-59 için; kıssaya giden yol
+=17:70-70
+Ç|Önünde denizde kurtulunca yüz çevirenlere "Karada da yere batırılmayacağınızdan emin misiniz?" denir (67-69). Ardında herkesin önderiyle çağrılacağı gün gelir (71).
+2:اعتراض جاء بمناسبة العبرة والمنة على المشركين|b.|Müşriklere verilen öğüt ve nimet hatırlatması sırasında, bütün insanlara verilen nimeti anan ara söz|
+T|017-055-055-davud|bag|AS|17:55|kendi|kendi|destekler|وأن التفضيل بالنبوة والرسالة لا ينشأ عن عظمة سابقة، فإن داود عليه السلام كان راعيا من رعاة الغنم في بني إسرائيل|Peygamberlik önceki büyüklükten doğmaz; Dâvûd İsrâiloğullarında bir koyun çobanıydı|Neden özellikle Dâvûd'un anıldığını açıklar: Mekkeliler Muhammed'i yoksul ve yetim diye küçümsüyordu
+T|017-055-055-davud|bag|AS|17:55|kendi|kendi|destekler|وذكر إيتائه الزبور هو محل التعريض للمشركين بأن المسلمين سيرثون أرضهم|Zebur'un anılması, Müslümanların onların toprağına mirasçı olacağını müşriklere sezdirir|21:105'e gönderir
+T|016-112-113-adsiz|bag|AS|16:112|kendi|kendi|destekler|ولعل المخاطب بهذا المثل هم المسلمون الذين هاجروا من بعد ما فتنوا، أي أصحاب هجرة الحبشة تسلية لهم عن مفارقة بلدهم|Örneğin muhatabı belki eziyetten sonra göç eden Müslümanlardır; Habeşistan'a gidenlere yurtlarından ayrılmaları için teselli|İbn Âşûr'un tahmini
+=18:50-50
+Ç|Önünde kıyamette amel defterinin ortaya konması vardır (47-49). Ardında "Onları göklerin yaratılışına tanık tutmadım" sözü ve ortak koşulanların cevap vermemesi gelir (51-52).
+3:فكان في قصة إبليس نحو آدم مثل لهم|b+|Makam ve malıyla övünüp yoksul Müslümanları küçümseyenlere, İblis'in Âdem'e davranışı örnektir|28. ayetteki "Sabah akşam yalvaranlarla birlikte ol" buyruğuna bağlar
+1:تنبيها على أن هذه الطريقة هي بعينها طريقة إبليس|b+|Yoksullarla oturmak istemeyenlerin tutumunun İblis'in tutumu olduğunu göstermek için anıldı|
+=18:83-98
+Ç|Önünde Mûsâ ile bilge kulun yolculuğu biter, öldürülen çocuk ve duvar açıklanır (79-82). Ardında kıyamette Ye'cûc ile Me'cûc'ün dalga dalga karışması ve Sûr'a üflenmesi gelir (99).
+1<R-kissa-0057:أنه بعث كفار مكة إلى أهل الكتاب يسألون منهم ما يمتحنون به النبي ﷺ|s+|Mekke inkârcıları Peygamber'i sınamak için Kitap ehlinden soru istedi: yeryüzünü dolaşan adam, gençler, ruh|
+9:يدل على أنها مما نزلت السورة للجواب عنه|s+|"Sana soruyorlar" diye başlaması, surenin bu soruya cevap olarak indiğini gösterir|
+7:يا أهل مكة|m+|Mukātil: "Size anlatacağım" sözü Mekkelileredir|
+R|R-kissa-0057|Kureyş, Nadr b. Hâris ile Ukbe b. Ebû Muayt'ı Medine Yahudilerine gönderdi; "Eski zamanda giden gençleri, yeryüzünü dolaşan adamı ve ruhu sorun" dediler; Peygamber on beş gün bekledi, Kehf suresi indi|TB@18:1@بعثت قريش النضر بن الحارث، وعقبة بن أبي معيط إلى أحبار يهود بالمدينة|İbn Abbas (İbn İshak yoluyla, Mısırlı bir yaşlıdan)|tanik-olmayan-sahabi|kopuk|zayif|İbn Hacer ve başkaları: adı verilmeyen ravi|olay-uzerine-indi|Kureyş'in soru göndermesi|Zülkarneyn kıssasını adıyla bir olaya bağlayan tek rivayet|uyumlu|tartismali
+=19:2-15
+Ç|Sure "Kâf Hâ Yâ Ayn Sâd" ile başlar (1), hemen bu kıssaya girer. Ardında Meryem'in kıssası gelir (16-40).
+3<R-tarih-0003:أن جعفر بن أبي طالب رضي الله عنه، قرأ صدر هذه السورة على النجاشي وأصحابه|t+|Ca'fer b. Ebû Tâlib surenin başını Necâşî ile arkadaşlarına okudu|İlk Habeşistan göçü|*
+6:التمهيد لإبطال التعجب|m.|Amaç, yaşlılıkta çocuk olmasına şaşmayı giderecek cevaba hazırlamaktır|Güncel olay göstermiyor|*
+T|019-002-011-zekeriyya|bag|BK|19:16|kendi|kendi|farkli-gorus|وكانت قصة زكريا أعظم في تبكيتهم بمباشرتهم لقتله وقتل ولده يحيى عليهما السلام، قدمها في الذكر|Zekeriyyâ ile oğlu Yahyâ'yı öldürdükleri için Yahudileri azarlamada en güçlü kıssa budur, bu yüzden öne alındı|Sorulan Kehf sorularında Araplara gerçeği söylemeyen Yahudilere bağlar
+=19:16-40
+Ç|Önünde Yahyâ'ya verilen hikmet ve "Doğduğu, öldüğü, dirileceği gün ona selam" sözü vardır (12-15). Ardında "Kitapta İbrâhim'i de an" sözüyle İbrâhim'in babasıyla konuşması gelir (41-50).
+8@adiyla:قص ذكرها على اليهود والنصارى ومشركي العرب|m+|İbn Abbas: Bunu Yahudilere, Hristiyanlara ve Arap müşriklerine anlat||isa
+11:والضمير عائد إلى الظالمين، وهم المشركون من أهل مكة وغيرهم من عبدة الأصنام|m+|"Onları uyar" sözündekiler Mekkeli ve öteki puta tapanlardır|39 için|isa
+10:فلا شبهة في أنه أمر لمحمد ﷺ بأن ينذر من في زمانه|b+|"Onları uyar" buyruğu, Muhammed'in kendi zamanındakileri uyarması içindir|"Gruplar ayrılığa düştü" sözünü de o günkülere bağlar|isa
+T|019-016-040-isa|tarih|IK|19:1|rivayet|R-tarih-0003|destekler|أن جعفر بن أبي طالب رضي الله عنه، قرأ صدر هذه السورة على النجاشي وأصحابه|Ca'fer surenin başını Necâşî ile arkadaşlarına okudu|Meryem ve Îsâ bölümü Hristiyan hükümdarın önünde okundu
+=19:41-50
+Ç|Önünde "Onları pişmanlık günüyle uyar, yeryüzü bize kalacak" sözü vardır (39-40). Ardında Mûsâ'nın kısa anılışı gelir (51-53).
+9:وتأسية فيما كان يلقى من الأذى، ويقاسي من قومه من العناء، ومن عمه أبي لهب من الشدائد والبلايا|b+|Kavminden ve amcası Ebû Leheb'den çektiği sıkıntılara karşı elçiye teselli ve örnek|46 için: babasının "Seni taşlarım" sözü; adı verilen kişi|ibrahim
+8:وفي ذلك تسلية للنبيء ﷺ على ما لقي من مشركي قومه لمشابهة حالهم بحال قوم إبراهيم|b+|Durumları İbrâhim'in kavmine benzediği için, müşrik kavminden çektiklerine karşı Peygamber'e tesellidir||ibrahim
+6@adiyla:يقول: اذكر لأهل مكة أمر إبراهيم|m+|Süddî: İbrâhim'i Mekkelilere anlat||ibrahim
+2:لمناسبة وقوع الرد على المشركين في آخر القصة|b+|Îsâ kıssasının sonunda müşriklere cevap verildiği için onun ardından geldi||ibrahim
+=19:54-55
+Ç|Önünde Mûsâ'ya Tûr'da seslenilmesi ve kardeşi Hârûn'un verilmesi vardır (51-53). Ardında İdrîs'in kısa anılışı gelir (56-57).
+5@adiyla:يقول: اذكر لأهل مكة أمر إسماعيل بن إبراهيم|m+|Süddî: İsmâîl'i Mekkelilere anlat|
+6:هو الذي ساعد أباه إبراهيم عليه السلام في بناء البيت|b.|Babasına Kâbe'nin yapımında yardım eden odur|Mekkelilerin atası olmasını hatırlatır
+=19:56-57
+Ç|Önünde sözünde duran İsmâîl anılır (54-55). Ardında "Bunlar Allah'ın nimet verdiği peygamberlerdir" sözü ve onlardan sonra namazı bırakan nesil gelir (58-59).
+4:تأييدا لهذا النبي الكريم، بما بين له من القصص|b+|Yahudilerin sınamak için sordurduklarından daha ilginç olan bu kıssalarla Peygamber'i destekledi|İdrîs'i kıssaların sonu yapar
+6@adiyla:يقول: اذكره لأهل مكة|m+|Yahyâ b. Sellâm: Onu Mekkelilere anlat|
+=19:58-59
+Ç|Önünde Zekeriyyâ'dan İdrîs'e kadar peygamberler anılır (2-57). Ardında tövbe edenler için cennet sözü gelir (60-63), sonra "Biz ancak Rabbinin buyruğuyla ineriz" (64).
+2:وهم اليهود والنصارى أصحاب الكتب|m+|Ayetler İbrâhim soyundan gelen Muhammed'i de içerir; sonraki kötü nesil, kitapları olan Yahudi ve Hristiyanlardır||*
+3:والظاهر أنهم اليهود والنصارى وغيرهم من الكفار|m.|Görünen, bunların ayetin inişinden önce peygamberlerinin ardından gelen Yahudi, Hristiyan ve öteki inkârcılar olduğudur|59 için|*
+1:تنبيها على قصة قريش واليهود، وأن أصل تلك القصة إنما حدثت من أولئك الخلف|b+|Kureyş'in Yahudilere danışıp soru sorması olayına işaret; o işin başı bu kötü nesildir|59 ile 64'ü Kehf sorularına bağlar|*
+=20:115-123
+Ç|Önünde "Vahiy bitmeden okumakta acele etme, Rabbim bilgimi artır de" buyruğu vardır (114). Ardında "Öğüdümden yüz çevirene dar bir geçim var, kıyamette kör diriltilir" gelir (124).
+3:كذلك نقص عليك من أنباء ما قد سبق|b+|Mûsâ kıssası Peygamber'i yalanlayıp direnenlere ders olduğu gibi, Âdem kıssası da aynı amaca eklenir|99. ayete bağlar
+5@adiyla:أن في ذلك مزيد تحذير للنبي ﷺ عن العجلة وعدم التؤدة لئلا يقع فيما لا ينبغي كما وقع آدم|b+|İbn Atıyye: Vahyi okumakta acele etmesin, Âdem gibi yanılmasın diye Peygamber'e ek uyarı|Hemen önceki "acele etme" sözüne bağlar
+6:ذكر بعده قصة آدم عليه السلام، فإنه بعدما عهد الله إليه وبالغ في تجديد العهد وتحذيره من العدو نسي|b+|"Bilgimi artır de" buyruğundan sonra, uyarıldığı hâlde unutan Âdem anıldı; insan Allah'tan yardım istemelidir|
+=21:51-73
+Ç|Önünde Mûsâ ile Hârûn'a verilen kitap ve "Bu da kutlu bir öğüttür, siz onu inkâr mı ediyorsunuz?" sözü vardır (48-50). Ardında Lût'un kurtuluşu gelir (74-75).
+10:وهذه القصة التي قص، الله من نبأ إبراهيم وقومه تذكير منه بها قوم محمد ﷺ من قريش أنهم قد سلكوا في عبادتهم الأوثان، وأذاهم محمدا على نهيه عن عبادتها|b+|Bu kıssa Kureyş'e, puta tapmakla ve bunu yasaklayan Muhammed'e eziyet etmekle ataları İbrâhim'in düşmanlarının yolunu tuttuklarını hatırlatır|71 için|ibrahim
+3:وفي ذكر قصة إبراهيم تورك على المشركين من أهل مكة إذ كانوا على الحالة التي نعاها جدهم إبراهيم على قومه|b+|Mekke müşriklerini suçlar: ataları İbrâhim'in kavminde kınadığı durumdadırlar||ibrahim
+5:وذكر بعض ما نال كثيرا منهم من الابتلاء كل ذلك تسلية للرسول ﷺ|b+|On üç peygamber sıraya bakılmadan anıldı; çektikleri, kavminden çektiklerine karşı elçiye tesellidir|Surenin bütün peygamber dizisi için|ibrahim
+6:لأن حاله وما قاساه من قومه وكثرة آياته وتكاثف أمته أشبه بحال نبينا|b+|Önce Mûsâ anıldı, çünkü durumu ve kavminden çektiği Peygamberimize en çok benzeyendir; sonra İbrâhim geldi|Neden zaman sırası izlenmediğini açıklar|ibrahim
+=21:74-75
+Ç|Önünde İbrâhim'in ateşten kurtuluşu, İshak ve Ya'kūb'un verilmesi vardır (69-73). Ardında Nûh'un duası ve kurtuluşu gelir (76-77).
+3:قد سخر لصديقه لوط عليه السلام إهلاك من عصاه|b.|Allah ateşi İbrâhim'e zararsız kıldığı gibi, Lût'a karşı gelenleri de ateşten taşlarla yok etti|İç sıralama açıklaması, güncel olay göstermiyor
+=21:76-77
+Ç|Önünde Lût'un kurtuluşu vardır (74-75). Ardında Dâvûd ile Süleymân'ın ekin davası gelir (78-79).
+3:التنبيه على أن نصر الله أولياءه سنته المرادة له تعريضا بالتهديد للمشركين المعاندين|b+|Allah'ın dostlarına yardımı onun yasasıdır; direnen müşriklere üstü kapalı tehdit|
+=21:78-82
+Ç|Önünde Nûh'un kurtuluşu ve kavminin boğulması vardır (76-77). Ardında Eyyûb'un duası gelir (83-84).
+7:وفيه رد عليهم في غيظهم من النبي صلى الله عليه وسلم في تسفيه الآباء والرد عليهم كما في قصة إبراهيم|b+|Peygamber atalarını akılsız sayıyor diye kızanlara cevaptır: oğulun babasını geçmesi garip değildir|Süleymân'ın babasından daha isabetli karar vermesi|suleyman
+9:يريد فهل أنتم يا معشر أهل مكة|m+|Ey Mekkeliler, elçiye uyarak şükreder misiniz?|80 için|davud
+=21:83-84
+Ç|Önünde Süleymân'ın emrine verilen rüzgâr ve şeytanlar vardır (81-82). Ardında sabredenlerden İsmâîl, İdrîs ve Zülkifl anılır (85-86).
+3:وبالجملة فالسر هو تثبيت قلوب المؤمنين وحملهم على الصبر في المجاهدة في سبيل الحق|b+|İşin özü, müminlerin yüreğini sağlamlaştırmak ve gerçek yolunda sabra isteklendirmektir|
+=21:85-86
+Ç|Önünde Eyyûb'un sıkıntısının giderilmesi vardır (83-84). Ardında balığın karnındaki Zünnûn'un duası gelir (87-88).
+3:وصبر على المقام ببلد لا زرع فيه ولا ضرع ولا بناء، وصبر في بناء البيت، فلا جرم أكرمه الله تعالى وأخرج من صلبه خاتم النبيين|b+|İsmâîl ekinsiz yerde oturmaya ve Kâbe'nin yapımına sabretti; Allah da onun soyundan son peygamberi çıkardı|Kıssayı Peygamber'in soyuna bağlar|ismail
+=21:87-88
+Ç|Önünde sabredenlerden İsmâîl, İdrîs ve Zülkifl vardır (85-86). Ardında Zekeriyyâ'nın "Beni tek bırakma" duası gelir (89-90).
+3:وفي هذا تعريض للمشركين من العرب بأن الله منجي المؤمنين من الغم والنكد الذي يلاقونه من سوء معاملة المشركين إياهم في بلادهم|b+|"Müminleri böyle kurtarırız" sözü, yurtlarında müşriklerden kötülük gören müminleri Allah'ın kurtaracağını sezdirir|88 için
+2:ليتثبت في نبئه فؤادك ويقوى على الصبر على ما يقوله الطغاة جنانك|b+|Onun haberiyle yüreğin sağlamlaşsın, azgınların sözlerine sabrın güçlensin|
+=21:89-90
+Ç|Önünde Yûnus'un karanlıklardaki duası ve kurtuluşu vardır (87-88). Ardında ırzını koruyan Meryem ile oğlu gelir (91).
+2:تكريرا لأعلام القيامة|b.|Kısır anneden çocuk verilmesi, dirilişin kanıtlarını yineler|Güncel olay göstermiyor|*
+=21:91-94
+Ç|Önünde Zekeriyyâ'ya Yahyâ'nın verilmesi vardır (89-90). Ardında yok edilen kentin geri dönmeyeceği, Ye'cûc ile Me'cûc'ün salıverilmesi gelir (95-96).
+3:فكان من ضلال المشركين أن تقطعوا أمرهم وخالفوا الرسل وعدلوا عن دين التوحيد وهو شريعة إبراهيم أصلهم|b+|Elçilere tek din buyruldu; müşrikler ise parçalandı, ataları İbrâhim'in tek tanrı dininden ayrıldı|92-93 için
+=21:98-103
+Ç|Önünde kıyamet yaklaşınca inkârcıların "Yazık bize" demesi vardır (96-97). Ardında göğün yazılı kâğıt gibi dürülmesi gelir (104).
+8<R-kissa-0058:فقال ابن الزبعرى: خصمت ورب هذه البنية|s+|İbnü'z-Zibârâ "Kâbe'nin Rabbine yemin olsun seni yendim: Hristiyanlar Îsâ'ya, Yahudiler Üzeyr'e tapıyor" dedi, Mekkeliler sevindi, 101. ayet indi||*
+7:أن قوله: ﴿إنكم﴾ خطاب مشافهة، وكان ذلك مع مشركي مكة، وهم كانوا يعبدون الأصنام فقط|b-|"Siz ve taptıklarınız" sözü yüz yüze Mekkelilereydi, onlar yalnız putlara tapardı; Îsâ ile Üzeyr baştan içine girmiyordu|Râzî itirazın yersizliğini gösterir, rivayeti silmez|*
+R|R-kissa-0058|"Siz ve taptıklarınız cehennem yakıtısınız" inince İbnü'z-Zibârâ Peygamber'e "O hâlde Îsâ, Üzeyr ve melekler de mi?" diye itiraz etti; 21:101 (bir rivayette 43:57 de) indi|TB@21:101@أكل من عبد من دون الله في جهنم مع من عبده؟|İbn Abbas; İbn İshak ayrıntılı anlatır|tanik-olmayan-sahabi|bilinmiyor|hasen|Hâkim sahih saydı; Taberânî ve başkaları da aktarır|olay-uzerine-indi|İbnü'z-Zibârâ'nın itirazı|İbn İshak'a göre Velîd b. Mugīre ile Nadr b. Hâris de oradaydı|uyumlu|yok
+=21:105-105
+Ç|Önünde sevindirilen kullar (101-103) ve göğün dürülmesi (104) vardır. Ardında "Seni ancak evrenlere acıma olarak gönderdik" sözü gelir (107).
+T|021-105-105-davud|bag|AS|21:105|kendi|kendi|destekler|بل المراد الإيماء إلى أنه وعد وعده الله قوما صالحين بعد بني إسرائيل وليسوا إلا المسلمين|Bu söz, İsrâiloğullarından sonra gelen iyi bir topluluğa, yani Müslümanlara verilmiştir|Zebur'daki söz, Mekke'deki güçsüz müminlere gelecek müjdesidir
+=22:5-5
+Ç|Önünde kıyamet sarsıntısı (1-2) ve Allah hakkında bilgisizce tartışan kişi (3-4) vardır. Ardında ölülerin diriltileceği (6-7) ve yine bilgisizce tartışan (8) gelir.
+6:يعني: كفار مكة|m+|Mukātil: "Ey insanlar" Mekke inkârcılarıdır; dirilişten kuşkulanıyorsanız ilk yaratılışınıza bakın|
+9:فأعاد خطابهم بالاستدلال على إمكان البعث وتنظيره بما هو أعظم منه|b+|Bilgisizce tartışanı andıktan sonra, onlara dirilişin olabileceğini daha büyük bir örnekle kanıtladı|
+5@adiyla:نزلت في النضر بن الحارث، وأبي بن خلف، وقيل: في أبي جهل بن هشام|s+|İbn Cüreyc: Nadr b. Hâris ile Übey b. Halef hakkında indi; Ebû Cehil diyen de var|3 için; bu ayete giriş olan tartışmacı
+=22:26-33
+Ç|Önünde insanları Mescid-i Harâm'dan alıkoyan inkârcılar vardır (25). Ardında kurban ve "Haksızlığa uğrayanlara savaş izni verildi" (39) gelir.
+3:معلمه عظيم ما ركب من قومه قريش خاصة دون غيرهم من سائر خلقه بعبادتهم في حرمه، والبيت الذي أمر إبراهيم خليله ﷺ ببنائه وتطهيره من الآفات والريب والشرك|b+|Kureyş'in, İbrâhim'in tek Allah için yapıp temizlediği evde başkasına tapmakla ne büyük iş yaptığını Peygamber'e bildiriyor|
+T|022-026-033-ibrahim|bag|AS|22:26|kendi|kendi|destekler|والتخلص من ذلك إلى إثبات ظلم المشركين وكفرانهم نعمة الله في إقامة المسجد الحرام وتشريع الحج|Buradan müşriklerin haksızlığını ve Allah'ın Mescid-i Harâm ile hac nimetine nankörlüğünü göstermeye geçilir|Önceki "alıkoyanlar" ayetinin gerekçesi
+=22:78-78
+Ç|Önünde müminlere "Rükû edin, secde edin, iyilik yapın" buyruğu vardır (77). Bu ayet surenin sonudur; ardında yeni sure başlar.
+T|022-078-078-ibrahim|bag|RZ|22:78|kendi|kendi|destekler|والعرب كانوا محبين لإبراهيم عليه السلام لأنهم من أولاده، فكان التنبيه على ذلك كالسبب لصيرورتهم منقادين لقبول هذا الدين|Araplar soyundan oldukları İbrâhim'i severdi; bu hatırlatma dini kabul etmelerine yol açsın diye|"Babanız İbrâhim'in yolu"
+=23:12-12
+Ç|Önünde kurtuluşa eren müminlerin nitelikleri ve Firdevs cenneti vardır (1-11). Ardında insanın ana karnındaki evreleri, ölüm ve diriliş gelir (13-16).
+1:ولما ذكر سبحانه الجنة المتضمن ذكرها للبعث، استدل على القدرة عليه بابتداء الخلق للإنسان|b.|Cenneti anınca, dirilişe gücünün yettiğini insanın ilk yaratılışıyla kanıtladı|
+=23:23-30
+Ç|Önünde hayvanlardaki yararlar ve gemilerde taşınma vardır (21-22). Ardında adı verilmeyen başka bir kuşak ve elçisi gelir (31-41).
+1:هذا ابتداء تمثيل لكفار قريش بأمم كفرت بأنبيائها فأهلكوا|b+|Kureyş inkârcılarına, peygamberlerini inkâr edip yok edilen topluluklarla örnek vermeye başlıyor|
+6:لعبرا لقومك من مشركي قريش، وعظات وحججا لنا، يستدلون بها على سنتنا في أمثالهم|b+|Nûh kavmine yaptığımızda, Kureyş müşriği olan kavmin için dersler vardır|30 için
+7:تسلية للنبيء محمد ﷺ على ما يلقاه من المشركين، وتعريض بتهديد المشركين|b+|"Biz sınarız" sözü Peygamber'e teselli, müşriklere üstü kapalı tehdittir|30 için
+=23:31-41
+Ç|Önünde Nûh kavminin boğulması ve "Bunda dersler var" sözü gelir (27-30). Ardında art arda gönderilen elçiler ve Mûsâ ile Hârûn anılır (42-48).
+4:يراد منه أن ما أصاب قوم نوح على تكذيبهم له لم يكن صدفة ولكنه سنة الله في المكذبين لرسله ولذلك لم يعين القرن ولا القرون بأسمائهم|b+|Nûh kavminin başına gelen rastlantı değil, yalanlayanlara Allah'ın yasasıdır; kuşağın adı bu yüzden verilmedi|Adsız bırakılmasını açıklar
+3:وأبهمهم ليصح تنزيل قصتهم على كل من ادعى فيهم الإتراف من الكفرة|b+|Adlarını vermedi ki kıssa, varlıkla şımaran her inkârcıya uygulanabilsin|Yine de Âd'ı daha olası bulur
+=23:50-50
+Ç|Önünde Mûsâ'ya verilen kitap vardır (49). Ardında "Ey elçiler, temiz şeylerden yiyin; bu tek ümmetinizdir" sözü ve insanların bölük bölük ayrılması gelir (51-53).
+1:كان ذلك مثالا ل قريش، فخاطب رسوله في شأنهم بقوله: ﴿فذرهم في غمرتهم حتى حين﴾|b+|Yok edilen topluluklar Kureyş'e örnek oldu; ardından elçiye "Onları bir süre dalgınlıklarında bırak" dendi|Elçi için şair, büyücü, deli diye bölündüler|*
+3:مع كونه بشرا - إلها، أتبع ذلك ذكره تعجيبا من حال المكذبين|b+|"İnsan elçi olmaz" diyenlere karşı, insan olduğu hâlde tanrı sayılan Îsâ şaşırtmak için anıldı||*
+=26:69-104
+Ç|Önünde Firavun'un boğulması ve "Çoğu inanmadı" sözü vardır (66-68). Ardında Nûh kavminin elçileri yalanlaması gelir (105-122).
+2:لشدة الشبه بين قوم إبراهيم وبين مشركي العرب في عبادة الأصنام التي لا تسمع ولا تبصر|b+|Alışılanın tersine Nûh'tan önce anıldı, çünkü İbrâhim'in kavmi duymayan putlara tapmada Arap müşriklerine çok benziyordu|Sıra değişikliğinin gerekçesi
+1:وهو أعظم آباء العرب، ليكون ذلك حاملا لهم على تقليده في التوحيد إن كانوا لا ينفكون عن التقليد|b+|O, Arapların en büyük atasıdır; atalarına uymaktan vazgeçmiyorlarsa tek tanrı inancında ona uysunlar|
+17:المشتمل على بيان بطلان ما كان عليه أهل مكة من عبادة الأصنام|b+|İbrâhim'in haberi, Mekkelilerin puta tapmasının boşluğunu açıklar|103 için
+16:فيكون هذا تسلية للرسول ﷺ، فيما يجده من تكذيب قومه|b+|"Çoğu inanmadı" sözü, kavminin yalanlamasına karşı elçiye tesellidir|103 için
+=26:105-122
+Ç|Önünde İbrâhim kıssası "Çoğu inanmadı" sözüyle biter (103-104). Ardında Âd'ın Hûd'u yalanlaması gelir (123-140).
+4:كما طلب رؤساء قريش من رسول الله ﷺ أن يطرد من آمن من الضعفاء، فنزلت: ﴿ولا تطرد الذين يدعون ربهم﴾|b+|Nûh'tan güçsüz müminleri kovmasını istediler; Kureyş önderleri de elçiden aynısını istemişti|6:52'nin iniş olayına bağlar
+3:تعريض بهم إذ كذبوه بعد أن كانوا يدعونه الأمين|b+|Nûh'un "güvenilir elçiyim" demesi, önce "el-Emîn" dedikleri Muhammed'i yalanlayanlara dokundurmadır|107 için
+1:استئناف لتسلية الرسول ﷺ|b+|Elçiye teselli: seni yalanladılarsa Nûh kavmi de elçileri yalanlamıştı|
+R|R-kissa-0059|Kureyş önderleri Peygamber'in yanında Suheyb, Ammâr, Bilâl ve Habbâb'ı gördü, "Bunları kov, belki sana uyarız" dedi; 6:52 indi|TB@6:52@مر الملأ من قريش بالنبي ﷺ، وعنده صهيب وعمار وبلال وخباب|Abdullah b. Mes'ûd|olayin-tanigi-sahabi|kesintisiz|hasen|Ahmed; benzeri Sa'd b. Ebû Vakkās'tan Müslim'de|olay-uzerine-indi|güçsüzlerin kovulmasını isteme|Nûh kıssasındaki "Müminleri kovacak değilim" sözünün Mekke'deki karşılığı|uyumlu|yok
+T|026-105-122-nuh|bag|EH|26:114|rivayet|R-kissa-0059|destekler|كما طلب رؤساء قريش من رسول الله ﷺ أن يطرد من آمن من الضعفاء|Kureyş önderlerinin güçsüz müminleri kovmasını istemesi gibi|Nûh'un "Müminleri kovacak değilim" sözü için
+=26:123-140
+Ç|Önünde Nûh kavminin boğulması ve "Çoğu inanmadı" sözü vardır (120-122). Ardında Semûd'un elçileri yalanlaması gelir (141-159).
+1:استئناف تعداد لأخبار التسلية للرسول وتكرير الموعظة للمكذبين|b+|Elçiyi teselli eden haberleri sıralar, yalanlayanlara öğüdü yineler|
+7:لعبرة وموعظة لقومك يا محمد، المكذبيك فيما أتيتهم به من عند ربك|b+|Âd'ın yok edilmesinde, getirdiğini yalanlayan kavmin için ders ve öğüt vardır|139 için
+5:كما قال مشركو قريش: ﴿إن هذا إلا أساطير الأولين﴾|b+|"Bu eskilerin uydurması" sözü, Kureyş müşriklerinin "Eskilerin masalları" sözü gibidir|137 için
+=26:141-159
+Ç|Önünde Âd'ın yok edilmesi vardır (139-140). Ardında Lût kavminin yalanlaması gelir (160-175).
+4:إن في إهلاك ثمود بما فعلت من عقرها ناقة الله وخلافها أمر نبي الله صالح لعبرة لمن اعتبر به يا محمد من قومك|b+|Ey Muhammed, deveyi kesen Semûd'un yok edilmesinde kavminden ders alacak olana ders vardır|158 için
+6:يحذر كفار مكة مثل عذابهم|b+|Mukātil: Mekke inkârcılarını aynı azaptan sakındırır|
+=26:160-175
+Ç|Önünde Semûd'un deveyi kesmesi ve yok edilmesi vardır (157-159). Ardında Eyke halkının Şuayb'ı yalanlaması gelir (176-191).
+2:وكما كان يفعل أهل مكة بمن يريد المهاجرة|b+|Lût'u kovma tehdidi, Mekkelilerin göç etmek isteyenlere yaptığı gibidir|167 için; mallarını alıp kovma
+=26:176-191
+Ç|Önünde Lût kavmine yağan yağmur vardır (173-175). Ardında söz Kur'an'a döner: "Bunu güvenilir ruh, uyarıcı olasın diye yüreğine indirdi" (192-195).
+8:أي في ذلك آية لكفار قريش إذ كان حالهم كحال أصحاب ليكة فقد كانوا من المطففين مع الإشراك|b+|Kureyş inkârcılarına ders vardır; onlar da Eyke halkı gibi hem ortak koşar hem ölçüde hile yapardı|190 için; ticaret yaşamına bağ
+2:والجواب: أن الله تعالى أنزل هذه القصص على محمد ﷺ تسلية وإزالة للحزن عن قلبه|b+|Allah bu yedi kıssayı Muhammed'i teselli etmek ve yüreğindeki üzüntüyü gidermek için indirdi|Surenin başındaki "Kendini mi tüketeceksin?" sözüne bağlı
+6:لآية لقومك يا محمد، وعبرة لمن اعتبر، إن اعتبروا أن سنتنا فيهم بتكذيبهم إياك، سنتنا في أصحاب الأيكة|b+|Ey Muhammed, kavmin seni yalanlarsa onlara da Eyke halkına yaptığımızı yaparız|190 için
+=27:15-44
+Ç|Önünde Firavun'la adamlarının içten inandıkları hâlde ayetleri yalanlaması vardır (13-14). Ardında Semûd'a gönderilen Sâlih ve ona tuzak kuran dokuz kişi gelir (45-53).
+1:وفي ذلك مثل للذين اهتدوا من المؤمنين|b+|Mûsâ ile Firavun yalanlayanlara örnekti; Süleymân ile Sebe kraliçesi ise inanıp doğru yolu bulanlara örnektir|Kraliçe tahtına bakmadan gerçeği kabul etti|suleyman
+3:هي كالبيان والتقرير لقوله: ﴿وإنك لتلقى القرآن من لدن حكيم عليم﴾|b+|Bu kıssalar "Kur'an sana bilge ve bilen katından veriliyor" (27:6) sözünü açıklar||suleyman
+9@adiyla:كان يكتب (باسمك اللهم) كما كانت قريش تكتب، فلما نزلت هذه الآية صار يكتب (بسم الله الرحمن الرحيم|t.|Peygamber Kureyş gibi "Bismikellâhümme" yazardı; bu ayet (30) inince "Bismillâhirrahmânirrahîm" yazmaya başladı|Ebû Dâvûd, senedi kopuk|suleyman
+=27:45-53
+Ç|Önünde Sebe kraliçesinin Süleymân'la birlikte Allah'a teslim olması vardır (44). Ardında Lût'un kavmine sözü gelir (54-58).
+6#as27t:وأحسب أن سبب ذكره أن نزول هذه السورة كان في وقت تآمر فيه المشركون على الإيقاع بالنبيء ﷺ|s+|Bunun anılmasının sebebi, sanırım, surenin müşriklerin Peygamber'e tuzak kurduğu sırada inmesidir|48-49 için; dokuz kişinin gece baskını yemini. 8:30'daki tuzağa bağlar
+6<as27t:نزول هذه السورة كان في وقت تآمر فيه المشركون على الإيقاع بالنبيء ﷺ|t+|Sure, müşriklerin Peygamber'e tuzak kurduğu sırada indi|İbn Âşûr'un tahmini; hicretten önceki son dönem
+7:تعريضا بأن عاقبة أمره مع قريش أن يكف عنه كيدهم وينصره عليهم|b+|Kureyş'le işinin sonunda tuzakları boşa çıkacak, Allah ona yardım edecek; kıssa bunu sezdirir|50-51 için
+4:ذكر قصة من هو من العرب، يذكر بها قريشا والعرب|b+|İsrâiloğullarından sonra Araplardan bir peygamberi anarak Kureyş'e ve Araplara hatırlattı|
+10:فكذلك ننجيك يا محمد وأتباعك|b+|Sâlih'e inananlar gibi seni ve sana uyanları da kurtarırız ey Muhammed|53 için
+=27:54-58
+Ç|Önünde Semûd'un çöken evleri ve inananların kurtuluşu vardır (52-53). Ardında "Allah mı daha iyi, yoksa ortak koştukları mı?" sorusu gelir (59).
+2:لعدم تمام المشابهة بين قوم لوط وبين قريش فيما عدا التكذيب والشرك|b~|Lût kavmi ile Kureyş, yalanlama ve ortak koşma dışında tam benzeşmez; bu yüzden kime gönderildiği anılmadı|Benzetmenin sınırını çizen açıklama
+7:قل يا محمد لهؤلاء الذين زينا لهم أعمالهم من قومك فهم يعمهون|b+|Yaptıkları kendilerine güzel gösterilen kavmine sor: Allah mı iyi, taptıklarınız mı?|59 için
+=29:14-15
+Ç|Önünde müminlere "Bizim yolumuza uyun, günahınızı biz yükleniriz" diyen inkârcılar vardır (12-13); surenin başı "İnandık demekle sınanmadan bırakılacaklarını mı sandılar?" sorusudur (2). Ardında İbrâhim'in kavmine çağrısı gelir (16-17).
+2:وما كابده من طول المصابرة، تسلية لرسول الله ﷺ وتثبيتا له|b+|Kıssa, Nûh'un uzun sabrını anlatarak elçiyi teselli edip sağlamlaştırmak içindir|"Bin yıldan elli eksik" sözünün gerekçesi
+3:وإظهار ركاكة رأي الذين يحسبون أنهم يتركون بلا ابتلاء|b+|Sınanmadan bırakılacaklarını sananların görüşünün zayıflığını gösterir|2. ayete, eziyet gören müminlere bağlar
+1:وتثبيتا لهم وتهديدا لقريش|b+|Elçiyi ve ona uyanları teselli edip sağlamlaştırır, Kureyş'i tehdit eder|
+=29:16-27
+Ç|Önünde Nûh'un dokuz yüz elli yıl sabrı ve tufan vardır (14-15). Ardında Lût'un kavmine sözü gelir (28-30). Kıssanın içinde "Yalanlarsanız sizden öncekiler de yalanladı" (18-23) sözüyle muhataplara dönülür.
+5:فهو كلام موجه من جانب الله تعالى إلى المشركين التفت به من الغيبة إلى الخطاب تسجيلا عليهم|m+|18-23. ayetler, kıssanın ortasında Allah'ın doğrudan müşriklere sözüdür||ibrahim
+9:فكذبتم أنتم معشر قريش رسولكم محمدا|m+|Ey Kureyş, siz de elçiniz Muhammed'i yalanladınız, onlar İbrâhim'i yalanladığı gibi|Taberî|ibrahim
+2:حيث كان قد ابتلي بمثل ما كان أبوه إبراهيم قد ابتلي من شرك قومه وعبادتهم الأوثان وتكذيبهم إياه|b+|Elçiye tesellidir: atası İbrâhim gibi o da kavminin puta tapması ve yalanlamasıyla sınandı||ibrahim
+3:كان بلاء إبراهيم عليه الصلاة والسلام عظيما في قذفه في النار وإخراجه من بلاده|b+|İbrâhim ateşe atılıp yurdundan çıkarılarak büyük sınanmıştı; örnek alıp avunasın, kavmin de öğüt alsın|"Ben Rabbime göç ediyorum" (26) sözü|ibrahim
+=29:28-35
+Ç|Önünde İbrâhim'in göç etmesi, İshak ile Ya'kūb'un verilmesi vardır (26-27). Ardında Medyen ve Şuayb gelir (36-37).
+2:خص بالبسط في القص من لم يكن له ناصر من قومه، أو كان غريبا منها|b+|Söz sınanma üzerinedir; kavminden yardımcısı olmayan ya da aralarında yabancı kalan peygamberler geniş anlatıldı||lut
+7:إشارة إلى فضيلة المخاطبين بهذه القصة من العرب وغيرهم|b+|"Orada açık bir iz bıraktık" sözü, kıssanın muhatabı Araplar ve başkaları içindir|35 için|lut
+=29:36-37
+Ç|Önünde Lût'un kentinden kalan açık iz vardır (34-35). Ardında Âd, Semûd, Kārûn, Firavun ve Hâmân'ın yok edilişi sayılır (38-40).
+1:وكان أهل مكة يمرون عليها في أسفارهم|b+|Mekkeliler yolculuklarında bu yurtların yanından geçerdi|38 için
+4:عقب قصة لوط بقصته|b.|Lût'tan sonra, kavminin güçsüz gördüğü Şuayb'ın kıssasını getirdi|
+6:وهو المصابرة على إبلاغ الرسالة، والصبر على أذى الكافرين، ونصر الله إياهم|b+|Kıssaların amacı: elçiliği duyurmada direnmek, inkârcıların eziyetine sabır ve Allah'ın yardımı|
+=30:20-20
+Ç|Önünde "Ölüden diriyi çıkarır, siz de böyle çıkarılırsınız" sözü vardır (19). Ardında eşlerin yaratılması, dillerin ve renklerin ayrılığı gibi kanıtlar gelir (21-25).
+1:تثبيتا للمؤمنين وإعذارا لمن أشركوا في الإلهية|b.|Dirilişi kanıtlamaktan tek tanrıyı kanıtlamaya geçilir; müminleri sağlamlaştırır, ortak koşanların özrünü giderir|
+=31:12-19
+Ç|Önünde "Boş sözü satın alan" kişi (6-7) ve "Allah'tan başkaları ne yarattı, gösterin" sözü vardır (10-11). Ardında Allah hakkında bilgisizce tartışan ve "Atalarımıza uyarız" diyenler gelir (20-21).
+1:باعتبار كونها تضمنت عجيب حاله في الضلالة من عنايته بلهو الحديث ليضل عن سبيل الله|b+|Lokmân kıssası Nadr b. Hâris'in durumuna bağlanır: biri boş sözlerle saptırdı, öteki bilgelikle doğru yolu buldu; iki karşıt örnek|6. ayetteki kişi; adı verilen çağdaş
+T|031-012-019-lokman|sebep|EH|31:1|adsiz|R-kissa-0060|destekler|وسبب نزولها أن قريشا سألت عن قصة لقمان مع ابنه، وعن بر والديه، فنزلت|İniş sebebi, Kureyş'in Lokmân'ın oğluyla kıssasını ve ana babaya iyiliği sormasıdır|
+3<R-kissa-0061:لما أسلمت، حلفت أمي لا تأكل طعاما ولا تشرب شرابا|s+|Sa'd b. Ebû Vakkās: Müslüman olunca annem yemeyip içmeyeceğine yemin etti|14-15 için, kıssanın içindeki ana baba öğüdü
+5:لعدم مناسبته السياق|s-|Ayetin Sa'd'ın annesi hakkında indiği görüşü iyi değildir, çünkü söze uymaz; Ankebût'taki benzeri o olaya uyar|14 için
+R|R-kissa-0060|Kureyş Lokmân'ın oğluyla kıssasını ve ana babaya iyiliği sordu; Lokmân suresi indi|EH@31:1@وسبب نزولها أن قريشا سألت عن قصة لقمان مع ابنه|adı verilmez|daha-gec|senetsiz|hukum-bulunamadi||olay-uzerine-indi|Kureyş'in Lokmân sorusu||uyumlu|yok
+R|R-kissa-0061|Sa'd b. Ebû Vakkās Müslüman olunca annesi açlık yemini etti; "Seni bana ortak koşmaya zorlarlarsa onlara uyma" indi|TB@31:13@لما أسلمت، حلفت أمي لا تأكل طعاما ولا تشرب شرابا|Sa'd b. Ebû Vakkās (Müslim)|olayin-tanigi-sahabi|kesintisiz|sahih|Müslim'in Sahîh'i|hakkinda-indi|Sa'd'ın annesi|29:8 için de söylenir; hangi ayete ait olduğu tartışmalıdır|tartismali|yok
+=32:7-7
+Ç|Önünde altı günde yaratma ve işlerin düzenlenmesi vardır (4-6). Ardında "Toprakta kaybolunca yeniden mi yaratılacağız?" diyenler gelir (10).
+1:قال كفار قريش: لم يبعث الله محمدا إلينا، وإنما الذي جاء به اختلاق منه، فنزلت|s.|Kureyş inkârcıları "Allah Muhammed'i göndermedi, bunları kendi uyduruyor" dedi, sure indi|Surenin başı için, bu ayete özel değil
+=33:72-73
+Ç|Önünde "Mûsâ'yı incitenler gibi olmayın" ve "Doğru söz söyleyin" buyrukları vardır (69-71). Bunlar surenin son ayetleridir.
+T|033-072-073-adem|bag|AS|33:72|kendi|kendi|destekler|مزيد اختصاص بالعبرة في أحوال المنافقين والمشركين من بين نوع الإنسان في رعي الأمانة وإضاعتها|Emanet ayeti, özellikle ikiyüzlülerin ve müşriklerin emaneti yitirmesinden ders alınması içindir|73. ayetteki "ikiyüzlülere ve müşriklere azap" sözüne dayanır
+2:وصعوبة أمرها بطريق التمثيل|b~|Yükümlülüklerin ağırlığını örnekle anlatır|Belli bir topluluğa bağlamaz
+=34:10-14
+Ç|Önünde Peygamber için "Allah'a yalan mı uyduruyor, deli mi?" diyenler vardır (7-8). Ardında nankörlük eden Sebe halkına gelen sel anlatılır (15-17).
+3:إيماء إلى بشارة النبيء ﷺ بأنه بعد تكذيب قومه وضيق حاله منهم سيئول شأنه إلى عزة عظيمة وتأسيس ملك أمة عظيمة كما آلت حال داود|b+|Peygamber'e müjde sezdirir: kavminin yalanlaması ve darlıktan sonra durumu Dâvûd'unki gibi güce ve büyük bir ümmetin yönetimine varacak||davud
+1:احتجاجا على ما منح محمدا ﷺ، أي: لا تستبعدوا هذا فقد تفضلنا على عبدنا قديما بكذا|b+|Muhammed'e verilene kanıttır: bunu uzak görmeyin, eski kullarımıza da böyle verdik|Sonra Sebe, inkârcılara örnek olur|*
+2:يرشد إلى أن إبطال أحوال أهل الشرك هي المقصود من هذه السورة|b~|Surenin asıl amacı müşriklerin tutumunu çürütmektir; Dâvûd ile Süleymân ara sözdür|İki kıssayı ana konu saymaz|*
+=36:13-32
+Ç|Önünde "Uyarsan da uyarmasan da inanmazlar" ve "Ölüleri biz diriltiriz" sözleri vardır (10-12). Ardında ölü toprağın diriltilmesi kanıtı gelir (33-35).
+3:أن حال المشركين من أهل مكة كحال أصحاب القرية الممثل بهم|b+|Mekke müşriklerinin durumu, örnek verilen kent halkının durumu gibidir|
+7:سعي المؤمنين في تصديق رسلهم وصبرهم على ما أوذوا|b+|Elçilerin anlatılması Muhammed'e, koşarak gelen müminin anlatılması arkadaşlarına tesellidir|20 için; eziyet gören sahabeye bağ
+8:وفي هذا تعريض بالمشركين من أهل مكة إذ قالوا للنبيء ﷺ ﴿أو تأتي بالله والملائكة قبيلا﴾|b+|"Üzerlerine gökten ordu indirmedik" sözü, "Allah'ı ve melekleri karşımıza getir" diyen Mekkelilere dokundurmadır|28 için
+6:تعريضا بمشركي مكة|b+|"Uğursuzluğunuz sizinledir" sözü Mekke müşriklerine dokundurmadır|19 için
+=36:41-44
+Ç|Önünde Güneş ile Ay'ın yörüngeleri anlatılır (38-40). Ardında "Önünüzdekinden sakının" ve "Allah'ın verdiğinden harcayın" denince yüz çevirenler gelir (45-47).
+4:عائد إلى ما عاد إليه ضمير لهم أي: العباد المراد بهم المشركون من أهل مكة|m+|"Onların soyları" sözü, insanlığın parçası olarak Mekke müşriklerine döner; soyları Nûh'un gemisinde taşındı|
+6:وعلامة لهم، يعني: كفار مكة|m+|Mukātil: Mekke inkârcıları için bir kanıt|
+=36:60-62
+Ç|Önünde cennetliklerin esenliği ve "Ey suçlular, ayrılın" sözü vardır (57-59). Ardında cehennem ve ağızların mühürlenmesi gelir (63-65).
+3:فالخطاب لمتأخريهم الذين من جملتهم كفار مكة، خصوا بزيادة التوبيخ والتقريع|m+|Söz sonrakileredir, Mekke inkârcıları da içindedir; daha çok azarlandılar|62 için
+=37:11-11
+Ç|Önünde göğün şeytanlardan korunması vardır (6-10). Ardında "Sen şaşıyorsun, onlar alay ediyor" ve dirilişi inkâr edenler gelir (12-17).
+1@adsiz:والآية نزلت في أبي الأشد بن كلدة الجمحي|s+|Gücüyle övünen Cumah'lı Ebü'l-Eşed b. Kelede hakkında indi|
+5@adsiz:يا بني هاشم، ساحروا بصاحبكم هذا أهل الأرض، فنزلت الآية فيه وفي نظرائه|s~|Peygamber'in güreşte yendiği adam (Rükâne) "Arkadaşınızla bütün dünyayı büyüleyin" dedi; onun ve benzerleri hakkında indi|14. ayetle ilgili
+2:فاستخبر مشركي مكة|m+|Mekke müşriklerine sor: siz mi daha güçlüsünüz?|
+=37:75-82
+Ç|Önünde "Atalarını sapmış buldular, önceki uyarılanların sonuna bak" sözü vardır (69-74). Ardında Nûh'un yolundan giden İbrâhim'in kıssası gelir (83).
+3:وفي هذه القصة عبرة للمشركين بما حل بقوم نوح وتسلية للنبي ﷺ وجعل نوح قدوة له، وإيماء إلى أن الله ينصره|b+|Müşriklere ders, Peygamber'e tesellidir; Nûh'a yardım edildiği gibi ona da yardım edileceğini sezdirir|
+T|037-075-082-nuh|bag|AS|37:75|kendi|kendi|destekler|وابتداء القصة بذكر نداء نوح ربه موعظة للمشركين ليحذروا دعاء الرسول ﷺ ربه تعالى بالنصر عليهم|Kıssa Nûh'un yakarışıyla başlar ki müşrikler, elçinin de onlara karşı Allah'a yakarmasından korksunlar|
+=37:123-132
+Ç|Önünde Mûsâ ile Hârûn'a selam vardır (120-122). Ardında Lût'un kurtuluşu gelir (133-138).
+3:وذلك كله شواهد لتسلية الرسول محمد ﷺ وقوارع من الموعظة لكفار قريش|b+|Üç peygamber daha anıldı; hepsi elçiye teselli, Kureyş inkârcılarına sarsıcı öğüttür|
+8:للرد على المشركين الذين قالوا: ﴿متى هذا الفتح إن كنتم صادقين﴾|b+|İlyâs kıssasında ceza anlatılmaz; elçiye düşen duyurmaktır. "Bu zafer ne zaman?" diyen müşriklere karşılıktır|32:28'deki söze bağlar
+=37:133-138
+Ç|Önünde İlyâs'a selam vardır (130-132). Ardında dolu gemiye kaçan Yûnus gelir (139-148).
+3:وإنه تعالى إنما ذكر هذه القصة ليعتبر بها مشركو العرب|b+|Bu kıssa, Arap müşrikleri ders alsın diye anıldı|
+2:يعني: إنكم يا أهل مكة لتمرون على قرياتهم، إذا سافرتم بالليل والنهار|m+|Ey Mekkeliler, yolculuklarınızda gece gündüz onların kentlerinden geçiyorsunuz|137-138 için; Şam ticaret yolu
+=37:83-113
+Ç|Önünde Nûh'un kurtuluşu ve ona selam vardır (75-82). Ardında Mûsâ ile Hârûn'a yapılan iyilik ve büyük sıkıntıdan kurtuluş gelir (114-122).
+4:ففي القصص كلها عبرة وأسوة وتحذير|b+|Bu suredeki her kıssanın, elçinin kavmiyle durumuna benzeyen ayrı bir özelliği vardır; hepsinde ders, örnek ve uyarı bulunur|Surenin altı kıssası için|ibrahim
+T|037-083-113-ibrahim|bag|AS|37:83|kendi|kendi|destekler|للرد على المشركين لأنهم يزعمون أنهم على ملة إبراهيم|Söz, İbrâhim'in dininde olduklarını ileri süren müşriklere cevap olsun diye pekiştirildi|83 için
+T|037-083-113-ibrahim|bag|AS|37:99|kendi|kendi|destekler|وهذه أول هجرة في سبيل الله للبعد عن عبادة غير الله|Bu, başkasına tapılan yerden uzaklaşmak için Allah yolundaki ilk göçtür|"Rabbime gidiyorum" (99); Peygamber'e göç izni çıkınca Kureyş'in önce karışmamasını da burada anlatır
+12:مثل لحال النبيء ﷺ والمؤمنين معه من أهل مكة ولحال المشركين من أهل مكة|b+|"Soylarından iyi olan da kendine açıkça kötülük eden de var" sözü, Mekke'deki müminlerle müşriklerin örneğidir|113 için|ibrahim
+10:لعلة لئلا يثير خلافا بين المسلمين وأهل الكتاب في تعيين الذبيح من ولدي إبراهيم|b~|Kurban edilecek oğlun adını vermedi; Müslümanlarla Kitap ehli arasında ayrılık çıkmasın diye|Ad verilmemesinin gerekçesi; İbn Âşûr'un görüşü|ismail,ishak
+=37:139-148
+Ç|Önünde Mekkelilere "Lût'un kentinden sabah akşam geçiyorsunuz" denir (137-138). Ardında "Kızlar Allah'ın, oğullar onların mı?" sorusuyla melekleri Allah'ın kızları sayanlar eleştirilir (149-150).
+4:تسلية النبيء ﷺ فيما يلقاه من ثقل الرسالة، بأن ذلك قد أثقل الرسل من قبله|b+|Yûnus burada, elçiliğin ağırlığı karşısında Peygamber'i avutmak için anıldı: bu yük önceki elçilere de ağır gelmişti|
+2:فيصير هذا سببا لتصبر النبي ﷺ على أذى قومه|b+|Kavminin eziyetine dayanamayıp gemiye kaçınca sıkıntıya düştü; bu, Peygamber'in sabretmesine yol açsın diye kıssaların sonuna kondu|
+5:من موعظة التحذير من الوقوع فيما وقع فيه من غضب ربه|b+|Onun düştüğü duruma düşmesin diye uyarı da vardır|68:48'e gönderir
+=38:7-7
+Ç|Önünde "Tanrıları tek tanrı mı yaptı? Yürüyün, tanrılarınıza bağlı kalın" diyen önderler vardır (5-6). Ardında "Kitap aramızdan ona mı indirildi?" sözü gelir (8).
+2<R-kissa-0062:وهذا قولهم لما اجتمعوا عند أبي طالب|s+|Bunu Ebû Tâlib'in yanında toplandıklarında söylediler|
+8:جوابا واقفا مع التقليد|b.|Atalarına bağlı kalıp cevap verdiler: "Son dinde bunu işitmedik"|Son din: Hristiyanlık ya da Kureyş'in dini
+R|R-kissa-0062|Ebû Tâlib hastalanınca Ebû Cehil ile Kureyş önderleri onun yanında toplandı; Peygamber "Tek bir söz istiyorum" dedi, "Tanrıları tek tanrı mı yaptı?" diye kalktılar; 38:1-8 indi|IK@38:5@لما مرض أبو طالب دخل عليه رهط من قريش فيهم أبو جهل|İbn Abbas (Ahmed, Tirmizî, Nesâî)|tanik-olmayan-sahabi|kesintisiz|hasen|Tirmizî hasen, Hâkim sahih saydı|olay-uzerine-indi|Ebû Tâlib'in ölüm hastalığı|Surenin başını hicretten üç yıl öncesine bağlar; surenin kıssaları bu sözlerin ardından gelir|uyumlu|tartismali
+=38:17-26
+Ç|Önünde "Bu büyücü, yalancı" (4) sözlerinden sonra "Rabbimiz, payımızı hesap gününden önce ver" diye alay edenler vardır (16); kıssa "Dediklerine sabret, kulumuz Dâvûd'u an" (17) diye başlar. Ardında "Göğü ve yeri boşuna yaratmadık" gelir (27).
+5:اصبر يا محمد على ما يقول مشركو قومك لك مما تكره قيلهم لك|b+|Ey Muhammed, kavminin müşriklerinin hoşlanmadığın sözlerine sabret; önceki elçiler gibi seni de sınıyoruz, sonra üstünlük senin olacak|
+T#as38d|038-017-026-davud|bag|AS|38:17|kendi|kendi|destekler|ففي ذكره إيماء إلى أن شأن محمد ﷺ سيصير إلى العزة والسلطان، ولم يكن له سلف ولا جند فقد كان حال النبيء ﷺ أشبه بحال داود|Dâvûd'un anılması, Muhammed'in durumunun güç ve yönetime varacağını sezdirir; atası da ordusu da yoktu, hâli en çok Dâvûd'unkine benziyordu|Neden önce Dâvûd'un anıldığını açıklar
+T|038-017-026-davud|bag|BK|38:17|kendi|kendi|destekler|كان أول أمره مثل أول أمر هذا النبي الكريم >> في استضعاف قومه له|İşinin başı, kavminin güçsüz görmesi bakımından bu Peygamber'in işinin başı gibiydi|Sonu ise güçlü bir hükümdarlık oldu
+T|038-017-026-davud|sebep|IK|38:5|rivayet|R-kissa-0062|destekler|لما مرض أبو طالب دخل عليه رهط من قريش فيهم أبو جهل|Ebû Tâlib hastalanınca Ebû Cehil'in de olduğu Kureyşliler yanına girdi|"Dediklerine sabret" sözündeki "dedikleri" bu toplantının sözleridir
+10:ولما أمر تعالى نبيه عليه السلام بالصبر على ما يقول كفار قريش وغيرهم، أمره بأن يذكر من ابتلي فصبر|b+|Kureyş'in dediklerine sabretmesini buyurunca, sınanıp sabredenleri anmasını da buyurdu|Dâvûd, Süleymân ve Eyyûb için
+=38:30-40
+Ç|Önünde "Allah'tan sakınanları yoldan çıkanlarla bir mi tutarız?" ve kutlu kitap sözü vardır (28-29). Ardında Eyyûb'un yakarışı gelir (41-44).
+8:موقع أسوة به في مبادرة التوبة وتحذير من الوقوع في مثل غفلته|b+|Süleymân'ın hemen tövbe etmesi örnek, dalgınlığı ise uyarıdır||suleyman
+T|038-030-040-suleyman|bag|EH|38:26|kendi|kendi|destekler|فذكر قصة داود وقصة سليمان وقصة أيوب ليتأسى بهم|Örnek alsın diye Dâvûd, Süleymân ve Eyyûb'un kıssasını anlattı|Kureyş'in sözlerine sabır buyruğuna bağlı
+=38:41-44
+Ç|Önünde Süleymân'a verilen rüzgâr, şeytanlar ve "İster ver ister tut" sözü vardır (36-40). Ardında İbrâhim, İshak ve Ya'kūb anılır (45-47).
+5:أسوة به في الصبر على أذى قومه والالتجاء إلى الله في كشف الضر|b+|Bu, Peygamber'e ikinci örnektir: kavminin eziyetine sabır ve sıkıntıda Allah'a sığınma|
+3:يا محمد اصبر على سفاهة قومك|b+|Ey Muhammed, kavminin akılsızlığına sabret; Dâvûd ile Süleymân'dan varlıklı, Eyyûb'dan çok sınanan olmadı|Varlık ve yokluk iki uç olarak anıldı
+=38:45-47
+Ç|Önünde Eyyûb'un sabrı övülür (44). Ardında İsmâîl, Elyesa' ve Zülkifl anılır (48).
+4:وذكر هؤلاء الثلاثة ذكر اقتداء وائتساء بهم، فأما إبراهيم عليه السلام، فيما عرف من صبره على أذى قومه|b+|Üçü örnek alınsın diye anıldı; İbrâhim kavminin eziyetine, ateşe atılmaya ve oğlunu kurban etme sınavına sabretti||ibrahim
+=38:48-48
+Ç|Önünde İbrâhim, İshak ve Ya'kūb'un seçkinliği vardır (45-47). Ardında "Bu bir öğüttür" sözü ve cennet gelir (49-54).
+6:للإشعار بعراقته في الصبر الذي هو المقصود بالتذكير|b+|İsmâîl ayrı anıldı; çünkü anlatımın amacı olan sabırda köklüydü||ismail
+5:هذا القرآن الذي أنزلناه إليك يا محمد ذكر لك ولقومك|b+|Bu Kur'an sana ve kavmine öğüttür|49 için|*
+=38:71-85
+Ç|Önünde "Bu büyük bir haberdir, siz ondan yüz çeviriyorsunuz; yüce topluluğun tartışmasını bilmiyordum" sözü vardır (67-70). Ardında "Sizden ücret istemiyorum" ve "Haberini bir süre sonra bileceksiniz" gelir (86-88).
+6:وهذا تقريع من الله للمشركين الذين كفروا بمحمد ﷺ، وأبوا الانقياد له، واتباع ما جاءهم به من عند الله استكبارا عن أن يكونوا تبعا لرجل منهم حين قالوا|b+|Bu, "Kitap aramızdan ona mı indirildi?" (8) diyip kendilerinden birine uymayı büyüklüklerine yediremeyen müşrikleri azarlamadır; İblis'in kıssası bunun için anlatıldı|75 için; surenin başındaki söze doğrudan bağ
+2:ليلائم ما كان فيه أهل مكة|b+|Söz İblis üzerinde toplandı ki Mekkelilerin durumuna uysun: tek buyruğa karşı gelenin başına bu geldi|
+3:وكان على أهل مكة أن يعاملوا النبي ﷺ معاملة الملائكة لآدم لا معاملة إبليس له|b+|Mekkelilerin Peygamber'e, İblis'in değil meleklerin Âdem'e davrandığı gibi davranması gerekirdi|
+=39:6-6
+Ç|Önünde "Bizi Allah'a yaklaştırsınlar diye tapıyoruz" diyenler ve "Allah çocuk edinmekten uzaktır" sözü vardır (3-4). Ardında "İnkâr ederseniz Allah'ın size gereksinimi yok" gelir (7).
+1:انتقال إلى الاستدلال بخلق الناس وهو الخلق العجيب|b.|İnsanın şaşırtıcı yaratılışını kanıt göstermeye geçiş|Güncel olay göstermiyor
+=40:5-6
+Ç|Önünde "Allah'ın ayetlerini ancak inkârcılar tartışır, ülkede gezip dolaşmaları seni aldatmasın" sözü vardır (4). Ardında Arş'ı taşıyanların müminler için bağışlanma dilemesi gelir (7-9).
+2:تنظير حال المشركين النازل فيهم قوله ﴿ما يجادل في آيات الله إلا الذين كفروا﴾ بحال الأمم السابقين سواء|b+|Önceki toplulukların suçlarının (yalanlama, elçiyi öldürmeye kalkma, boş tartışma) sayılması, müşrikleri onlara benzetmek içindir|"Her topluluk elçisini yakalamaya kalktı" sözü Peygamber'e yönelik tehdide uyar
+5:حقت كلمات ربك على كفار قومك|m.|Nûh kavmine olduğu gibi kavminin inkârcılarına da Rabbinin sözü kesinleşti|6 için
+=40:67-67
+Ç|Önünde "Allah'tan başkasına tapmam yasaklandı" sözü vardır (66). Ardında Allah'ın ayetleri konusunda tartışanlar gelir (69-70).
+4:وذلك أن كفار مكة كذبوا بالبعث، فأخبرهم الله عن بدء خلقهم ليعتبروا في البعث|b+|Mukātil: Mekke inkârcıları dirilişi yalanladı; Allah da ders alsınlar diye ilk yaratılışlarını bildirdi|
+=41:13-18
+Ç|Önünde göğün ve yerin yaratılışı vardır (9-12); surenin başında "Kalplerimiz örtülü, sen işine bak" diyenler anılır (5). Ardında inkârcıların derilerinin kendilerine tanıklık etmesi gelir (19-23).
+4:لأن كفار مكة قد عاينوا هلاكهم باليمن والحجر|b+|Topluluklar içinden Âd ile Semûd seçildi, çünkü Mekkeliler onların Yemen ve Hicr'deki yıkıntısını gözleriyle görmüştü|
+3:يعني كفار قريش عما تدعوهم إليه يا محمد من الإيمان|m+|"Yüz çevirirlerse" sözündekiler Kureyş inkârcılarıdır|
+7:وهكذا يا محمد نفعل بمؤمني قومك وكفارهم|b+|Sâlih'e inananları ayırdığımız gibi, ey Muhammed, kavminin inananları ile inkârcılarını da ayırırız|18 için|salih
+T|041-013-018-hud|sebep|BG|41:13|rivayet|R-kissa-0063|destekler|فأمسك عتبة على فيه وناشده بالرحم|Utbe eliyle Peygamber'in ağzını tuttu, akrabalık adına susmasını istedi|"Âd ve Semûd'un yıldırımı gibi" sözüne gelince; ayetin Mekkeli bir önder üzerindeki etkisi
+R|R-kissa-0063|Kureyş Utbe b. Rebîa'yı Peygamber'le konuşmaya gönderdi; Peygamber Fussilet'i okudu, "Âd ve Semûd'un yıldırımı" sözüne gelince Utbe ağzını tutup susmasını istedi, "Azabın inmesinden korktum" dedi|BG@41:13@فأمسك عتبة على فيه وناشده بالرحم|Câbir b. Abdullah; Muhammed b. Kâ'b el-Kurazî de aktarır|olayin-tanigi-sahabi|bilinmiyor|hasen|Hâkim sahih saydı; İbn Kesîr senetteki Eclah'ı tartışır|olayda-okundu|Utbe'nin elçiliği|Ayetin o gün indiğini değil, okunduğunu bildirir; sure o günden önce inmiştir|uyumlu|yok
+=41:29-29
+Ç|Önünde "Bu Kur'an'ı dinlemeyin, gürültü yapın" diyen inkârcılar ve cezaları vardır (26-28). Ardında "Rabbimiz Allah'tır" deyip doğru yolda kalanlar gelir (30-32).
+6:هم عامة المشركين|m+|"Bizi saptıranları göster" diyenler sıradan müşriklerdir; saptıranlar önderleridir|Âdem'in oğlu ile İblis'i anlayan görüşten ayrı
+=43:26-28
+Ç|Önünde varlıklıların "Atalarımızı bir din üzerinde bulduk, onların izindeyiz" sözü ve öç alınması vardır (22-25). Ardında "Bunlar geçindirildi, gerçek gelince büyü dediler" ve "Kur'an iki kentin büyüğüne inmeli değil miydi?" gelir (29-31).
+T#as43|043-026-028-ibrahim|bag|AS|43:26|kendi|kendi|destekler|وابتدأ بذكر إبراهيم وقومه إبطالا لقول المشركين: إنا وجدنا آباءنا على أمة وإنا على آثارهم مهتدون|Müşriklerin "Atalarımızın izindeyiz" sözünü çürütmek için İbrâhim'le başladı: asıl uymaları gereken ata, övündükleri İbrâhim'dir|
+T|043-026-028-ibrahim|bag|RZ|43:26|kendi|kendi|destekler|فمعلوم أن أشرف آباء العرب هو إبراهيم عليه السلام|Arapların en şerefli atasının İbrâhim olduğu bilinir; o ise babalarının dinini bırakmıştır|Ataya uyma savını kendi içinden çürütür
+6:الذين كانوا يعبدون ما يعبده مشركو قومك يا محمد|b+|Ey Muhammed, İbrâhim'in kavmi de kavminin müşriklerinin taptığına tapıyordu|
+=43:57-65
+Ç|Önünde Firavun'un boğulması ve "Onları sonrakilere örnek yaptık" sözü vardır (55-56). Ardında kıyametin ansızın gelişi anlatılır (66-67).
+6<R-kissa-0058:ألست تزعم أن عيسى كان نبيا وعبدا صالحا؟ فقد كان يعبد من دون الله، فنزلت|s+|"Îsâ peygamber ve iyi bir kuldu demiyor musun? Ona da tapıldı" dediler, indi|
+4@adiyla:يا محمد ما أردت إلى ذكر عيسى؟ قال: وقالوا: إنما يريد أن نحبه كما أحبت النصارى عيسى|s+|Katâde: Kur'an'da Îsâ anılınca Kureyş "Muhammed, Hristiyanların Îsâ'yı sevdiği gibi onu sevmemizi istiyor" dedi|İtirazın farklı bir biçimi
+3:إن محمدا يريد أن يجعل لنا إلها كما جعل النصارى المسيح إلها لأنفسهم|s~|Üçüncü yorum: "Muhammed kendini bize tanrı yapmak istiyor" dediler|"Tanrılarımız mı iyi, o mu?" sözündeki "o" Muhammed olur
+7:بل يجب أن تكون سابقة حتى تكون هذه الآية مذكرة بالقصة التي كانت سبب نزول سورة الأنبياء|t~|Enbiyâ suresi bundan önce inmiş olmalıdır; bu ayet o suredeki itirazı hatırlatır|İbn Âşûr burada sıralama listesine karşı çıkar
+=44:37-37
+Ç|Önünde "Tek ölümümüz var, dirilmeyiz; atalarımızı getirin" diyenler vardır (34-36). Ardında "Göğü ve yeri oyun olsun diye yaratmadık" gelir (38-39).
+6:زادهم مثلا آخر هو أقرب إلى اعتبارهم به وهو مهلك قوم أقرب إلى بلادهم من قوم فرعون|b+|Firavun kavminden sonra, yurtlarına daha yakın bir topluluğu örnek verdi; Araplar Tübba'nın gücünü duymuştu|
+4:أهؤلاء المشركون يا محمد من قومك خير، أم قوم تبع|b+|Ey Muhammed, kavminin bu müşrikleri mi güçlü, Tübba' kavmi mi?|
+1<R-kissa-0064:حتى ينشر قصي بن كلاب ليشاوروه في صحة نبوة محمد ﷺ وفي صحة البعث|s+|Kusayy b. Kilâb'ın diriltilmesini, peygamberliği ve dirilişi ona sormayı istediler|36 için; Tübba' örneği bu isteğe karşılıktır
+R|R-kissa-0064|Kureyş "Ataları Kusayy'ı dirilt de ona danışalım" dedi; 44:36-37 bununla ilgilidir|RZ@44:36@طلبوا من الرسول ﷺ أن يدعو الله حتى ينشر قصي بن كلاب|adı verilmez|belirsiz|senetsiz|hukum-bulunamadi||hakkinda-indi||"Söylendi ki" diye aktarılır|uyumlu|yok
+=46:21-28
+Ç|Önünde inkârcılara "Güzel şeylerinizi dünyada tükettiniz, yeryüzünde haksız yere büyüklük tasladınız" denir (20). Ardında cinlerin Kur'an'ı dinlemesi gelir (29-32).
+2@adiyla:وفي ذكر هذه القصة اعتبار لقريش وتسلية للرسول، إذ كذبه قومه، كما كذبت عاد هودا|b+|İbn Atıyye: Kureyş'e ders, elçiye tesellidir; Âd Hûd'u yalanladığı gibi kavmi de onu yalanladı|
+6:ليعتبر بها أهل مكة، فيتركوا الاغترار بما وجدوه من الدنيا|b+|Kıssa Mekkeliler ders alsın, ellerindeki dünyalığa aldanmasın diye burada anıldı|
+5:وفيه أسوة، ولقومك في قصدهم إياك بالأذى من أمره موعظة|b+|"Âd'ın kardeşi" denmesi Peygamber'e tesellidir; sana eziyet etmek isteyen kavmine de öğüttür|
+=49:13-13
+Ç|Önünde alay etmek, kötü ad takmak, kuşku ve çekiştirme yasaklanır (11-12). Ardında "İnandık" diyen bedevîler gelir (14).
+2<R-kissa-0065:أهذا العبد الأسود يؤذن على ظهر الكعبة|s+|Bilâl Kâbe'nin üstünde ezan okuyunca "Bu siyah köle mi okuyor?" dediler, indi|Mekke'nin fethi günü
+4<R-kissa-0066:أمر رسول الله ﷺ بني بياضة من الأنصار أن يزوجوا أبا هند|s~|Elçi Beyâza oğullarına azatlı Ebû Hind'i evlendirmelerini söyledi, "Kızlarımızı azatlılarımıza mı verelim?" dediler|Medine'de başka bir olay
+5:اغتر بأن غالب الخطاب ب ﴿يا أيها الناس﴾ إنما كان في المكي|t-|"Ey insanlar" hitabına bakıp ayeti Mekkî sayan yanılır|
+R|R-kissa-0065|Mekke'nin fethi günü Bilâl Kâbe'nin üstünde ezan okudu; Hâris b. Hişâm ve Attâb b. Esîd onu siyahlığıyla küçümsedi; 49:13 indi|VB@49:13@نزلت في بلال المؤذن وفي أربعة نفر من قريش عابوه بسواده يوم فتح مكة|İbn Ebû Müleyke; Mukātil|tabiin|kopuk|hukum-bulunamadi||olay-uzerine-indi|Mekke'nin fethi|Surenin geri kalanı 9. yıldaki heyetlerle ilgilidir|uyumlu|tartismali
+R|R-kissa-0066|Beyâza oğulları azatlı Ebû Hind'e kız vermek istemedi; 49:13 indi|AS@49:13@أمر رسول الله ﷺ بني بياضة من الأنصار أن يزوجوا أبا هند|Zührî (Ebû Dâvûd, Merâsîl)|tabiin|kopuk|zayif|kopuk senet|olay-uzerine-indi|||uyumlu|yok
+=51:24-37
+Ç|Önünde "Rızkınız ve size söz verilen göktedir, bu kesin gerçektir" sözü vardır (22-23). Ardında Mûsâ ile Firavun gelir (38-40).
+2:إشارة إلى تسلية قلب النبي ﷺ ببيان أن غيره من الأنبياء عليهم السلام كان مثله|b+|Peygamber'in yüreğini teselli eder; İbrâhim seçildi, çünkü peygamberlerin büyüğüdür ve Peygamber bazı işlerde onun yolundadır||ibrahim
+5:هزما للعرب، إذ كان أباهم الأعلى|b+|Arapları sarsmak için onların büyük atası İbrâhim'le başladı; Lût kavminin yok edilmesinde Araplara tehdit vardır||ibrahim
+7:أن المشركين وصفوا آنفا بأنهم في غمرة ساهون فكانوا في تلك الغمرة أشبه بقوم لوط|b+|Müşrikler az önce "dalgınlık içinde" diye anıldı; bu yönden en çok Lût kavmine benziyorlardı, bu yüzden sıra onunla başladı|11. ayete bağlar|lut
+=51:41-42
+Ç|Önünde Firavun'un denize atılması vardır (40). Ardında Semûd'a yıldırım gelir (43-45).
+2:وأن ما وقع من العرب من التكذيب لرسول الله ﷺ ووصفه بالسحر والجنون قد كان ممن قبلهم لرسلهم|b+|Arapların elçiyi yalanlayıp büyücü ve deli demesi, öncekilerin elçilerine yaptığının aynısıdır; elçiye tesellidir|52 için, bütün diziye bağlı
+=51:43-45
+Ç|Önünde Âd'a gönderilen kısır rüzgâr vardır (41-42). Ardında Nûh kavmi anılır (46).
+4:كقول كفار مكة للنبي|b+|Önceki toplulukların "büyücü ya da deli" sözü, Mekke inkârcılarının Peygamber'e dediği gibidir|52 için
+5:ولاشتهارهما بين العرب|b.|Âd ile Semûd, Araplar arasında ünlü oldukları için ardı ardına anıldı|
+=51:46-46
+Ç|Önünde Semûd'a gelen yıldırım vardır (43-45). Ardında göğün güçle kurulması ve yerin döşenmesi gelir (47-48).
+2:في هذا تسلية لرسول الله ﷺ ببيان أن هذا شأن الأمم المتقدمة|b+|Önceki toplulukların da böyle davrandığını göstererek elçiyi teselli eder|52 için
+=53:32-32
+Ç|Önünde kötülük yapanın cezası, iyilik yapanın ödülü vardır (31). Ardında "Yüz çevireni, azıcık verip keseni gördün mü?" sözü gelir (33-34).
+5<R-kissa-0067:كانت اليهود إذا هلك لهم صبي صغير يقولون: هو صديق|s+|Yahudiler küçük çocukları ölünce "O doğru bir kuldur" derdi; bunun üzerine indi|
+1:وإلا فإن السورة مكية والخوض مع اليهود إنما كان بالمدينة|s-|Sure Mekkî'dir, Yahudilerle tartışma ise Medine'deydi; Peygamber ayeti yalnızca okumuş olmalı|İbn Âşûr rivayeti çürütür
+R|R-kissa-0067|Yahudiler ölen çocukları için "O doğru bir kuldur" derdi; 53:32 indi|AS@53:32@كانت اليهود إذا هلك لهم صبي صغير يقولون: هو صديق|Sâbit b. Hâris el-Ensârî|olayin-tanigi-sahabi|bilinmiyor|zayif|Zehebî zayıf saydı (İbn Âşûr aktarır)|olay-uzerine-indi||Mekkî sureyi Medine'ye çeker|uyumsuz|var
+=54:9-17
+Ç|Önünde ayın yarılması, "süregelen büyü" diyenler ve "Onlardan yüz çevir" buyruğu vardır (1-8). Ardında Âd kavminin yalanlaması gelir (18-22).
+5:إذ قال كلا الفريقين لرسوله: مجنون، ومشوب ببذاءة إذ آذى كلا الفريقين رسولهم وازدجروه|b+|Nûh'un kavmi ile müşriklerin yalanlaması aynıdır: ikisi de elçisine "deli" dedi, ikisi de onu kovalayıp incitti|9 için
+4:وهذا وعيد من الله تعالى ذكره، وتهديد للمشركين من أهل مكة|b+|Mekke müşriklerine tehdittir; Peygamber ile inananlar ise kurtarılacaktır|
+3:ثم عزى نبيه ﷺ ليصبر على أذى قومه كما لقي الرسل من قومهم|b+|Kavminin eziyetine sabretsin diye Peygamber'i avuttu|
+=54:18-22
+Ç|Önünde Nûh'un gemisi ve "Kur'an'ı öğüt için kolaylaştırdık" sözü vardır (13-17). Ardında Semûd'un yalanlaması gelir (23-31).
+3:فانظروا معشر كفرة قريش بالله كيف كان عذابي إياهم|m+|Ey Kureyş inkârcıları, Âd'a azabım nasılmış bakın; siz de Peygamberiniz Muhammed'i yalanladınız|Taberî
+=54:23-32
+Ç|Önünde Âd'ı söküp atan rüzgâr vardır (19-22). Ardında Lût kavminin yalanlaması gelir (33-39).
+5:لقصد بيان المشابهة بين تكذيبهم ثمود وتكذيب قريش إذ تشابهت أقوالهم|b+|Semûd'un yalanlaması ayrıntılı anlatıldı, çünkü sözleri Kureyş'in sözlerine benziyordu: "İçimizden bir insana mı uyacağız?"|24-25 için; 38:8'deki sözle aynı
+=54:33-40
+Ç|Önünde Semûd'un kurumuş ot gibi olması ve "Kur'an'ı öğüt için kolaylaştırdık" sözü vardır (31-32). Ardında Firavun ailesi ve "Sizin inkârcılarınız onlardan daha mı iyi?" sorusu gelir (41-43).
+5:يقصد منه تأكيد الغرض الذي سيقت القصة لأجله وهو موعظة قريش|b+|Kıssa, elçinin uyarılarını kuşkuyla karşılayan Kureyş'e öğüt için anlatıldı|36 için
+2:وهذا تعريض بإنذار المشركين وبشارة للمؤمنين|b+|"Şükredeni böyle ödüllendiririz" sözü müşriklere uyarı, müminlere müjdedir|35 için
+=55:14-14
+Ç|Önünde yeryüzünün meyveleri, taneleri ve güzel kokulu otları sayılır (10-12). Ardında cinlerin yalın alevden yaratılması gelir (15).
+=57:26-27
+Ç|Önünde elçilerin belgelerle gönderilmesi ve demirin indirilmesi vardır (25). Ardında müminlere iki kat rahmet sözü ve kitap ehline "Lütuf Allah'ın elindedir" uyarısı gelir (28-29).
+4:تفصيلا يسجل به انحراف المشركين من العرب والضالين من اليهود عن مناهج أبويهما: نوح وإبراهيم|b+|Arapların müşrikleri ile Yahudilerin sapanlarının iki atalarının, Nûh ile İbrâhim'in yolundan ayrıldığını ortaya koyar||nuh,ibrahim
+2<R-kissa-0068:وروي أن مؤمني أهل الكتاب افتخروا على غيرهم من المؤمنين بأنهم يؤتون أجرهم مرتين|s.|Kitap ehlinden inananlar iki kat ödül alacaklarını söyleyip övündü, indi|28-29 için; Îsâ'dan söz eden 27'nin hemen ardı|isa
+R|R-kissa-0068|Kitap ehlinden inananlar "Ödülümüz iki kat" diye övününce 57:28-29 indi|EH@57:26@وروي أن مؤمني أهل الكتاب افتخروا على غيرهم من المؤمنين|adı verilmez|belirsiz|senetsiz|hukum-bulunamadi||olay-uzerine-indi||Kıssanın değil, ardındaki ayetlerin iniş sebebi|uyumlu|yok
+=60:4-6
+Ç|Önünde "Düşmanımı dost edinmeyin" buyruğu ve akrabaların kıyamette yarar sağlamayacağı sözü vardır (1-3). Ardında düşmanlarla araya sevgi konabileceği ve savaşmayanlara iyilik izni gelir (7-9).
+T#as60|060-004-006-ibrahim|bag|AS|60:4|kendi|kendi|destekler|وفائدة الاستدراك هنا التعريض بخطأ حاطب بن أبي بلتعة|Buradaki ayırma, Hâtıb b. Ebû Beltea'nın yanılgısına dokunur: mazeretiniz varsa İbrâhim gibi doğru yola gelmelerini isteyin|Hâtıb Mekkelilere gizli mektup yazmıştı
+3@adiyla:تبرأوا من كفار قومكم، فإن لكم أسوة حسنة في إبراهيم ومن معه من المؤمنين في البراءة من قومهم المشركين|b+|Mukātil: Kavminizin inkârcılarından uzak durun; İbrâhim'in müşrik kavminden uzak durması size örnektir|
+1@adiyla:نهوا أن يتأسوا باستغفار إبراهيم لأبيه فيستغفروا للمشركين|b+|Mücâhid: İbrâhim'in babasına bağışlanma dilemesini örnek alıp müşrikler için dilemeleri yasaklandı|
+T|060-004-006-ibrahim|sebep|MM|60:4|rivayet|R-kissa-0050|destekler|سمعت رجلا يستغفر لوالديه وهما مشركان|Ali, müşrik ana babası için bağışlanma dileyen birini duydu; adam İbrâhim'i örnek gösterdi|Aynı olay 9:113-114 için de anlatılır
+=61:6-6
+Ç|Önünde Mûsâ'nın "Beni niçin incitiyorsunuz?" sözü vardır (5). Ardında Allah'a yalan uyduranlar ve "Allah'ın ışığını ağızlarıyla söndürmek isterler" sözü gelir (7-9).
+3:الذي هو تنظير ما أوذي به موسى من قومه وما أوذي به عيسى من قومه|b+|Amaç, Mûsâ ile Îsâ'nın kavimlerinden gördüğü eziyeti Peygamber'inkine benzetmektir; müjde Peygamber'in yüreğini güçlendirir|
+5:وتكون الآية وما بعدها تمثيلا بأولئك لهؤلاء المعاصرين لمحمد ﷺ|b+|"Bu açık bir büyü" diyenler Îsâ'nın kavmi olabilir; o zaman onlar Muhammed'in çağdaşlarına örnektir|İbn Atıyye iki yorumu da verir
+=61:14-14
+Ç|Önünde "Acı azaptan kurtaracak ticaret" ve yakın bir zafer müjdesi vardır (10-13). Sure bu ayetle biter.
+3:تذكيرا بأسوة عظيمة من أحوال المخلصين من المؤمنين السابقين وهم أصحاب عيسى عليه السلام مع قلة عددهم وضعفهم|b+|Müminlere, sayıları az ve güçsüz olduğu hâlde bağlı kalan Îsâ'nın arkadaşları örnek gösterilir|
+=66:10-10
+Ç|Önünde "İnkârcılar ve münafıklarla savaş, onlara sert davran" buyruğu vardır (9); surenin başında Peygamber'in iki eşi uyarılır (1-5). Ardında Firavun'un karısı ile Meryem örnek verilir (11-12).
+3:تعريض لطيف بالتحذير من خاطر الاعتزاز بغناء الصلة الشريفة عنهما|b+|Peygamber'e karşı birlik olan iki eşine ince bir dokunuş: Ona yakın olmak tek başına kurtarmaz|İbn Âşûr; Hafsa ile Âişe||
+4:وفي ضمن هذين التمثيلين تعريض بأمي المؤمنين، وهما حفصة وعائشة لما فرط منهما|b+|İki örnekte Hafsa ile Âişe'ye dokunma ve sert uyarı vardır|Râzî, Zemahşerî'nin sözünü yineler; İbn Atıyye buna karşı çıkar
+=66:12-12
+Ç|Önünde Firavun'un karısının "Rabbim, bana katında bir ev yap" duası vardır (11). Sure bu ayetle biter.
+3:وفي هذه تسلية لعائشة أم المؤمنين إن كانت السورة نزلت بعد قصة الإفك|b+|Sure iftira olayından sonra indiyse Âişe'ye tesellidir; önce indiyse onu söylenecek sözlere hazırlar|Kāsımî; sıra kesin değil
+2:تسلية للأرامل وتطييبا لقلوبهن|b~|Kocası olan ile olmayanı birlikte anması dul kadınlara tesellidir|
+=68:48-50
+Ç|Önünde "Onlardan ücret mi istiyorsun, gaybı mı yazıyorlar?" soruları vardır (46-47). Ardında inkârcıların Kur'an'ı duyunca "O delidir" demesi gelir (51-52).
+T|068-048-050-yunus|sebep|ZM|68:48|rivayet|R-kissa-0069|destekler|روى أنها نزلت بأحد حين حل برسول الله ﷺ ما حل به، فأراد أن يدعو على الذين انهزموا|Uhud'da kaçanlara beddua etmek istediğinde indiği aktarılır|Sure Mekkî sayılır, bu anlatım onu Medine'ye çeker
+T|068-048-050-yunus|sebep|ZM|68:48|rivayet|R-kissa-0070|destekler|وقيل: حين أراد أن يدعو على ثقيف|Sakîf kabilesine beddua etmek istediğinde indi denir|Tâif yolculuğunu düşündürür; Yûnus'un kavmini bırakıp gitmesine benzer
+4:وذلك أن شدته على نفس النبيء ﷺ من شأنها أن تدخل عليه يأسا من حصول رغبته ونجاح سعيه|b+|Yalanlamaların ağırlığı Peygamber'i umutsuzluğa itebilirdi; ayet onu sabra ve sürdürmeye çağırır|
+5:يا محمد على أذى قومك لك وتكذيبهم|b+|Kavminin sana eziyetine ve yalanlamasına sabret|
+R|R-kissa-0069|Peygamber Uhud'da bozulup kaçanlara beddua etmek isteyince 68:48 indi|ZM@68:48@روى أنها نزلت بأحد حين حل برسول الله ﷺ ما حل به، فأراد أن يدعو على الذين انهزموا|adı verilmez|belirsiz|senetsiz|hukum-bulunamadi||olay-uzerine-indi|Uhud savaşı|"Aktarıldı ki" diye verilir, sahibi söylenmez|uyumsuz|var
+R|R-kissa-0070|Peygamber Sakîf'e beddua etmek isteyince 68:48 indi|ZM@68:48@وقيل: حين أراد أن يدعو على ثقيف|adı verilmez|belirsiz|senetsiz|hukum-bulunamadi||olay-uzerine-indi|Sakîf (Tâif)|"Denir ki" diye verilir|tartismali|tartismali
+=69:4-8
+Ç|Önünde "Gerçekleşecek olan nedir?" sorusu vardır (1-3). Ardında Firavun, öncekiler ve altı üstüne gelen kentler, sonra Nûh'un gemisi gelir (9-12).
+2:تعريضا بالمشركين من أهل مكة بتهديدهم أن يحق عليه مثل ما حل بثمود وعاد|b+|Dirilişi yalanlamada bir oldukları için Mekke müşriklerine, onların başına gelenle tehdit vardır|
+6:لأنهما أكثر الأمم المكذبة شهرة عند المشركين من أهل مكة|b.|Önce bu ikisi anıldı, çünkü Mekkeliler arasında en ünlü yalanlayan topluluklar onlardı|
+3:تذكيرا لأهل مكة، وتخويفا لهم من عاقبة تكذيبهم|b+|Mekkelilere hatırlatma ve yalanlamanın sonucuyla korkutmadır|
+=69:11-12
+Ç|Önünde Firavun ile altı üstüne gelen kentlerin suçu ve yakalanışı vardır (9-10). Ardında sura üfürülmesi ve kıyamet anlatılır (13-15).
+4:وهذا تعريض بالمشركين إذ لم يتعظوا بخبر الطوفان والسفينة|b+|Tufan haberinden ders almayan, onu eğlenceli masal gibi dinleyen müşriklere dokunur|
+2<R-kissa-0071:إن الله أمرني أن أدنيك ولا أقصيك، وأن أعلمك، وأن تعي، وحق لك أن تعي|s~|Peygamber Ali'ye "Seni yaklaştırıp öğretmem buyruldu" dedi, "kavrayan kulak" sözü indi|Kıssanın değil, 12. ayetin son sözünün sebebi
+R|R-kissa-0071|Peygamber'in Ali'ye "Allah seni öğretmemi buyurdu" demesi üzerine 69:12 (kavrayan kulak) indi|SV@69:12@إن الله أمرني أن أدنيك ولا أقصيك|Büreyde|olayin-tanigi-sahabi|bilinmiyor|zayif|İbn Kesîr: Bu yönden sahih olmaz|olay-uzerine-indi||Mekkî surede; Büreyde ise hicret sırasında Müslüman oldu|uyumsuz|var
+=71:1-28
+Ç|Sure baştan sona Nûh'un kıssasıdır. Önceki sure "Güzelce sabret" (70:5) ve "Bırak onları, dalıp oynasınlar" (70:42) der; sonraki sure Kur'an'ı dinleyip inanan cinlerle başlar.
+T#as71|071-001-028-nuh|bag|AS|71:0|kendi|kendi|destekler|أعظم مقاصد السورة ضرب المثل للمشركين بقوم نوح وهم أول المشركين الذين سلط عليهم عقاب في الدنيا|Surenin en büyük amacı, müşriklere Nûh kavmini örnek vermektir; Peygamber'in kavmiyle hâli onların hâline benzetilir|
+2@adiyla:لأنه المقصود في الموضع تسلية لنبيه ﷺ|b+|İbnü'z-Zübeyr: "Güzelce sabret" buyruğunun ardından Nûh'un bitmeyen çağrısı, Peygamber'i avutmak için anlatıldı|
+1:فحذر تعالى قريشا أن يصيبهم عذاب يستأصلهم إن لم يؤمنوا|b+|Nûh'un kavmi de Mekkeliler gibi puta tapıyordu; Kureyş kökünü kazıyacak azapla uyarıldı|
+9:والغرض من الاعتراض بها التعجيل بتسلية رسول الله ﷺ على ما يلاقيه من قومه مما يماثل ما لاقاه نوح من قومه|b+|25. ayetin araya girmesi, Nûh'unkine benzer sıkıntıları çeken Peygamber'i bir an önce avutmak içindir|
+5:بأن معاد ضمير (قالوا) إلى مشركي العرب|m~|Kimi müfessir "Tanrılarınızı bırakmayın" diyenleri Arap müşrikleri sayar; İbn Âşûr bunu zorlama bulur|23 için
+8:فكانت هذه الآلهة يعبدها قوم نوح، حتى عبدتها العرب بعد ذلك|k.|Nûh kavminin taptığı bu putlara sonra Araplar da taptı|23 için; kıssayı dinleyenlerin putlarına bağlar
+=76:1-2
+Ç|Sure "İnsan anılmaya değer bir şey değilken" sorusuyla başlar. Ardında yolun gösterilmesi, şükreden ile nankör gelir (3-5).
+4<R-kissa-0072:نزلت هذه الآية في علي بن أبي طالب وفاطمة بنت رسول الله|s~|Ali ile Fâtıma hakkında indi denir|Âdem'le ilgisi yok; 8. ayetin sebebi olarak anlatılır
+R|R-kissa-0072|İnsan suresi (ya da 76:8), yemeğini yoksula, yetime ve esire veren Ali ile Fâtıma hakkında indi|SV@76:1@نزلت هذه الآية في علي بن أبي طالب وفاطمة بنت رسول الله|İbn Abbas|tanik-olmayan-sahabi|bilinmiyor|hukum-bulunamadi||hakkinda-indi||Sure Mekkî sayılırsa Ali ile Fâtıma'nın evliliğinden öncedir|uyumsuz|var
+=90:3-3
+Ç|Önünde "Bu kente yemin ederim, sen bu kentte oturuyorsun" sözü vardır (1-2). Ardında insanın zorluk içinde yaratılması ve kimsenin gücü yetmez sanması gelir (4-7).
+T|090-003-003-ibrahim|metin|AS|90:3|kendi|kendi|destekler|والذي يناسب القسم بهذا البلد أن يكون المراد ب والد إبراهيم - عليه السلام -|Kente yemine yakışan, "doğurtan"ın İbrâhim olmasıdır; Mekke'yi soyuna yurt edinen odur ve Muhammed'in atasıdır|
+T|090-003-003-adem|metin|IA|90:3|adiyla|kendi|farkli-gorus|فقال مجاهد: هو آدم عليه السلام وجميع ولده|Mücâhid: Âdem ile bütün soyudur; Nûh ya da İbrâhim diyenler, herkesi kapsar diyenler de vardır|
+6:وفيه بعث على احتمال ما كان يكابد من أهل مكة، وتعجب من حالهم في عداوته|b.|Peygamber'i Mekkelilerden çektiklerine katlanmaya yüreklendirir|Yemin bölümü için genel
+=91:11-15
+Ç|Önünde "Onu arıtan kurtulur, kirleten yitirir" sözü vardır (9-10). Sure bu kıssayla biter.
+1@adiyla:ليدمدمن الله عليهم، أي على أهل مكة، لتكذيبهم رسول الله ﷺ، كما دمدم على ثمود|b+|Zemahşerî: Yeminin yanıtı şudur: Allah, Semûd'u yok ettiği gibi elçiyi yalanlayan Mekkelileri de yok edecek|
+4:وفيه تعريض بتنظير مشركي قريش في تكذيبهم بثمود في أن سبب تكذيبهم هو الطغيان والتكبر|b+|Kureyş müşriklerinin yalanlaması Semûd'unkine benzer; ikisinin sebebi de azgınlık ve kendini büyük görmektir|"İki kentin büyüğüne inmeli değil miydi?" sözüyle (43:31) birleştirir
+6:وقريش وسائر العرب عارفون بهم لما يرون من آثارهم|b.|Semûd seçildi, çünkü Kureyş ve Araplar yıkıntılarını görüp haberlerini anlatırdı|
+=92:3-3
+Ç|Önünde geceye ve gündüze yemin edilir (1-2). Ardında insanların çabalarının ayrı ayrı olduğu, verenle cimrilik edenin yolu gelir (4-10).
+T|076-001-002-adem|metin|IA|76:1|adiyla|kendi|destekler|والإنسان يراد به آدم عليه السلام|İbn Abbas: Buradaki insan Âdem'dir; süre, ruh üflenmeden önce çamur olarak kaldığı zamandır|
+T|076-001-002-adem|metin|RZ|76:1|kendi|kendi|farkli-gorus|أن المراد بالإنسان بنو آدم|İkinci görüş: insan, Âdem'in soyudur; ikinci ayetteki "damla" da bunu gösterir|Râzî söz düzenine bunu daha uygun bulur
+T|092-003-003-adem|metin|RZ|92:3|adsiz|kendi|farkli-gorus|وقيل: هما آدم وحواء|Erkek ile dişi için "Âdem ile Havvâ'dır" da denmiştir|Yaygın görüş bütün erkek ve dişilerdir
+=2:40-48
+Ç|Önünde Âdem'in kıssası biter: "Yoluma uyanlara korku yoktur, inkâr edenler ateşliktir" (37-39). Ardında Firavun ailesinden kurtarılış, deniz ve buzağı gelir (49-51).
+=2:49-74
+Ç|Önünde İsrâiloğulları'na "Nimetimi hatırlayın, hesap gününden sakının" denir (47-48). Ardında müslümanlara "Size inanacaklarını mı umuyorsunuz?" diye sorulur; Allah'ın sözünü bilerek değiştirenler anılır (75-77).
+=2:83-86
+Ç|Önünde "Ateş bize birkaç günden çok dokunmaz" sözüne yanıt vardır (80-82). Ardında Mûsâ'ya kitap, Îsâ'ya belgeler verilmesi ve "Kalplerimiz örtülü" sözü gelir (87-89).
+=2:87-91
+Ç|Önünde kan dökmeme ve yurttan sürmeme sözünün bozulması vardır (84-86). Ardında buzağı ve dağın kaldırılması yeniden anılır (92-93).
+=2:92-93
+Ç|Önünde "Bize indirilene inanırız" deyip Kur'an'ı inkâr edenler vardır (89-91). Ardında "Ahiret yalnız sizinse ölümü isteyin" denir (94-96).
+=2:108-108
+Ç|Önünde bir ayetin hükmünün kaldırılıp yerine benzerinin getirilmesi vardır (106-107). Ardında kitap ehlinin çekememezlikle müminleri inkâra döndürmek istemesi gelir (109).
+=2:122-123
+Ç|Önünde "Yahudiler ile Hristiyanlar, dinlerine uymadıkça senden hoşnut olmaz" sözü vardır (120-121). Ardında İbrâhim'in sınanması ve Kâbe gelir (124-126).
+=2:135-141
+Ç|Önünde İbrâhim ile Ya'kûb'un oğullarına vasiyeti vardır (132-134). Ardında kıblenin değişmesi ve "Onları kıblelerinden çeviren ne?" diyenler gelir (142-144).
+=2:211-211
+Ç|Önünde müminlere "Topluca barışa girin, belgeler geldikten sonra kaymayın" denir (208-210). Ardında müminlerle alay eden inkârcılar ve "Öncekilerin başına gelen size gelmeden cennete mi gireceksiniz?" sorusu gelir (212-214).
+=2:246-252
+Ç|Önünde ölüm korkusuyla yurdundan çıkan binler ve "Allah yolunda savaşın" buyruğu vardır (243-245). Ardında elçilerin kiminin kiminden üstün kılınması gelir (253).
+=2:253-253
+Ç|Önünde Dâvûd'un Câlût'u öldürmesi ve "Kuşkusuz sen elçilerdensin" sözü vardır (251-252). Ardında "Size verdiğimiz rızıktan harcayın" buyruğu gelir (254).
+=3:3-4
+Ç|Surenin başıdır; önünde "Allah'tan başka tanrı yoktur" sözü vardır (1-2). Ardında Allah'ın rahimde biçim vermesi ve Kitap'ın açık ile benzeşen ayetleri gelir (5-7).
+=3:11-11
+Ç|Önünde inkârcıların mallarının ve çocuklarının işe yaramayacağı söylenir (10). Ardında "Yenileceksiniz" sözü ve karşılaşan iki topluluğun ibreti (Bedir) gelir (12-13).
+=3:84-84
+Ç|Önünde peygamberlerden, doğrulayan elçiye inanma sözü alınması vardır (81-83). Ardında "İslâm'dan başka din arayanınki kabul edilmez" ve inandıktan sonra inkâr edenler gelir (85-87).
+=3:93-97
+Ç|Önünde "Sevdiğinizden vermedikçe iyiliğe eremezsiniz" sözü vardır (92). Ardında kitap ehline "Niçin Allah'ın yolundan çeviriyorsunuz?" diye sorulur (98-99).
+=3:187-187
+Ç|Önünde "Kitap verilenlerden ve ortak koşanlardan üzücü sözler işiteceksiniz" sözü vardır (186). Ardında yapmadıklarıyla övülmeyi sevenler gelir (188).
+=4:47-47
+Ç|Önünde sözleri yerinden oynatan, dillerini eğip büken Yahudiler vardır (44-46). Ardında Allah'ın ortak koşmayı bağışlamayacağı ve kendini temize çıkaranlar gelir (48-50).
+=4:153-155
+Ç|Önünde "Bir kısmına inanır, bir kısmını inkâr ederiz" diyenler vardır (150-152). Ardında Meryem'e iftira ve "Îsâ'yı öldürdük" sözü gelir (156-158).
+=4:160-161
+Ç|Önünde Îsâ'nın öldürülmediği anlatılır (157-159). Ardında sana indirilene inanan bilginler ve Nûh'a vahyedildiği gibi vahiy gelir (162-163).
+=4:163-165
+Ç|Önünde faiz yiyen Yahudiler ile sana indirilene inanan bilginler vardır (160-162). Ardında "Allah sana indirdiğine tanıklık eder" sözü gelir (166).
+=5:12-13
+Ç|Önünde "Bir topluluk size el uzatmaya kalkmıştı, Allah onları engelledi" hatırlatması vardır (11). Ardında Hristiyanlardan alınan söz ve kitap ehline elçinin geldiği haberi gelir (14-16).
+=5:20-26
+Ç|Önünde kitap ehline "Elçilerin arası kesilmişken elçimiz geldi" denir (19). Ardında Âdem'in iki oğlunun kıssası gelir (27-31).
+=5:41-43
+Ç|Önünde hırsızın cezası ve pişmanlığın kabulü vardır (38-40). Ardında Tevrat'ın yol gösterici ve ışık olarak indirilmesi gelir (44-45).
+=5:44-47
+Ç|Önünde "Tevrat yanlarındayken seni nasıl hakem yaparlar?" sorusu vardır (42-43). Ardında Kur'an'ın öncekileri doğrulaması ve "Aralarında onunla hükmet" buyruğu gelir (48-50).
+=5:60-60
+Ç|Önünde dini alaya alan kitap ehlini dost edinmeme ve "Bizden niçin hoşlanmıyorsunuz?" sorusu vardır (57-59). Ardında "İnandık" deyip inkârla girip çıkanlar gelir (61-63).
+=5:66-68
+Ç|Önünde "Allah'ın eli bağlıdır" diyenler vardır (64-65). Ardında inanıp iyi iş yapanlar ve İsrâiloğulları'nın elçilerini yalanlaması gelir (69-71).
+=6:84-90
+Ç|Önünde İbrâhim'in kavmiyle tartışması ve "Bu, İbrâhim'e verdiğimiz delildir" sözü vardır (74-83). Ardında "Allah hiçbir insana bir şey indirmedi" diyenler gelir (91).
+=6:91-92
+Ç|Önünde peygamberler sayılır: "Onların yoluna uy; sizden ücret istemem" (84-90). Ardında "Bana da vahyedildi" diyen yalancı anılır (93).
+=6:146-146
+Ç|Önünde müşriklerin uydurduğu hayvan yasakları ve gerçekten haram olanlar vardır (143-145). Ardında "Seni yalanlarlarsa" ve "Allah dileseydi ortak koşmazdık" diyenler gelir (147-148).
+=6:154-154
+Ç|Önünde "Gelin, Rabbinizin haram kıldıklarını okuyayım" buyrukları vardır (151-153). Ardında "Bu kutlu bir kitaptır, ona uyun" sözü gelir (155).
+=6:155-157
+Ç|Önünde Mûsâ'ya kitap verilmesi vardır (154). Ardında meleklerin ya da Rabbin gelmesini bekleyenler ve dinlerini parçalayanlar gelir (158-159).
+=8:52-54
+Ç|Önünde Bedir'de "Bunları dinleri aldattı" diyenler ve meleklerin inkârcıların canını alması vardır (49-51). Ardında anlaşmayı her defasında bozanlar gelir (55-57).
+=9:111-111
+Ç|Önünde Dırâr mescidi vardır (107-110). Ardında tövbe edip kulluk edenler ve müşrikler için bağışlanma dileme yasağı gelir (112-114).
+=10:75-93
+Ç|Önünde Nûh'un kurtarılması ve ardından gönderilen elçiler vardır (71-74). Ardında "Kuşkudaysan senden önce kitabı okuyanlara sor" sözü gelir (94-95).
+=10:94-95
+Ç|Önünde Firavun'un boğulması ve İsrâiloğulları'nın yerleştirilmesi vardır (90-93). Ardında inanmayanlar ve Yûnus'un kavmi gelir (96-98).
+=5:101-102
+Ç|Önünde elçinin görevinin yalnız bildirmek olduğu, temiz ile kirlinin bir olmadığı söylenir (99-100). Ardında uydurma hayvan yasakları ve "Atalarımızın yolu yeter" diyenler gelir (103-104).
+=11:17-17
+Ç|Önünde dünya hayatını isteyenlere karşılığının dünyada verileceği söylenir (15-16). Ardında Allah'a yalan uyduranlar ve onun yolundan çevirenler gelir (18-19).
+=11:96-99
+Ç|Önünde Şuayb'ın kurtarılması ve Medyen'in yok oluşu vardır (94-95). Ardında "Bunlar kentlerin haberleridir; Rabbinin yakalaması böyledir" sözü gelir (100-102).
+=11:110-110
+Ç|Önünde "Bunların taptıklarından kuşkun olmasın" sözü vardır (109). Ardında Peygamber'e ve yanındakilere "Buyrulduğun gibi dosdoğru ol" denir (111-112).
+=20:133-133
+Ç|Önünde "Onlara verdiğimiz dünya süsüne göz dikme, ailene namazı buyur" denir (131-132). Ardında "Bize elçi gönderseydin" diyecekleri ve "Bekleyin" sözü gelir (134-135).
+=34:15-21
+Ç|Önünde Dâvûd ile Süleymân'a verilenler ve Süleymân'ın ölümü vardır (10-14). Ardında müşriklere "Allah'tan başka taptıklarınızı çağırın" denir (22).
+=35:11-11
+Ç|Önünde onur isteyene "Onur bütünüyle Allah'ındır" denir, kötülük kuranlar uyarılır (10). Ardında tatlı ve tuzlu iki deniz, gece ile gündüz gelir (12-13).
+T|017-101-104-musa|bag|VB|17:103|kendi|kendi|destekler|لذلك أظهر نبيه محمدًا -ﷺ- على المشركين، ورده إلى مكة ظاهرًا عليهم|Allah Firavun'u boğup yurdunu onlara bıraktığı gibi, Peygamber'i de müşriklere üstün kılıp Mekke'ye döndürdü|Sonucu bilen müfessirin geriye dönük okuması; iniş zamanı için kanıt sayılmaz
+T|026-160-175-lut|bag|ZM|26:167|kendi|kendi|destekler|وكما كان يفعل أهل مكة بمن يريد المهاجرة|Mekkeliler de göç etmek isteyenlere böyle yapardı: malına el koyar, kötü davranırdı|Kovma tehdidini Müslümanların göçüne bağlar
+T|037-114-122-musa|bag|BK|37:116|kendi|kendi|destekler|فاحذروا يا معشر قريش والعرب من مثل ذلك|Ey Kureyş ve Araplar, bunun benzerinden sakının; Muhammed'in uyardığı şey en büyük ölçüde gerçekleşti|
+T|011-110-110-musa|bag|VB|11:110|kendi|kendi|destekler|فابن عباس والكلبي وأكثر أهل التفسير على أن هذا في كفار مكة|İbn Abbas, Kelbî ve tefsircilerin çoğu: "Aralarında hükmedilirdi" sözü Mekke inkârcıları içindir|Mukātil: Mûsâ'nın kavmindendir; Vâhidî ilkini doğru bulur
+T|023-031-041-adsiz|metin|BK|23:31|kendi|kendi|bilgi-verir|وأبهمهم ليصح تنزيل قصتهم على كل من ادعي فيهم الإتراف من الكفرة|Adlarını saklı tuttu ki kıssa, varlıkla şımaran bütün inkârcılara uyabilsin|Kıssayı tek bir olaya bağlamaya karşı
+T|046-012-012-musa|sebep|BG|46:11|adiyla|kendi|farkli-gorus|وقال الكلبي: الذين كفروا: أسد وغطفان|Kelbî: "İnkâr edenler" Esed ile Gatafân'dır, Cüheyne ile Müzeyne'ye söylediler|Medine dönemini gösterir; Katâde ise Mekke müşrikleri der
+T|003-003-004-musa|sebep|SK|3:3|adsiz|kendi|farkli-gorus|ويقال: في شأن اليهود. ويقال: في شأن مشركي العرب|Yahudiler hakkında, Arap müşrikleri hakkında indi de denir|Necran heyeti görüşünün karşısında
+T|002-211-211-musa|bag|MM|2:211|adiyla|kendi|destekler|ويدخل في اللفظ أيضا كفار قريش الذين بعث محمد منهم نعمة عليهم|İbn Atıyye: Nimeti inkârla değiştirenlere Kureyş inkârcıları da girer; Muhammed onlara bir nimet olarak gönderildi|
+T|018-083-098-zulkarneyn|sebep|IK|18:83|rivayet|R-kissa-0073|farkli-gorus|أن نفرا من اليهود جاؤوا يسألون النبي ﷺ عن ذي القرنين|Bir grup Yahudi gelip Zülkarneyn'i sordu; Peygamber soracaklarını onlar söylemeden bildirdi|İbn Kesîr: Zayıf, sözleri de tuhaf
+R|R-kissa-0073|Bir grup Yahudi Peygamber'e gelip Zülkarneyn'i sordu; o da sormadan anlattı|IK@18:83@أن نفرا من اليهود جاؤوا يسألون النبي ﷺ عن ذي القرنين|Ukbe b. Âmir|olayin-tanigi-sahabi|bilinmiyor|zayif|İbn Kesîr 18:83|olay-uzerine-indi||Ukbe Medine'de Müslüman oldu; sure Mekkî sayılır|tartismali|var
+T|043-057-065-isa|sebep|MV|43:57|adiyla|kendi|farkli-gorus|أنه لما ذكر الله خلق عيسى من غير ذكر كآدم أكبرته قريش فنزلت|İbn Îsâ: Îsâ'nın Âdem gibi babasız yaratıldığı anlatılınca Kureyş bunu yadırgadı, indi|Dördüncü görüş
+T|017-059-059-salih|kosul|BK|17:59|kendi|kendi|bilgi-verir|وكان ما رأوه من آية الإسراء أمرًا باهرًا؛ ثم لم يؤمنوا؛ بل ارتد بعض من كان آمن منهم|İsrâ mucizesi gözlerini kamaştırdı, yine de inanmadılar; inananlardan kimi bile döndü|Bikâî ayeti İsrâ sonrasındaki günlere koyar
+T|037-139-148-yunus|kosul|AS|37:145|kendi|kendi|bilgi-verir|لأن المشركين كانوا يلومونه على إلحاحه عليهم ودعوته إياهم في مختلف الأزمان والأحوال|Müşrikler Peygamber'i, her zaman ve her durumda üstlerine düşerek çağırdığı için kınıyordu|İbn Âşûr örnek olarak Medineli Abdullah b. Übeyy'in sözünü verir; sure ise Mekkî sayılır

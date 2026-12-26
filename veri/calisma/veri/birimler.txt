@@ -1,0 +1,64 @@
+# birim_id|sure|bas|son|bolunme|dayanak|not
+B-007-a|7|1|162|tartismali|R-musa-0024, R-musa-0025 (Mevsûa 7:1)|163'ten sonrasının Medine'de indiği söylendiği için ayrıldı
+B-007-b|7|163|172|tartismali|Katâde yalnız 163 der (R-musa-0024); Mukātil b. Süleyman 163-172 der (R-musa-0025)|İbn Âşûr aynı rivayetleri A'râf girişinde aktarır
+B-007-c|7|173|206|tartismali|R-musa-0024, R-musa-0025|Kalan bölüm
+B-053-a|53|1|31|tartismali|İbn Âşûr, Necm girişi: 32. ayetin Medine'de indiği görüşü|Kalan bölüm
+B-053-b|53|32|32|tartismali|İbn Âşûr, Necm girişi: 32. ayetin Medine'de indiği görüşü|Zayıf görüş; İbn Âşûr benimsemiyor
+B-053-c|53|33|62|tartismali|İbn Âşûr, Necm girişi: 32. ayetin Medine'de indiği görüşü|Kalan bölüm
+B-054-a|54|1|43|tartismali|İbn Âşûr, Kamer girişi: Mukātil 44-46'yı ayırır|Kalan bölüm
+B-054-b|54|44|46|tartismali|Mukātil "Bedir günü indi" der (İbn Âşûr, Kamer girişi); karşı görüş: Hz. Âişe ve Ebû Hüreyre Mekke der (R-musa-0011, R-musa-0014)|Peygamber'in Bedir'de ayeti okuması (R-musa-0015) karışıklığın kaynağı sayılıyor
+B-054-c|54|47|55|tartismali|İbn Âşûr, Kamer girişi|Kalan bölüm
+B-068-a|68|1|16|tartismali|Kurtubî, Kalem girişi (Mâverdî'den): İbn Abbas ve Katâde|Mekkî sayılan bölüm
+B-068-b|68|17|33|tartismali|Kurtubî, Kalem girişi (Mâverdî'den): İbn Abbas ve Katâde bu bölümü Medenî sayar|Bahçe sahipleri
+B-068-c|68|34|47|tartismali|Kurtubî, Kalem girişi (Mâverdî'den)|Aktarımlarda 34-47 için Mekkî denir
+B-068-d|68|48|50|tartismali|Kurtubî, Kalem girişi (Mâverdî'den): İbn Abbas ve Katâde bu bölümü Medenî sayar|Yûnus bölümü
+B-068-e|68|51|52|tartismali|Kurtubî, Kalem girişi (Mâverdî'den)|Mekkî sayılan bölüm
+B-073-a|73|1|19|genel-kabul|R-musa-0002 (Hz. Âişe: surenin sonu on iki ay sonra indi), R-musa-0005 (İbn Abbas: sonu Medine'de)|10-11. ayetler için Medine diyen ayrı bir görüş de var
+B-073-b|73|20|20|genel-kabul|R-musa-0002, R-musa-0005|Süre on iki ay mı, on yıl mı tartışmalı
+B-087-a|87|1|13|tartismali|14-15. ayetleri bayram namazı ve fitreye bağlayanlar Medine der|Kalan bölüm
+B-087-b|87|14|15|tartismali|Bayram namazı ve fitre yorumu; İbn Âşûr yorumun surenin Mekkî oluşuna engel sayılmadığını söyler|Yer bilgisi değil, yorumdan çıkarım
+B-087-c|87|16|19|tartismali|14-15. ayetleri bayram namazı ve fitreye bağlayanlar Medine der|Kalan bölüm
+B-003-a|3|1|83|tartismali|Kurtubî ve siyerciler: "Seksen kadar ayet" Necran heyeti gelince indi (İbn Âşûr, Âl-i İmrân girişi)|Sınır yaklaşıktır; 33-64 arasındaki Meryem, Yahyâ ve Îsâ kıssası bu bölümdedir
+B-003-b|3|84|200|tartismali|Kurtubî ve siyerciler (İbn Âşûr, Âl-i İmrân girişi)|Uhud'u anlatan ayetler bu bölümdedir
+B-006-a|6|1|90|tartismali|Kelbî, İbn Abbas'tan altı ayeti ayırır (İbn Âşûr, En'âm girişi)|Kalan bölüm
+B-006-b|6|91|93|tartismali|Kelbî, İbn Abbas'tan: Medine'de indi (İbn Âşûr, En'âm girişi)|"Mûsâ'nın kitabını kim indirdi?" bu bölümdedir; sureyi bütün indi sayan görüş yaygındır
+B-006-c|6|94|150|tartismali|Kelbî, İbn Abbas'tan (İbn Âşûr, En'âm girişi)|Kalan bölüm
+B-006-d|6|151|153|tartismali|Kelbî, İbn Abbas'tan: Medine'de indi (İbn Âşûr, En'âm girişi)|Buyruklar
+B-006-e|6|154|165|tartismali|Kelbî, İbn Abbas'tan (İbn Âşûr, En'âm girişi)|Kalan bölüm
+B-009-a|9|1|112|tartismali|113-114'ü Ebû Tâlib'in ölümüne bağlayanlar Mekke der|Kalan bölüm
+B-009-b|9|113|114|tartismali|Ebû Tâlib'in ölümü anlatımı (Buhârî ve Müslim); karşı görüş: İbn Âşûr 9:113, sure çok sonra indi|İbrâhim'in babası için bağışlanma dilemesi
+B-009-c|9|115|129|tartismali|113-114'ü Ebû Tâlib'in ölümüne bağlayanlar Mekke der|Kalan bölüm
+B-010-a|10|1|39|tartismali|Bir gruba göre ilk kırk ayet Mekke'de indi (İbn Atıyye; İbn Âşûr, Yûnus girişi)|Kalan bölüm
+B-010-b|10|40|40|tartismali|Kelbî: Medine'de Yahudiler hakkında (İbn Âşûr, Yûnus girişi)|İbn Âşûr karşı çıkar
+B-010-c|10|41|93|tartismali|Bir gruba göre kırktan sonrası Medine'de indi (İbn Âşûr, Yûnus girişi)|Nûh ile Mûsâ kıssaları bu bölümdedir; İbn Âşûr görüşü yanlış bulur
+B-010-d|10|94|97|tartismali|İbn Abbas (Kurtubî) 94-97, Mukātil 94-95: Medine (İbn Âşûr, Yûnus girişi)|"Senden önce kitabı okuyanlara sor"
+B-010-e|10|98|109|tartismali|İbn Âşûr, Yûnus girişi|Yûnus'un kavmi bu bölümdedir
+B-011-a|11|1|16|tartismali|İbn Atıyye 12, 17 ve 114'ü ayıran görüşü aktarır (İbn Âşûr, Hûd girişi)|12. ayet için de Medine denmiştir; İbn Âşûr Mekkî olduğunu açık bulur
+B-011-b|11|17|17|tartismali|Abdullah b. Selâm hakkında, Medine (İbn Atıyye; İbn Âşûr, Hûd girişi)|"Önünde Mûsâ'nın kitabı"; İbn Âşûr bütün sureyi Mekkî sayar
+B-011-c|11|18|113|tartismali|İbn Âşûr, Hûd girişi|Bütün kıssalar bu bölümdedir
+B-011-d|11|114|114|tartismali|İbn Abbas, İbnü'z-Zübeyr, Katâde: Medine (İbn Âşûr, Hûd girişi)|Ebü'l-Yeser olayı
+B-011-e|11|115|123|tartismali|İbn Âşûr, Hûd girişi|Kalan bölüm
+B-016-a|16|1|40|tartismali|Katâde ve Câbir b. Zeyd: İlk kırk ayet Mekke'de (İbn Âşûr, Nahl girişi)|
+B-016-b|16|41|125|tartismali|Katâde ve Câbir b. Zeyd: Kalanı Medine'de (İbn Âşûr, Nahl girişi)|İbrâhim ile cumartesi ayetleri bu bölümdedir
+B-016-c|16|126|128|tartismali|Uhud dönüşü, Hamza (İbn Âşûr, Nahl girişi)|
+B-017-a|17|1|72|tartismali|73-80 ve 107-111 için Medine diyenler (İbn Âşûr, İsrâ girişi)|26, 32-33, 57 ve 60 için de Medine denmiştir; İbn Âşûr karşı çıkar
+B-017-b|17|73|80|tartismali|Medine diyenler (İbn Âşûr, İsrâ girişi)|"Seni bu yurttan çıkarmaya çalışıyorlar"
+B-017-c|17|81|106|tartismali|İbn Âşûr, İsrâ girişi|Mûsâ'nın dokuz mucizesi bu bölümdedir
+B-017-d|17|107|111|tartismali|Medine diyenler (İbn Âşûr, İsrâ girişi)|
+B-022-a|22|1|18|tartismali|Sure karışıktır (İbn Âşûr, Hac girişi)|İbn Âşûr başını Mekkî olmaya yakın bulur
+B-022-b|22|19|22|tartismali|İbn Abbas, Mücâhid, Atâ: Yalnız burası Medine'de (İbn Âşûr, Hac girişi)|
+B-022-c|22|23|51|tartismali|Sure karışıktır (İbn Âşûr, Hac girişi)|25 ile 39-40 hicretten sonrayı gösterir; İbrâhim'in Kâbe'si ve yalanlayan kavimler bu bölümdedir
+B-022-d|22|52|55|tartismali|İbn Abbas, Dahhâk, Katâde, Hasan: Yalnız burası Mekke'de (İbn Âşûr, Hac girişi)|
+B-022-e|22|56|78|tartismali|Sure karışıktır (İbn Âşûr, Hac girişi)|"Atanız İbrâhim'in dini" bu bölümdedir
+B-046-a|46|1|9|tartismali|10, 15-18 ve 35 için Medine diyenler (İbn Âşûr, Ahkāf girişi)|Kalan bölüm
+B-046-b|46|10|10|tartismali|Abdullah b. Selâm'ın Müslüman oluşu, Medine; karşı görüş: Mesrûk, sure Mekkî, tanık Mûsâ'dır|"İsrâiloğulları'ndan bir tanık"
+B-046-c|46|11|14|tartismali|İbn Âşûr, Ahkāf girişi|Kalan bölüm
+B-046-d|46|15|18|tartismali|Süyûtî'nin aktardığı görüş: Medine (İbn Âşûr, Ahkāf girişi)|
+B-046-e|46|19|34|tartismali|İbn Âşûr, Ahkāf girişi|Âd kıssası ile Mûsâ'yı anan cinler bu bölümdedir
+B-046-f|46|35|35|tartismali|İbn Atıyye'nin aktardığı görüş: Medine (İbn Âşûr, Ahkāf girişi)|"Kararlı elçiler gibi sabret"
+B-057-a|57|1|9|tartismali|İbn Atıyye ve İbn Âşûr: Surenin başı Mekkî|Çoğunluk bütün sureyi Medenî sayar
+B-057-b|57|10|15|tartismali|İbn Âşûr, Hadîd girişi: Münafıkları anlatan ayetler Medine'de|
+B-057-c|57|16|16|tartismali|İbn Mes'ûd (Müslim): Müslüman oluşlarından dört yıl sonra; Enes ile İbn Abbas: 13. ya da 14. yıl|"Önceden kitap verilenler gibi olmasınlar"
+B-057-d|57|17|29|tartismali|İbn Âşûr, Hadîd girişi|Nûh, İbrâhim ve Îsâ'yı anan ayetler bu bölümdedir
+B-090-a|90|1|4|tartismali|Süyûtî'nin aktardığı görüş: İlk dört ayet Mekke'de|"Doğurtana ve doğana" bu bölümdedir
+B-090-b|90|5|20|tartismali|Süyûtî'nin aktardığı görüş: Kalanı Medine'de (İbn Âşûr, Beled girişi)|İbn Âşûr karşı çıkar

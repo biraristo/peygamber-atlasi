@@ -1,0 +1,2 @@
+siralama_id,ad,sahibi,yil,tur,birim,turedigi,soy,soy_gerekcesi,kissa_icerigi_kullaniyor,asil_kaynak_id,asil_mi,eksik_sureler,not
+ortalama-ayet-uzunlugu,Ortalama ayet uzunluğu (bu projede ölçüldü),Proje,2026,uslup-olcumu,sure,,ayet-uzunlugu,"Yalnız metnin harf sayısından hesaplandı; siyer, rivayet ve konu kullanılmadı",hayir,quran-json,asil,,Kısa ayetli surenin eski olduğu varsayımına dayanır. Bölünmüş sureleri tek sayar. Sure içi eklemeleri görmez.

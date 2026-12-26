@@ -1,0 +1,10 @@
+exec(open("/root/is/yama.py",encoding="utf-8").read().split("# fazla güçlü iki bağ")[0])
+degis("046-010-010","-","K",gv=O,kek="o305 o306 o307",ger="Ayet onlara seslenir: 'Siz onu inkâr ettiyseniz … büyüklendiniz.' Sure Mekkîdir ve konuşma Mekkelilerle sürer. Ama ciddi bir rakip var: sahabeden gelen üç ayrı söz, ayetin Medine'de Abdullah b. Selâm için indiğini bildirir. Bu doğruysa sözün muhatabı Yahudiler olur; güven bu yüzden orta.",yo="Ayetin Medine'de indiği bağımsız bir kanıtla gösterilirse.")
+degis("002-253-253","-","P",tek="o285",ger="Önündeki ayet ona 'Sen elçilerdensin' der (252). Teselli sözünü Râzî, Bikāî ve İbn Âşûr söyler.")
+ekle("002-253-253","-","muminler",M,D,S,"o287","","Müslümanlara, elçilerinden sonra birbiriyle savaşan toplulukların durumuna düşmemeleri söyleniyor.","Yalnız İbn Âşûr söyler. Ardındaki ayet 'Ey inananlar' diye başlar (254), bu yönü destekler.","253 ile 254 arasında bağ olmadığı gösterilirse.")
+open(p,"w",encoding="utf-8").write("\n".join(L))
+p="/root/is/musa_bag2.py"; t=open(p,encoding="utf-8").read()
+a='E,R,G,"dusuk","383","381 382","TR-046-9","O-hicret"'; assert t.count(a)==1; t=t.replace(a,'E,R,G,"dusuk","383 o305 o306 o307","381 382","TR-046-9","O-hicret"')
+i=t.index("Rivayet Buhârî ve Müslim'dedir, ama ayetle ilgili ek sözün"); j=t.index('"',i)
+t=t[:i]+"Sahabeden üç ayrı söz bunu bildirir (Sa'd b. Ebû Vakkās, Abdullah b. Selâm, Avf b. Mâlik). Sa'd'ın sözü Buhârî ve Müslim'dedir, ama ayetle ilgili ekin ravinin olup olmadığı tartışmalıdır. Mesrûk ayetin Mekke'de indiğini ve tanığın Mûsâ olduğunu söyler. Taberî görünen anlamı Mesrûk'a daha uygun bulur, yine de rivayetler yüzünden Abdullah görüşünü benimser. Sure Mekkîdir; bu ayetin sonradan eklendiği gösterilmeden bağ ayakta sayılamaz, ama tutmayanların en güçlüsüdür."+t[j:]
+open(p,"w",encoding="utf-8").write(t)

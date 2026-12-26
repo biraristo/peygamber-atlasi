@@ -1,0 +1,37 @@
+olay_id,ad,en_erken,en_gec,anlatim,tarih_dayanagi,kaynaklar,guven
+O-ilk-vahiy,İlk vahiy,610,610,"Ramazan'ın son on günü. Yıl siyer geleneğine dayanır, başlangıç anlatısı Urve rivayetlerinde de vardır.",kuran-disi,tdv-muhammed;gorke-motzki-schoeler-2012,orta
+O-acik-davet,Açık davet,613,614,"Üç yıl süren gizli davetten sonra, peygamberliğin dördüncü yılı.",karisik,tdv-muhammed,dusuk
+O-habes-1,Habeşistan'a birinci hicret,615,615,"On beş kişilik ilk grup. Göçün kendisi iyi belgeli, yılı daha az.",kuran-disi,tdv-muhammed;tdv-hicret;tdv-etiyopya;gorke-motzki-schoeler-2012,orta
+O-habes-2,Habeşistan'a ikinci hicret,616,616,Yetmişten fazla kişinin katılması.,kuran-disi,tdv-hicret,dusuk
+O-hamza,Hz. Hamza'nın Müslüman oluşu,612,616,İki rivayet var: peygamberliğin 2. yılı (612) ya da 6. yılı (616).,kuran-disi,tdv-hamza;tdv-muhammed,dusuk
+O-omer,Hz. Ömer'in Müslüman oluşu,616,616,Yıl İbn Sa'd'a dayanır. Olayda hangi surenin okunduğu tartışmalı: Tâhâ ya da Hâkka.,kuran-disi,tdv-omer,dusuk
+O-boykot,Boykot,616,620,"Başlangıç 616 ya da 617, bitiş 619 ya da 620. Süre çoğunlukla üç yıl, daha kısa diyen de var.",kuran-disi,tdv-muhammed;tdv-senetul-huzn;senyayla-2024,orta
+O-huzun-yili,Hz. Hatice ve Ebû Tâlib'in vefatı,619,620,TDV 19 Nisan 620 ve bir ay sonrasını verir. 'Hicretten üç yıl önce' diyen rivayet 619'a denk gelir.,kuran-disi,tdv-senetul-huzn;tdv-ebu-talib;tdv-muhammed,orta
+O-taif,Tâif yolculuğu,619,620,Ebû Tâlib'in vefatından sonra; gün verilmez.,kuran-disi,tdv-muhammed,orta
+O-isra,İsrâ ve Mi'râc,619,621,"Kaynaklar tarihte uyuşmaz; en çok kabul gören, hicretten yaklaşık bir yıl önce.",karisik,tdv-mirac;gorke-motzki-schoeler-2012,dusuk
+O-akabe,Akabe görüşmeleri ve biatları,620,622,"620 ilk görüşme, 621 birinci, 622 ikinci biat.",kuran-disi,tdv-akabe-biatlari;tdv-muhammed,orta
+O-hicret,Medine'ye hicret,622,622,"Eylül 622. Günlerde ayrılık var, yılda yok.",kuran-disi,tdv-muhammed;tdv-hicret,yuksek
+O-kible,Kıblenin Kâbe'ye çevrilmesi,623.9,624.2,Hicretten 16-17 ay sonra; öteki rakamlar zayıf sayılır.,karisik,tdv-kible,orta
+O-bedir,Bedir,624,624,Mart 624.,kuran-disi,tdv-muhammed;gorke-motzki-schoeler-2012,yuksek
+O-uhud,Uhud,625,625,Mart 625; günde ayrılık var.,kuran-disi,tdv-muhammed;gorke-motzki-schoeler-2012,yuksek
+O-hendek,Hendek,627,627,Mart-Nisan 627.,kuran-disi,tdv-muhammed,yuksek
+O-hudeybiye,Hudeybiye,628,628,Mart 628.,kuran-disi,tdv-hudeybiye-antlasmasi;tdv-muhammed;gorke-motzki-schoeler-2012,yuksek
+O-hayber,Hayber,628,628,Mayıs-Temmuz 628.,kuran-disi,tdv-muhammed,yuksek
+O-fetih,Mekke'nin fethi,630,630,Ocak 630.,kuran-disi,tdv-muhammed;gorke-motzki-schoeler-2012,yuksek
+O-tebuk,Tebük,630,630,Ekim-Aralık 630. Özgün proje dosyasındaki 631 buna göre düzeltildi.,kuran-disi,tdv-tebuk-gazvesi;tdv-muhammed,yuksek
+O-heyetler,Heyetler yılı,630,632,Hicretin 9. ve 10. yılları.,kuran-disi,tdv-muhammed,orta
+O-necran,Necran heyeti,631,631,Muhtemelen 9/631. Âl-i İmrân'ın başıyla ilişkisi ayrıca sınanmalı.,kuran-disi,tdv-necran,dusuk
+O-veda,Vedâ haccı,632,632,Şubat-Mart 632.,kuran-disi,tdv-muhammed,yuksek
+O-vefat,Hz. Muhammed'in vefatı,632,632,Haziran 632.,kuran-disi,tdv-muhammed,yuksek
+O-bizans-yenilgisi,Bizans'ın Sâsânîlere yenilmesi,611,619,"Antakya 611, Dımaşk 613, Kudüs 614, Mısır 619. İslam kaynaklarından bağımsız biliniyor.",kuran-disi,tdv-bizans,yuksek
+O-bizans-zaferi,Bizans'ın karşı saldırısı ve zaferi,622,629,"622'de başlar, savaş 629'da biter.",kuran-disi,tdv-bizans,yuksek
+O-yahudi-davasi,Yahudi zina davası,622,632,Buhârî ve Müslim'de anlatılır. Bakılan kaynaklar yıl vermiyor; aralık bütün Medine dönemidir.,bilinmiyor,kurtubi-tefsir,bilinmiyor
+O-zeyneb,Zeyneb bint Cahş ile evlilik,625,627,"Katâde ile Vâkıdî 5. yılı (627), Ma'mer b. Müsennâ 3. yılı (625) verir.",karisik,tdv-zeyneb-bint-cahs,orta
+O-es-kirginligi,Peygamber'in eşlerinden bir ay ayrı durması,627,632,"Tahrîm'in başındaki olay. TDV sureyi Medine döneminin ikinci yarısına koyar, kesin yıl vermez.",karisik,tdv-tahrim-suresi,dusuk
+O-nahle,Nahle'de Kur'an okunması,610,620,"Cinlerin dinlemesi anlatısı. Kimi rivayet Ukâz yoluna, kimi Tâif dönüşüne koyar; ikisi farklı yıl verir.",karisik,suyuti-durr,dusuk
+O-kabe-saldirisi,Kâbe'de Peygamber'e saldırı,613,622,Buhârî'de anlatılır; rivayet yıl vermez. Aralık açık davet ile hicret arasıdır.,bilinmiyor,sevkani-feth,bilinmiyor
+O-yesrib-sorusu,Mekkelilerin Medine Yahudilerine Peygamber'i sordurması,613,622,"26:197, 28:48 ve Kehf için anlatılır. Zinciri sağlam bir yol bulunamadı, yıl verilmez.",karisik,razi-tefsir;ebu-hayyan-bahr,dusuk
+O-omer-makam,Ömer'in Makâm-ı İbrâhîm'de namaz kılınmasını istemesi,610,632,Buhârî'de Ömer'in ağzından anlatılır. Rivayet yıl vermez; aralık bütün vahiy dönemidir.,bilinmiyor,mevsuat-mesur;buhari-sahih,bilinmiyor
+O-yahudi-kureys,Medine Yahudilerinin önderlerinin Kureyş'e 'Siz daha doğru yoldasınız' demesi,624,627,"Bir rivayet Ka'b b. Eşref'i (624'te öldürüldü), öteki Hendek'ten önce Kureyş'i toplayan Nadîr önderlerini anar.",karisik,mevsuat-mesur;taberi-tefsir,orta
+O-istigfar-sorusu,Bir Müslümanın müşrik ana babası için bağışlanma dilemesi,610,632,"Ali anlatır, Tirmizî hasen sayar. Rivayet yıl ve ad vermez.",bilinmiyor,taberi-tefsir;ibn-kesir-tefsir,bilinmiyor
+O-hatib-mektubu,Hâtıb b. Ebû Beltea'nın Mekkelilere mektubu,628,630,"Buhârî ve Müslim'de anlatılır. Ali olayı Mekke'nin fethinden önceye, Katâde Hudeybiye yoluna koyar.",karisik,mevsuat-mesur;suyuti-durr;buhari-sahih,orta

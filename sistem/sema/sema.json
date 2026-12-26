@@ -1,0 +1,1642 @@
+{
+ "ad": "Vahiy zaman çizgisi kayıt şeması",
+ "surum": "1.5",
+ "tarih": "2026-12-26",
+ "yazim": {
+  "bicim": "CSV, UTF-8, virgül ayraçlı, ilk satır sütun adları",
+  "dosya_adi": "<tablo>.<kol>.csv (örnek: pasajlar.veri.csv, kaynaklar.yayin.csv)",
+  "liste_ayraci": ";",
+  "bos": "Bilinmeyen değer boş bırakılır, tahmin yazılmaz",
+  "klasor": "/mnt/project-files/sistem/veri/"
+ },
+ "tipler": {
+  "kisa_ad": "küçük harf, Türkçe karaktersiz, tireli: ibn-asur",
+  "pasaj_id": "SSS-BBB-SSS-peygamber: 068-048-050-yunus",
+  "tarih": "YYYY-AA-GG",
+  "tamsayi": "tam sayı",
+  "ondalik": "ondalıklı sayı, nokta ile",
+  "metin": "serbest metin",
+  "secim": "yalnız listelenen seçenekler",
+  "kisa_ad_listesi": "; ile ayrılmış kısa adlar",
+  "id_listesi": "; ile ayrılmış kimlikler"
+ },
+ "tablolar": [
+  {
+   "tablo": "sureler",
+   "dalga": 1,
+   "sorumlu": "sistem",
+   "ozet": "114 surenin değişmez kimliği. Mushaf numarası ve Kûfe ayet sayımı esas alınır.",
+   "anahtar": [
+    "sure_no"
+   ],
+   "sutunlar": [
+    {
+     "ad": "sure_no",
+     "tip": "tamsayi",
+     "zorunlu": true,
+     "aciklama": "Mushaf sırası, 1-114",
+     "en_az": 1,
+     "en_cok": 114
+    },
+    {
+     "ad": "ad",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Türkçe sure adı"
+    },
+    {
+     "ad": "ayet_sayisi",
+     "tip": "tamsayi",
+     "zorunlu": true,
+     "aciklama": "Kûfe sayımına göre ayet sayısı",
+     "en_az": 3,
+     "en_cok": 286
+    },
+    {
+     "ad": "yer",
+     "tip": "secim",
+     "zorunlu": false,
+     "secenekler": [
+      "mekki",
+      "medeni",
+      "tartismali"
+     ],
+     "aciklama": "Dönem adı veren soyların hepsi aynı yeri söylüyorsa o yer, yoksa tartismali. Listelerden hesaplanır"
+    }
+   ],
+   "kurallar": []
+  },
+  {
+   "tablo": "peygamberler",
+   "dalga": 1,
+   "sorumlu": "sistem",
+   "ozet": "Kıssası izlenen kişiler ve kısa adları.",
+   "anahtar": [
+    "peygamber"
+   ],
+   "sutunlar": [
+    {
+     "ad": "peygamber",
+     "tip": "kisa_ad",
+     "zorunlu": true,
+     "aciklama": "Dosyalarda kullanılan kısa ad (musa, ibrahim, yunus)"
+    },
+    {
+     "ad": "ad",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Türkçe tam yazım"
+    },
+    {
+     "ad": "kume",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "25 peygamberden mi, peygamberliği tartışmalı mı, adı verilmeyen elçi mi",
+     "secenekler": [
+      "yirmi-bes",
+      "tartismali",
+      "adsiz"
+     ]
+    },
+    {
+     "ad": "not",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Açıklama"
+    }
+   ],
+   "kurallar": []
+  },
+  {
+   "tablo": "kaynaklar",
+   "dalga": 1,
+   "sorumlu": "herkes",
+   "ozet": "Kullanılan her eser, liste, veri kümesi ve site. Okunmayan ve ulaşılamayan da yazılır.",
+   "anahtar": [
+    "kaynak_id"
+   ],
+   "sutunlar": [
+    {
+     "ad": "kaynak_id",
+     "tip": "kisa_ad",
+     "zorunlu": true,
+     "aciklama": "Yazar ve eser kısa adı: taberi-tefsir, vahidi-esbab, sinai-2017"
+    },
+    {
+     "ad": "ad",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Eserin adı"
+    },
+    {
+     "ad": "yazar",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Yazar ya da kurum"
+    },
+    {
+     "ad": "vefat_hicri",
+     "tip": "tamsayi",
+     "zorunlu": false,
+     "aciklama": "Klasik yazarlarda hicrî vefat yılı"
+    },
+    {
+     "ad": "yil",
+     "tip": "tamsayi",
+     "zorunlu": false,
+     "aciklama": "Klasik yazarlarda miladî vefat yılı, modern eserlerde yayın yılı"
+    },
+    {
+     "ad": "dil",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Okunan metnin dili: ar, tr, en, de, fr"
+    },
+    {
+     "ad": "tur",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Eserin türü",
+     "secenekler": [
+      "tefsir",
+      "esbab-i-nuzul",
+      "siyer",
+      "hadis",
+      "ulumul-kuran",
+      "tarih-tabakat",
+      "kitap",
+      "makale",
+      "tez",
+      "ansiklopedi",
+      "veri-kumesi",
+      "site"
+     ]
+    },
+    {
+     "ad": "adres",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Metnin okunduğu adres"
+    },
+    {
+     "ad": "erisim",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Metnin ne kadarına ulaşıldı",
+     "secenekler": [
+      "tam-metin",
+      "kismi-metin",
+      "yalniz-ozet",
+      "ikinci-elden",
+      "ulasilamadi"
+     ]
+    },
+    {
+     "ad": "okuma",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Gerçekte ne kadarı okundu",
+     "secenekler": [
+      "tamami",
+      "ilgili-bolumler",
+      "ozet",
+      "anahtar-kelime",
+      "okunmadi"
+     ]
+    },
+    {
+     "ad": "telif",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Metnin kullanım durumu",
+     "secenekler": [
+      "kamu-mali",
+      "acik-lisans",
+      "telifli",
+      "belirsiz"
+     ]
+    },
+    {
+     "ad": "not",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Eksik cilt, baskı farkı, güvenilirlik uyarısı"
+    }
+   ],
+   "kurallar": [
+    "erisim yalniz-ozet, ikinci-elden ya da ulasilamadi ise okuma 'tamami' olamaz."
+   ]
+  },
+  {
+   "tablo": "kaynak_baglari",
+   "dalga": 1,
+   "sorumlu": "yayın",
+   "ozet": "Hangi eser hangisinden aktarıyor. Tanık sayarken kökleri birleştirmek için kullanılır.",
+   "anahtar": [
+    "alan_id",
+    "veren_id"
+   ],
+   "sutunlar": [
+    {
+     "ad": "alan_id",
+     "tip": "kisa_ad",
+     "zorunlu": true,
+     "aciklama": "Aktaran eser",
+     "baglanti": "kaynaklar.kaynak_id"
+    },
+    {
+     "ad": "veren_id",
+     "tip": "kisa_ad",
+     "zorunlu": true,
+     "aciklama": "Kendisinden aktarılan eser",
+     "baglanti": "kaynaklar.kaynak_id"
+    },
+    {
+     "ad": "derece",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Bağımlılığın türü",
+     "secenekler": [
+      "metin-aktarimi",
+      "surekli-basvuru",
+      "gorus-takibi",
+      "zaman-zaman"
+     ]
+    },
+    {
+     "ad": "dayanak",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Bunu nereden biliyoruz: eserin kendi ifadesi, araştırma, metin karşılaştırması"
+    },
+    {
+     "ad": "guven",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Bu tespitin güveni",
+     "secenekler": [
+      "yuksek",
+      "orta",
+      "dusuk",
+      "bilinmiyor"
+     ]
+    }
+   ],
+   "kurallar": []
+  },
+  {
+   "tablo": "siralamalar",
+   "dalga": 1,
+   "sorumlu": "sıralama",
+   "ozet": "Toplanan her sıralama: iniş listeleri, akademik sıralamalar, mushaf tertipleri.",
+   "anahtar": [
+    "siralama_id"
+   ],
+   "sutunlar": [
+    {
+     "ad": "siralama_id",
+     "tip": "kisa_ad",
+     "zorunlu": true,
+     "aciklama": "Kısa ad: misir-1924, noldeke-schwally, ibn-abbas-ata"
+    },
+    {
+     "ad": "ad",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Sıralamanın adı"
+    },
+    {
+     "ad": "sahibi",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Düzenleyen ya da kendisinden aktarılan kişi"
+    },
+    {
+     "ad": "yil",
+     "tip": "tamsayi",
+     "zorunlu": false,
+     "aciklama": "Miladî yayın ya da vefat yılı"
+    },
+    {
+     "ad": "tur",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Neye göre dizilmiş",
+     "secenekler": [
+      "nuzul-rivayet",
+      "nuzul-derleme",
+      "metin-tarih-elestirisi",
+      "uslup-olcumu",
+      "siyer-eslemesi",
+      "mushaf-tertibi"
+     ]
+    },
+    {
+     "ad": "birim",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Sure mi diziyor, sure parçası mı",
+     "secenekler": [
+      "sure",
+      "parca"
+     ]
+    },
+    {
+     "ad": "turedigi",
+     "tip": "kisa_ad_listesi",
+     "zorunlu": false,
+     "aciklama": "Dayandığı ya da düzelttiği sıralamalar; birden çoksa ; ile ayır",
+     "baglanti": "siralamalar.siralama_id"
+    },
+    {
+     "ad": "soy",
+     "tip": "kisa_ad",
+     "zorunlu": true,
+     "aciklama": "Bağımsızlık ailesi. Aynı soydaki listeler tek oy sayılır"
+    },
+    {
+     "ad": "soy_gerekcesi",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Neden bu soya kondu: ortak ravi, açık alıntı, sıra benzerliği"
+    },
+    {
+     "ad": "kissa_icerigi_kullaniyor",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Tarihlerken surenin konusunu ya da kıssasını ölçüt almış mı",
+     "secenekler": [
+      "evet",
+      "hayir",
+      "kismen",
+      "bilinmiyor"
+     ]
+    },
+    {
+     "ad": "asil_kaynak_id",
+     "tip": "kisa_ad",
+     "zorunlu": true,
+     "aciklama": "Listenin okunduğu eser",
+     "baglanti": "kaynaklar.kaynak_id"
+    },
+    {
+     "ad": "asil_mi",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Liste kendi kaynağından mı, başka eserden mi alındı",
+     "secenekler": [
+      "asil",
+      "ikinci-elden"
+     ]
+    },
+    {
+     "ad": "eksik_sureler",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Listede yer almayan sureler"
+    },
+    {
+     "ad": "not",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Nüsha farkı, bilinen hata"
+    }
+   ],
+   "kurallar": [
+    "mushaf-tertibi türündeki sıralamalar tarih kanıtı olarak kullanılamaz."
+   ]
+  },
+  {
+   "tablo": "sira_degerleri",
+   "dalga": 1,
+   "sorumlu": "sıralama",
+   "ozet": "Her sıralamanın her sureye ya da parçaya verdiği yer.",
+   "anahtar": [
+    "siralama_id",
+    "sure_no",
+    "ayet_bas"
+   ],
+   "sutunlar": [
+    {
+     "ad": "siralama_id",
+     "tip": "kisa_ad",
+     "zorunlu": true,
+     "aciklama": "Sıralama",
+     "baglanti": "siralamalar.siralama_id"
+    },
+    {
+     "ad": "sure_no",
+     "tip": "tamsayi",
+     "zorunlu": true,
+     "aciklama": "Sure",
+     "baglanti": "sureler.sure_no"
+    },
+    {
+     "ad": "ayet_bas",
+     "tip": "tamsayi",
+     "zorunlu": false,
+     "aciklama": "Parçalı listelerde başlangıç ayeti; bütün sure için boş"
+    },
+    {
+     "ad": "ayet_son",
+     "tip": "tamsayi",
+     "zorunlu": false,
+     "aciklama": "Parçalı listelerde bitiş ayeti; bütün sure için boş"
+    },
+    {
+     "ad": "sira",
+     "tip": "ondalik",
+     "zorunlu": false,
+     "aciklama": "Listedeki yer. Eşit yerdekilere aynı sayı"
+    },
+    {
+     "ad": "donem",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Listenin kendi verdiği dönem adı"
+    },
+    {
+     "ad": "not",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Şüphe, nüsha farkı"
+    }
+   ],
+   "kurallar": []
+  },
+  {
+   "tablo": "pasajlar",
+   "dalga": 1,
+   "sorumlu": "veri",
+   "ozet": "Kıssa envanteri. Bir satır = bir surede bir peygamberin kesintisiz bir anlatımı ya da anılışı.",
+   "anahtar": [
+    "pasaj_id"
+   ],
+   "sutunlar": [
+    {
+     "ad": "pasaj_id",
+     "tip": "pasaj_id",
+     "zorunlu": true,
+     "aciklama": "Sure-başlangıç-bitiş-peygamber: 068-048-050-yunus"
+    },
+    {
+     "ad": "sure_no",
+     "tip": "tamsayi",
+     "zorunlu": true,
+     "aciklama": "Sure",
+     "baglanti": "sureler.sure_no"
+    },
+    {
+     "ad": "ayet_bas",
+     "tip": "tamsayi",
+     "zorunlu": true,
+     "aciklama": "İlk ayet"
+    },
+    {
+     "ad": "ayet_son",
+     "tip": "tamsayi",
+     "zorunlu": true,
+     "aciklama": "Son ayet"
+    },
+    {
+     "ad": "peygamber",
+     "tip": "kisa_ad",
+     "zorunlu": true,
+     "aciklama": "Peygamberin kısa adı",
+     "baglanti": "peygamberler.peygamber"
+    },
+    {
+     "ad": "anilis",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Peygambere nasıl işaret ediliyor",
+     "secenekler": [
+      "ad",
+      "lakap-ya-da-sifat",
+      "adsiz-elci",
+      "yalniz-kavmi-ya-da-hasmi"
+     ]
+    },
+    {
+     "ad": "hacim",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Anlatımın büyüklüğü",
+     "secenekler": [
+      "uzun-kissa",
+      "sahne",
+      "kisa-isaret",
+      "liste-icinde",
+      "yalniz-ad"
+     ]
+    },
+    {
+     "ad": "sahne",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Ne anlatılıyor, bir cümle; yorum katılmaz"
+    },
+    {
+     "ad": "cerceve",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Kıssadan hemen önceki ve sonraki ayetlerde kime ne deniyor. Bağ için en güçlü ipucu burada"
+    },
+    {
+     "ad": "birim_id",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Ait olduğu nüzul birimi",
+     "baglanti": "nuzul_birimleri.birim_id"
+    },
+    {
+     "ad": "sinir_dayanagi",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Başlangıç ve bitiş neye göre seçildi"
+    },
+    {
+     "ad": "sinir_guveni",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Sınırın güveni",
+     "secenekler": [
+      "yuksek",
+      "orta",
+      "dusuk",
+      "bilinmiyor"
+     ]
+    },
+    {
+     "ad": "not",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": ""
+    }
+   ],
+   "kurallar": [
+    "pasaj_id sütunlarla aynı bilgiyi taşır, denetim bunu karşılaştırır.",
+    "Ayet numarası surenin ayet sayısını aşamaz.",
+    "Bir ayet birden çok peygamberi anıyorsa her peygamber için ayrı satır açılır."
+   ]
+  },
+  {
+   "tablo": "ad_gecisleri",
+   "dalga": 1,
+   "sorumlu": "veri",
+   "ozet": "Peygamber adlarının Arapça metindeki her geçişi.",
+   "anahtar": [
+    "sure_no",
+    "ayet",
+    "peygamber",
+    "gecis_no"
+   ],
+   "sutunlar": [
+    {
+     "ad": "sure_no",
+     "tip": "tamsayi",
+     "zorunlu": true,
+     "aciklama": "Sure",
+     "baglanti": "sureler.sure_no"
+    },
+    {
+     "ad": "ayet",
+     "tip": "tamsayi",
+     "zorunlu": true,
+     "aciklama": "Ayet"
+    },
+    {
+     "ad": "peygamber",
+     "tip": "kisa_ad",
+     "zorunlu": true,
+     "aciklama": "Peygamber",
+     "baglanti": "peygamberler.peygamber"
+    },
+    {
+     "ad": "gecis_no",
+     "tip": "tamsayi",
+     "zorunlu": true,
+     "aciklama": "Aynı ayette kaçıncı geçiş"
+    },
+    {
+     "ad": "yazim",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Metindeki Arapça biçim"
+    },
+    {
+     "ad": "kullanim",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Ad ne için geçiyor",
+     "secenekler": [
+      "kissa",
+      "anma",
+      "hitap",
+      "liste",
+      "soy-ifadesi",
+      "kavim-adi"
+     ]
+    },
+    {
+     "ad": "pasaj_id",
+     "tip": "pasaj_id",
+     "zorunlu": false,
+     "aciklama": "Hangi pasajın içinde",
+     "baglanti": "pasajlar.pasaj_id"
+    }
+   ],
+   "kurallar": [
+    "soy-ifadesi: Âdemoğulları, İbrahim ailesi gibi kullanımlar. Peygamberin anılma sayısına katılmaz, ayrı sayılır."
+   ]
+  },
+  {
+   "tablo": "nuzul_birimleri",
+   "dalga": 1,
+   "sorumlu": "veri",
+   "ozet": "Tarih verilen parça. Çoğu sure tek birimdir; parça parça indiği söylenen sureler bölünür.",
+   "anahtar": [
+    "birim_id"
+   ],
+   "sutunlar": [
+    {
+     "ad": "birim_id",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "B-068 (bütün sure) ya da B-096-a, B-096-b",
+     "desen": "^B-\\d{3}(-[a-z])?$"
+    },
+    {
+     "ad": "sure_no",
+     "tip": "tamsayi",
+     "zorunlu": true,
+     "aciklama": "Sure",
+     "baglanti": "sureler.sure_no"
+    },
+    {
+     "ad": "ayet_bas",
+     "tip": "tamsayi",
+     "zorunlu": true,
+     "aciklama": "İlk ayet"
+    },
+    {
+     "ad": "ayet_son",
+     "tip": "tamsayi",
+     "zorunlu": true,
+     "aciklama": "Son ayet"
+    },
+    {
+     "ad": "bolunme",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Bu parçanın ayrı indiği ne kadar kabul görüyor",
+     "secenekler": [
+      "butun-sure",
+      "genel-kabul",
+      "tartismali"
+     ]
+    },
+    {
+     "ad": "dayanak",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Bölünmeyi söyleyen kaynak ve yeri"
+    },
+    {
+     "ad": "not",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": ""
+    }
+   ],
+   "kurallar": [
+    "Bölünme kıssanın konusuna bakılarak yapılmaz; rivayet, ayet sonu düzeni ya da araştırma gerekir."
+   ]
+  },
+  {
+   "tablo": "rivayetler",
+   "dalga": 1,
+   "sorumlu": "veri",
+   "ozet": "Tek tek rivayetler. Aynı rivayet on kitapta geçse de burada bir satırdır.",
+   "anahtar": [
+    "rivayet_id"
+   ],
+   "sutunlar": [
+    {
+     "ad": "rivayet_id",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "R-0001 biçiminde, kol adıyla: R-musa-0001",
+     "desen": "^R-[a-z0-9]+-\\d{4}$"
+    },
+    {
+     "ad": "ozet",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Rivayetin Türkçe özeti"
+    },
+    {
+     "ad": "asil_metin",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Arapça metnin ilgili kısa parçası"
+    },
+    {
+     "ad": "ilk_soyleyen",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Zincirin ulaştığı en eski kişi"
+    },
+    {
+     "ad": "tabaka",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "İlk söyleyen olaya ne kadar yakın",
+     "secenekler": [
+      "olayin-tanigi-sahabi",
+      "tanik-olmayan-sahabi",
+      "tabii",
+      "daha-sonraki",
+      "belirsiz"
+     ]
+    },
+    {
+     "ad": "isnad",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Zincirin durumu",
+     "secenekler": [
+      "kesintisiz",
+      "kesik",
+      "zincirsiz",
+      "bilinmiyor"
+     ]
+    },
+    {
+     "ad": "sihhat",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Hadisçilerin hükmü",
+     "secenekler": [
+      "sahih",
+      "hasen",
+      "zayif",
+      "uydurma",
+      "ihtilafli",
+      "hukum-bulunamadi"
+     ]
+    },
+    {
+     "ad": "hukmu_veren",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Hükmü veren kişi, eser ve yer"
+    },
+    {
+     "ad": "kalip",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Rivayet sebebi nasıl söylüyor",
+     "secenekler": [
+      "olay-uzerine-indi",
+      "hakkinda-indi",
+      "olayda-okundu",
+      "tarih-bildirir",
+      "dogrudan-soz-yok"
+     ]
+    },
+    {
+     "ad": "olay_id",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Söz edilen siyer olayı",
+     "baglanti": "siyer_olaylari.olay_id"
+    },
+    {
+     "ad": "siyak_uyumu",
+     "tip": "secim",
+     "zorunlu": false,
+     "aciklama": "Rivayet, ayetin önü ve ardıyla uyuşuyor mu",
+     "secenekler": [
+      "uyumlu",
+      "uyumsuz",
+      "tartismali",
+      "bakilmadi"
+     ]
+    },
+    {
+     "ad": "tarih_celiskisi",
+     "tip": "secim",
+     "zorunlu": false,
+     "aciklama": "Rivayette zaman bakımından imkânsız bir öge var mı (örnek: Mekke ayetine Medineli muhatap)",
+     "secenekler": [
+      "yok",
+      "var",
+      "tartismali",
+      "bakilmadi"
+     ]
+    },
+    {
+     "ad": "not",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": ""
+    }
+   ],
+   "kurallar": [
+    "'hakkinda-indi' kalıbı çoğu zaman tarih değil yorum bildirir; tek başına tarih kanıtı olamaz.",
+    "'olay-uzerine-indi' kalıbı daha güçlüdür ama kesin değildir: müfessirler bu kalıbı yorum için de kullanmıştır. siyak_uyumu ve tarih_celiskisi doldurulmadan yüksek güven verilmez.",
+    "'olayda-okundu' ayetin o gün indiğini göstermez; yalnız o olaydan daha geç inmediğini gösterir.",
+    "'tarih-bildirir': sebep anlatmaz, doğrudan zaman ya da yer söyler ('Mekke'de, ben çocukken indi').",
+    "sihhat doluysa ve hukum-bulunamadi değilse hukmu_veren zorunludur."
+   ]
+  },
+  {
+   "tablo": "taniklar",
+   "dalga": 1,
+   "sorumlu": "veri ve yayın",
+   "ozet": "Bir kaynağın bir pasaj için söylediği tek bir şey. Sistemin temel kanıt birimi.",
+   "anahtar": [
+    "tanik_id"
+   ],
+   "sutunlar": [
+    {
+     "ad": "tanik_id",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Kol adı ve sayı: T-musa-0001",
+     "desen": "^T-[a-z0-9]+-\\d{4}$"
+    },
+    {
+     "ad": "pasaj_id",
+     "tip": "pasaj_id",
+     "zorunlu": false,
+     "aciklama": "İlgili pasaj",
+     "baglanti": "pasajlar.pasaj_id"
+    },
+    {
+     "ad": "birim_id",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Söz surenin ya da parçanın bütünü içinse",
+     "baglanti": "nuzul_birimleri.birim_id"
+    },
+    {
+     "ad": "katman",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Hangi katman için kanıt",
+     "secenekler": [
+      "metin",
+      "tarih",
+      "kosul",
+      "sebep",
+      "bag",
+      "yenilik"
+     ]
+    },
+    {
+     "ad": "kaynak_id",
+     "tip": "kisa_ad",
+     "zorunlu": true,
+     "aciklama": "Eser",
+     "baglanti": "kaynaklar.kaynak_id"
+    },
+    {
+     "ad": "yer",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Cilt-sayfa ya da hangi ayetin tefsiri (20:9)"
+    },
+    {
+     "ad": "asil_metin",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Özgün dilde kısa alıntı; aynen"
+    },
+    {
+     "ad": "turkce",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Alıntının Türkçe karşılığı; yorum katılmaz"
+    },
+    {
+     "ad": "soz_kimin",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Söz yazarın kendisinin mi, başkasından mı",
+     "secenekler": [
+      "yazarin-kendi-sozu",
+      "adiyla-aktarim",
+      "adsiz-aktarim",
+      "rivayet"
+     ]
+    },
+    {
+     "ad": "kok",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Sözün en eski sahibi: rivayet_id, başka bir tanik_id ya da 'kendi'"
+    },
+    {
+     "ad": "yon",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Kaynak ne yapıyor",
+     "secenekler": [
+      "destekler",
+      "karsi-cikar",
+      "farkli-gorus",
+      "bilgi-verir"
+     ]
+    },
+    {
+     "ad": "okuma",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Bölüm baştan sona mı, arananla ilgili cümleler bütün hâlinde mi okundu, yoksa yalnız kelime mi arandı",
+     "secenekler": [
+      "bolum-okundu",
+      "cumle-okundu",
+      "yalniz-kelime"
+     ]
+    },
+    {
+     "ad": "not",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": ""
+    }
+   ],
+   "kurallar": [
+    "pasaj_id ya da birim_id'den en az biri dolu olur.",
+    "okuma yalniz-kelime olan tanık hiçbir bağa ya da tarihe kanıt gösterilemez.",
+    "soz_kimin rivayet ise kok bir rivayet_id olur.",
+    "'cumle-okundu' kanıt sayılır; ama müfessir ya da rivayete dayanan bir bağın yüksek güven alması için en az bir tanığı 'bolum-okundu' olmalıdır."
+   ]
+  },
+  {
+   "tablo": "aramalar",
+   "dalga": 1,
+   "sorumlu": "veri ve yayın",
+   "ozet": "Neye bakıldı, ne bulunamadı. 'Rivayet yok' ile 'henüz bakılmadı' ayrımını bu tablo sağlar.",
+   "anahtar": [
+    "pasaj_id",
+    "kaynak_id",
+    "katman"
+   ],
+   "sutunlar": [
+    {
+     "ad": "pasaj_id",
+     "tip": "pasaj_id",
+     "zorunlu": true,
+     "aciklama": "Pasaj",
+     "baglanti": "pasajlar.pasaj_id"
+    },
+    {
+     "ad": "kaynak_id",
+     "tip": "kisa_ad",
+     "zorunlu": true,
+     "aciklama": "Bakılan eser",
+     "baglanti": "kaynaklar.kaynak_id"
+    },
+    {
+     "ad": "katman",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Ne arandı",
+     "secenekler": [
+      "metin",
+      "tarih",
+      "kosul",
+      "sebep",
+      "bag",
+      "yenilik"
+     ]
+    },
+    {
+     "ad": "sonuc",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Sonuç",
+     "secenekler": [
+      "bulundu",
+      "bulunamadi",
+      "metin-yok"
+     ]
+    },
+    {
+     "ad": "not",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Örnek: eserde bu ayetin tefsiri atlanmış"
+    }
+   ],
+   "kurallar": []
+  },
+  {
+   "tablo": "siyer_olaylari",
+   "dalga": 2,
+   "sorumlu": "sistem",
+   "ozet": "610-632 çizgisinin sabit noktaları ve ne kadar sabit oldukları.",
+   "anahtar": [
+    "olay_id"
+   ],
+   "sutunlar": [
+    {
+     "ad": "olay_id",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "O-bedir, O-taif",
+     "desen": "^O-[a-z0-9-]+$"
+    },
+    {
+     "ad": "ad",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Olay"
+    },
+    {
+     "ad": "en_erken",
+     "tip": "ondalik",
+     "zorunlu": true,
+     "aciklama": "Kaynakların verdiği en erken yıl"
+    },
+    {
+     "ad": "en_gec",
+     "tip": "ondalik",
+     "zorunlu": true,
+     "aciklama": "Kaynakların verdiği en geç yıl"
+    },
+    {
+     "ad": "anlatim",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Tarih ve tartışması"
+    },
+    {
+     "ad": "tarih_dayanagi",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Tarih neye dayanıyor",
+     "secenekler": [
+      "kuran-disi",
+      "kurana-dayali",
+      "karisik",
+      "bilinmiyor"
+     ]
+    },
+    {
+     "ad": "kaynaklar",
+     "tip": "kisa_ad_listesi",
+     "zorunlu": true,
+     "aciklama": "Kaynaklar",
+     "baglanti": "kaynaklar.kaynak_id"
+    },
+    {
+     "ad": "guven",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Tarihin güveni",
+     "secenekler": [
+      "yuksek",
+      "orta",
+      "dusuk",
+      "bilinmiyor"
+     ]
+    }
+   ],
+   "kurallar": []
+  },
+  {
+   "tablo": "kosullar",
+   "dalga": 2,
+   "sorumlu": "sistem",
+   "ozet": "Belirli bir aralıkta yaşanan durum: boykot, alay, himayesizlik.",
+   "anahtar": [
+    "kosul_id"
+   ],
+   "sutunlar": [
+    {
+     "ad": "kosul_id",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "KS-boykot",
+     "desen": "^KS-[a-z0-9-]+$"
+    },
+    {
+     "ad": "ad",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Koşul"
+    },
+    {
+     "ad": "taraf",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Kimin durumu",
+     "secenekler": [
+      "peygamber",
+      "muminler",
+      "karsi-cikanlar",
+      "ehl-i-kitap",
+      "munafiklar",
+      "hepsi"
+     ]
+    },
+    {
+     "ad": "en_erken",
+     "tip": "ondalik",
+     "zorunlu": true,
+     "aciklama": "Başlangıç, yıl"
+    },
+    {
+     "ad": "en_gec",
+     "tip": "ondalik",
+     "zorunlu": true,
+     "aciklama": "Bitiş, yıl"
+    },
+    {
+     "ad": "ayirt_edici",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Bu dönemi ötekilerden ayıran somut özellik"
+    },
+    {
+     "ad": "yalniz_kurandan",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Bu koşulu yalnız Kur'an'dan mı biliyoruz",
+     "secenekler": [
+      "evet",
+      "hayir",
+      "kismen"
+     ]
+    },
+    {
+     "ad": "kaynaklar",
+     "tip": "kisa_ad_listesi",
+     "zorunlu": true,
+     "aciklama": "Kaynaklar",
+     "baglanti": "kaynaklar.kaynak_id"
+    }
+   ],
+   "kurallar": [
+    "yalniz_kurandan evet ise bu koşul dönem ve olay bağında tek dayanak olamaz; döngü olur."
+   ]
+  },
+  {
+   "tablo": "tarihler",
+   "dalga": 2,
+   "sorumlu": "sistem",
+   "ozet": "Bir nüzul birimi için önerilen tarih. Rakip tarihler ayrı satırdır.",
+   "anahtar": [
+    "tarih_id"
+   ],
+   "sutunlar": [
+    {
+     "ad": "tarih_id",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "TR-068-1",
+     "desen": "^TR-\\d{3}[a-z]?-\\d+$"
+    },
+    {
+     "ad": "birim_id",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Nüzul birimi",
+     "baglanti": "nuzul_birimleri.birim_id"
+    },
+    {
+     "ad": "durum",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Esas alınan mı, rakip mi",
+     "secenekler": [
+      "esas",
+      "rakip"
+     ]
+    },
+    {
+     "ad": "en_erken",
+     "tip": "ondalik",
+     "zorunlu": true,
+     "aciklama": "Aralığın başı, yıl"
+    },
+    {
+     "ad": "en_gec",
+     "tip": "ondalik",
+     "zorunlu": true,
+     "aciklama": "Aralığın sonu, yıl"
+    },
+    {
+     "ad": "dayanak_turu",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Tarih neye dayanıyor",
+     "secenekler": [
+      "ayette-anilan-olay",
+      "sebep-rivayeti",
+      "tarih-rivayeti",
+      "okunma-rivayeti",
+      "cipa-yayilimi",
+      "siralama-uzlasisi",
+      "uslup-olcumu",
+      "icerik",
+      "yalniz-tek-liste"
+     ]
+    },
+    {
+     "ad": "kissa_icerigi_kullanildi",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Tarih kıssanın konusundan mı çıkarıldı",
+     "secenekler": [
+      "evet",
+      "hayir",
+      "kismen",
+      "bilinmiyor"
+     ]
+    },
+    {
+     "ad": "taniklar",
+     "tip": "id_listesi",
+     "zorunlu": false,
+     "aciklama": "Dayandığı tanıklar",
+     "baglanti": "taniklar.tanik_id"
+    },
+    {
+     "ad": "destekleyen_soylar",
+     "tip": "kisa_ad_listesi",
+     "zorunlu": false,
+     "aciklama": "Bu aralığı destekleyen sıralama soyları"
+    },
+    {
+     "ad": "karsi_soylar",
+     "tip": "kisa_ad_listesi",
+     "zorunlu": false,
+     "aciklama": "Bu aralığa uymayan sıralama soyları"
+    },
+    {
+     "ad": "guven",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Yazılan aralığın güveni. Geniş aralık yüksek, aynı surenin dar aralığı düşük olabilir",
+     "secenekler": [
+      "yuksek",
+      "orta",
+      "dusuk",
+      "bilinmiyor"
+     ]
+    },
+    {
+     "ad": "gerekce",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Güven notunun nedeni"
+    },
+    {
+     "ad": "kilit_tarihi",
+     "tip": "tarih",
+     "zorunlu": false,
+     "aciklama": "Tarihin kilitlendiği gün. Kilitlenmeden dönem ya da olay bağı yazılamaz"
+    }
+   ],
+   "kurallar": [
+    "kissa_icerigi_kullanildi evet ise bu tarih hiçbir dönem ya da olay bağına dayanak olamaz.",
+    "okunma-rivayeti yalnız en geç tarihi belirler; en erken 610 yazılır.",
+    "cipa-yayilimi: tarihi bilinen surelere göre bütün bağımsız soyların aynı yana koyduğu sureye sınır aktarılması. sina.py aralik komutu hesaplar.",
+    "Her birimin en çok bir 'esas' tarihi olur, ötekiler 'rakip' yazılır ve silinmez."
+   ]
+  },
+  {
+   "tablo": "baglar",
+   "dalga": 2,
+   "sorumlu": "sistem ve veri",
+   "ozet": "Kıssa ile o günkü durum arasındaki ilişki iddiası.",
+   "anahtar": [
+    "bag_id"
+   ],
+   "sutunlar": [
+    {
+     "ad": "bag_id",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "BG-musa-0001",
+     "desen": "^BG-[a-z0-9]+-\\d{4}$"
+    },
+    {
+     "ad": "pasaj_id",
+     "tip": "pasaj_id",
+     "zorunlu": true,
+     "aciklama": "Pasaj",
+     "baglanti": "pasajlar.pasaj_id"
+    },
+    {
+     "ad": "ayet_bas",
+     "tip": "tamsayi",
+     "zorunlu": false,
+     "aciklama": "Bağ pasajın yalnız bir bölümü içinse ilk ayet"
+    },
+    {
+     "ad": "ayet_son",
+     "tip": "tamsayi",
+     "zorunlu": false,
+     "aciklama": "Aynı durumda son ayet"
+    },
+    {
+     "ad": "duzey",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "İddianın gücü",
+     "secenekler": [
+      "muhatap",
+      "donem",
+      "olay",
+      "bag-bulunamadi"
+     ]
+    },
+    {
+     "ad": "muhatap",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Söz kime",
+     "secenekler": [
+      "peygamber",
+      "muminler",
+      "karsi-cikanlar",
+      "ehl-i-kitap",
+      "munafiklar",
+      "birden-cok",
+      "belirsiz"
+     ]
+    },
+    {
+     "ad": "iddia",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Kıssa o duruma ne söylüyor, bir iki cümle"
+    },
+    {
+     "ad": "dayanak",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "En güçlü dayanak",
+     "secenekler": [
+      "ayette-acik",
+      "rivayet",
+      "mufessir",
+      "yorum"
+     ]
+    },
+    {
+     "ad": "taniklar",
+     "tip": "id_listesi",
+     "zorunlu": false,
+     "aciklama": "Destekleyen tanıklar",
+     "baglanti": "taniklar.tanik_id"
+    },
+    {
+     "ad": "karsi_taniklar",
+     "tip": "id_listesi",
+     "zorunlu": false,
+     "aciklama": "Karşı çıkan ya da başka açıklayan tanıklar",
+     "baglanti": "taniklar.tanik_id"
+    },
+    {
+     "ad": "tarih_id",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Kilitli tarih kaydı (dönem ve olay düzeyinde zorunlu)",
+     "baglanti": "tarihler.tarih_id"
+    },
+    {
+     "ad": "kosul_id",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Bağlandığı koşul",
+     "baglanti": "kosullar.kosul_id"
+    },
+    {
+     "ad": "olay_id",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Bağlandığı olay",
+     "baglanti": "siyer_olaylari.olay_id"
+    },
+    {
+     "ad": "baska_donemler",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Bu iddia başka hangi dönemlere uyar"
+    },
+    {
+     "ad": "ayirt_edici_oge",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Pasajda yalnız bu döneme uyan somut öge; yoksa 'yok'"
+    },
+    {
+     "ad": "yanlis_olur",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Ne çıkarsa bu bağ yanlış sayılır; bakılabilir bir şey yazılır"
+    },
+    {
+     "ad": "rakip_aciklama",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Bağ olmadan da bu kıssa neden burada olabilir"
+    },
+    {
+     "ad": "on_kayit",
+     "tip": "tarih",
+     "zorunlu": false,
+     "aciklama": "İddianın kanıt aranmadan önce yazıldığı gün"
+    },
+    {
+     "ad": "sonuc",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Sınama sonucu. gosterilemedi: kanıt bu düzeyi taşımıyor ama aksi de gösterilmedi. curudu: aksini gösteren kanıt var. bag-bulunamadi: arandı, hiçbir düzeyde bağ yok",
+     "secenekler": [
+      "sinanmadi",
+      "ayakta",
+      "zayifladi",
+      "gosterilemedi",
+      "curudu",
+      "bag-bulunamadi"
+     ]
+    },
+    {
+     "ad": "guven",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Bağ güveni",
+     "secenekler": [
+      "yuksek",
+      "orta",
+      "dusuk",
+      "bilinmiyor"
+     ]
+    },
+    {
+     "ad": "gerekce",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Güven notunun nedeni"
+    }
+   ],
+   "kurallar": [
+    "Dönem ve olay bağının güveni tarih güvenini aşamaz.",
+    "ayirt_edici_oge 'yok' ise bağ en çok muhatap düzeyinde kalır.",
+    "dayanak yorum ise güven en çok dusuk olur.",
+    "baska_donemler, yanlis_olur ve rakip_aciklama dönem ve olay bağında zorunludur.",
+    "dayanak mufessir ise orta güven için en az iki bağımsız tanık kümesi gerekir.",
+    "Tutmayan dönem ve olay bağları silinmez: 'gosterilemedi' ya da 'curudu' yazılır, güven 'dusuk' olur, gerekçede neden söylenir.",
+    "Uzun kıssada muhatap bölümden bölüme değişebilir; o zaman her bölüm için ayrı bağ yazılır, ayet_bas ve ayet_son doldurulur."
+   ]
+  },
+  {
+   "tablo": "motifler",
+   "dalga": 2,
+   "sorumlu": "sistem",
+   "ozet": "Kıssaların içindeki konuların ortak listesi.",
+   "anahtar": [
+    "motif_id"
+   ],
+   "sutunlar": [
+    {
+     "ad": "motif_id",
+     "tip": "kisa_ad",
+     "zorunlu": true,
+     "aciklama": "musa-firavunla-tartisma, ortak-yalanlama"
+    },
+    {
+     "ad": "ad",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Türkçe ad"
+    },
+    {
+     "ad": "eksen",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Kiminle ilişki anlatılıyor",
+     "secenekler": [
+      "elci-hasim",
+      "elci-kavmi",
+      "elci-allah",
+      "elci-ailesi",
+      "sonuc-ceza",
+      "sonuc-kurtulus",
+      "ogreti",
+      "diger"
+     ]
+    },
+    {
+     "ad": "tanim",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Ne zaman işaretlenir, ne zaman işaretlenmez"
+    }
+   ],
+   "kurallar": []
+  },
+  {
+   "tablo": "ayet_motifleri",
+   "dalga": 2,
+   "sorumlu": "sistem ve veri",
+   "ozet": "Hangi ayette hangi motif var. Ağırlık kayması bundan hesaplanır.",
+   "anahtar": [
+    "pasaj_id",
+    "ayet",
+    "motif_id",
+    "kodlayan"
+   ],
+   "sutunlar": [
+    {
+     "ad": "pasaj_id",
+     "tip": "pasaj_id",
+     "zorunlu": true,
+     "aciklama": "Pasaj",
+     "baglanti": "pasajlar.pasaj_id"
+    },
+    {
+     "ad": "ayet",
+     "tip": "tamsayi",
+     "zorunlu": true,
+     "aciklama": "Ayet"
+    },
+    {
+     "ad": "motif_id",
+     "tip": "kisa_ad",
+     "zorunlu": true,
+     "aciklama": "Motif",
+     "baglanti": "motifler.motif_id"
+    },
+    {
+     "ad": "kodlayan",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Kodlamayı yapan tur: tur-1, tur-2"
+    }
+   ],
+   "kurallar": [
+    "Kodlama tarih bilgisine bakılmadan yapılır.",
+    "En az iki ayrı turda kodlanır, uyuşma ölçülür."
+   ]
+  },
+  {
+   "tablo": "uzman_kontrolu",
+   "dalga": 3,
+   "sorumlu": "uzman",
+   "ozet": "Bir uzmanın kayıtlar hakkındaki hükmü. Kayıt değişse de hüküm silinmez.",
+   "anahtar": [
+    "kayit_id",
+    "uzman",
+    "tarih"
+   ],
+   "sutunlar": [
+    {
+     "ad": "kayit_id",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Tanık, tarih ya da bağ kimliği"
+    },
+    {
+     "ad": "uzman",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Ad ve alan"
+    },
+    {
+     "ad": "tarih",
+     "tip": "tarih",
+     "zorunlu": true,
+     "aciklama": "Kontrol günü"
+    },
+    {
+     "ad": "hukum",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "Uzmanın hükmü",
+     "secenekler": [
+      "dogru",
+      "duzeltilmeli",
+      "yanlis",
+      "karar-verilemez"
+     ]
+    },
+    {
+     "ad": "aciklama",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Gerekçe ve düzeltme"
+    }
+   ],
+   "kurallar": []
+  }
+ ]
+}
