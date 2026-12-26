@@ -21,7 +21,7 @@ def kis(t):
             r.append(w[i]); i+=1
         s=' '.join(r).strip()
         s=sd(s)
-        if re.match(r'^(⟦[^⟧]*⟧ )?\. ?\(١\)|^(⟦[^⟧]*⟧ )?\([٠-٩]+\) .{2,60}:',s) and len(s)<260: s=s[:55]
+        if re.match(r'^(⟦[^⟧]*⟧ )?\. ?\(١\)|^(⟦[^⟧]*⟧ )?\([٠-٩]+\) .{2,60}:',s) and len(s)<260: s=s[:260]
         if re.match(r'^\([٠-٩]+\) (التاج|المصدر|انظر (المصدر|تفسير))',s) and len(s)<120: continue
         if s: o.append(s)
     return '\n'.join(o)

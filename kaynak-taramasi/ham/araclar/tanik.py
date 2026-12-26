@@ -31,7 +31,7 @@ def no(f):
 for f in sorted(glob.glob('/home/user/work/tanik*.jsonl'),key=no):
     for ln,l in enumerate(open(f),1):
         if not l.strip(): continue
-        r=json.loads(l); k=r['kaynak']; dos,ilk=OFF[k]
+        r=json.loads(l); k=r['kaynak']; dos,ilk=(r['dosya'],0) if r.get('dosya') else OFF[k]  # dosya: sayfasız kaynakta (ör. Corpus Coranicum) sure dosyası
         parca=[x for x in r['alinti'].split(' [...] ')]
         yer=[bul(dos,x) for x in parca]
         if None in yer: print('BULUNAMADI',f,ln,k,r['alinti'][:90]); bad+=1; continue
@@ -41,7 +41,7 @@ for f in sorted(glob.glob('/home/user/work/tanik*.jsonl'),key=no):
         kok=r.get('kok_id') or 'kendi'; nt=r.get('not','')
         if r.get('kok','kendi')!='kendi': nt='Asıl söz: '+r['kok']+('. '+nt if nt else '')  # kok yalnız kendi / T-... / R-...
         say['x']=say.get('x',0)+1
-        rows.append([f"T-yayin-{say['x']:04d}",r.get('pasaj',''),r.get('birim',''),r['katman'],k,f's. {a}' if a==b else f's. {a}-{b}',r['alinti'],r.get('turkce') or r['alinti'],r.get('kimin','yazarin-kendi-sozu'),kok,r['yon'],r.get('okuma','bolum-okundu'),nt])
+        rows.append([f"T-yayin-{say['x']:04d}",r.get('pasaj',''),r.get('birim',''),r['katman'],k,r.get('yer') or (f's. {a}' if a==b else f's. {a}-{b}'),r['alinti'],r.get('turkce') or r['alinti'],r.get('kimin','yazarin-kendi-sozu'),kok,r['yon'],r.get('okuma','bolum-okundu'),nt])
 with open(V+'taniklar.yayin.csv','w',newline='',encoding='utf-8') as g:
     c=csv.writer(g); c.writerow('tanik_id,pasaj_id,birim_id,katman,kaynak_id,yer,asil_metin,turkce,soz_kimin,kok,yon,okuma,not'.split(',')); c.writerows(rows)
 print(len(rows),'tanık yazıldı,',bad,'sorun')

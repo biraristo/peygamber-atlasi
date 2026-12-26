@@ -21,7 +21,7 @@ Sıra değiştirilemez. Her adım bir öncekinin çıktısını kullanır, sonra
 1. **Listele.** Peygamberin geçtiği bütün pasajlar envantere girer. Seçme yapılmaz.
 2. **Metni oku.** Sahne, muhatap, kıssanın önü ve ardı yazılır. Tarihe ve tefsire bakılmaz.
 3. **Motifleri işaretle.** Hangi ayette ne anlatıldığı ortak listeden işaretlenir. Tarihe bakılmaz, iki ayrı turda yapılır.
-4. **Tanıkları topla.** Tefsir, rivayet ve araştırmalar tek tek kaydedilir. Bakılıp bulunamayan da yazılır. Arama yalnız kıssanın ayetlerinde yapılmaz: surenin başı ve sonu, bir önceki surenin son ayeti ve kıssadan hemen sonraki "sabret", "sana anlatıyoruz" türü ayetler de taranır. Müfessirler bağı çoğu zaman orada kurar.
+4. **Tanıkları topla.** Tefsir, rivayet ve araştırmalar tek tek kaydedilir. Bakılıp bulunamayan da yazılır. Arama yalnız kıssanın ayetlerinde yapılmaz: surenin başı ve sonu, bir önceki surenin son ayeti ve kıssadan hemen sonraki "sabret", "sana anlatıyoruz" türü ayetler de taranır. Kıssanın önündeki iki, ardındaki üç ayetin iniş rivayetlerine ayrıca bakılır. Müfessirler bağı çoğu zaman orada kurar.
 5. **Tarihle ve kilitle.** Tarih, kıssanın konusu kullanılmadan belirlenir. Kilit tarihi yazılır. Bundan sonra bağa uydurmak için değiştirilemez.
 6. **Bağı yaz.** Önce iddia, "ne çıkarsa yanlış olur" ve rakip açıklama yazılır, kanıt sonra aranır.
 7. **Sına.** 7. bölümdeki sınamalar uygulanır. Çürüyen bağ silinmez, "çürüdü" diye kalır.
@@ -74,9 +74,9 @@ Listelerin birbirine benzemesi bağımsızlık kanıtı değildir. Çok benzemel
 4. **Mushaf tertipleri tarih göstermez.** Kapsamda durur, oy kullanmaz.
 5. **Soy ayrımı ölçülür.** `sina.py bagimsizlik` ayrı soyda görünüp neredeyse aynı olan listeleri işaretler.
 
-### Ölçüm: 56 liste, dört soy
+### Ölçüm: 60 liste, beş soy
 
-Mushaf tertipleri ve konuya bakan listeler çıkınca oy kullanan dört soy kaldı.
+Mushaf tertipleri ve konuya bakan listeler çıkınca oy kullanan beş soy kaldı.
 
 | Soy | Neye dayanıyor? | Örnek listeler |
 |---|---|---|
@@ -84,16 +84,19 @@ Mushaf tertipleri ve konuya bakan listeler çıkınca oy kullanan dört soy kald
 | noldeke | metin | Weil, Nöldeke, Rodwell, Blachère, Grimme |
 | muir | metin | Muir |
 | ayet-uzunlugu | metin | Bâzergân, Sadeghi, bizim ölçümümüz |
+| muhammed-ali | siyer olayları ve ortak harfler | Muhammad Ali (1917), Ömer Rıza Doğrul (1934) |
 
-Bütün rivayet listeleri aynı iskeleti taşıdığı için tek oydur. Aynı soydaki iki liste arasındaki benzerlik (Kendall tau, 1 aynı demek) ortanca olarak 0,96, ayrı soylar arasında 0,50.
+Bütün rivayet listeleri aynı iskeleti taşıdığı için tek oydur. Aynı soydaki iki liste arasındaki benzerlik (Kendall tau, 1 aynı demek) ortanca olarak 0,97, ayrı soylar arasında 0,50.
 
-**Dört soy, dört ayrı kanıt değildir.** Metne bakan üç soy ortak bir varsayım taşır: kısa ayetli sure eskidir. Nöldeke ile ayet uzunluğu arasındaki benzerlik 0,79. Bu yüzden "üçe bir" bir çoğunluk sayılmaz. Bir sonucun ayakta sayılması için hem gelenek hem metin tarafında belirgin olması istenir.
+**Beş soy, beş ayrı kanıt değildir.** Metne bakan üç soy ortak bir varsayım taşır: kısa ayetli sure eskidir. Nöldeke ile ayet uzunluğu arasındaki benzerlik 0,79. Bu yüzden sayıca çoğunluk tek başına yetmez. Bir sonucun ayakta sayılması için hem gelenek hem metin tarafında belirgin olması istenir.
 
 Nöldeke orta Mekke dönemini kısmen uzun peygamber kıssalarına bakarak ayırır. Kıssayla ilgili her ölçüm bu yüzden bir kez de o soy çıkarılarak yapılır (`--haric=noldeke`).
 
 **Kısmi listeler:** Yalnız erken Mekke'yi dizen bir listenin son suresi "en geç sure" değildir. Kısmi ve parçalı listeler, sureleri tam listelerde kapladıkları yere oturtularak ortak ölçeğe çevrilir.
 
-**Sonuç:** 114 surenin 40'ında soylar uyumlu, 46'sında kısmen uyumlu, 28'inde ayrışık. Ayrışık olanlar arasında Kalem, Müzzemmil, Nâziât, A'râf, Kasas, Yûnus ve İsrâ var. Mûsâ'nın pasaj çiftlerinin %67'sinde bütün soylar aynı sırayı veriyor.
+**Bell ve Hirschfeld kayıtlı, ama oy kullanmıyor.** Bell yalnız Mûsâ pasajlarında okundu ve tarihi büyük ölçüde kıssanın kime seslendiğinden çıkarıyor. Hirschfeld de surelerin içeriğine bakıyor. İkisi de döngü yaratır.
+
+**Sonuç:** 114 surenin 25'inde soylar uyumlu, 58'inde kısmen uyumlu, 31'inde ayrışık. Ayrışık olanlar arasında Kalem, Müzzemmil, Nâziât, A'râf, Kasas, Yûnus, İsrâ, Tâhâ ve En'âm var. Beşinci soy eklenince uyuşma azaldı; bu, önceki sayıların biraz iyimser olduğunu gösterir. Mûsâ'nın pasaj çiftlerinin %65'inde, İbrâhim'inkilerin %68'inde bütün soylar aynı sırayı veriyor.
 
 Sonuç sözleri:
 
@@ -107,15 +110,21 @@ Sonuç sözleri:
 
 Sıra farkından yıl çıkarılmaz. 45. sıradaki sure 45. sırada olduğu için 615'e konmaz. Yıl yalnız tarihi bilinen surelerden aktarılır: bütün soylar bir sureyi A'dan önce koyuyorsa o sure A'nın en geç tarihinden sonra inmemiştir (`sina.py aralik`).
 
+Bu aktarımın iki sınırı vardır:
+
+- **Yalnız bütün surenin tarihi aktarılır.** Birkaç ayetin tarihi (örneğin Hadîd 16) öteki surelere sınır olamaz.
+- **İki sureye aynı sırayı veren soy çekimser sayılır.** Dönem veren listeler aynı dönemdeki sureleri ayırmaz. Bu, karşı oy değildir. Sonuç için en az iki soyun sıra belirtmesi gerekir.
+
 ### Tarihlere etkisi
 
 `sina.py tarih-yaz` her sureye bir aralık hesaplar. Sonuç açık:
 
 - 86 sure bütün soylarda Mekkî, 22 sure bütün soylarda Medenî, 6 sure tartışmalı (Ra'd, Hac, Rahmân, İnsân, Beyyine, Zilzâl).
 - Medine surelerinin çoğunda Enfâl (Bedir) ve Fetih (Hudeybiye) sayesinde aralık birkaç yıl daraldı.
-- Mekke surelerinde kıssadan bağımsız tek çıpa Rûm'dur. Onunla yalnız Ankebût'un alt sınırı 613'e çekilebildi.
+- Mekke surelerinde kıssadan bağımsız tek çıpa Rûm'dur. Ondan başka hiçbir Mekke suresinin aralığı 610-622'den daralmadı. Önceki ölçümde Ankebût 613'ten başlıyordu; beşinci soy bunu kaldırdı.
+- Âl-i İmrân 624-629'a daraldı, Ahzâb 622-632'ye genişledi.
 
-Yani 56 liste bir araya gelince bile **bir Mekke suresine yıl vermek mümkün değildir.** Mekke için söylenebilen, surelerin birbirine göre sırasıdır; o da yalnız soyların uyuştuğu yerlerde.
+Yani 60 liste bir araya gelince bile **bir Mekke suresine yıl vermek mümkün değildir.** Mekke için söylenebilen, surelerin birbirine göre sırasıdır; o da yalnız soyların uyuştuğu yerlerde.
 
 ## 5. İniş sebebi rivayetleri
 
@@ -133,6 +142,17 @@ Bazı rivayetler sebep anlatmaz, doğrudan zaman ya da yer söyler. Bunlar ayrı
 "Peygamber o gün bu ayeti okudu" rivayeti inişi göstermez. Kamer 45 Bedir günü okunmuştur, ama hemen ardındaki 46. ayetin Mekke'de indiğini Hz. Âişe'den gelen sahih rivayet söyler.
 
 Kişi adı veren rivayetler (örneğin "Velîd b. Mugīre hakkında indi") bağı o kişiye değil, o tavra kurar.
+
+### Hükmü tartışmalı bir zincir
+
+Medine Yahudileriyle ilgili olay rivayetlerinin büyük bölümü tek yoldan gelir: İbn İshak, Muhammed b. Ebû Muhammed, Saîd b. Cübeyr ya da İkrime, İbn Abbas. Bu yol onlarca ayeti adı verilen kişilere bağlar.
+
+- **Kabul edenler:** İbn Hacer "iyi" der (el-Ucâb 1/351), Süyûtî de öyle (el-İtkān 6/2336).
+- **Zayıf sayanlar:** Elbânî. Muhammed b. Ebû Muhammed'in kim olduğu bilinmiyor.
+
+Projede bu yol `ihtilafli` yazılır. Yalnız ona dayanan olay bağı ayakta kalabilir, ama güveni "düşük"ü aşamaz. Zincirin güvenilmez olduğu gösterilirse bu bağların hepsi birlikte düşer. Şu an sekiz bağ böyledir (Mûsâ'da altı, İbrâhim'de iki).
+
+"Hüküm bulunamadı" demeden önce hadis derlemesinin dipnotuna bakılır. İlk taramada bu yapılmadığı için on dört rivayetin hükmü eksik kalmıştı.
 
 ## 6. Tefsirler nasıl sayılır?
 
@@ -244,15 +264,17 @@ Sonuç notları:
 2. **Bu peygambere özgü mü?** Öteki peygamberlerle arasındaki **fark** doğrudan ölçülür. "Mûsâ'da belirgin, ötekilerde değil" demek yetmez; bu, ikisinin farklı olduğunu göstermez. Sureler yeniden çekilerek farkın %95 aralığı bulunur, aralık sıfırı içeriyorsa özgü denmez.
 3. **Mekke'nin içinde de var mı?** Ölçüm yalnız tartışmasız Mekkî surelerle yinelenir (`--mekki`).
 
-"İlişki" +1'e yaklaştıkça konunun payı geç surelerde artar, -1'e yaklaştıkça azalır. Dört soyun en düşük ve en yüksek değerleri:
+"İlişki" +1'e yaklaştıkça konunun payı geç surelerde artar, -1'e yaklaştıkça azalır. Beş soyun en düşük ve en yüksek değerleri:
 
 | Konu | Mûsâ | Öteki peygamberler | Mekke içinde (Mûsâ) | Sonuç |
 |---|---|---|---|---|
-| Kendi topluluğu | +0,44 ile +0,67 | +0,58 ile +0,67 | +0,17 ile +0,65 | Kayma ayakta, Mûsâ'ya özgü değil. Mekke içinde tartışmalı |
-| Hasımları | -0,21 ile -0,38 | -0,25 ile -0,28 | +0,03 ile -0,27 | Kayma ayakta, Mûsâ'ya özgü değil. Mekke içinde yok |
-| Allah ile elçisi arasındaki ilişki | -0,28 ile -0,42 | +0,11 ile +0,23 | +0,03 ile -0,11 | Kayma ayakta ve **Mûsâ'ya özgü görünüyor**. Mekke içinde yok |
+| Kendi topluluğu | +0,44 ile +0,67 | +0,57 ile +0,67 | +0,17 ile +0,65 | Kayma ayakta, Mûsâ'ya özgü değil. Mekke içinde tartışmalı |
+| Hasımları | -0,20 ile -0,38 | -0,22 ile -0,28 | +0,03 ile -0,27 | Tartışmalı: metne bakan soylarda belirgin değil. Mekke içinde yok |
+| Allah ile elçisi arasındaki ilişki | -0,28 ile -0,41 | +0,10 ile +0,24 | +0,03 ile -0,11 | Kayma ayakta ve **Mûsâ'ya özgü görünüyor**. Mekke içinde yok |
 
-Nöldeke soyu çıkarılınca birinci ve üçüncü sıra değişmiyor. İkinci sıra zayıflıyor: metin tarafında belirgin olmaktan çıkıyor, "tartışmalı"ya düşüyor.
+Nöldeke soyu çıkarılınca birinci ve üçüncü sıra değişmiyor. İkinci sıra ise listelere bağlı: dört soyla "ayakta" görünüyordu, beşinci soy eklenince "tartışmalı"ya, Nöldeke çıkınca "gösterilemedi"ye düşüyor. Bu yüzden bulgu sayılmıyor.
+
+**Aynı ölçüm İbrâhim'de:** Kendi topluluğunun payı onda da artıyor (+0,56 ile +0,68, beş soyun beşinde) ve bu da ona özgü değil. Hasımlarının payında ve Allah ile elçisi arasındaki ilişkide değişim gösterilemedi. Yani son satırdaki azalma İbrâhim'de yok; Mûsâ'ya özgü görünmesini bu da destekliyor.
 
 - **Birinci sıra**, ilk varsayımın yarısını doğruluyor: kendi topluluğuyla uğraşan elçi Medine'de öne çıkıyor. Ama öteki peygamberlere toplu bakınca da aynısı görülüyor.
 - **Üçüncü sıra** beklenmedik bir bulgu. Allah'ın Mûsâ'yı çağırdığı, yatıştırdığı, ona mucize ve kitap verdiği sahneler Medine'de azalıyor, öteki peygamberlerde azalmıyor. Örneğin çağrı ve görevlendirme Mekke'de 39 ayette, Medine'de hiç yok; korku ve yalvarış 26 ayete karşı 1. Karşılaştırmadan Hz. Îsâ çıkarılınca da sonuç aynı kalıyor. Yine de Medine'deki Mûsâ ayetleri az (107) ve bu soru önceden sorulmamıştı, birkaç konu birden denenirken çıktı. O yüzden **keşif** sayılır, kesin bulgu değil; ayrı bir sınamayla doğrulanmalı.
@@ -292,32 +314,33 @@ Denemenin yöntemde değiştirdikleri:
 
 ### Bütün Mûsâ bölümlerinde sonuç
 
-Beş duraktan sonra yöntem, Mûsâ'nın, kavminin ve Firavun'un geçtiği 93 bölümün hepsine uygulandı. 216 bağ yazıldı (yukarıdaki on ikisi de içinde).
+Beş duraktan sonra yöntem, Mûsâ'nın, kavminin ve Firavun'un geçtiği 93 bölümün hepsine uygulandı. 227 bağ yazıldı (yukarıdaki on ikisi de içinde).
 
 **Kime söylendiği:** 93 bölümün hepsinde en az bir muhatap bağı ayakta kaldı.
 
 | Bölümün en güçlü muhatap bağı | Mekke sureleri | Medine sureleri | Hac | Toplam |
 |---|---|---|---|---|
-| Ayette açık, yüksek | 29 | 25 | 1 | 55 |
-| Orta | 22 | 9 | 0 | 31 |
-| Düşük | 6 | 1 | 0 | 7 |
+| Ayette açık, yüksek | 29 | 24 | 1 | 54 |
+| Orta | 22 | 11 | 0 | 33 |
+| Düşük | 6 | 0 | 0 | 6 |
 
-Bir bölüm birden çok tarafa seslenebilir. Mekke'de 47 bölüm karşı çıkanlara, 30 bölüm Peygamber'e, 8 bölüm inananlara dönük. Medine'de 24 bölüm Kitap ehline, 15 bölüm inananlara, 8 bölüm Peygamber'e dönük.
+Bir bölüm birden çok tarafa seslenebilir. Mekke'de 48 bölüm karşı çıkanlara, 30 bölüm Peygamber'e, 8 bölüm inananlara dönük. Medine'de 25 bölüm Kitap ehline, 15 bölüm inananlara, 8 bölüm Peygamber'e dönük.
 
-**Dönem ve olay:** 66 iddia sınandı.
+**Dönem ve olay:** 75 iddia sınandı.
 
 | | Sınanan | Ayakta | Gösterilemedi | Çürüdü |
 |---|---|---|---|---|
-| Mekke sureleri | 25 | 1 | 21 | 3 |
-| Medine sureleri | 40 | 24 | 14 | 2 |
+| Mekke sureleri | 27 | 2 | 22 | 3 |
+| Medine sureleri | 47 | 32 | 13 | 2 |
 | Hac (yeri tartışmalı) | 1 | 1 | 0 | 0 |
 
-Bu tablo dört uyarıyla okunmalı:
+Bu tablo beş uyarıyla okunmalı:
 
-1. **Ayakta kalan 26 bağın 13'ü aynı sözü söylüyor:** "Medine'de Yahudilerle tartışma". Bunlar on üç ayrı buluş değil, on üç bölümde görülen tek bir buluştur.
+1. **Ayakta kalan 35 bağın 19'u aynı sözü söylüyor:** "Medine'de Yahudilerle tartışma". Bunlar on dokuz ayrı buluş değil, tek bir buluştur. Altısı yalnız yukarıdaki tartışmalı zincire dayanıyor ve güveni düşük.
 2. **Mekke'de bağın çıkmaması, bağın olmadığını göstermez.** Mekke surelerinin aralığı 610-622'dir. Bu kadar geniş bir aralıkla hiçbir dönem bağı kurallardan geçemez. Engel önce tarihtedir.
 3. **Medine'de bağın kolay çıkması da ölçülü okunmalı.** Oradaki ayetler karşısındakini adıyla söyler. Sureyi Medine'ye koyan listeler bu seslenişten etkilenmiş olabilir.
 4. **Bağları yazan ve sınayan tek kişidir** (Claude). İkinci bir kodlama turu ve uzman gözü henüz yok.
+5. **Mekke'de ayakta kalan iki bağ da Ahkāf suresindedir** (10. ayette Abdullah b. Selâm, 29-32'de cinlerin Kur'an dinlemesi). İkisi de düşük güvenlidir. Birincisi, ayetin Medine'de inip Mekke suresine konduğunu kabul eder.
 
 **Teselli:** Peygamber'e dönük 40 bağın 18'i ayette açık. Kalan 22'si, çoğu teselli yorumu olmak üzere, yalnız müfessirlerin sözüne dayanıyor (13'ü orta, 9'u düşük). "Mûsâ kıssası Peygamber'i teselli etmek için anlatıldı" cümlesi bu yüzden topluca söylenemez, bölüm bölüm söylenir.
 
@@ -334,11 +357,46 @@ Bu tablo dört uyarıyla okunmalı:
 
 Aynı denetimde üç bağın notu kurala göre fazla yüksek bulundu ve düzeltildi. 14:5-8 "orta"ya indi. 46:10 da "orta"ya indi, çünkü sahabeden gelen üç söz ayeti Medine'ye ve Abdullah b. Selâm'a bağlıyor; bu ciddi bir rakip. 17:103'teki bağın dayanağı "ayette açık"tan "müfessir"e çevrildi, çünkü benzetmeyi ayet kendisi kurmuyor.
 
+### İkinci boşluk: komşu ayetler ve dipnotlar
+
+İbrâhim çalışılırken ilk taramanın iki yeri atladığı görüldü, Mûsâ'ya geri dönüldü.
+
+- **Komşu ayet:** Âl-i İmrân 11 (Firavun ailesi) 12. ayete bakılmadan okunmuştu. 12. ayet için Ebû Dâvûd'un aktardığı rivayet, Peygamber'in Bedir'den sonra Kaynukā çarşısında Yahudileri uyardığını söyler. Müfessirlerin çoğu bunu benimser. Kıssa artık iki muhataba birden bağlı: Yahudiler ve Bedir'de yenilen Kureyş. İkisinin güveni de "orta"; Kureyş bağı önce "yüksek"ti. Sonra Mûsâ ve İbrâhim'in 196 komşu yeri tek tek tarandı.
+- **Dipnot:** On dört rivayetin hükmü, hadis derlemesinin dipnotunda duruyordu. Saf suresinin inişini anlatan Abdullah b. Selâm rivayeti sahih çıktı; bu, Saf 5'e yeni bir olay bağı verdi (inananlar "en sevilen iş hangisi" diye sorar, orta güven).
+
+### Bell'in karşı görüşü
+
+Richard Bell (1939) uzun Mûsâ kıssalarının bugünkü biçimini Medine'nin ilk yıllarına koyar (A'râf, Yûnus, Hûd, İbrâhim, Meryem, Tâhâ, Enbiyâ, Mü'minûn, Şuarâ, Kasas, Secde, Mü'min, Fussilet, Zâriyât). Açıkça Mekke dediği üç yer Neml, Duhân ve Nâziât'tır; İsrâ 101-104 ile Necm 36-49 için "geç Mekke olabilir" der. Birçoğunun altında daha eski bir Mekke anlatımı bulunduğunu da kabul eder.
+
+- **Dayanağı:** Kafiye kırılmaları, anlatım değişiklikleri ve kıssanın Yahudilere dönük dili. Sonuncusu döngüdür: Yahudilere sesleniyorsa Medine'dir, Medine'dir çünkü Yahudilere sesleniyor.
+- **Haklıysa ne değişir?** Muhatap bağları değişmez, çünkü tarihe dayanmazlar. Mekke ile Medine karşılaştırması ise zayıflar, çünkü "Mekke" sütunundaki uzun kıssaların bir bölümü öbür sütuna geçer.
+- **Bizim tutumumuz:** Beş soyun beşi de bu surelerin hepsini Mekke'ye koyuyor. Bell'in görüşü oy kullanmıyor, karşı görüş olarak kayıtlı duruyor.
+
+### İbrâhim'in 44 bölümünde sonuç
+
+110 bağ yazıldı. 44 bölümün hepsinde en az bir muhatap bağı ayakta.
+
+| Bölümün en güçlü muhatap bağı | Mekke sureleri | Medine sureleri | Yeri tartışmalı | Toplam |
+|---|---|---|---|---|
+| Ayette açık, yüksek | 15 | 10 | 2 | 27 |
+| Orta | 8 | 4 | 1 | 13 |
+| Düşük | 2 | 2 | 0 | 4 |
+
+Mekke'de 21 bölüm karşı çıkanlara, 17 bölüm Peygamber'e, 4 bölüm Kitap ehline dönük. Medine'de 9 bölüm Kitap ehline, 6 bölüm karşı çıkanlara, dörder bölüm Peygamber'e ve inananlara dönük. Mûsâ'dan farkı şu: Medine'de de karşı çıkanlara sesleniyor, çünkü İbrâhim hem Mekkelilerin hem Kitap ehlinin sahiplendiği ata.
+
+| | Sınanan | Ayakta | Gösterilemedi | Çürüdü |
+|---|---|---|---|---|
+| Mekke sureleri | 6 | 0 | 6 | 0 |
+| Medine sureleri | 24 | 13 | 9 | 2 |
+| Yeri tartışmalı | 2 | 1 | 1 | 0 |
+
+Ayakta kalan olay bağları: kıblenin değişmesi ve Ömer'in Makām-ı İbrâhim'i namaz yeri yapma isteği (Bakara 124-134), Yahudi önderlerin Kureyş'e "siz daha doğru yoldasınız" demesi (Nisâ 54-55), müşrik ana baba için bağışlanma sorusu (Tevbe 113-114), Hâtıb'ın mektubu (Mümtehine 4-6). İki bağ da yalnız tartışmalı zincire dayanıyor (Bakara 135-141, Nisâ 163-165). Çürüyenler: Bakara 135-141'in Necran heyetiyle birlikte inmesi ve Tevbe 113'ün Ebû Tâlib ölürken inmesi.
+
 ### Açık kalan üç soru
 
 1. **Mâide ne zaman?** Buhârî'ye göre Mikdâd, Bedir günü (624) "Mûsâ'nın kavmi gibi, sen ve Rabbin gidin savaşın demeyiz" dedi. Bu söz Kur'an'da yalnız Mâide 24'te var, Mâide ise geç sayılıyor. Ya bu bölüm surenin geri kalanından eski, ya kıssa başka yoldan biliniyordu, ya da rivayetin sözü sonradan ayete göre biçimlendi.
 2. **Geç Mekke'de yurttan çıkarılma teması var mı?** İki güçlü aday aynı yönü gösteriyor. "Yurttan sürüp çıkarmak" deyimi yalnız İsrâ 76 ve 103'te, "geri döndüreceğiz" sözü yalnız Kasas 7 ve 85'te geçiyor. İkisinde de biri Mûsâ için, öteki Peygamber için söyleniyor. Tarihler daralmadan dönem bağı sayılamaz, sınanacak yeni bir varsayımdır.
-3. **Saf 5 hangi savaşa bakıyor?** Savaş yıllarına bağı ayakta (orta): bölüm savaş buyruğunun hemen ardından gelir, Kurtubî ile İbn Âşûr bağı ayrı ayrı kurar. Uhud olduğu ise gösterilemedi. Uhud'u anan anlatı geç ve zincirsizdir.
+3. **Saf 5 hangi savaşa bakıyor?** Savaş yıllarına bağı ayakta (orta): bölüm savaş buyruğunun hemen ardından gelir, Kurtubî ile İbn Âşûr bağı ayrı ayrı kurar. Sahih rivayet sureyi "en sevilen iş hangisi" sorusuna bağlar, yıl vermez. Uhud olduğu ise gösterilemedi. Uhud'u anan anlatı geç ve zincirsizdir.
 
 ## 10. Eleştirinin değerlendirmesi
 
@@ -352,7 +410,7 @@ Proje sohbetindeki altı maddelik eleştiri tek tek sınandı.
 | Mûsâ tablosu eksik: 34 sureden 13'ü var | Doğru, metinden sayıldı. Adı geçmeyen anlatımlar da katılınca envanterde 93 pasaj ve 624 ayet var |
 | Mûsâ varsayımının karşı örneği var, soru "ne kadar kaydı" olmalı | Doğru, ama yetmez. Medine'de bütün sureler Ehl-i kitaba daha çok seslenir. Kayma öteki peygamberlerle karşılaştırılmadan Mûsâ'ya özgü sayılamaz |
 | On tefsir on kanıt değil | Doğru ve ölçüldü. Ama tersi de yanlış: ayrı ayrı metinden varılan ortak okuma sıfır değildir |
-| İki listenin uyuşması güven verir (proje dosyasının ilk hâli) | Örnekle sınandı. "İlk işaret edilen peygamber Yûnus'tur" sonucunu yalnız gelenek soyu veriyor, öteki üç soyda önce başka sureler geliyor. "Adı ilk geçenler İbrâhim ve Mûsâ'dır" sonucu dört soyun üçünde tutuyor; ayet uzunluğu soyu Nâziât'ı öne koyuyor |
+| İki listenin uyuşması güven verir (proje dosyasının ilk hâli) | Örnekle sınandı. "İlk işaret edilen peygamber Yûnus'tur" sonucunu yalnız gelenek soyu veriyor, ötekilerde önce başka sureler geliyor. "Adı ilk geçenler İbrâhim ve Mûsâ'dır" sonucu üç soyda tutuyor; ayet uzunluğu soyu Nâziât'ı öne koyuyor, Muhammed Ali soyu ikisini ayırmıyor |
 | Tek bir iniş listesi seçilmeli | **Katılmıyorum.** Bütün listeler kapsama alınır, karar soyların oyuyla verilir. Tek liste yalnız ekranda bir dizim gerektiğinde kullanılır |
 | Önce tarih, sonra bağ | Doğru, araya bir adım eklendi: motifler tarihten de önce, tarihe bakılmadan işaretlenir |
 
@@ -369,13 +427,14 @@ Bunlar doğadan gelmez, karar vermek için seçilmiştir. Değiştirilirse sonu�
 ## 12. Bilinen zayıflıklar
 
 - **Kodlayan ve sınayan Claude'dur.** İki ayrı tur bile aynı modelin alışkanlıklarını paylaşır. Yukarıdaki 0,94 gibi oranlar bu yüzden iki ayrı insanın uyuşması gibi okunmamalıdır. Uzman örneklemi bunun için gereklidir.
-- **Bağların çoğunda ikinci göz yok.** Mûsâ'nın 216 bağı bir kez yazıldı ve bir kez denetlendi. Ayet işaretlerinde olduğu gibi ikinci bir tur yapılmalı.
+- **Bağların çoğunda ikinci göz yok.** Mûsâ'nın 227, İbrâhim'in 110 bağı bir kez yazıldı ve bir kez denetlendi. Ayet işaretlerinde olduğu gibi ikinci bir tur yapılmalı.
 - **"Bulunamadı" çoğu yerde "taramada görülmedi" demektir.** Arama tablosundaki 4175 "bulunamadı" kaydının 3943'inde bölümün tamamı okunmadı. Bağlardaki "yalnız şu müfessir söyler" sözü de bu sınır içinde okunmalı. Ahzâb 69'da olduğu gibi, özgün metne bakınca yeni tanık çıkabilir. Bir bağın hükmü böyle bir kayda dayanacaksa önce metin baştan sona okunur.
 - **Yeni bulunan tanıkların yalnız cümlesi okundu.** Sure başı ve sonu taraması, amaç bildiren sözcüklerle yapıldı. Başka sözle kurulan bağlar gözden kaçmış olabilir.
 - **Tam körlük yok.** Kodlayan surelerin yaygın tarihini zaten bilir.
 - **Ayet uzunluğu konudan bütünüyle bağımsız değildir.** Hüküm bildiren ayetler uzun, sahne anlatan ayetler kısadır.
 - **Sureler çoğunlukla tek parça sayılıyor.** Yalnız Bâzergân ve Sadeghi sureleri böler. Parça parça inenlerde sonuç bulanıklaşır; Ahzâb'da Hendek'i anan bölüm ile Mûsâ'yı anan bölüm aynı tarihte sayılıyor.
 - **"Mekkî" etiketi kıssadan bütünüyle bağımsız değil.** Klasik işaretlerden biri geçmiş kavimlerin anlatılmasıdır. Bu yüzden listelerden gelen tarihler "orta" güveni aşamaz.
+- **Teselli dili tarih vermez.** Aynı yatıştırıcı söz Duhâ, İnşirâh, A'râf 2, Neml 70 ve Hicr 94-99'da da var. Mekke içinde "teselli ediyor, öyleyse şu yıl" denemez [conkor-rivayet].
 - **Batılı listelerin çoğu ikinci elden alındı.** Weil'in Şuarâ ve Hicr için verdiği yer şüpheli.
 - **Tefsir metinleri dijital kopyadan okunuyor.** Basılı nüshayla karşılaştırma yapılmadı.
 

@@ -1,6 +1,6 @@
 # Vahiy zaman çizgisi: proje dosyası
 
-Sürüm 2.1, 26 Aralık 2026. Bu sürümde Mûsâ'nın 93 bölümünün hepsinin sonucu eklendi (7. bölüm). İlk sürüm `arsiv/vahiy-zaman-cizgisi-proje-ozgun-2026-12-25.md` dosyasında olduğu gibi duruyor. Neyin neden değiştiği 14. bölümde.
+Sürüm 2.2, 26 Aralık 2026. Bu sürümde İbrâhim'in 44 bölümünün sonucu eklendi, Mûsâ'nın sayıları düzeltildi (7. bölüm). İlk sürüm `arsiv/vahiy-zaman-cizgisi-proje-ozgun-2026-12-25.md` dosyasında olduğu gibi duruyor. Neyin neden değiştiği 14. bölümde.
 
 ## 1. Temel fikir
 
@@ -23,7 +23,7 @@ Sıra değiştirilmez, çünkü döngüsel akıl yürütmeyi bu sıra önler.
 1. **Listele:** Peygamberin geçtiği bütün bölümler alınır, seçme yapılmaz.
 2. **Metni oku:** Sahne, muhatap, kıssanın önü ve ardı yazılır.
 3. **Konuları işaretle:** Tarihe bakılmadan, iki ayrı turda.
-4. **Tanıkları topla:** Tefsir, rivayet ve araştırmalar tek tek kaydedilir. Bakılıp bulunamayan da yazılır. Surenin başı ve sonu da taranır, müfessirler bağı çoğu zaman orada kurar.
+4. **Tanıkları topla:** Tefsir, rivayet ve araştırmalar tek tek kaydedilir. Bakılıp bulunamayan da yazılır. Surenin başı ve sonu ile komşu ayetler de taranır, müfessirler bağı çoğu zaman orada kurar.
 5. **Tarihi belirle ve kilitle:** Kıssanın konusu kullanılmaz.
 6. **Bağı yaz:** Önce iddia ve "ne çıkarsa yanlış olur", sonra kanıt.
 7. **Sına:** Tutmayan bağ silinmez, nedeniyle birlikte kalır.
@@ -69,16 +69,18 @@ Bilinen sınırlar:
 - Ayrı indiği rivayetle bilinen bölümler ayrılır. Kıssanın konusuna bakarak bölme yapılmaz.
 - Kesin yıl bilinmiyorsa aralık yazılır.
 
-56 liste toplandı. Mushaf tertipleri ve konuya bakan listeler çıkınca dört soy kaldı: **rivayet listeleri** (geleneğe dayanır), **Nöldeke**, **Muir** ve **ayet uzunluğu** (metne dayanır). Metne dayanan üçü "kısa ayetli sure eskidir" varsayımını paylaştığı için üçe bir çoğunluk kanıt sayılmaz.
+60 liste toplandı. Mushaf tertipleri ve konuya bakan listeler çıkınca beş soy kaldı: **rivayet listeleri** (geleneğe dayanır), **Nöldeke**, **Muir**, **ayet uzunluğu** (üçü metne dayanır) ve **Muhammad Ali** (siyer olaylarına dayanır, yalnız dönem verir). Metne dayanan üçü "kısa ayetli sure eskidir" varsayımını paylaştığı için sayıca çoğunluk tek başına kanıt sayılmaz.
+
+Aşağıdaki tabloda Muhammad Ali yok, çünkü bu surelerin çoğunu aynı döneme koyup sıralarını ayırmıyor.
 
 | Bulgu | Rivayet listeleri | Metne dayanan üç soy | Durum |
 |---|---|---|---|
-| Adı ilk geçenler İbrâhim ve Mûsâ'dır (A'lâ 19) | Evet | İkisinde evet; ayet uzunluğu Nâziât'taki Mûsâ'yı öne koyuyor | Büyük ölçüde uyumlu. Mûsâ dört soyda da en başta |
+| Adı ilk geçenler İbrâhim ve Mûsâ'dır (A'lâ 19) | Evet | İkisinde evet; ayet uzunluğu Nâziât'taki Mûsâ'yı öne koyuyor | Büyük ölçüde uyumlu |
 | Adı verilmeden ilk işaret edilen Yûnus'tur (Kalem 48) | Evet | Hiçbirinde; önce Şems (Sâlih), Tîn ya da Nâziât geliyor | Yalnız geleneğe dayanıyor |
 | Tâhâ, A'râf'tan önce | Hayır | Üçünde de evet | Tartışmalı |
 | Tâhâ, Kasas'tan önce | Evet | Üçünde de evet | Uyumlu |
 
-114 surenin 40'ında soylar uyumlu, 46'sında kısmen uyumlu, 28'inde ayrışık.
+114 surenin 25'inde soylar uyumlu, 58'inde kısmen uyumlu, 31'inde ayrışık.
 
 "İlk işaret edilen peygamber Yûnus'tur" sonucu Kalem'in 2. sırada olmasına bağlıdır ve bu yer sağlam değildir. Câbirî sureyi 35. sıra dolayına taşır. Mâverdî ile Kurtubî, 48-50. ayetler için İbn Abbas ve Katâde'den Medine görüşünü aktarır. Kalem üzerine yapılan makale ise bu görüşü savunulamaz bulur.
 
@@ -110,7 +112,7 @@ Tarihler TDV İslâm Ansiklopedisi'nin maddeleriyle karşılaştırıldı. "Güv
 | 632 | Vedâ haccı | Tamamlanma | yüksek |
 | 632 | Hz. Muhammed'in vefatı |  | yüksek |
 
-Mekke yıllarının çoğu "orta" ya da "düşük". 56 liste bir araya gelince bile Mekke surelerinden yalnız Rûm ile Ankebût'un aralığı daralabildi (613-622), ötekiler 610-622 olarak kaldı. **Bir Mekke suresine tek bir yıl vermek bugünkü kanıtla mümkün değildir.** Söylenebilen, surelerin birbirine göre sırasıdır. Medine surelerinde aralık çoğunlukla birkaç yıla iniyor.
+Mekke yıllarının çoğu "orta" ya da "düşük". 60 liste bir araya gelince bile Mekke surelerinden yalnız Rûm'un aralığı daralabildi (613-622), ötekiler 610-622 olarak kaldı. **Bir Mekke suresine tek bir yıl vermek bugünkü kanıtla mümkün değildir.** Söylenebilen, surelerin birbirine göre sırasıdır. Medine surelerinde aralık çoğunlukla birkaç yıla iniyor.
 
 En çok kullanılan üç dayanak da kesin değil:
 
@@ -157,35 +159,61 @@ Dönem ve olay bağının güveni, tarihin güvenini aşamaz.
 - **Dönem bağı:** Gösterilemedi. "Sabret" öğüdü Mekke'nin bütün yıllarına uyar
 - **Yenilik:** Sıralama kesinleşmeden "ilk işaret" denemez
 
-## 7. Katman karşılaştırması: Mûsâ ile başla
+## 7. Katman karşılaştırması: Mûsâ ve İbrâhim
 
-### 93 bölümün sonucu
+### Mûsâ: 93 bölümün sonucu
 
-Mûsâ'nın, kavminin ve Firavun'un geçtiği bütün bölümler incelendi, 216 bağ yazıldı.
+Mûsâ'nın, kavminin ve Firavun'un geçtiği bütün bölümler incelendi, 227 bağ yazıldı.
 
-**Kime söylendiği biliniyor.** 93 bölümün hepsinde en az bir muhatap bulundu. 55'inde muhatabı ayetin kendisi gösteriyor, 31'inde en az iki bağımsız müfessir ya da güçlü bir işaret var, 7'sinde güven düşük.
+**Kime söylendiği biliniyor.** 93 bölümün hepsinde en az bir muhatap bulundu. 54'ünde muhatabı ayetin kendisi gösteriyor, 33'ünde en az iki bağımsız müfessir ya da güçlü bir işaret var, 6'sında güven düşük.
 
 | | Mekke sureleri (57 bölüm) | Medine sureleri (35 bölüm) |
 |---|---|---|
-| En çok kime? | Karşı çıkanlara 47, Peygamber'e 30, inananlara 8 | Kitap ehline 24, inananlara 15, Peygamber'e 8 |
-| Dönem ya da olay bağı | 25 iddiadan 1'i ayakta | 40 iddiadan 24'ü ayakta |
+| En çok kime? | Karşı çıkanlara 48, Peygamber'e 30, inananlara 8 | Kitap ehline 25, inananlara 15, Peygamber'e 8 |
+| Dönem ya da olay bağı | 27 iddiadan 2'si ayakta, ikisi de düşük güvenle | 47 iddiadan 32'si ayakta |
 
 Bir bölüm birden çok tarafa seslenebilir. Yeri tartışmalı olan Hac suresindeki tek bölüm tabloda yok; onun bir iddiası da düşük güvenle ayakta.
 
 **Hangi olay üzerine söylendiği Mekke'de bilinmiyor.** Bunun ilk nedeni tarihlerdir: Mekke surelerinin aralığı 610-622'den daralmadığı için hiçbir dönem bağı sınavı geçemiyor. Bu, bağ yok demek değildir.
 
-**Medine'de tablo daha açık, ama abartılmamalı.** Ayakta kalan 26 bağın 13'ü aynı şeyi söylüyor: kıssa, Medine'deki Yahudilerle tartışmanın parçası. Öteki on üç bağ şunlar:
+**Medine'de tablo daha açık, ama abartılmamalı.** Ayakta kalan 35 bağın 19'u aynı şeyi söylüyor: kıssa, Medine'deki Yahudilerle tartışmanın parçası. Bunların altısı belli bir konuşmaya bağlanıyor, ama hepsi hükmü tartışmalı tek bir rivayet zincirine dayandığı için güvenleri düşük. Öteki on altı bağ şunlar:
 
 - Bedir'de yenilen Kureyş, boğulan Firavun ailesine benzetiliyor (Enfâl 52-54, Âl-i İmrân 11).
+- Peygamber'in Bedir'den sonra Kaynukā çarşısında Yahudileri uyarması (yine Âl-i İmrân 11). İlk taramada bu rivayet kaçmıştı, çünkü kıssanın bir sonraki ayetinde duruyor.
 - Yahudilerin bir dava için Peygamber'i hakem yapması (Mâide 41-45, iki bölüm).
-- Savaşa çağrı (Bakara 246-248 ve Saf 5; düşük güvenle Hac 44).
+- Savaşa çağrı (Bakara 246-248 ve Saf 5; düşük güvenle Hac 44). Saf suresi ayrıca, inananların "en sevilen iş hangisi" sorusuna bağlanıyor; bu rivayet sahih.
 - Peygamber'in Medine'de incitilmesi ve özellikle Zeyneb'le evliliği üzerine söylenenler (Ahzâb 69, iki bağ).
 - Hudeybiye'de "Allah'ın elçisi" yazısına itiraz (Fetih 29; kıssa değil, Tevrat anılıyor).
-- Düşük güvenle: Peygamber'in eşleri (Tahrîm 11), Tebük seferi (Tevbe 111; kıssa değil, Tevrat anılıyor) ve Nahle'de Kur'an okunması (Ahkāf 29-32).
+- Peygamber'in eşleriyle yaşadığı kırgınlık (Tahrîm 11).
+- Düşük güvenle: Tebük seferi (Tevbe 111; kıssa değil, Tevrat anılıyor), Nahle'de Kur'an okunması (Ahkāf 29-32) ve Abdullah b. Selâm'ın Müslüman olması (Ahkāf 10).
 
 Çürüyen beş iddianın ikisi aşağıda. Öteki üçü: Bakara 135-141'in Necran heyetiyle birlikte indiği, Tevbe 111'in Akabe'de indiği ve İsrâ 8'in Medine'deki Yahudi kabilelerini anlattığı.
 
-### İlk beş durakta deneme sonucu
+### İbrâhim: 44 bölümün sonucu
+
+110 bağ yazıldı. 44 bölümün hepsinde kıssanın kime söylendiği bulundu: 27'sinde ayetin kendisi gösteriyor, 13'ünde güven orta, 4'ünde düşük.
+
+| | Mekke sureleri (25 bölüm) | Medine sureleri (16 bölüm) |
+|---|---|---|
+| En çok kime? | Karşı çıkanlara 21, Peygamber'e 17, Kitap ehline 4 | Kitap ehline 9, karşı çıkanlara 6, Peygamber'e 4, inananlara 4 |
+| Dönem ya da olay bağı | 6 iddianın hiçbiri gösterilemedi | 24 iddiadan 13'ü ayakta |
+
+Yeri tartışmalı üç bölüm (Hac suresi) tabloda yok; oradaki iki iddiadan biri düşük güvenle ayakta.
+
+**Mûsâ'dan farkı:** İbrâhim Medine'de de karşı çıkanlara anlatılıyor. Hem Mekkeliler hem Yahudilerle Hristiyanlar onu kendi ataları saydığı için aynı kıssa üç tarafa birden konuşuyor.
+
+**Belli bir olaya bağlananlar (hepsi Medine'de, orta güvenle):**
+
+- Kıblenin Kâbe'ye çevrilmesi ve Ömer'in Makām-ı İbrâhim'i namaz yeri yapma isteği (Bakara 124-134).
+- Yahudi önderlerin Kureyş'e "siz daha doğru yoldasınız" demesi (Nisâ 54-55).
+- Müşrik ana baba için bağışlanma dilenir mi sorusu (Tevbe 113-114).
+- Hâtıb'ın Mekke'ye gizlice yazdığı mektup (Mümtehine 4-6).
+
+İki iddia çürüdü: Bakara 135-141'in Necran heyeti geldiğinde ve Tevbe 113'ün Ebû Tâlib ölürken inmesi.
+
+**Rol değişti mi?** Mûsâ'daki gibi, kendi topluluğuyla ilişkisinin payı geç surelerde artıyor. Bu da ona özgü değil, bütün kıssalarda görülen genel bir değişim.
+
+### Mûsâ'nın ilk beş durağında deneme sonucu
 
 | Durak | Tarih | Kime ne söylüyor? | Bağın güveni |
 |---|---|---|---|
@@ -200,7 +228,7 @@ Yazılan 7 muhatap bağının hepsi ayakta kaldı. 5 dönem ve olay bağının h
 - **"Kamer'deki uyarı Bedir günü indi."** Hz. Âişe'den gelen sahih rivayet ayetleri Mekke'ye koyuyor. Bedir'de olan, ayetin yeniden okunması.
 - **"A'râf'ın buzağı bölümü Medine'deki Yahudilere karşı teselli."** Dört tefsirin sözü tek kaynağa, Zemahşerî'ye gidiyor ve surenin Mekke'de inmiş olmasıyla çelişiyor.
 
-### Mekke'de elçi, Medine'de önder mi?
+### Mûsâ Mekke'de elçi, Medine'de önder mi?
 
 Eski soru "rol değişti mi?" idi. Yeni soru: **ağırlık ne kadar kaydı ve bu yalnız Mûsâ'ya mı özgü?**
 
@@ -209,33 +237,34 @@ Eski soru "rol değişti mi?" idi. Yeni soru: **ağırlık ne kadar kaydı ve bu
 | Kendi topluluğuyla ilişkisi | %19 | %74 |
 | Firavun'la ve inkârcılarla karşılaşma | %31 | %5 |
 
-Ayetler iki ayrı turda işaretlendi, oranlar birbirinden en çok iki puan ayrıldı. Sonra dört sıralama soyuyla sınandı:
+Ayetler iki ayrı turda işaretlendi, oranlar birbirinden en çok iki puan ayrıldı. Sonra beş sıralama soyuyla sınandı:
 
-- **Kayma gerçek.** Dört soyun dördünde de var, Nöldeke çıkarılınca da değişmiyor.
+- **Topluluğuyla ilgili konunun artması gerçek.** Beş soyun beşinde de var, Nöldeke çıkarılınca da değişmiyor.
+- **Firavun ve inkârcılarla karşılaşmanın azalması kesin değil.** Oran düşüyor, ama metne dayanan listelerde rastlantıdan ayrılamıyor.
 - **Mûsâ'ya özgü değil.** Öteki peygamberlerin kıssalarına toplu bakınca da aynı güçte. Medine'de genel olarak elçiler daha çok kendi topluluklarıyla anlatılıyor.
 - **Mekke içinde gösterilemedi.** "610'ların başındaki Mûsâ ile 620 dolayındaki Mûsâ farklı" demek için sıralamalar yeterince uyuşmuyor. Metne dayanan listeler değişim gösteriyor, rivayet listeleri göstermiyor.
 - **Kendi topluluğuyla uğraşan Mûsâ Mekke'de de var** (A'râf ve Tâhâ'daki buzağı). Rol yeni doğmuyor, ağırlığı artıyor.
 
-**Beklenmedik bir ipucu:** Allah'ın Mûsâ'yı çağırdığı, yatıştırdığı, ona mucize ve kitap verdiği sahnelerin payı Medine'de azalıyor. Öteki peygamberlerde azalmıyor. Örneğin çağrı ve görevlendirme Mekke'de 39 ayette geçiyor, Medine'de hiç geçmiyor. Bu, şu ana kadar Mûsâ'ya özgü görünen tek değişim. Önceden sorulmuş bir soru olmadığı için ayrıca doğrulanacak.
+**Beklenmedik bir ipucu:** Allah'ın Mûsâ'yı çağırdığı, yatıştırdığı, ona mucize ve kitap verdiği sahnelerin payı Medine'de azalıyor. Öteki peygamberlerde azalmıyor. Örneğin çağrı ve görevlendirme Mekke'de 39 ayette geçiyor, Medine'de hiç geçmiyor. Bu, şu ana kadar Mûsâ'ya özgü görünen tek değişim. Aynı ölçüm İbrâhim'de yapıldı, onda da böyle bir azalma çıkmadı. Önceden sorulmuş bir soru olmadığı için ayrıca doğrulanacak.
 
 ### İlk seçki
 
-Bu tablo ilk sürümdeki 15 duraktır, hepsi sınandı. "Durum" sütunu, ilk sürümdeki mesajın tutup tutmadığını söyler. Yanındaki not muhatap bağının güvenidir. "İniş" sütunu Mısır listesidir. Sıra numaraları 56 listeyle karşılaştırıldı, hepsi doğru çıktı. Son sütundaki "sıra", dört soyun surenin yerinde uyuşup uyuşmadığını söyler.
+Bu tablo ilk sürümdeki 15 duraktır, hepsi sınandı. "Durum" sütunu, ilk sürümdeki mesajın tutup tutmadığını söyler. Yanındaki not muhatap bağının güvenidir. "İniş" sütunu Mısır listesidir. Sıra numaraları 60 listeyle karşılaştırıldı, hepsi doğru çıktı. Son sütundaki "sıra", beş soyun surenin yerinde uyuşup uyuşmadığını söyler.
 
 | İniş | Nöldeke | Yer | Bu katmanda ne var? | İlk sürümdeki mesaj | Durum | Sıra |
 |---|---|---|---|---|---|---|
 | 3 | 23 | Müzzemmil 15-16 | Adsız elçi, Firavun'un sonu | Karşı çıkanın sonu belli | Denendi, tuttu | ayrışık |
-| 8 | 19 | A'lâ 18-19 | Adı ve sayfaları | Mesaj öncekilerle aynı | Denendi, tuttu | uyumlu |
+| 8 | 19 | A'lâ 18-19 | Adı ve sayfaları | Mesaj öncekilerle aynı | Denendi, tuttu | kısmen uyumlu |
 | 23 | 28 | Necm 36-49 | Sayfaların içeriği | Herkes kendi yükünü taşır | Denendi, tuttu | kısmen uyumlu |
-| 37 | 49 | Kamer 41-42 | Firavun'un yalanlaması | Mekkelilere uyarı | Denendi, tuttu | uyumlu |
+| 37 | 49 | Kamer 41-42 | Firavun'un yalanlaması | Mekkelilere uyarı | Denendi, tuttu | kısmen uyumlu |
 | 39 | 87 | A'râf 103-171 | Büyücüler, baskı, deniz, buzağı | Baskı altında sabır | Kısmen; asıl mesaj uyarı | ayrışık |
-| 45 | 55 | Tâhâ 9-98 | Ateş, korku, dua, kardeş desteği | Ağır yük altındaki elçiye teselli | Tuttu, orta. Peygamber'e anlatıldığı ayette açık, teselli beş müfessirin sözü | kısmen uyumlu |
-| 47 | 56 | Şuarâ 10-68 | Tartışma ve kurtuluş | İnanmıyorlar diye kendini tüketme | Tuttu, orta. Mekkelilere uyarı yönü ayette açık | uyumlu |
+| 45 | 55 | Tâhâ 9-98 | Ateş, korku, dua, kardeş desteği | Ağır yük altındaki elçiye teselli | Tuttu, orta. Peygamber'e anlatıldığı ayette açık, teselli beş müfessirin sözü | ayrışık |
+| 47 | 56 | Şuarâ 10-68 | Tartışma ve kurtuluş | İnanmıyorlar diye kendini tüketme | Tuttu, orta. Mekkelilere uyarı yönü ayette açık | kısmen uyumlu |
 | 49 | 79 | Kasas 3-46 | Bebeklik, kaçış, Medyen, dönüş | Yurdundan ayrılan geri döner | Tuttu, orta. Bağ surenin 85. ayetinde kuruluyor. Hangi yıl olduğu gösterilemedi | ayrışık |
 | 51 | 84 | Yûnus 75-93 | Az sayıda inanan, Firavun'un bedeni | Az kişinin inanması yenilgi değil | Kısmen, orta. Asıl mesaj Mekkelilere uyarı | ayrışık |
 | 60 | 78 | Mü'min 23-54 | Öldürme planı, gizli inanan adam | Koruyan biri çıkabilir | Kısmen, orta. İnananlara yardım sözü var, "koruyan biri" bizim yorumumuz | kısmen uyumlu |
 | 63 | 61 | Zuhruf 46-56 | Firavun'un servetle övünmesi | Zenginlik elçiliğin ölçüsü değil | Tuttu, orta | uyumlu |
-| 69 | 69 | Kehf 60-82 | Bilge kul ile yolculuk | Olayların görünmeyen yüzü | Kısmen, düşük. İki müfessire göre yoksullara tepeden bakanlara cevap | uyumlu |
+| 69 | 69 | Kehf 60-82 | Bilge kul ile yolculuk | Olayların görünmeyen yüzü | Kısmen, düşük. İki müfessire göre yoksullara tepeden bakanlara cevap | kısmen uyumlu |
 | 87 | 91 | Bakara 49-74 | İsrâiloğullarının geçmişi | Muhatap artık Medine'deki Yahudiler | Tuttu, yüksek. Dönem bağı da ayakta (orta) | uyumlu |
 | 90 | 103 | Ahzâb 69 | Mûsâ'nın incitilmesi | Muhatap artık Müslümanların kendisi | Tuttu, yüksek. Dönem ve olay bağı da ayakta (orta) | uyumlu |
 | 112 | 114 | Mâide 20-26 | Savaştan kaçınan topluluk | Topluluk sorumluluğu | Kısmen, orta. Yahudilere atalarının Mûsâ'yı yalnız bıraktığı hatırlatılıyor; Müslümanlar Bedir'de bu kıssayı örnek almış | uyumlu |
@@ -258,6 +287,7 @@ Kaynak listesi artık bu dosyada değil, `kaynaklar` tablosunda tutuluyor: şu a
 - **Fikir yeni değil, boşluk yöntemde.** Türkiye'de kıssaları siretle birlikte okuyan çok sayıda tez ve makale var. Mûsâ, İbrâhim, Nûh, Yûsuf ve Dâvûd ayrı ayrı çalışılmış.
 - **Döngü sorunu literatürde de var.** Tâhâ, içindeki hicret temasına bakılarak Habeşistan göçüne tarihlenmiş, sonra bu göçü anlattığı söylenmiş.
 - **En güçlü rakip açıklama:** Mûsâ sahnelerinin seçimi, tarihle değil surenin kendi konusuyla da açıklanabiliyor (Arafat).
+- **Karşı görüş:** Bell (1939) uzun Mûsâ kıssalarının bugünkü biçimini Mekke'ye değil, Medine'nin ilk yıllarına koyuyor. Haklıysa kıssaların kime söylendiği değişmez, ama Mekke ile Medine karşılaştırması zayıflar. Tarihi büyük ölçüde kıssanın Yahudilere dönük dilinden çıkardığı için oy kullanmıyor.
 - **Mekke ve Medine'deki iki Mûsâ:** Sinai, Medine'de Mûsâ'nın yasa koyan ve topluluk yöneten önder olarak öne çıktığını yazmış. Projenin sorusu bunu ilk kez söylemek değil, ölçmek.
 
 ## 9. Açık sorular
@@ -305,10 +335,11 @@ Kaynak listesi artık bu dosyada değil, `kaynaklar` tablosunda tutuluyor: şu a
 | Kıssaların tam listesi | Tamam |
 | Yöntem, kayıt biçimi, denetim araçları | Tamam, Mûsâ'nın bütün bölümlerinde denendi |
 | Mûsâ ayetlerinin konulara göre işaretlenmesi | İki tur tamam |
-| Mûsâ'nın 93 bölümünde tanık ve bağ | İlk tur tamam: 480 tanık, 216 bağ. İkinci tur ve uzman gözü gerekli |
-| Sıralama listeleri | 56 liste sistemde, tarihler ve kayma bunlarla ölçüldü. Bell ve Hirschfeld aranıyor |
+| Mûsâ'nın 93 bölümünde tanık ve bağ | İlk tur tamam: 813 tanık, 227 bağ. İkinci tur ve uzman gözü gerekli |
+| İbrâhim'in 44 bölümünde tanık ve bağ | İlk tur tamam: 252 tanık, 110 bağ. İkinci tur ve uzman gözü gerekli |
+| Sıralama listeleri | 60 liste sistemde, tarihler ve kayma bunlarla ölçüldü |
 | Kitap ve makale taraması | İlk tur tamam, tam metin okuması sürüyor |
-| Öteki peygamberler | Tanıkların çoğu toplandı, bağlar yazılmadı. Sırada İbrâhim var |
+| Öteki peygamberler | Tanıkların çoğu toplandı, bağlar yazılmadı. Sırada Nûh var |
 | 114 surenin tarih aralığı | Tamam. Mekke sureleri için yıl verilemiyor |
 | Uzman kontrolü | Başlamadı, bir tefsir uzmanı gerekli |
 

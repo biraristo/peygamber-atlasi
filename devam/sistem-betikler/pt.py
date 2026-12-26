@@ -21,5 +21,5 @@ def tanik(L):
         o.append(dict(tanik_id=f"T-sistem-{n:04d}",pasaj_id=p,katman=kt,kaynak_id=KY[k],yer=a+" tefsiri",asil_metin=kes(k,a,b,s),turkce=tr,soz_kimin=soz,kok=kok,yon=yo,okuma="cumle-okundu",**{"not":nt}))
     return o
 def tan(t):
-    ad=lambda x:"T-okuma-%04d"%int(x[1:]) if x[0]=="o" else "T-sistem-%04d"%int(x[1:]) if x[0]=="s" else "T-musa-%04d"%int(x[1:]) if x[0]=="m" else "T-kissa-%04d"%int(x)
+    ad=lambda x:"T-okuma-%04d"%int(x[1:]) if x[0]=="o" else "T-sistem-%04d"%int(x[1:]) if x[0]=="s" else "T-musa-%04d"%int(x[1:]) if x[0]=="m" else "T-yayin-%04d"%int(x[1:]) if x[0]=="y" else "T-kissa-%04d"%int(x)
     return ";".join(ad(x) for x in t.split())

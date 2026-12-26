@@ -1,43 +1,48 @@
 # Devam notu: kıssa verisi (veri kolu)
 
-Son güncelleme: 26 Aralık 2026, 08.15 (UTC). Bu notu okuyan yeni oturum işe buradan devam edebilir.
+Son güncelleme: 26 Aralık 2026, 08.35 (UTC). Bu notu okuyan yeni oturum işe buradan devam edebilir.
 
 ## Bu kol ne yapar?
 
-Kur'an'daki bütün peygamber kıssalarının ve göndermelerinin tam dökümünü tutar. Her parça için tefsirlerden iniş sebebi, tarih, koşul ve "neden bu kıssa burada" açıklamasını toplar. Bir şey bulunamazsa bunu da açıkça yazar. Bağ ve tarih tablolarını yazmaz, onlar yöntem kolunundur. Site ya da tasarım yapmaz. `vahiy-zaman-cizgisi-proje.md` dosyasını değiştirmez. Bütün içerik Türkçedir. Tablo kuralları: `sistem/sema/sema.md`.
+Kur'an'daki bütün peygamber kıssalarının ve göndermelerinin tam dökümünü tutar. Her parça için tefsirlerden iniş sebebi, tarih, koşul ve "neden bu kıssa burada" açıklamasını toplar. Bir şey bulunamazsa bunu da açıkça yazar. Bağ ve tarih tablolarını yazmaz, onlar yöntem kolunundur. Site ya da tasarım yapmaz. `vahiy-zaman-cizgisi-proje.md` dosyasını değiştirmez. Bütün içerik Türkçedir. Tablo kuralları: `sistem/sema/sema.md`. Yöntem kolu T ve R numaralarına bağ verdi: var olan numaraların anlamı değişmez, kayıt dosyalarının yalnız sonuna satır eklenir.
 
 ## Bitenler
 
-- 439 parça (93'ü Mûsâ), 24 tefsirden toplanan tanıklar, 139 rivayet ve "arandı, bulunamadı" kayıtları. Dosyalar: `sistem/veri/*.veri.csv`, ek listeler `veri/*.csv`.
-- Denetim (26 Aralık 08.05): bu kolun dosyalarında 0 hata.
+- 439 parça, 3.009 tanık, 139 rivayet, 6.962 "arandı" kaydı. Dosyalar: `sistem/veri/*.veri.csv`, ek listeler `veri/*.csv`.
+- **Derveze'nin tefsiri** (*et-Tefsîrü'l-hadîs*, kaynak `derveze-hadis`, kısa kod `DZ`): kıssa geçen bölümler okundu ve işlendi. Mûsâ'nın 93 parçasının 93'ü, öbür peygamberlerin de neredeyse tümü bitti. İki istisna aşağıda.
+- 23 rivayetin sahihlik hükmü Mevsûa'nın dipnotlarından tamamlandı. Rivayet hükümleri: 30 sahih, 8 hasen, 16 zayıf, 19 ihtilaflı, 66 hüküm bulunamadı.
 
-## Yarım kalan: Derveze'nin tefsiri
+## Yarım kalan
 
-İzzet Derveze'nin *et-Tefsîrü'l-hadîs*'i tanık olarak işleniyor (kaynak `derveze-hadis`, kısa kod `DZ`). Açık metin: https://shamela.ws/book/23603 (yaklaşık 4.960 sayfa).
+1. **Baştan sona okunmayan iki Derveze bölümü:** 7:138-162 (s. 464-517, Tevrat ile İncil üzerine uzun ara yazı) ve 9:29-35 (s. 403-415, cizye hükümleri). Kıssayla ilgili kısımları okundu, ama bu yüzden "bölüm okundu" işareti taşımazlar.
+2. **Derveze'den kaydı olmayan 25 parça** (bölümleri okundu, satırı yazılmadı): 2:87 Îsâ, 4:54 İbrâhim, 4:156 Îsâ, 6:84-90'daki 14 peygamber, 6:155 Îsâ, 7:111 Hârûn, 14:39 İshak, 21:71-73 (Lût, İshak, Yakub), 29:31 İbrâhim. Bağ yoksa "bulunamadı" satırı yazılmalı.
+3. **Mukaddimenin üç bulgusu kayda geçmedi:** (a) S. 146: Mûsâ ve İsrâiloğulları kıssalarının uzunluğunun hikmeti Hicaz'daki büyük Yahudi toplulukları olabilir. (b) S. 162-178: Kıssaları dinleyenler zaten biliyordu, kıssalar öğüt için geldi. (c) S. 13, 19-20: Bütün surelerin doğru iniş sırasını belirlemek mümkün değildir.
+4. **206 komşu rivayet okunmadı:** kıssaların 2 ayet öncesi ile 3 ayet sonrasında Mevsûa'nın iniş rivayeti verdiği yerler. Liste: `veri/calisma/veri/komsu_nuzul_206.txt`. Bir ayet için okuma: `python3 betik/mvnuz.py "2 76 Arapça-anahtar"`.
+5. **İsteğe bağlı:** Süyûtî, *el-İtkān* 6/2336'da İbn İshak ile Muhammed b. Ebû Muhammed yolunu bütünüyle "iyi yol, isnadı hasen" sayar (Mevsûa dipnotları: 2:99, 2:100, 5:18, 5:19, 9:74). Bu yoldan gelen yaklaşık dokuz rivayetin `hukmu_veren` alanına eklenebilir. Bu bilgi yöntem kolundan geldi, burada doğrulanmadı.
 
-- 178 parçaya 399 tanık yazıldı: T-okuma-0554 ile T-okuma-0952 arası.
-- Mûsâ'da 93 parçanın 64'ü bitti. **Kalan 29:** 5:12-13, 5:20-26, 5:41-45, 5:60, 5:66-68, 9:111, 14:5-8, 16:118, 16:124, 18:60-82, 21:48-50, 23:45-49, 32:23-25, 40:23-46, 40:53-55, 41:45, 42:13, 42:51, 43:46-56, 44:17-33, 45:16-17, 46:10, 46:12, 46:29-32, 48:29, 51:38-40, 52:1, 57:16. (5:41-45 iki parçadır.)
-- Öbür peygamberlerde 232 parçaya henüz bakılmadı. Okunup da bir şey bulunmayan parça için ayrıca "bulunamadı" satırı yazılmalı.
-- Okundu ama kayda geçmedi: mukaddime. Üç bulgu var. (1) S. 146: Mûsâ, Firavun ve İsrâiloğulları kıssalarının öbürlerinden uzun gelmesinin hikmeti, Hicaz'daki büyük Yahudi topluluklarının varlığı ve bu çevreyle sıkı bağı olabilir. (2) S. 162-178: Kıssaları dinleyenler zaten biliyordu; kıssalar hikâye için değil öğüt için geldi. (3) S. 13 ve 19-20: Bütün surelerin doğru iniş sırasını belirlemek mümkün değildir; beş sureyi içeriğine bakarak Mekkî saydı, Medenî sırayı kendi gerekçeleriyle yeniden dizdi.
-- Yalnız bir bölümü okunduğu için "bölüm okundu" sayılmayan yer: 7:138-162 (s. 445-463 okundu, 463-516 Tevrat ve İncil üzerine uzun bir ara yazıdır).
+## Derveze'den öne çıkanlar
 
-## Yöntem kolu için bulgular (Mûsâ bağlarını etkiler)
+Hepsi `taniklar.veri.csv` içinde, alıntısıyla. "Döngüsel" sözü, tarihi ya da olayı ayetin kendi içeriğinden çıkardığı anlamına gelir.
 
-1. **7:163-171'i Medenî sayar.** 163-170 için rivayet ile içeriği birlikte kullanır, 171 yalnız kendi çıkarımıdır. 007-103-171-musa parçası bu durumda Mekkî ile Medenî ayetleri birlikte taşır. 7:157-158'i ise Mekkî sayar.
-2. **"Neden en çok Mûsâ?"** Cevabı: Hicaz'daki Yahudi toplulukları (mukaddime s. 146; 73:15, 87:18, 7:163).
-3. **2:49:** Aynı kıssa Mekke'de Araplara örnek, Medine'de Yahudilere kınamadır.
-4. **Açık "neden Mûsâ" cevapları:** 4:153 (gökten kitap isteği ataların isteğine bağlanır), 61:5 (savaş sözünü tutmayanlar, Ahzâb 69 ile eş sayılır), 28:76 (Mekkelilerin geçim kaygısı), 2:108, 2:211, 11:96-99 (önderlerin peşinden giden halk), 27:14 (bile bile inkâr).
-5. **Karşı açıklama, 28:3-46:** Surenin doğrudan kıssayla başlamasını birinin Mûsâ'nın gençliğini sormasına bağlar; kıssanın kendisi için anlatılmış olabileceğini de söyler. Rivayeti yoktur, döngüseldir.
-6. **Medenî rivayetlerini içeriğe bakarak geri çevirdiği ayetler:** 6:91, 10:94-96, 11:17, 19:58, 26:197. Hepsi döngüsel diye işaretlendi.
-7. **Bazı sebep rivayetlerini metne uymaz bulur:** 2:108, 3:84, 3:187, 6:91, 7:157, 28:47, 53:33.
-8. Sure sırası kısmen içeriğe dayanır; bu yüzden onun sıralaması ve dönem yargıları bağımsız tarih kanıtı sayılmamalıdır.
+- **Tekrar ilkesi (5:110):** Bir kıssa yineleniyorsa yeni bir vesile vardır. Sebe' 10-14 için de aynı şeyi söyler.
+- **Ankebût 16-27:** İbrâhim'i öldürme planı ile "Rabbime hicret ediyorum" sözünü Kureyş'in Peygamber'i öldürme planına ve hicret hazırlığına bağlar.
+- **Enbiyâ dizisi:** Hatice ile Ebû Tâlib'in ölümünden sonraki baskıya bağlar (tahmin).
+- **Zuhruf 57:** İbnü'z-Ziba'râ rivayetini sıra çelişkisi yüzünden reddeder.
+- **Yûsuf ve Zülkarneyn:** Soruyu Yahudilerin sorduğu rivayetini reddeder, soranların Müslümanlar olduğunu düşünür.
+- **Bakara 124-129:** Kıblenin değişmesine bağlar. **Bakara 243:** savaştan çekinen Müslümanlara bağlar.
+- **Âl-i İmrân 33-64:** Necran heyetini 2. yılın sonuna, Bedir ile Uhud arasına koyar; fetihten sonraki ahitnameyi ikinci bir geliş sayar.
+- **Nisâ 171:** Necran heyeti rivayetini reddeder.
+- **Mümtehine 4-6:** Hâtıb'ın mektubuna ve fetih öncesine (8. yıl) bağlar, sıra rivayetlerine uymaz.
+- **Tevbe 113-114:** Ebû Tâlib rivayetini zaman uzaklığı yüzünden kabul etmez.
+- **Mûsâ:** 7:163-171'i Medenî sayar. Mâide'nin Yahudilerle ilgili bölümlerini Hendek'ten önceye koyar. Hadîd 16'yı fetihten sonraya koyar, bu İbn Mes'ûd'un verdiği erken tarihle çelişir. Kehf 60-82'nin bağını zayıf bulur. Mûsâ'nın çokluğunu Hicaz'daki Yahudi topluluklarıyla açıklar.
+- Sure sırası kısmen içeriğe dayanır. Bu yüzden sıralaması bağımsız tarih kanıtı sayılmamalıdır.
 
 ## Sıradaki adım
 
-1. Kalan sayfaları indir, 29 Mûsâ parçasını bitir.
-2. Mukaddimeyi kaydet.
-3. Öbür peygamberleri oku.
-4. Betikleri çalıştır, denetle, bu notu güncelle.
+1. 25 parçanın satırlarını yaz, mukaddimeyi kaydet.
+2. Kalan iki bölümü bitir.
+3. 206 komşu rivayeti oku, ilgili olanları kaydet.
+4. `cikti/bul_onbellek.json` içindeki `DZ|` anahtarlarını yalnız bölüm sınırları değişirse sil. `kayit.py`, `yaz_pasaj.py`, `durum.py` ve denetimi çalıştır, bu notu güncelle, yöntem koluna haber ver.
 
 ## Yeniden kurma
 

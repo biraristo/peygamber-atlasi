@@ -13,7 +13,7 @@ def ekle(ad,an,yeni):
     s,r=oku(ad); k={y[an] for y in yeni}
     for y in yeni: assert set(y)<=set(s),(ad,set(y)-set(s))
     yaz(ad,s,[x for x in r if x[an] not in k]+[{**dict.fromkeys(s,""),**y} for y in yeni])
-ekle("kaynaklar.sistem.csv","kaynak_id",getattr(m,"KY",[])); ekle("siyer_olaylari.sistem.csv","olay_id",m.OL); ekle("rivayetler.sistem.csv","rivayet_id",m.RV); ekle("taniklar.sistem.csv","tanik_id",tanik(L)); ekle("tarihler.sistem.csv","tarih_id",getattr(m,"TR",[]))
+ekle("kaynaklar.sistem.csv","kaynak_id",getattr(m,"KY",[])); ekle("kosullar.sistem.csv","kosul_id",getattr(m,"KO",[])); ekle("siyer_olaylari.sistem.csv","olay_id",m.OL); ekle("rivayetler.sistem.csv","rivayet_id",m.RV); ekle("taniklar.sistem.csv","tanik_id",tanik(L)); ekle("tarihler.sistem.csv","tarih_id",getattr(m,"TR",[]))
 s,r=oku("baglar.sistem.csv"); z=[]
 for p,a,mu,day,gv,so,t,k,idd,ger,yo in m.MU: z.append((p,0,a,dict(duzey="muhatap",muhatap=mu,iddia=idd,dayanak=day,taniklar=tan(t),karsi_taniklar=tan(k),sonuc=so,guven=gv,gerekce=ger,yanlis_olur=yo)))
 for d in m.DO: z.append((d["p"],1,d["r"],dict(duzey=d["d"],muhatap=d["m"],iddia=d["id"],dayanak=d["day"],taniklar=tan(d["t"]),karsi_taniklar=tan(d["k"]),tarih_id=d["tr"],kosul_id=d["h"] if d["h"][:2]=="KS" else "",olay_id=d["h"] if d["h"][:2]=="O-" else "",baska_donemler=d["bd"],ayirt_edici_oge=d["ae"],yanlis_olur=d["yo"],rakip_aciklama=d["ra"],on_kayit=G_ if d["s"]=="ayakta" else "",sonuc=d["s"],guven=d["g"],gerekce=d["ger"])))

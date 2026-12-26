@@ -7,7 +7,7 @@ Bu iş kitapları, makaleleri, tezleri ve araştırma sitelerini tarar. İşe ya
 ## Kullanıcının isteği
 
 - Konudaki her site, kitap ve makale taranacak, okunacak, yararlı olan sisteme eklenecek. Kolaya kaçılmayacak, acele yok, içerik Türkçe.
-- Son isteği (26 Aralık, 10:04): "Sen bul o kitapları ya. Bende yok hiçbiri. İstesem de satın alamıyorum". Yani `temin-listesi.md` içindeki kitapların yasal açık kopyaları aranacak. **Bu arama daha yapılmadı.**
+- Son isteği (26 Aralık, 10:04): "Sen bul o kitapları ya. Bende yok hiçbiri. İstesem de satın alamıyorum". Yani `temin-listesi.md` içindeki kitapların yasal açık kopyaları aranacak. Arama sürüyor; ilk sonuçlar `kaynak-taramasi/acik-tezler.md` dosyasında.
 
 ## Biten
 
@@ -33,7 +33,7 @@ Bu iş kitapları, makaleleri, tezleri ve araştırma sitelerini tarar. İşe ya
 
 ## Sıradaki adım
 
-1. `temin-listesi.md` içindeki her kitap için yasal açık kopya ara: yayıncı, yazarın sayfası, üniversite arşivi, KURAMER, İSAM. Bulunmayan için ücretsiz yol yaz (kütüphane, ödünç, aynı yazarın açık tezi veya makalesi).
+1. Kitapların yerine geçecek açık tezler bulundu: `kaynak-taramasi/acik-tezler.md`. Sırayla indir ve oku (önce Akay, Gözeler, Demirci, Japarakunov, Sipahioğlu, Çonkor, Çalışkan). İndirmek için ortamın ağ iznine dspace.ankara.edu.tr, openaccess.marmara.edu.tr, acikerisim.fsm.edu.tr, openaccess.29mayis.edu.tr eklenmeli.
 2. Bulunanları oku, kayda geçir, kullanıcıya hangisi bulundu hangisi bulunamadı açıkça söyle.
 3. Yarım kalan okumalara yukarıdaki sırayla devam et.
 4. Yöntem işine dört konuda özet gönder: surelerin tarihleme ölçüleri; sebep rivayetlerinin tarih değeri; kıssa ile siret bağına itirazlar; bir peygamberin anlatımının döneme göre değişimini ölçen çalışmalar.
