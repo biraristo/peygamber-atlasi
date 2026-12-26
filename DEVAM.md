@@ -16,7 +16,7 @@
 ## Sıradaki adımlar
 
 1. `python3 sistem/araclar/sistem.py denetle` çalıştır. Bu not yazılırken 0 hata vardı.
-2. **Ayetler indiğinde neler yaşandığını** (`donem_resmi` tablosu) Mûsâ, İbrâhim ve Nûh için de yaz. Yûsuf örnektir.
+2. **Önceki araştırmaların sonuçlarını** her peygamberde önce topla, sonra bizim sınamamızla karşılaştır. İlk dört peygamberin tablosu proje dosyasının 8. bölümünde.
 3. **Îsâ'nın bağlarını yaz,** sonra ötekiler, birer birer. Yol `devam/sistem.md` içinde, "Bir peygamber için sıra" başlığında.
 4. Corpus Coranicum'un kalan surelerini oku, sonra `kaynak-taramasi/acik-tezler.md` içindeki tezlere geç. Tam sıra `devam/yayinlar.md` içinde.
 5. 206 komşu rivayeti oku (`devam/kissalar.md`).

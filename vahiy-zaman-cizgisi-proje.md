@@ -1,6 +1,6 @@
 # Vahiy zaman çizgisi: proje dosyası
 
-Sürüm 2.3, 26 Aralık 2026. Bu sürümde Nûh'un 34, Yûsuf'un 3 bölümünün sonucu ve ayetler indiğinde neler yaşandığını gösteren ilk tablo eklendi (7. bölüm). İlk sürüm `arsiv/vahiy-zaman-cizgisi-proje-ozgun-2026-12-25.md` dosyasında olduğu gibi duruyor. Neyin neden değiştiği 14. bölümde.
+Sürüm 2.3, 26 Aralık 2026. Bu sürümde Nûh'un 34, Yûsuf'un 3 bölümünün sonucu, ayetler indiğinde neler yaşandığını gösteren tablo (7. bölüm) ve önceki araştırmaların sonuçlarının karşılaştırması (8. bölüm) eklendi. İlk sürüm `arsiv/vahiy-zaman-cizgisi-proje-ozgun-2026-12-25.md` dosyasında olduğu gibi duruyor. Neyin neden değiştiği 14. bölümde.
 
 ## 1. Temel fikir
 
@@ -44,7 +44,7 @@ Veriler `sistem/veri/` klasöründe, birbirine bağlı 20 tabloda tutulur. Tablo
 | Rivayetler, tanıklar, aramalar | Kim ne demiş, kimden almış, nerede bakılıp bulunamamış |
 | Siyer olayları, koşullar | 610-632 arası olaylar ve o günlerin durumu |
 | Tarihler, bağlar | Kilitli tarihler ve sınanmış bağlar |
-| Dönem resmi | Ayetler indiğinde neler yaşanıyordu, hangisi kıssayla ilgili, hangisi değil. Şimdilik yalnız Yûsuf için dolu |
+| Dönem resmi | Ayetler indiğinde neler yaşanıyordu, hangisi kıssayla ilgili, hangisi değil. Mûsâ, İbrâhim, Nûh ve Yûsuf için dolu |
 | Motifler, ayet işaretleri | Hangi ayette ne anlatılıyor |
 | Kaynaklar, kaynak bağları | Eserler, ne kadarının okunduğu, kimin kimden aktardığı |
 
@@ -328,7 +328,16 @@ Kaynak listesi artık bu dosyada değil, `kaynaklar` tablosunda tutuluyor: şu a
 
 ### Bu alanda daha önce söylenenler
 
-- **Fikir yeni değil, boşluk yöntemde.** Türkiye'de kıssaları siretle birlikte okuyan çok sayıda tez ve makale var. Mûsâ, İbrâhim, Nûh, Yûsuf ve Dâvûd ayrı ayrı çalışılmış.
+Fikir yeni değil. Kıssaları Peygamber'in hayatıyla birlikte okuyan çok sayıda kitap, tez ve makale var. Aşağıdaki tablo onların vardığı sonuçları bizim sınamamızla yan yana koyuyor. (ö) yalnız özeti görülen çalışmayı gösterir; ötekilerin çoğunda da yalnız ilgili bölümler okundu.
+
+| Peygamber | Araştırmacıların birleştiği nokta | Ayrıldıkları nokta | Bizim sınamamız |
+|---|---|---|---|
+| Mûsâ | Mekke'de Firavun'a karşı duran elçi: Peygamber'e teselli, Mekkelilere uyarı (Mürsel ve Topyay, Bâbâalî ve arkadaşları, Sinai). Medine'de İsrâiloğulları'yla uğraşan önder (Sinai, Ünsal, Kelbâsî, Rayhan (ö)) | Tâhâ'yı Habeşistan göçüne bağlayanlar var (Ünsal, Sâniî ve İsmâilî). Arafat sahne seçimini tarihle değil surenin konusuyla açıklar | Muhataplar uyuşuyor. Topluluğun payı Medine'de gerçekten artıyor, ama öteki peygamberlerde de artıyor. Habeşistan bağı gösterilemedi |
+| İbrâhim | Mekke'de putlara karşı çıkan, Medine'de Kâbe'yi yapan ve topluluğa önder olan ata (Nîlsâz ve Celâlî, Soylu (ö), Gimaeva (ö)). Bakara'daki Kâbe bölümü kıbleyle ilgili (Stefanidis'in aktardığı Neuwirth) | Kocaer (ö) sahneleri Mekke'nin beş aşamasına dağıtır | Kıble bağı ayakta (orta). Mekke'nin içinde aşama gösterilemedi |
+| Nûh | Karşı çıkanlara uyarı, inananlara sabır (Küçükvar (ö)) | Erdoğan gemiyi hicrete hazırlık sayar; önceki çalışmalarda böyle bir bağ kurulmadığını kendisi yazar. Mevdûdî Nûh suresini ilk yıllara, Câbirî çok sonraya koyar | Uyarı ve sabır tutuyor. Hicret gösterilemedi. Yoksulları kovma isteğiyle bağ ayakta (orta) |
+| Yûsuf | Peygamber'in örneği; baskı altındakileri yüreklendirir (Rizk, Cuciniello, Akbar, Dönmez) | Yıl: boykot (Dönmez), boykottan önce (Sipahioğlu), öldürme planı ya da Hüzün Yılı (Döner ve Aldanma), geç Mekke ve göçe hazırlık (Akbar) | Örnek ve teselli tutuyor (orta). Önerilen yılların hiçbiri gösterilemedi |
+
+**Hepsinden çıkan sonuç:** Araştırmacılar kıssanın kime ve ne için anlatıldığında büyük ölçüde birleşiyor. Hangi yıl ya da olay üzerine anlatıldığında ayrılıyorlar. Yıl verenlerin çoğu tarihi kıssanın içeriğinden çıkarıyor. Aynı içerikten farklı yılların çıkması bu yolun güvenilmez olduğunu gösteriyor; Sipahioğlu ile Çonkor da Mevdûdî'nin tarihlerinde bu sorunu göstermiş.
 - **Döngü sorunu literatürde de var.** Tâhâ, içindeki hicret temasına bakılarak Habeşistan göçüne tarihlenmiş, sonra bu göçü anlattığı söylenmiş.
 - **En güçlü rakip açıklama:** Mûsâ sahnelerinin seçimi, tarihle değil surenin kendi konusuyla da açıklanabiliyor (Arafat).
 - **Karşı görüş:** Bell (1939) uzun Mûsâ kıssalarının bugünkü biçimini Mekke'ye değil, Medine'nin ilk yıllarına koyuyor. Haklıysa kıssaların kime söylendiği değişmez, ama Mekke ile Medine karşılaştırması zayıflar. Tarihi büyük ölçüde kıssanın Yahudilere dönük dilinden çıkardığı için oy kullanmıyor.
@@ -383,7 +392,7 @@ Kaynak listesi artık bu dosyada değil, `kaynaklar` tablosunda tutuluyor: şu a
 | İbrâhim'in 44 bölümünde tanık ve bağ | İlk tur tamam: 356 tanık, 110 bağ. İkinci tur ve uzman gözü gerekli |
 | Nûh'un 34 bölümünde tanık ve bağ | İlk tur tamam: 292 tanık, 85 bağ. İkinci tur ve uzman gözü gerekli |
 | Yûsuf'un 3 bölümünde tanık ve bağ | İlk tur tamam: 70 tanık, 17 bağ. İkinci tur ve uzman gözü gerekli |
-| Ayetler indiğinde neler yaşanıyordu? | Yûsuf için yazıldı. Mûsâ, İbrâhim ve Nûh için yazılmadı |
+| Ayetler indiğinde neler yaşanıyordu? | Mûsâ, İbrâhim, Nûh ve Yûsuf'un bütün bölümleri için yazıldı |
 | Sıralama listeleri | 60 liste sistemde, tarihler ve kayma bunlarla ölçüldü |
 | Kitap ve makale taraması | İlk tur tamam, tam metin okuması sürüyor |
 | Öteki peygamberler | Tanıkların çoğu toplandı, bağlar yazılmadı. Sırada Îsâ var |

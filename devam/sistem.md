@@ -10,7 +10,7 @@ Yöntemi ve veri altyapısını kurar, kıssaların kime söylendiğini (bağlar
 
 - **Yöntem kitabı, şema, denetim aracı, sınama aracı, veritabanı** kuruldu.
 - **Mûsâ:** 93 bölüm, 227 bağ. **İbrâhim:** 44 bölüm, 110 bağ. **Nûh:** 34 bölüm, 85 bağ. **Yûsuf:** 3 bölüm, 17 bağ. Hepsi yöntem kitabının 9. ve proje dosyasının 7. bölümünde anlatılıyor.
-- **Dönem resmi tablosu** (`donem_resmi.sistem.csv`): ayetler indiğinde neler yaşandığını, kıssayla ilgisi gösterilemeyenleri de katarak yazar. Yûsuf için 17 satır var. Proje sahibi bu geniş bakışı istedi; Mûsâ, İbrâhim ve Nûh için henüz yazılmadı.
+- **Dönem resmi tablosu** (`donem_resmi.sistem.csv`): ayetler indiğinde neler yaşandığını, kıssayla ilgisi gösterilemeyenleri de katarak yazar. Mûsâ, İbrâhim, Nûh ve Yûsuf için dolu. Yûsuf'un satırları `yusuf_bag.py` içinde, ötekiler `resim.py <peygamber>` ile üretilir: sınanmış satırlar bağlardan, arka plan `sure_resmi.py` dosyasından gelir. Bağlar değişince yeniden çalıştır.
 - **Tarih aralığı hesabı** düzeltildi: yalnız bütün surenin tarihi aktarılır, eşit sıra veren soy çekimser sayılır, en az iki soy sıra belirtmelidir.
 - **Tartışmalı zincir kuralı:** "İbn İshak, Muhammed b. Ebû Muhammed, Saîd ya da İkrime, İbn Abbas" yolu `ihtilafli` yazılır. Yalnız ona dayanan olay bağı "düşük"ü aşamaz.
 - Derveze'nin ilk tanıkları ve yayın kolunun tanıkları 41 bağa işlendi. Bell'in karşı görüşü yöntem kitabına yazıldı.
@@ -18,7 +18,7 @@ Yöntemi ve veri altyapısını kurar, kıssaların kime söylendiğini (bağlar
 ## Sıradaki adımlar
 
 1. **Îsâ'nın bağlarını ve dönem resmini yaz** (38 bölüm). Sonra ötekiler, birer birer.
-   - Dönem resmini Mûsâ, İbrâhim ve Nûh için de yaz.
+   - Proje sahibi, bu konuyu daha önce tartışan kitap, makale ve sitelerden sonuç çıkarılmasını istedi. Her peygamberde önce araştırmacıların vardığı sonuçları topla, sonra kendi sınamamızla karşılaştır (proje dosyası, 8. bölümdeki tablo).
    - Corpus Coranicum'un Nûh yorumu bağlara henüz katılmadı. Metinler `kaynak-taramasi/corpus-coranicum/sNNN.txt`, tanıklar `taniklar.yayin.csv` içinde (`corpus-coranicum-yorum`), açıklamalar `kaynak-taramasi/iddialar.csv` içinde. Yorum bağı olaya değil koşula kurar; sure sırası kısmen kıssalara dayandığı için bağımsız tarih kanıtı sayılmaz.
    - Yayın kolunun yeni notları (1 numaralı PR, `taniklar.yayin.csv` T-yayin-0119 ve sonrası) bağlara katılacak. Nûh: 17:3, 21:76-77, 25:37 ve 19:58. Yûsuf: 12:44'teki "karışık düşler" sözü, 21:5'te vahye yöneltilen aynı suçlamaya bakıyor olabilir (yorum "belki" der). Bizans ile Sâsânî savaşı okumaları (17:2-8, 18:83-98, 27:15-44) tek kaynak sayılır.
    - Yûsuf'ta bakılmayanlar: fetihte 12:92'nin okunduğu rivayetin sıhhat hükmü (R-sistem-0019) ve Ali Akbar'ın 2022 tarihli Yûsuf makalesinin bağlara katılması.

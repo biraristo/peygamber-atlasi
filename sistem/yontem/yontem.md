@@ -219,7 +219,7 @@ Bağ tek bir soruya cevap verir: bu olay kıssayı açıklıyor mu? Oysa bir kı
 | arka plan | Aynı yılların olayı ya da durumu. Kıssanın onun için indiği söylenmez |
 | sonraki kullanım | Ayet yıllar sonra başka bir olayda okundu. İnişi değil, nasıl anlaşıldığını gösterir |
 
-Arka plan satırı kanıt değildir ve tarihi daraltmaz. "Aynı yıllarda oluyordu" sözünden "bu yüzden indi" sonucu çıkmaz. Denetim aracı, bağlar tablosunda karşılığı olmayan bir "bağlı" satırını ve bölümün yıllarıyla hiç kesişmeyen bir arka planı kabul etmez. Tablo şimdilik yalnız Yûsuf için dolu.
+Arka plan satırı kanıt değildir ve tarihi daraltmaz. "Aynı yıllarda oluyordu" sözünden "bu yüzden indi" sonucu çıkmaz. Denetim aracı, bağlar tablosunda karşılığı olmayan bir "bağlı" satırını ve bölümün yıllarıyla hiç kesişmeyen bir arka planı kabul etmez. Mûsâ, İbrâhim, Nûh ve Yûsuf için dolu. Sınanmış satırlar bağlar tablosundan alınır. Arka plan satırları, surenin kıssa dışındaki ayetlerinin o günün durumu için ne söylediğine dayanır.
 
 ### Güven notu
 
