@@ -1,0 +1,257 @@
+@muzeyne|Müzeyne'den dört yüz kişinin gelişi|Kasım-Aralık 626|medine1|Medine|dume|tek
+A Mudar soyundan gelen ilk heyet Müzeyne kabilesiydi. Dört yüz kişi hicretin beşinci yılında, recebde Medine'ye geldi.
+D Peygamber onlara yurtlarında kalma izni verdi: “Nerede olursanız muhacirsiniz, mallarınızın başına dönün.” Başka bir rivayette Huzâî b. Abdünühm on kişiyle gelir ve kabilesi adına söz verir. Kabilesi ağırdan alınca Hassân bir şiirle ona sözünü hatırlatır.
+P Huzâî b. Abdünühm; Bilâl b. Hâris; Nu'mân b. Mukarrin; Hassân b. Sâbit
+K ibnsad 1/222|Dört yüz kişi, tarih ve Huzâî'nin sözü.|Aynı yerde on kişilik gruptan da söz eden ikinci bir rivayet var.
+@esca|Eşca' kabilesiyle barış|627|medine1|Medine, Sel' dağı|<kurayza|tartismali
+A Eşca'dan yüz kişi Mes'ûd b. Ruhayle'nin başkanlığında geldi ve barış istedi.
+D “Yurdu sana bizden yakın, sayısı bizden az kimse bilmiyoruz. Seninle de kendi kavminle de savaşmak bizi yordu” dediler. Peygamber onlara yükler dolusu hurma gönderdi ve anlaştı. Sonra müslüman oldular.
+P Mes'ûd b. Ruhayle
+K ibnsad 1/233|Heyet, sözleri ve hurma ikramı.|Bir söze göre Hendek yılında yüz kişi, başka bir söze göre Kurayza'dan sonra yedi yüz kişi geldiler.
+@rifaa|Rifâa b. Zeyd'in gelişi|628|medine2|Medine|hudeybiye|coklu
+A Cüzâm'dan Rifâa b. Zeyd, Hudeybiye barışından sonra ve Hayber'den önce gelip müslüman oldu.
+D Peygamber'e bir köle armağan etti. Peygamber de onu kavmine çağrıcı olarak bir yazıyla gönderdi. Yazıda kabul etmeyenlere iki ay güvence tanınıyordu.
+P Rifâa b. Zeyd
+K ibnhisam 2/596|Gelişi ve yazının metni.
+K ibnsad 1/266|Aynı olay, yazıyla birlikte.
+@husen|Ebû Sa'lebe el-Huşenî ve Huşen heyeti|628|medine2|Medine|rifaa|tek
+A Ebû Sa'lebe, Hayber için hazırlık yapılırken gelip müslüman oldu ve sefere katıldı.
+D Daha sonra Huşen'den yedi kişi geldi, onun evinde kaldı. Müslüman olup kavimlerine döndüler.
+P Ebû Sa'lebe el-Huşenî
+K ibnsad 1/249|Gelişi ve ardından gelen yedi kişi.|
+@absheyet|Abs kabilesinden dokuz kişi|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|suffe|tek
+A Abs'tan dokuz kişi gelip müslüman oldu. Peygamber onlara hayır duası etti.
+D “Bana onuncunuzu bulun, size sancak bağlayayım” dedi. İçeri Talha b. Ubeydullah girdi, sancak bağlandı ve parolaları “ey on” oldu. Başka bir rivayette kendileri “Dokuz kişiyiz, ganimeti nasıl bölüşelim?” diye sorar, Peygamber “Onuncunuz benim” der.
+P Meysere b. Mesrûk; Talha b. Ubeydullah
+K ibnsad 1/225|İki rivayet de buradadır.|
+@cuheyneheyet|Cüheyne'den gelenler ve ad değişiklikleri|622-630|medine1|Medine|suffe|tek
+A Hicretten sonra Cüheyne'den Abdüluzzâ b. Bedir ile kardeşi geldi. Peygamber ona Abdullah adını verdi.
+D “Azgınlık” anlamındaki kabile adını “doğruluk” anlamında Rüşdân'a, vadilerinin adını da buna uygun olarak değiştirdi. Mescitlerinin yerini çizdi. Aynı kabileden Amr b. Mürre de bakıcılığını yaptığı putu kırıp geldi ve kavmine çağrıcı olarak gönderildi.
+P Abdullah b. Bedir; Amr b. Mürre
+K ibnsad 1/251|Abdullah b. Bedir'in gelişi ve Amr b. Mürre'nin kendi anlatımı.|
+@suleymheyet|Kays b. Nüşeybe ve Süleym kabilesi|630 öncesi|medine2|Medine ve Kudeyd|<fetih|tek
+A Süleym'den Kays b. Nüşeybe Peygamber'i dinledi, sorular sordu ve müslüman oldu.
+D Kavmine “Rumların, Farsların sözünü, Arapların şiirini, kâhinlerin sözünü duydum. Muhammed'in sözü hiçbirine benzemiyor” dedi. Fetih yolunda Süleym'den dokuz yüz, bir söze göre bin kişi Kudeyd'de orduya katıldı ve öncü birlik oldu.
+P Kays b. Nüşeybe; Abbâs b. Mirdâs
+K ibnsad 1/233|Kays'ın sözü ve Kudeyd'deki katılım.|
+@salebeheyet|Sa'lebe kabilesinden dört elçi|630|medine2|Medine|ciraneumre|tek|heyet
+A Peygamber Ci'râne'den dönünce Sa'lebe'den dört kişi kavimlerinin müslüman olduğunu bildirmeye geldi.
+D Birkaç gün ağırlandılar. Ayrılırken Bilâl her birine beş ukıyye gümüş verdi.
+P Bilâl-i Habeşî
+K ibnsad 1/227|Heyetten birinin anlatımı.|
+@suda|Sudâ heyeti ve geri çağrılan ordu|630|medine2|Medine|salebeheyet|tek|heyet
+A Yemen'e gidecek dört yüz kişilik birlik Sudâ üzerine de yürüyecekti. Kabileden bir adam yetişip orduyu durdurmasını istedi.
+D “Kavmim adına sana kefilim” dedi. Peygamber orduyu geri çevirdi. Sonra on beş kişi gelip müslüman oldu, Vedâ haccında yüz kişi bulundular. Bu adam Ziyâd b. Hâris'tir. Bir sabah ezanı o okudu, Bilâl kamet getirecekken Peygamber “Ezanı okuyan kamet getirir” dedi.
+P Ziyâd b. Hâris es-Sudâî; Kays b. Sa'd; Bilâl-i Habeşî
+K ibnsad 1/247|Ordunun geri çağrılması ve heyet.|Metinde komutanın adı Kays b. Ubâde diye geçer.
+H Tirmizî 199|tirmidhi:199|Ezanı okuyanın kamet getirmesi. Tirmizî ravilerinden birinin zayıf sayıldığını söyler.
+@bahile|Bâhile kabilesinden iki elçi|630 sonrası|medine2|Medine|salebeheyet|tek|heyet
+A Fetihten sonra Bâhile'den Mutarrif b. Kâhin geldi, müslüman oldu ve kavmi için güvence aldı.
+D Ona zekât miktarlarını bildiren bir yazı verildi. Ardından Nehşel b. Mâlik geldi. Onun yazısını Osman b. Affân kaleme aldı.
+P Mutarrif b. Kâhin; Nehşel b. Mâlik; Hz. Osman
+K ibnsad 1/233|İki elçi ve yazılar.|
+@sumale|Sümâle ve Huddân heyeti|630 sonrası|medine2|Medine|bahile|tek|heyet
+A Fetihten sonra Abdullah b. Ales ile Müsliye b. Hizzân kabilelerinden birer grupla gelip söz verdi.
+D Mallarından verecekleri zekâtı bildiren bir yazı aldılar. Yazıyı Sâbit b. Kays yazdı, Sa'd b. Ubâde ile Muhammed b. Mesleme tanık oldu.
+P Abdullah b. Ales; Müsliye b. Hizzân; Sâbit b. Kays
+K ibnsad 1/265|Heyet ve yazının tanıkları.|
+@esedheyet|Esed heyeti ve başa kakma|630|medine2|Medine|heyet|tek|heyet
+A Esed b. Huzeyme'den on kişi dokuzuncu yılın başında geldi. Aralarında Tuleyha b. Huveylid de vardı.
+D Hadramî b. Âmir “Kıtlık yılında, gece karanlığında sana geldik. Üzerimize ordu göndermedin” dedi. Bunu bir iyilik gibi saydıkları anlatılır.
+P Hadramî b. Âmir; Dırâr b. Ezver; Tuleyha b. Huveylid; Vâbisa b. Ma'bed
+K ibnsad 1/223|On kişi, sözleri ve ayet.|
+K zad 3/572|Esed heyeti.|Vâkıdî'nin aktardığı bilgiye dayanır, ayrı bir kök sayılmaz.
+V 49:17|İbn Sa'd ayetin onların bu sözü üzerine indiğini aktarır.
+@uzre|Uzre heyeti|Mayıs-Haziran 630|medine2|Medine|esedheyet|tek|heyet
+A Uzre'den on iki kişi safer ayında geldi ve cahiliye selamıyla selam verdi.
+D “Biz Kusay'ın ana bir kardeşleriyiz” diye tanıttılar kendilerini. Peygamber “Hoş geldiniz” dedi ve neden İslam selamı vermediklerini sordu. “Kavmimiz için araştırmaya geldik” dediler, dinle ilgili sorular sordular ve müslüman oldular.
+P Hamza b. Nu'mân
+K ibnsad 1/250|Heyet ve konuşma.|
+K zad 3/574|Uzre heyeti.|Aynı kökten gelir.
+@beliheyet|Belî heyeti|Haziran-Temmuz 630|medine2|Medine|uzre|tek|heyet
+A Belî heyeti rebîülevvelde geldi ve Ruveyfi' b. Sâbit'in evinde kaldı.
+D Yaşlı başkanları Ebü'd-Dabâb konuk ağırlamanın hükmünü sordu. Peygamber konuklar için kendi eliyle bir yük hurma getirdi. Üç gün kalıp armağanlarla döndüler.
+P Ruveyfi' b. Sâbit; Ebü'd-Dabâb
+K ibnsad 1/249|Heyeti ağırlayan kişinin anlatımı.|
+K zad 3/574|Belî heyeti.|Aynı kökten gelir.
+@gamid|Gāmid heyeti|Ramazan, 630 ya da 631|medine2|Medine, Bakî|beliheyet|tek|heyet
+A Gāmid'den on kişi ramazanda geldi. Bakî'de konakladı, sonra Peygamber'e gidip müslüman oldu.
+D Übey b. Kâ'b onlara Kur'an öğretti. İslam'ın buyruklarını bildiren bir yazı aldılar.
+P Übey b. Kâ'b
+K ibnsad 1/260|Heyet. Yılı yazılmamış.|
+K zad 3/586|Gāmid heyeti.|
+@fezareheyet|Fezâre heyeti ve yağmur duası|630-631|medine2|Medine|tebuk|tek|heyet
+A Tebük dönüşü Fezâre'den on küsur kişi zayıf develerle geldi ve kuraklıktan yakındı.
+D “Rabbine dua et” dediler. Peygamber minbere çıkıp yağmur istedi. Yağmur öyle sürdü ki yeniden minbere çıkıp “Üzerimize değil, çevremize” diye dua etti. Buhârî'deki cuma duasına çok benzer. Aynı olay olup olmadığını kesin söyleyemiyoruz.
+P Hârice b. Hısn; Hür b. Kays
+K ibnsad 1/226|Heyet, dua ve yağmur.|
+K zad 3/570|Fezâre heyeti.|Bilgiyi başka bir siyer kitabından aktarır.
+@murreheyet|Mürre heyeti|630-631|medine2|Medine|fezareheyet|tek|heyet
+A Tebük dönüşü Mürre'den on üç kişi, Hâris b. Avf'ın başkanlığında geldi.
+D “Senin soyundanız, Lüey b. Gālib'deniz” dediler. Peygamber gülümsedi ve yurtlarını sordu. Kuraklık çektiklerini öğrenince yağmur için dua etti. Döndüklerinde tam o gün yağmur yağdığını öğrendikleri anlatılır.
+P Hâris b. Avf; Bilâl-i Habeşî
+K ibnsad 1/227|Heyet ve dua.|
+@dariyyin|Dârîlerin gelişi|630-631|medine2|Medine|murreheyet|tek|heyet
+A Tebük dönüşü Dâr kolundan on kişi geldi. Temîm ile Nuaym kardeşler de aralarındaydı.
+D Müslüman oldular. Peygamber bazılarının adını değiştirdi. Temîm, Şam fethedilirse iki köyün kendisine verilmesini istedi. Ebû Bekir halife olunca bu sözü yerine getirdi.
+P Temîm ed-Dârî; Nuaym b. Evs; Hz. Ebû Bekir
+K ibnsad 1/258|Heyetin adları ve köy isteği.|
+@kilabheyet|Kilâb heyeti ve şair Lebîd|630-631|medine2|Medine|dariyyin|tek|heyet
+A Kilâb'dan on üç kişi dokuzuncu yılda geldi. Şair Lebîd b. Rebîa da aralarındaydı.
+D Kâ'b b. Mâlik eski dostu Cebbâr'ı karşılayıp ağırladı. Heyet “Dahhâk b. Süfyân bize Allah'ın kitabıyla davrandı. Zekâtı zenginlerimizden alıp yoksullarımıza dağıttı” dedi.
+P Lebîd b. Rebîa; Cebbâr b. Selmâ; Kâ'b b. Mâlik; Dahhâk b. Süfyân
+K ibnsad 1/228|Heyet ve Dahhâk için söyledikleri.|
+@bekka|Bekkâ'dan yüz yaşındaki Muâviye|630-631|medine2|Medine|kilabheyet|tek|heyet
+A Bekkâ kabilesinden üç kişi dokuzuncu yılda geldi. Muâviye b. Sevr yüz yaşındaydı ve oğlu Bişr'i getirmişti.
+D “Yaşlandım, bu oğlum bana iyi bakıyor. Yüzünü sıvazla” dedi. Peygamber çocuğun yüzünü sıvazladı ve ona birkaç keçi verdi.
+P Muâviye b. Sevr; Bişr b. Muâviye; Fücey' b. Abdullah
+K ibnsad 1/231|Heyet ve konuşma.|
+@vasile|Vâsile'nin Tebük'e yetişmesi|630|medine2|Medine|<tebuk|tek
+A Vâsile b. Eskâ', Tebük hazırlığı sırasında gelip müslüman oldu. Babası “Seninle bir daha konuşmam” dedi.
+D Sözlerini duyan kız kardeşi müslüman oldu ve onu yola hazırladı. Medine'ye dönünce ordu gitmişti. “Beni sırayla bineğine kim alır? Payım onun olsun” diye sordu. Kâ'b b. Ucre onu götürdü. Vâsile payını getirince de almadı: “Seni Allah için taşıdım.”
+P Vâsile b. Eskâ'; Kâ'b b. Ucre
+K ibnsad 1/232|Bütün olay.|
+@tucib|Tücîb heyetindeki genç|630-631|medine2|Medine|bekka|tek|heyet
+A Tücîb'den on üç kişi zekâtlarını da getirerek geldi. Peygamber sevindi ve onları cömertçe ağırladı.
+D “Başka kimse kaldı mı?” diye sordu. Eşyaların başında bıraktıkları genci çağırttı. Genç “Arkadaşlarımın dileğini yerine getirdin. Benimki şu: Allah beni bağışlasın ve zenginliği gönlüme koysun” dedi. Peygamber böyle dua etti.
+P Tücîbli genç; Bilâl-i Habeşî
+K ibnsad 1/244|Heyet ve gencin dileği.|
+K zad 3/568|Tücîb heyeti.|
+@behra|Behrâ heyeti|630-631|medine2|Medine|tucib|tek|heyet
+A Yemen'den on üç kişi develerini çekerek Mikdâd b. Amr'ın kapısına geldi. Mikdâd onları evinde ağırladı.
+D Müslüman oldular, dinin buyruklarını öğrendiler ve armağanlarla yurtlarına döndüler.
+P Mikdâd b. Amr; Dubâa bint Zübeyr
+K ibnsad 1/250|Mikdâd'ın eşi Dubâa'nın anlatımı. Yılı yazılmamış.|
+K zad 3/573|Behrâ heyeti.|
+@hudeym|Sa'd Hüzeym heyeti|630-631|medine2|Medine|behra|tek|heyet
+A Sa'd Hüzeym'den bir grup geldiğinde Peygamber mescitte cenaze namazı kıldırıyordu.
+D Müslüman oldular ve üç gün ağırlandılar. Ayrılırken “İçinizden birini başınıza geçirin” dedi. Döndüklerinde kavimleri de müslüman oldu.
+P Bilâl-i Habeşî
+K ibnsad 1/249|Heyetten birinin anlatımı. Yılı yazılmamış.|
+K zad 3/569|Sa'd Hüzeym heyeti.|
+@hilal|Hilâl heyeti ve borç altındaki Kabîsa|630-632|medine2|Medine|hudeym|coklu|heyet
+A Hilâl b. Âmir'den bir grup geldi. Kabîsa b. Muhârik bir barış için üstlendiği borçta yardım istedi.
+D Peygamber “Bekle, zekât gelsin, ondan verelim” dedi. Ardından istemenin yalnız üç kişiye helal olduğunu söyledi: başkası için borç üstlenen, malını afet götüren ve yoksulluğuna üç kişi tanıklık eden. Heyetteki Abdüavf'a da Abdullah adını verdi.
+P Kabîsa b. Muhârik; Abdullah b. Asram
+K ibnsad 1/235|Heyet, ad değişikliği ve Kabîsa'nın isteği.
+H Müslim 1044|muslim:1044|Kabîsa'nın kendi anlatımı ve üç durum.
+@ukaylheyet|Âmir b. Sa'saa kollarına verilen topraklar|630-632|medine2|Medine|hilal|tek|heyet
+A Ukayl, Ca'de ve Kuşeyr kollarından elçiler ayrı ayrı gelip müslüman oldu. Her birine toprak ve yazı verildi.
+D Ukaylliler Akīk'i, Ca'deliler Felec'de bir araziyi aldı. Ukayl'in yazısında topraklar “namaz kılıp zekât verdikleri sürece” onlarındı ve başka bir müslümanın hakkı verilmemişti.
+P Rebî' b. Muâviye; Mutarrif b. Abdullah; Rukād b. Amr; Kurre b. Hübeyre
+K ibnsad 1/229|Ukayl heyeti ve yazının metni.|
+K ibnsad 1/231|Kuşeyr heyeti. Vedâ haccından önce, Huneyn'den sonra geldikleri yazılı.|
+@muntefik|Lakīt b. Âmir'in soruları|630-632|medine2|Medine|ukaylheyet|zayif|heyet
+A Lakīt, arkadaşı Nehîk'le bir sabah namazı çıkışında geldi ve Peygamber'i konuşma yaparken buldu.
+D Uzun rivayette ölümden sonra dirilişi ve gaybı sorar. İbn Sa'd kısaca kavmi adına söz verdiğini ve ona bir su kaynağı verildiğini yazar.
+P Lakīt b. Âmir; Nehîk b. Âsım
+K zad 3/588|Ahmed b. Hanbel'in Müsned'inden aktardığı uzun rivayet.|Bu kadar uzun tek kanaldan geldiği için güveni düşük tuttuk.
+K ibnsad 1/230|Lakīt'in gelişi ve verilen su kaynağı.|
+@bekirvail|Bekir b. Vâil heyeti|630-632|medine2|Medine|muntefik|tek|heyet
+A Heyetten biri Peygamber'e Kus b. Sâide'yi tanıyıp tanımadığını sordu.
+D Peygamber “O sizden değil, İyâd'dan biridir. Cahiliyede hak dini aradı, Ukâz'da insanlara konuştu” dedi. Aynı heyetle gelen Abdullah b. Esved, Yemâme'deki malını satıp Medine'ye göç etti.
+P Beşîr b. Hasâsıyye; Abdullah b. Esved; Kus b. Sâide
+K ibnsad 1/239|Heyet ve konuşma.|
+@taglib|Tağlib heyeti|630-632|medine2|Medine|bekirvail|tek|heyet
+A Tağlib'den on altı kişi geldi. Bir kısmı müslüman, bir kısmı altın haçlar taşıyan Hristiyanlardı.
+D Peygamber Hristiyanlarla, dinlerinde kalmaları ama çocuklarını vaftiz etmemeleri üzerine anlaştı. Müslümanlara armağan verdi.
+K ibnsad 1/239|Heyet ve anlaşma.|
+@kayle|Kayle bint Mahreme'nin Dehnâ itirazı|630-632|medine2|Medine|taglib|tek|heyet
+A Kayle, Şeybân elçisi Hureys b. Hassân'la yola çıkıp Medine'ye geldi.
+D Peygamber'in heybetinden titreyince “Ey zavallı kadın, sakin ol” dedi. Hureys, Dehnâ bölgesinin kendi kabilesine yazılmasını istedi. Kayle söze girdi: “Orası develerin bağlandığı, koyunların otladığı yerdir. Temîm'in kadınları ve çocukları hemen ardında.” Peygamber ona hak verdi: “Müslüman müslümanın kardeşidir, su ve ağaç ikisine de yeter.”
+P Kayle bint Mahreme; Hureys b. Hassân
+K ibnsad 1/242|Torunlarının ağzından uzun anlatım. Yılı yazılmamış.|
+@surad|Surad b. Abdullah ve Cüreş kuşatması|631|medine2|Cüreş, Yemen|heyet|coklu|heyet
+A Ezd'den Surad b. Abdullah on küsur kişiyle geldi. Kavminin müslümanlarına başkan yapıldı ve Cüreş'i kuşattı.
+D Bir ay sonuç alamayınca Şeker dağına çekildi. Kaçtığını sanıp peşine düşenleri yendi. Cüreş'in Medine'deki iki gözcüsü, Peygamber'in o gün olanları kendilerine bildirdiğini anlattı. Bunun üzerine Cüreşliler gelip müslüman oldu.
+P Surad b. Abdullah
+K ibnhisam 2/587|İbn İshak'ın anlatımı.
+K ibnsad 1/255|Aynı olay, Cüreş heyetinin karşılanmasıyla.
+@cufi|Cu'fî heyeti ve yenmeyen yürek|630-632|medine2|Medine|surad|tek|heyet
+A Cu'fî kabilesi hayvan yüreği yemeyi yasak sayardı. İki kardeş gelip müslüman oldu.
+D Peygamber “Bunu yemeden müslümanlığınız tamamlanmaz” dedi ve yürek kızarttırdı. Seleme b. Yezîd'in eli titredi, ama yedi.
+P Kays b. Seleme; Seleme b. Yezîd
+K ibnsad 1/245|Gelenek ve sofra.|
+@selaman|Selâmân heyeti|631-632|medine2|Medine|cufi|tek|heyet
+A Selâmân'dan yedi kişi, Peygamber bir cenazeye giderken mescidin önünde karşısına çıktı.
+D Hizmetindeki Sevbân onları heyetlerin kaldığı yere yerleştirdi. Öğleden sonra namazı, İslam'ın buyruklarını ve okuyarak tedaviyi sordular.
+P Habîb b. Amr; Sevbân
+K ibnsad 1/251|Habîb b. Amr'ın anlatımı.|
+K zad 3/585|Selâmân heyeti.|
+@gassanheyet|Üç Gassânlının gizlediği iman|Aralık 631|medine2|Medine|selaman|tek|heyet
+A Gassân'dan üç kişi ramazanda geldi ve müslüman oldu.
+D “Kavmimiz bize uyar mı bilmiyoruz” dediler. Dönünce kabul görmediler ve imanlarını gizlediler. Üçüncüsü yıllar sonra Yermük yılında Ebû Ubeyde'yle buluştu.
+P Ebû Ubeyde b. Cerrâh
+K ibnsad 1/255|Heyetten birinin kavmine dayanan anlatım.|
+@havlan|Havlân heyeti ve Ammü Enes putu|Kasım 631|medine2|Medine|<gassanheyet|tek|heyet
+A Havlân'dan on kişi şabanda geldi. Peygamber putları Ammü Enes'i sordu.
+D “Onun yerine Allah senin getirdiğini koydu, dönünce yıkacağız” dediler. Yurtlarına vardıklarında yüklerini çözmeden putu yıktılar.
+K ibnsad 1/245|Heyet ve putun yıkılması.|
+@reha|Rehâlıların armağan atı|631-632|medine2|Medine|gassanheyet|tek|heyet
+A Mezhic'in Rehâ kolundan on beş kişi onuncu yılda geldi. Peygamber yanlarına gidip uzun uzun sohbet etti.
+D Mirvâh adlı bir at armağan ettiler. Peygamber atın önünde yürütülmesini izledi ve beğendi. Kur'an ve dinin buyruklarını öğrendiler. Bir kısmı sonra Vedâ haccına katıldı.
+K ibnsad 1/259|Heyet ve at.|
+@becile|Cerîr b. Abdullah'ın gelişi|631-632|medine2|Medine|<zulhalasa|coklu|heyet
+A Becîle'den Cerîr b. Abdullah yüz elli kişiyle geldi ve söz verdi.
+D Namaz kılmaya, zekât vermeye ve her müslümanın iyiliğini istemeye söz verdiğini kendisi anlatır. Ahmes kolundan iki yüz elli kişi de Kays b. Azre'yle geldi.
+P Cerîr b. Abdullah; Kays b. Azre
+K ibnsad 1/261|Heyet, sayılar ve söz.
+H Buhârî 57|bukhari:57|Cerîr'in verdiği söz.
+@hasamheyet|Has'am heyeti|631-632|medine2|Medine|zulhalasa|tek|heyet
+A Zülhalasa yıkıldıktan sonra Has'am'dan As'as b. Zahr ile Enes b. Müdrik bir grupla geldi.
+D “Allah'a, elçisine ve ondan gelene inandık. Bize uyacağımız bir yazı yaz” dediler. Yazıya Cerîr b. Abdullah da tanık oldu.
+P As'as b. Zahr; Enes b. Müdrik; Cerîr b. Abdullah
+K ibnsad 1/261|Heyet ve yazı.|
+@vailhucr|Hadramut'tan Vâil b. Hucr|631-632|medine2|Medine|kinde|tek|heyet
+A Hadramut'un ileri gelenlerinden Vâil b. Hucr geldi. Sevinçten halk namaza çağrılır gibi toplandı.
+D Muâviye onu konaklayacağı yere yürüyerek götürdü, ayağı sıcaktan yandı. Vâil ne ayakkabısını verdi ne de bineğine aldı: “Sen kralların ardına binecek biri değilsin. Devemin gölgesinde yürü.” Dönerken toprakları için yazı aldı.
+P Vâil b. Hucr; Muâviye b. Ebû Süfyân
+K ibnsad 1/262|Karşılama, yoldaki konuşma ve yazı.|
+@muharipheyet|Muhârib heyeti|Şubat-Mart 632|medine2|Medine|<veda|tek|heyet
+A Muhârib'den on kişi Vedâ haccı yılında geldi. Vaktiyle panayırlarda Peygamber'e en kaba davrananlar onlardı.
+D Peygamber içlerinden birini tanıdı. Adam “Sana inanıncaya kadar beni yaşatan Allah'a hamdolsun” dedi. Peygamber “Bu gönüller Allah'ın elindedir” diye karşılık verdi.
+P Sevâ b. Hâris; Huzeyme b. Sevâ; Bilâl-i Habeşî
+K ibnsad 1/227|Heyet ve konuşma.|
+K zad 3/579|Muhârib heyeti.|
+@neha|Neha' heyeti|631-632|medine2|Medine|muharipheyet|tek|heyet
+A Neha' kabilesi önce iki elçi gönderdi: Ertât b. Şerâhîl ile Cüheyş.
+D Peygamber ikisini beğendi ve “Geride sizin gibileri var mı?” diye sordu. “Yetmiş kişi var, hepsi bizden üstün” dediler. Kabilelerine bereket duası etti.
+P Ertât b. Şerâhîl; Cüheyş (Erkam)
+K ibnsad 1/260|İki elçi ve dua.|
+K zad 3/599|Neha' heyeti.|
+@ansheyet|Ansli konuk|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|suffe|tek
+A Ans kabilesinden biri Peygamber akşam yemeği yerken geldi ve sofraya çağrıldı.
+D Peygamber “İsteyerek mi geldin, korkarak mı?” diye sordu. Adam “İstesem elinde mal yok. Korksam, ordularının ulaşamayacağı bir yerdeyim. Ama uyarıldım ve korktum, bana ‘Allah'a inan’ denildi, inandım” dedi.
+K ibnsad 1/258|Sofradaki konuşma.|
+@firaz|Zübâb'ın Firâz putunu kırması|Medine dönemi, yılı bilinmiyor|belirsiz|Yemen ve Medine|ansheyet|tek
+A Sa'dü'l-aşîre'den Zübâb, Peygamber'in ortaya çıktığını duyunca kabilesinin Firâz adlı putunu parçaladı.
+D Ardından gelip müslüman oldu ve olanı bir şiirle anlattı.
+P Zübâb
+K ibnsad 1/257|Putun kırılması ve şiir.|
+@kelbheyet|Kelb ve Cerm'den gelenler|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|firaz|tek
+A Kelb'den Abdüamr b. Cebele ile Âsım, Cerm'den Aska' b. Şüreyh ile Hevze b. Amr ayrı ayrı gelip müslüman oldu.
+D Kelbliler, Peygamber'in “Beni barındıran, yardım eden ve bana inanan için hayır vardır” dediğini aktarır. Cermliler yazı aldı.
+P Abdüamr b. Cebele; Aska' b. Şüreyh; Hevze b. Amr
+K ibnsad 1/252|Kelb heyeti.|
+K ibnsad 1/253|Cerm heyeti.|
+@eslemheyet|Eslem heyeti|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|kelbheyet|tek
+A Eslem'den Umeyre b. Efsâ bir grupla geldi ve “Bize Arapların değerini bileceği bir yer ver” dedi.
+D “Biz Ensar'ın kardeşleriyiz, darlıkta da bollukta da yanındayız” diye söz verdiler. Peygamber “Eslem'e Allah esenlik versin, Gıfâr'ı bağışlasın” diye dua etti ve zekât kurallarını bildiren bir yazı yazdırdı.
+P Umeyre b. Efsâ; Sâbit b. Kays
+K ibnsad 1/265|Heyet, dua ve yazı.|
+@abdadi|Abd b. Adî heyeti|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|eslemheyet|tek
+A Mekke çevresinde oturan Abd b. Adî kolundan bir grup geldi. “Seninle savaşmak istemiyoruz” dediler.
+D “Kureyş'ten başkasıyla savaşırsan yanındayız, ama Kureyş'le savaşmayız. Yanlışlıkla birimizi öldürürsen diyetini verirsin, biz de öyle yaparız” dediler. Peygamber kabul etti, onlar da müslüman oldu.
+P Hâris b. Ühbân; Uveymir b. Ahrem
+K ibnsad 1/232|Heyet ve şartlar.|
+@umanheyet|Uman, Mehre ve Gāfik heyetleri|630-632|medine2|Medine|umanelci|tek|heyet
+A Uman Ezdi'nden, Mehre'den, Gāfik'ten ve Bârik'ten gruplar ayrı ayrı gelip müslüman oldu.
+D Umanlılar yanlarına işlerini yürütecek birini istedi, Müdrik b. Hût gönüllü oldu. Seleme b. İyâz “Allah'ın bizi birleştirmesi için dua et” dedi. Mehreli Mehrî b. Ebyad'a kavmine saldırılmayacağını bildiren yazı verildi. Bârik'in yazısı yolda kalan yolcuya üç gün konukluk hakkı tanıyordu.
+P Müdrik b. Hût; Seleme b. İyâz; Mehrî b. Ebyad; Cüleyha b. Şeccâr
+K ibnsad 1/264|Uman, Gāfik ve Bârik heyetleri.|
+K ibnsad 1/266|Mehre heyeti ve yazısı.|
+@kayshemdan|Hemdanlı Kays'ın Mekke'ye gelişi|Mekke dönemi, yılı bilinmiyor|belirsiz|Mekke|firaz|tartismali
+A Bir rivayete göre Hemdan'dan Kays b. Mâlik Mekke'de Peygamber'e geldi ve ona yardım etmek istediğini söyledi.
+D Kavmine gidip onları İslam'a çağırdı, kabul ettiler. Geri dönüp haber verince Peygamber “Sözünü tuttun, Allah da sana karşılığını versin” dedi.
+P Kays b. Mâlik
+K ibnsad 1/256|Kabilenin kendi anlatımı.|Hemdan'ın müslüman oluşunu Hz. Ali'nin Yemen görevine bağlayan yaygın bilgiyle uyuşmaz.

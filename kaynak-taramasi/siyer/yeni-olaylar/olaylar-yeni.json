@@ -2,13 +2,19 @@
  "aciklama": "Atlasta bulunmayan siyer olayları. Kaynakların yalnız ilgili parçası okundu.",
  "yeni_kisiler": [
   "A'şâ",
+  "Abbâs b. Mirdâs",
   "Abd b. Cülendâ",
   "Abdullah Zülbicâdeyn",
+  "Abdullah b. Ales",
+  "Abdullah b. Asram",
+  "Abdullah b. Bedir",
   "Abdullah b. Ebü'l-Hamsâ",
+  "Abdullah b. Esved",
   "Abdullah b. Osman",
   "Abdullah b. Sehl",
   "Abdullah b. Sâmir",
   "Abdurrahman b. Ebû Bekir",
+  "Abdüamr b. Cebele",
   "Abdüddâr oğulları",
   "Abdümenâf oğulları",
   "Afîf el-Kindî",
@@ -18,15 +24,28 @@
   "Amr b. Hâris",
   "Amr b. Hâris el-Cürhümî",
   "Amr b. Luhay",
+  "Amr b. Mürre",
   "Amr b. Su'dâ",
+  "As'as b. Zahr",
+  "Aska' b. Şüreyh",
   "Ayyâş b. Ebû Rebîa",
   "Berâ b. Ma'rûr",
+  "Beşîr b. Hasâsıyye",
   "Beşîr b. Sa'd",
+  "Bilâl b. Hâris",
+  "Bilâl-i Habeşî",
+  "Bişr b. Muâviye",
+  "Cebbâr b. Selmâ",
+  "Cerîr b. Abdullah",
   "Ceyfer b. Cülendâ",
+  "Cüheyş (Erkam)",
+  "Cüleyha b. Şeccâr",
   "Cündeb b. Mekîs",
   "Dahhâk b. Süfyân",
   "Damdam b. Amr",
+  "Dubâa bint Zübeyr",
   "Düreyd b. Sımme",
+  "Dırâr b. Ezver",
   "Dırâr b. Hattâb",
   "Ebû Ahmed b. Cahş",
   "Ebû Azze",
@@ -36,97 +55,157 @@
   "Ebû Kays Sırma",
   "Ebû Kuhâfe",
   "Ebû Mahzûre",
+  "Ebû Sa'lebe el-Huşenî",
   "Ebû Uhayha",
   "Ebû Vâkıd el-Leysî",
   "Ebû Yâsir b. Ahtab",
   "Ebû Âmir el-Eş'arî",
   "Ebû Üzeyhir",
   "Ebû Şürayh",
+  "Ebü'd-Dabâb",
   "Eksem b. Cevn",
+  "Enes b. Müdrik",
+  "Ertât b. Şerâhîl",
   "Esved er-Râî",
   "Evs b. Hucr",
   "Fâtıma bint Esed",
   "Fâtıma bint Esved el-Mahzûmiyye",
+  "Fücey' b. Abdullah",
+  "Habîb b. Amr",
+  "Hadramî b. Âmir",
   "Hakem b. Ebü'l-Âs",
   "Halîme el-Müzeniyye",
+  "Hamza b. Nu'mân",
   "Hanzale b. Ebû Âmir",
   "Hevze b. Ali",
+  "Hevze b. Amr",
   "Hişâm b. Velîd",
   "Hişâm b. Âs",
+  "Hureys b. Hassân",
   "Husayn b. Ubeyd",
   "Huveyyisa b. Mes'ûd",
+  "Huzeyme b. Sevâ",
+  "Huzâî b. Abdünühm",
+  "Hz. Ebû Bekir",
+  "Hz. Osman",
   "Hâlid b. Saîd",
+  "Hârice b. Hısn",
   "Hâris b. Abdülmuttalib",
   "Hâris b. Avf",
   "Hâris b. Bersâ",
   "Hâris b. Ebû Şemir",
   "Hâris b. Süveyd",
+  "Hâris b. Ühbân",
   "Hâşim b. Abdümenâf",
+  "Hür b. Kays",
   "Hırâş b. Ümeyye",
+  "Kabîsa b. Muhârik",
   "Katâde b. Nu'mân",
+  "Kayle bint Mahreme",
+  "Kays b. Azre",
+  "Kays b. Mâlik",
+  "Kays b. Nüşeybe",
+  "Kays b. Sa'd",
+  "Kays b. Seleme",
   "Kisrâ",
+  "Kurre b. Hübeyre",
   "Kus b. Sâide",
   "Kusay b. Kilâb",
   "Kutbe b. Âmir",
   "Kuzmân",
   "Kâ'b b. Umeyr",
   "Külsûm b. Hidm",
+  "Lakīt b. Âmir",
   "Mecdî b. Amr",
+  "Mehrî b. Ebyad",
   "Mes'ûd b. Hüneyde",
+  "Mes'ûd b. Ruhayle",
   "Meysere",
+  "Meysere b. Mesrûk",
   "Mid'am",
+  "Mikdâd b. Amr",
   "Mikrez b. Hafs",
   "Mugīre b. Şu'be",
   "Muhammed b. Ebû Bekir",
   "Muhayrîk",
+  "Mutarrif b. Abdullah",
+  "Mutarrif b. Kâhin",
   "Muttalib b. Abdümenâf",
+  "Muâviye b. Ebû Süfyân",
+  "Muâviye b. Sevr",
   "Muâz b. Afrâ",
   "Muâz b. Amr b. Cemûh",
   "Mâlik b. Avf",
   "Mücezzer b. Ziyâd",
+  "Müdrik b. Hût",
   "Münzir b. Sâvâ",
   "Mürî",
+  "Müsliye b. Hizzân",
+  "Nehîk b. Âsım",
+  "Nehşel b. Mâlik",
   "Nestûrâ",
   "Nevfel b. Abdullah b. Mugīre",
   "Nevfel b. Huveylid",
+  "Nu'mân b. Mukarrin",
+  "Nuaym b. Evs",
   "Nâciye b. Cündeb",
+  "Rebî' b. Muâviye",
   "Reyhâne bint Amr",
   "Rifâa b. Kays",
+  "Rifâa b. Zeyd",
   "Rifâa b. Zeyd b. Tâbût",
   "Rifâa b. Zeyd el-Cüzâmî",
   "Rukayka bint Ebû Sayfî",
+  "Rukād b. Amr",
+  "Ruveyfi' b. Sâbit",
   "Râfi' b. Hadîc",
   "Sa'd b. Hayseme",
   "Sa'd b. Nu'mân",
   "Sa'd b. Zeyd",
   "Sa'lebe b. Sa'ye",
   "Sehl b. Huneyf",
+  "Seleme b. Yezîd",
+  "Seleme b. İyâz",
   "Selmâ bint Amr",
   "Selâme b. Selâme",
   "Selît b. Amr",
   "Semüre b. Cündüb",
+  "Sevbân",
+  "Sevâ b. Hâris",
   "Sevâd b. Gaziyye",
   "Sevâd b. Kārib",
   "Seyf b. Zîyezen",
+  "Surad b. Abdullah",
   "Sâbit b. Vakş",
   "Sâib b. Ebü's-Sâib",
   "Sâib b. Yezîd",
   "Süveybe",
+  "Talha b. Ubeydullah",
+  "Temîm ed-Dârî",
   "Tufeyl b. Amr",
+  "Tuleyha b. Huveylid",
+  "Tücîbli genç",
   "Ulbe b. Zeyd",
   "Umeyr b. Humâm",
+  "Umeyre b. Efsâ",
   "Umâre b. Hazm",
   "Usayrim (Amr b. Sâbit)",
   "Utbe b. Gazvân",
   "Uteybe b. Ebû Leheb",
+  "Uveymir b. Ahrem",
   "Vehriz",
+  "Vâbisa b. Ma'bed",
+  "Vâil b. Hucr",
+  "Vâsile b. Eskâ'",
   "Yemân",
   "Yuhanna b. Ru'be",
   "Zebîr b. Bâtâ",
   "Zeyd b. Amr",
   "Zeyd b. Lusayt",
   "Zeyd b. Sâbit",
+  "Ziyâd b. Hâris es-Sudâî",
   "Zûnüvâs",
+  "Zübâb",
   "Âmir b. Ekva'",
   "Âtike bint Abdülmuttalib",
   "Ümmü Eymen",
@@ -360,6 +439,14 @@
   "esad",
   "suffe",
   "rume",
+  "absheyet",
+  "cuheyneheyet",
+  "ansheyet",
+  "firaz",
+  "kelbheyet",
+  "kayshemdan",
+  "eslemheyet",
+  "abdadi",
   "abdullahzubeyr",
   "sozlesme",
   "humma",
@@ -475,6 +562,7 @@
   "gavres",
   "dume",
   "ummusad",
+  "muzeyne",
   "mureysi",
   "cuveyriye",
   "ubeysoz",
@@ -494,6 +582,7 @@
   "nevfelceset",
   "nuaym",
   "huzeyfegece",
+  "esca",
   "kurayza",
   "amrsuda",
   "ebululabe",
@@ -522,6 +611,8 @@
   "ureyne",
   "hudeybiye",
   "hudeybiyesu",
+  "rifaa",
+  "husen",
   "kabucre",
   "elciler",
   "ridvan",
@@ -576,6 +667,7 @@
   "hatib",
   "ebusufyan",
   "ebusufyanharis",
+  "suleymheyet",
   "fetih",
   "kuhafe",
   "ummuhani",
@@ -605,7 +697,12 @@
   "ebumahzure",
   "malikavf",
   "ciraneumre",
+  "salebeheyet",
+  "suda",
+  "bahile",
+  "sumale",
   "munzirsava",
+  "umanheyet",
   "sima",
   "ensarkirgin",
   "attab",
@@ -616,12 +713,23 @@
   "fuls",
   "heyet",
   "zekatmemur",
+  "esedheyet",
+  "surad",
+  "cufi",
+  "selaman",
+  "havlan",
+  "gassanheyet",
+  "reha",
+  "uzre",
+  "beliheyet",
+  "gamid",
   "hasam",
   "amirerbed",
   "dimam",
   "abdulkays",
   "tay",
   "kinde",
+  "vailhucr",
   "himyer",
   "fervecuzami",
   "temim",
@@ -631,7 +739,22 @@
   "aglayanlar",
   "ced",
   "sadaka",
+  "vasile",
   "tebuk",
+  "fezareheyet",
+  "murreheyet",
+  "dariyyin",
+  "kilabheyet",
+  "bekka",
+  "tucib",
+  "behra",
+  "hudeym",
+  "hilal",
+  "ukaylheyet",
+  "muntefik",
+  "bekirvail",
+  "taglib",
+  "kayle",
   "yolalay",
   "ebuhayseme",
   "ebuzertebuk",
@@ -656,12 +779,16 @@
   "hariskab",
   "muaz",
   "aliyemen",
+  "becile",
   "zulhalasa",
+  "hasamheyet",
   "hanife",
   "museylime",
   "esved",
   "ibrahimolum",
   "muhammedebubekir",
+  "muharipheyet",
+  "neha",
   "veda",
   "hutbe",
   "sadhasta",
@@ -4042,7 +4169,7 @@
    ],
    "zi": [
     "suffe",
-    "abdullahzubeyr",
+    "absheyet",
     ""
    ],
    "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
@@ -5709,7 +5836,7 @@
    ],
    "zi": [
     "dume",
-    "mureysi",
+    "muzeyne",
     ""
    ],
    "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
@@ -5894,7 +6021,7 @@
    ],
    "zi": [
     "nuaym",
-    "kurayza",
+    "esca",
     ""
    ],
    "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
@@ -6137,7 +6264,7 @@
    ],
    "zi": [
     "hudeybiye",
-    "kabucre",
+    "rifaa",
     ""
    ],
    "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
@@ -6573,8 +6700,8 @@
    "yok": [],
    "h": [],
    "zi": [
-    "ciraneumre",
-    "sima",
+    "sumale",
+    "umanheyet",
     ""
    ],
    "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
@@ -7444,7 +7571,7 @@
    "h": [],
    "zi": [
     "ebusufyan",
-    "fetih",
+    "suleymheyet",
     ""
    ],
    "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
@@ -8138,7 +8265,7 @@
    ],
    "zi": [
     "malikavf",
-    "munzirsava",
+    "salebeheyet",
     ""
    ],
    "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
@@ -8188,7 +8315,7 @@
    ],
    "zi": [
     "heyet",
-    "hasam",
+    "esedheyet",
     ""
    ],
    "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
@@ -8229,7 +8356,7 @@
    "yok": [],
    "h": [],
    "zi": [
-    "zekatmemur",
+    "gamid",
     "amirerbed",
     ""
    ],
@@ -8695,7 +8822,7 @@
    ],
    "zi": [
     "ibrahimolum",
-    "veda",
+    "muharipheyet",
     ""
    ],
    "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
@@ -9052,6 +9179,2273 @@
    "belge": "coklu",
    "kaynak": [],
    "dn": "Buhârî"
+  },
+  {
+   "id": "muzeyne",
+   "tur": "Y",
+   "ad": "Müzeyne'den dört yüz kişinin gelişi",
+   "yil": "Kasım-Aralık 626",
+   "evre": "medine1",
+   "yer": "Medine",
+   "anl": "Mudar soyundan gelen ilk heyet Müzeyne kabilesiydi. Dört yüz kişi hicretin beşinci yılında, recebde Medine'ye geldi.",
+   "dt": "Peygamber onlara yurtlarında kalma izni verdi: “Nerede olursanız muhacirsiniz, mallarınızın başına dönün.” Başka bir rivayette Huzâî b. Abdünühm on kişiyle gelir ve kabilesi adına söz verir. Kabilesi ağırdan alınca Hassân bir şiirle ona sözünü hatırlatır.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Huzâî b. Abdünühm",
+    "Bilâl b. Hâris",
+    "Nu'mân b. Mukarrin",
+    "Hassân b. Sâbit"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "ummusad",
+    "mureysi",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "dume",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/222",
+     "ne": "Dört yüz kişi, tarih ve Huzâî'nin sözü.",
+     "ayrilik": "Aynı yerde on kişilik gruptan da söz eden ikinci bir rivayet var.",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "esca",
+   "tur": "Y",
+   "ad": "Eşca' kabilesiyle barış",
+   "yil": "627",
+   "evre": "medine1",
+   "yer": "Medine, Sel' dağı",
+   "anl": "Eşca'dan yüz kişi Mes'ûd b. Ruhayle'nin başkanlığında geldi ve barış istedi.",
+   "dt": "“Yurdu sana bizden yakın, sayısı bizden az kimse bilmiyoruz. Seninle de kendi kavminle de savaşmak bizi yordu” dediler. Peygamber onlara yükler dolusu hurma gönderdi ve anlaştı. Sonra müslüman oldular.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Mes'ûd b. Ruhayle"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "huzeyfegece",
+    "kurayza",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "<kurayza",
+   "belge": "tartismali",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/233",
+     "ne": "Heyet, sözleri ve hurma ikramı.",
+     "ayrilik": "Bir söze göre Hendek yılında yüz kişi, başka bir söze göre Kurayza'dan sonra yedi yüz kişi geldiler.",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "rifaa",
+   "tur": "Y",
+   "ad": "Rifâa b. Zeyd'in gelişi",
+   "yil": "628",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Cüzâm'dan Rifâa b. Zeyd, Hudeybiye barışından sonra ve Hayber'den önce gelip müslüman oldu.",
+   "dt": "Peygamber'e bir köle armağan etti. Peygamber de onu kavmine çağrıcı olarak bir yazıyla gönderdi. Yazıda kabul etmeyenlere iki ay güvence tanınıyordu.",
+   "kay": [
+    "İbn Hişâm, 2. cilt",
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Rifâa b. Zeyd"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "hudeybiyesu",
+    "husen",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "hudeybiye",
+   "belge": "coklu",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/596",
+     "ne": "Gelişi ve yazının metni.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    },
+    {
+     "eser": "ibnsad",
+     "yer": "1/266",
+     "ne": "Aynı olay, yazıyla birlikte.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "dn": "İbn Hişâm"
+  },
+  {
+   "id": "husen",
+   "tur": "Y",
+   "ad": "Ebû Sa'lebe el-Huşenî ve Huşen heyeti",
+   "yil": "628",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Ebû Sa'lebe, Hayber için hazırlık yapılırken gelip müslüman oldu ve sefere katıldı.",
+   "dt": "Daha sonra Huşen'den yedi kişi geldi, onun evinde kaldı. Müslüman olup kavimlerine döndüler.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Ebû Sa'lebe el-Huşenî"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "rifaa",
+    "kabucre",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "rifaa",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/249",
+     "ne": "Gelişi ve ardından gelen yedi kişi.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "absheyet",
+   "tur": "Y",
+   "ad": "Abs kabilesinden dokuz kişi",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Abs'tan dokuz kişi gelip müslüman oldu. Peygamber onlara hayır duası etti.",
+   "dt": "“Bana onuncunuzu bulun, size sancak bağlayayım” dedi. İçeri Talha b. Ubeydullah girdi, sancak bağlandı ve parolaları “ey on” oldu. Başka bir rivayette kendileri “Dokuz kişiyiz, ganimeti nasıl bölüşelim?” diye sorar, Peygamber “Onuncunuz benim” der.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Meysere b. Mesrûk",
+    "Talha b. Ubeydullah"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "rume",
+    "cuheyneheyet",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "suffe",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/225",
+     "ne": "İki rivayet de buradadır.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "cuheyneheyet",
+   "tur": "Y",
+   "ad": "Cüheyne'den gelenler ve ad değişiklikleri",
+   "yil": "622-630",
+   "evre": "medine1",
+   "yer": "Medine",
+   "anl": "Hicretten sonra Cüheyne'den Abdüluzzâ b. Bedir ile kardeşi geldi. Peygamber ona Abdullah adını verdi.",
+   "dt": "“Azgınlık” anlamındaki kabile adını “doğruluk” anlamında Rüşdân'a, vadilerinin adını da buna uygun olarak değiştirdi. Mescitlerinin yerini çizdi. Aynı kabileden Amr b. Mürre de bakıcılığını yaptığı putu kırıp geldi ve kavmine çağrıcı olarak gönderildi.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Abdullah b. Bedir",
+    "Amr b. Mürre"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "absheyet",
+    "ansheyet",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "suffe",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/251",
+     "ne": "Abdullah b. Bedir'in gelişi ve Amr b. Mürre'nin kendi anlatımı.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "suleymheyet",
+   "tur": "Y",
+   "ad": "Kays b. Nüşeybe ve Süleym kabilesi",
+   "yil": "630 öncesi",
+   "evre": "medine2",
+   "yer": "Medine ve Kudeyd",
+   "anl": "Süleym'den Kays b. Nüşeybe Peygamber'i dinledi, sorular sordu ve müslüman oldu.",
+   "dt": "Kavmine “Rumların, Farsların sözünü, Arapların şiirini, kâhinlerin sözünü duydum. Muhammed'in sözü hiçbirine benzemiyor” dedi. Fetih yolunda Süleym'den dokuz yüz, bir söze göre bin kişi Kudeyd'de orduya katıldı ve öncü birlik oldu.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Kays b. Nüşeybe",
+    "Abbâs b. Mirdâs"
+   ],
+   "yn": [],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "ebusufyanharis",
+    "fetih",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "<fetih",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/233",
+     "ne": "Kays'ın sözü ve Kudeyd'deki katılım.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "salebeheyet",
+   "tur": "Y",
+   "ad": "Sa'lebe kabilesinden dört elçi",
+   "yil": "630",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Peygamber Ci'râne'den dönünce Sa'lebe'den dört kişi kavimlerinin müslüman olduğunu bildirmeye geldi.",
+   "dt": "Birkaç gün ağırlandılar. Ayrılırken Bilâl her birine beş ukıyye gümüş verdi.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Bilâl-i Habeşî"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "ciraneumre",
+    "suda",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "ciraneumre",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/227",
+     "ne": "Heyetten birinin anlatımı.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "suda",
+   "tur": "Y",
+   "ad": "Sudâ heyeti ve geri çağrılan ordu",
+   "yil": "630",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Yemen'e gidecek dört yüz kişilik birlik Sudâ üzerine de yürüyecekti. Kabileden bir adam yetişip orduyu durdurmasını istedi.",
+   "dt": "“Kavmim adına sana kefilim” dedi. Peygamber orduyu geri çevirdi. Sonra on beş kişi gelip müslüman oldu, Vedâ haccında yüz kişi bulundular. Bu adam Ziyâd b. Hâris'tir. Bir sabah ezanı o okudu, Bilâl kamet getirecekken Peygamber “Ezanı okuyan kamet getirir” dedi.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Ziyâd b. Hâris es-Sudâî",
+    "Kays b. Sa'd",
+    "Bilâl-i Habeşî"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Tirmizî 199",
+     "tirmidhi:199",
+     "Ezanı okuyanın kamet getirmesi. Tirmizî ravilerinden birinin zayıf sayıldığını söyler."
+    ]
+   ],
+   "zi": [
+    "salebeheyet",
+    "bahile",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "salebeheyet",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/247",
+     "ne": "Ordunun geri çağrılması ve heyet.",
+     "ayrilik": "Metinde komutanın adı Kays b. Ubâde diye geçer.",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "Tirmizî"
+  },
+  {
+   "id": "bahile",
+   "tur": "Y",
+   "ad": "Bâhile kabilesinden iki elçi",
+   "yil": "630 sonrası",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Fetihten sonra Bâhile'den Mutarrif b. Kâhin geldi, müslüman oldu ve kavmi için güvence aldı.",
+   "dt": "Ona zekât miktarlarını bildiren bir yazı verildi. Ardından Nehşel b. Mâlik geldi. Onun yazısını Osman b. Affân kaleme aldı.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Mutarrif b. Kâhin",
+    "Nehşel b. Mâlik",
+    "Hz. Osman"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "suda",
+    "sumale",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "salebeheyet",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/233",
+     "ne": "İki elçi ve yazılar.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "sumale",
+   "tur": "Y",
+   "ad": "Sümâle ve Huddân heyeti",
+   "yil": "630 sonrası",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Fetihten sonra Abdullah b. Ales ile Müsliye b. Hizzân kabilelerinden birer grupla gelip söz verdi.",
+   "dt": "Mallarından verecekleri zekâtı bildiren bir yazı aldılar. Yazıyı Sâbit b. Kays yazdı, Sa'd b. Ubâde ile Muhammed b. Mesleme tanık oldu.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Abdullah b. Ales",
+    "Müsliye b. Hizzân",
+    "Sâbit b. Kays"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "bahile",
+    "munzirsava",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "bahile",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/265",
+     "ne": "Heyet ve yazının tanıkları.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "esedheyet",
+   "tur": "Y",
+   "ad": "Esed heyeti ve başa kakma",
+   "yil": "630",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Esed b. Huzeyme'den on kişi dokuzuncu yılın başında geldi. Aralarında Tuleyha b. Huveylid de vardı.",
+   "dt": "Hadramî b. Âmir “Kıtlık yılında, gece karanlığında sana geldik. Üzerimize ordu göndermedin” dedi. Bunu bir iyilik gibi saydıkları anlatılır.",
+   "kay": [
+    "İbn Sa'd, 1. cilt",
+    "İbn Kayyim, 3. cilt"
+   ],
+   "ki": [
+    "Hadramî b. Âmir",
+    "Dırâr b. Ezver",
+    "Tuleyha b. Huveylid",
+    "Vâbisa b. Ma'bed"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "zekatmemur",
+    "surad",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "heyet",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/223",
+     "ne": "On kişi, sözleri ve ayet.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    },
+    {
+     "eser": "zad",
+     "yer": "3/572",
+     "ne": "Esed heyeti.",
+     "ayrilik": "Vâkıdî'nin aktardığı bilgiye dayanır, ayrı bir kök sayılmaz.",
+     "okuma": "kismi",
+     "ad": "İbn Kayyim"
+    }
+   ],
+   "ust": "heyet",
+   "ayet_baglari": [
+    {
+     "ayet": "49:17",
+     "aciklama": "İbn Sa'd ayetin onların bu sözü üzerine indiğini aktarır."
+    }
+   ],
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "uzre",
+   "tur": "Y",
+   "ad": "Uzre heyeti",
+   "yil": "Mayıs-Haziran 630",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Uzre'den on iki kişi safer ayında geldi ve cahiliye selamıyla selam verdi.",
+   "dt": "“Biz Kusay'ın ana bir kardeşleriyiz” diye tanıttılar kendilerini. Peygamber “Hoş geldiniz” dedi ve neden İslam selamı vermediklerini sordu. “Kavmimiz için araştırmaya geldik” dediler, dinle ilgili sorular sordular ve müslüman oldular.",
+   "kay": [
+    "İbn Sa'd, 1. cilt",
+    "İbn Kayyim, 3. cilt"
+   ],
+   "ki": [
+    "Hamza b. Nu'mân"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "reha",
+    "beliheyet",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "esedheyet",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/250",
+     "ne": "Heyet ve konuşma.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    },
+    {
+     "eser": "zad",
+     "yer": "3/574",
+     "ne": "Uzre heyeti.",
+     "ayrilik": "Aynı kökten gelir.",
+     "okuma": "kismi",
+     "ad": "İbn Kayyim"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "beliheyet",
+   "tur": "Y",
+   "ad": "Belî heyeti",
+   "yil": "Haziran-Temmuz 630",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Belî heyeti rebîülevvelde geldi ve Ruveyfi' b. Sâbit'in evinde kaldı.",
+   "dt": "Yaşlı başkanları Ebü'd-Dabâb konuk ağırlamanın hükmünü sordu. Peygamber konuklar için kendi eliyle bir yük hurma getirdi. Üç gün kalıp armağanlarla döndüler.",
+   "kay": [
+    "İbn Sa'd, 1. cilt",
+    "İbn Kayyim, 3. cilt"
+   ],
+   "ki": [
+    "Ruveyfi' b. Sâbit",
+    "Ebü'd-Dabâb"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "uzre",
+    "gamid",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "uzre",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/249",
+     "ne": "Heyeti ağırlayan kişinin anlatımı.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    },
+    {
+     "eser": "zad",
+     "yer": "3/574",
+     "ne": "Belî heyeti.",
+     "ayrilik": "Aynı kökten gelir.",
+     "okuma": "kismi",
+     "ad": "İbn Kayyim"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "gamid",
+   "tur": "Y",
+   "ad": "Gāmid heyeti",
+   "yil": "Ramazan, 630 ya da 631",
+   "evre": "medine2",
+   "yer": "Medine, Bakî",
+   "anl": "Gāmid'den on kişi ramazanda geldi. Bakî'de konakladı, sonra Peygamber'e gidip müslüman oldu.",
+   "dt": "Übey b. Kâ'b onlara Kur'an öğretti. İslam'ın buyruklarını bildiren bir yazı aldılar.",
+   "kay": [
+    "İbn Sa'd, 1. cilt",
+    "İbn Kayyim, 3. cilt"
+   ],
+   "ki": [
+    "Übey b. Kâ'b"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "beliheyet",
+    "hasam",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "beliheyet",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/260",
+     "ne": "Heyet. Yılı yazılmamış.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    },
+    {
+     "eser": "zad",
+     "yer": "3/586",
+     "ne": "Gāmid heyeti.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Kayyim"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "fezareheyet",
+   "tur": "Y",
+   "ad": "Fezâre heyeti ve yağmur duası",
+   "yil": "630-631",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Tebük dönüşü Fezâre'den on küsur kişi zayıf develerle geldi ve kuraklıktan yakındı.",
+   "dt": "“Rabbine dua et” dediler. Peygamber minbere çıkıp yağmur istedi. Yağmur öyle sürdü ki yeniden minbere çıkıp “Üzerimize değil, çevremize” diye dua etti. Buhârî'deki cuma duasına çok benzer. Aynı olay olup olmadığını kesin söyleyemiyoruz.",
+   "kay": [
+    "İbn Sa'd, 1. cilt",
+    "İbn Kayyim, 3. cilt"
+   ],
+   "ki": [
+    "Hârice b. Hısn",
+    "Hür b. Kays"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "tebuk",
+    "murreheyet",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "tebuk",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/226",
+     "ne": "Heyet, dua ve yağmur.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    },
+    {
+     "eser": "zad",
+     "yer": "3/570",
+     "ne": "Fezâre heyeti.",
+     "ayrilik": "Bilgiyi başka bir siyer kitabından aktarır.",
+     "okuma": "kismi",
+     "ad": "İbn Kayyim"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "murreheyet",
+   "tur": "Y",
+   "ad": "Mürre heyeti",
+   "yil": "630-631",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Tebük dönüşü Mürre'den on üç kişi, Hâris b. Avf'ın başkanlığında geldi.",
+   "dt": "“Senin soyundanız, Lüey b. Gālib'deniz” dediler. Peygamber gülümsedi ve yurtlarını sordu. Kuraklık çektiklerini öğrenince yağmur için dua etti. Döndüklerinde tam o gün yağmur yağdığını öğrendikleri anlatılır.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Hâris b. Avf",
+    "Bilâl-i Habeşî"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "fezareheyet",
+    "dariyyin",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "fezareheyet",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/227",
+     "ne": "Heyet ve dua.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "dariyyin",
+   "tur": "Y",
+   "ad": "Dârîlerin gelişi",
+   "yil": "630-631",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Tebük dönüşü Dâr kolundan on kişi geldi. Temîm ile Nuaym kardeşler de aralarındaydı.",
+   "dt": "Müslüman oldular. Peygamber bazılarının adını değiştirdi. Temîm, Şam fethedilirse iki köyün kendisine verilmesini istedi. Ebû Bekir halife olunca bu sözü yerine getirdi.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Temîm ed-Dârî",
+    "Nuaym b. Evs",
+    "Hz. Ebû Bekir"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "murreheyet",
+    "kilabheyet",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "murreheyet",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/258",
+     "ne": "Heyetin adları ve köy isteği.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "kilabheyet",
+   "tur": "Y",
+   "ad": "Kilâb heyeti ve şair Lebîd",
+   "yil": "630-631",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Kilâb'dan on üç kişi dokuzuncu yılda geldi. Şair Lebîd b. Rebîa da aralarındaydı.",
+   "dt": "Kâ'b b. Mâlik eski dostu Cebbâr'ı karşılayıp ağırladı. Heyet “Dahhâk b. Süfyân bize Allah'ın kitabıyla davrandı. Zekâtı zenginlerimizden alıp yoksullarımıza dağıttı” dedi.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Lebîd b. Rebîa",
+    "Cebbâr b. Selmâ",
+    "Kâ'b b. Mâlik",
+    "Dahhâk b. Süfyân"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "dariyyin",
+    "bekka",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "dariyyin",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/228",
+     "ne": "Heyet ve Dahhâk için söyledikleri.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "bekka",
+   "tur": "Y",
+   "ad": "Bekkâ'dan yüz yaşındaki Muâviye",
+   "yil": "630-631",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Bekkâ kabilesinden üç kişi dokuzuncu yılda geldi. Muâviye b. Sevr yüz yaşındaydı ve oğlu Bişr'i getirmişti.",
+   "dt": "“Yaşlandım, bu oğlum bana iyi bakıyor. Yüzünü sıvazla” dedi. Peygamber çocuğun yüzünü sıvazladı ve ona birkaç keçi verdi.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Muâviye b. Sevr",
+    "Bişr b. Muâviye",
+    "Fücey' b. Abdullah"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "kilabheyet",
+    "tucib",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "kilabheyet",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/231",
+     "ne": "Heyet ve konuşma.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "vasile",
+   "tur": "Y",
+   "ad": "Vâsile'nin Tebük'e yetişmesi",
+   "yil": "630",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Vâsile b. Eskâ', Tebük hazırlığı sırasında gelip müslüman oldu. Babası “Seninle bir daha konuşmam” dedi.",
+   "dt": "Sözlerini duyan kız kardeşi müslüman oldu ve onu yola hazırladı. Medine'ye dönünce ordu gitmişti. “Beni sırayla bineğine kim alır? Payım onun olsun” diye sordu. Kâ'b b. Ucre onu götürdü. Vâsile payını getirince de almadı: “Seni Allah için taşıdım.”",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Vâsile b. Eskâ'",
+    "Kâ'b b. Ucre"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "sadaka",
+    "tebuk",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "<tebuk",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/232",
+     "ne": "Bütün olay.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "tucib",
+   "tur": "Y",
+   "ad": "Tücîb heyetindeki genç",
+   "yil": "630-631",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Tücîb'den on üç kişi zekâtlarını da getirerek geldi. Peygamber sevindi ve onları cömertçe ağırladı.",
+   "dt": "“Başka kimse kaldı mı?” diye sordu. Eşyaların başında bıraktıkları genci çağırttı. Genç “Arkadaşlarımın dileğini yerine getirdin. Benimki şu: Allah beni bağışlasın ve zenginliği gönlüme koysun” dedi. Peygamber böyle dua etti.",
+   "kay": [
+    "İbn Sa'd, 1. cilt",
+    "İbn Kayyim, 3. cilt"
+   ],
+   "ki": [
+    "Tücîbli genç",
+    "Bilâl-i Habeşî"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "bekka",
+    "behra",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "bekka",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/244",
+     "ne": "Heyet ve gencin dileği.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    },
+    {
+     "eser": "zad",
+     "yer": "3/568",
+     "ne": "Tücîb heyeti.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Kayyim"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "behra",
+   "tur": "Y",
+   "ad": "Behrâ heyeti",
+   "yil": "630-631",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Yemen'den on üç kişi develerini çekerek Mikdâd b. Amr'ın kapısına geldi. Mikdâd onları evinde ağırladı.",
+   "dt": "Müslüman oldular, dinin buyruklarını öğrendiler ve armağanlarla yurtlarına döndüler.",
+   "kay": [
+    "İbn Sa'd, 1. cilt",
+    "İbn Kayyim, 3. cilt"
+   ],
+   "ki": [
+    "Mikdâd b. Amr",
+    "Dubâa bint Zübeyr"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "tucib",
+    "hudeym",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "tucib",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/250",
+     "ne": "Mikdâd'ın eşi Dubâa'nın anlatımı. Yılı yazılmamış.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    },
+    {
+     "eser": "zad",
+     "yer": "3/573",
+     "ne": "Behrâ heyeti.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Kayyim"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "hudeym",
+   "tur": "Y",
+   "ad": "Sa'd Hüzeym heyeti",
+   "yil": "630-631",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Sa'd Hüzeym'den bir grup geldiğinde Peygamber mescitte cenaze namazı kıldırıyordu.",
+   "dt": "Müslüman oldular ve üç gün ağırlandılar. Ayrılırken “İçinizden birini başınıza geçirin” dedi. Döndüklerinde kavimleri de müslüman oldu.",
+   "kay": [
+    "İbn Sa'd, 1. cilt",
+    "İbn Kayyim, 3. cilt"
+   ],
+   "ki": [
+    "Bilâl-i Habeşî"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "behra",
+    "hilal",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "behra",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/249",
+     "ne": "Heyetten birinin anlatımı. Yılı yazılmamış.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    },
+    {
+     "eser": "zad",
+     "yer": "3/569",
+     "ne": "Sa'd Hüzeym heyeti.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Kayyim"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "hilal",
+   "tur": "Y",
+   "ad": "Hilâl heyeti ve borç altındaki Kabîsa",
+   "yil": "630-632",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Hilâl b. Âmir'den bir grup geldi. Kabîsa b. Muhârik bir barış için üstlendiği borçta yardım istedi.",
+   "dt": "Peygamber “Bekle, zekât gelsin, ondan verelim” dedi. Ardından istemenin yalnız üç kişiye helal olduğunu söyledi: başkası için borç üstlenen, malını afet götüren ve yoksulluğuna üç kişi tanıklık eden. Heyetteki Abdüavf'a da Abdullah adını verdi.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Kabîsa b. Muhârik",
+    "Abdullah b. Asram"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Müslim 1044",
+     "muslim:1044",
+     "Kabîsa'nın kendi anlatımı ve üç durum."
+    ]
+   ],
+   "zi": [
+    "hudeym",
+    "ukaylheyet",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "hudeym",
+   "belge": "coklu",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/235",
+     "ne": "Heyet, ad değişikliği ve Kabîsa'nın isteği.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "Müslim"
+  },
+  {
+   "id": "ukaylheyet",
+   "tur": "Y",
+   "ad": "Âmir b. Sa'saa kollarına verilen topraklar",
+   "yil": "630-632",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Ukayl, Ca'de ve Kuşeyr kollarından elçiler ayrı ayrı gelip müslüman oldu. Her birine toprak ve yazı verildi.",
+   "dt": "Ukaylliler Akīk'i, Ca'deliler Felec'de bir araziyi aldı. Ukayl'in yazısında topraklar “namaz kılıp zekât verdikleri sürece” onlarındı ve başka bir müslümanın hakkı verilmemişti.",
+   "kay": [
+    "İbn Sa'd, 1. cilt",
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Rebî' b. Muâviye",
+    "Mutarrif b. Abdullah",
+    "Rukād b. Amr",
+    "Kurre b. Hübeyre"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "hilal",
+    "muntefik",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "hilal",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/229",
+     "ne": "Ukayl heyeti ve yazının metni.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    },
+    {
+     "eser": "ibnsad",
+     "yer": "1/231",
+     "ne": "Kuşeyr heyeti. Vedâ haccından önce, Huneyn'den sonra geldikleri yazılı.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "muntefik",
+   "tur": "Y",
+   "ad": "Lakīt b. Âmir'in soruları",
+   "yil": "630-632",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Lakīt, arkadaşı Nehîk'le bir sabah namazı çıkışında geldi ve Peygamber'i konuşma yaparken buldu.",
+   "dt": "Uzun rivayette ölümden sonra dirilişi ve gaybı sorar. İbn Sa'd kısaca kavmi adına söz verdiğini ve ona bir su kaynağı verildiğini yazar.",
+   "kay": [
+    "İbn Kayyim, 3. cilt",
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Lakīt b. Âmir",
+    "Nehîk b. Âsım"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "ukaylheyet",
+    "bekirvail",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "ukaylheyet",
+   "belge": "zayif",
+   "kaynak": [
+    {
+     "eser": "zad",
+     "yer": "3/588",
+     "ne": "Ahmed b. Hanbel'in Müsned'inden aktardığı uzun rivayet.",
+     "ayrilik": "Bu kadar uzun tek kanaldan geldiği için güveni düşük tuttuk.",
+     "okuma": "kismi",
+     "ad": "İbn Kayyim"
+    },
+    {
+     "eser": "ibnsad",
+     "yer": "1/230",
+     "ne": "Lakīt'in gelişi ve verilen su kaynağı.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Kayyim"
+  },
+  {
+   "id": "bekirvail",
+   "tur": "Y",
+   "ad": "Bekir b. Vâil heyeti",
+   "yil": "630-632",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Heyetten biri Peygamber'e Kus b. Sâide'yi tanıyıp tanımadığını sordu.",
+   "dt": "Peygamber “O sizden değil, İyâd'dan biridir. Cahiliyede hak dini aradı, Ukâz'da insanlara konuştu” dedi. Aynı heyetle gelen Abdullah b. Esved, Yemâme'deki malını satıp Medine'ye göç etti.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Beşîr b. Hasâsıyye",
+    "Abdullah b. Esved",
+    "Kus b. Sâide"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "muntefik",
+    "taglib",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "muntefik",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/239",
+     "ne": "Heyet ve konuşma.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "taglib",
+   "tur": "Y",
+   "ad": "Tağlib heyeti",
+   "yil": "630-632",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Tağlib'den on altı kişi geldi. Bir kısmı müslüman, bir kısmı altın haçlar taşıyan Hristiyanlardı.",
+   "dt": "Peygamber Hristiyanlarla, dinlerinde kalmaları ama çocuklarını vaftiz etmemeleri üzerine anlaştı. Müslümanlara armağan verdi.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "bekirvail",
+    "kayle",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "bekirvail",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/239",
+     "ne": "Heyet ve anlaşma.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "kayle",
+   "tur": "Y",
+   "ad": "Kayle bint Mahreme'nin Dehnâ itirazı",
+   "yil": "630-632",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Kayle, Şeybân elçisi Hureys b. Hassân'la yola çıkıp Medine'ye geldi.",
+   "dt": "Peygamber'in heybetinden titreyince “Ey zavallı kadın, sakin ol” dedi. Hureys, Dehnâ bölgesinin kendi kabilesine yazılmasını istedi. Kayle söze girdi: “Orası develerin bağlandığı, koyunların otladığı yerdir. Temîm'in kadınları ve çocukları hemen ardında.” Peygamber ona hak verdi: “Müslüman müslümanın kardeşidir, su ve ağaç ikisine de yeter.”",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Kayle bint Mahreme",
+    "Hureys b. Hassân"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "taglib",
+    "yolalay",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "taglib",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/242",
+     "ne": "Torunlarının ağzından uzun anlatım. Yılı yazılmamış.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "surad",
+   "tur": "Y",
+   "ad": "Surad b. Abdullah ve Cüreş kuşatması",
+   "yil": "631",
+   "evre": "medine2",
+   "yer": "Cüreş, Yemen",
+   "anl": "Ezd'den Surad b. Abdullah on küsur kişiyle geldi. Kavminin müslümanlarına başkan yapıldı ve Cüreş'i kuşattı.",
+   "dt": "Bir ay sonuç alamayınca Şeker dağına çekildi. Kaçtığını sanıp peşine düşenleri yendi. Cüreş'in Medine'deki iki gözcüsü, Peygamber'in o gün olanları kendilerine bildirdiğini anlattı. Bunun üzerine Cüreşliler gelip müslüman oldu.",
+   "kay": [
+    "İbn Hişâm, 2. cilt",
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Surad b. Abdullah"
+   ],
+   "yn": [
+    "Yemen"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "esedheyet",
+    "cufi",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "heyet",
+   "belge": "coklu",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/587",
+     "ne": "İbn İshak'ın anlatımı.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    },
+    {
+     "eser": "ibnsad",
+     "yer": "1/255",
+     "ne": "Aynı olay, Cüreş heyetinin karşılanmasıyla.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Hişâm"
+  },
+  {
+   "id": "cufi",
+   "tur": "Y",
+   "ad": "Cu'fî heyeti ve yenmeyen yürek",
+   "yil": "630-632",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Cu'fî kabilesi hayvan yüreği yemeyi yasak sayardı. İki kardeş gelip müslüman oldu.",
+   "dt": "Peygamber “Bunu yemeden müslümanlığınız tamamlanmaz” dedi ve yürek kızarttırdı. Seleme b. Yezîd'in eli titredi, ama yedi.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Kays b. Seleme",
+    "Seleme b. Yezîd"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "surad",
+    "selaman",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "surad",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/245",
+     "ne": "Gelenek ve sofra.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "selaman",
+   "tur": "Y",
+   "ad": "Selâmân heyeti",
+   "yil": "631-632",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Selâmân'dan yedi kişi, Peygamber bir cenazeye giderken mescidin önünde karşısına çıktı.",
+   "dt": "Hizmetindeki Sevbân onları heyetlerin kaldığı yere yerleştirdi. Öğleden sonra namazı, İslam'ın buyruklarını ve okuyarak tedaviyi sordular.",
+   "kay": [
+    "İbn Sa'd, 1. cilt",
+    "İbn Kayyim, 3. cilt"
+   ],
+   "ki": [
+    "Habîb b. Amr",
+    "Sevbân"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "cufi",
+    "havlan",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "cufi",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/251",
+     "ne": "Habîb b. Amr'ın anlatımı.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    },
+    {
+     "eser": "zad",
+     "yer": "3/585",
+     "ne": "Selâmân heyeti.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Kayyim"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "gassanheyet",
+   "tur": "Y",
+   "ad": "Üç Gassânlının gizlediği iman",
+   "yil": "Aralık 631",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Gassân'dan üç kişi ramazanda geldi ve müslüman oldu.",
+   "dt": "“Kavmimiz bize uyar mı bilmiyoruz” dediler. Dönünce kabul görmediler ve imanlarını gizlediler. Üçüncüsü yıllar sonra Yermük yılında Ebû Ubeyde'yle buluştu.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Ebû Ubeyde b. Cerrâh"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "havlan",
+    "reha",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "selaman",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/255",
+     "ne": "Heyetten birinin kavmine dayanan anlatım.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "havlan",
+   "tur": "Y",
+   "ad": "Havlân heyeti ve Ammü Enes putu",
+   "yil": "Kasım 631",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Havlân'dan on kişi şabanda geldi. Peygamber putları Ammü Enes'i sordu.",
+   "dt": "“Onun yerine Allah senin getirdiğini koydu, dönünce yıkacağız” dediler. Yurtlarına vardıklarında yüklerini çözmeden putu yıktılar.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "selaman",
+    "gassanheyet",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "<gassanheyet",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/245",
+     "ne": "Heyet ve putun yıkılması.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "reha",
+   "tur": "Y",
+   "ad": "Rehâlıların armağan atı",
+   "yil": "631-632",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Mezhic'in Rehâ kolundan on beş kişi onuncu yılda geldi. Peygamber yanlarına gidip uzun uzun sohbet etti.",
+   "dt": "Mirvâh adlı bir at armağan ettiler. Peygamber atın önünde yürütülmesini izledi ve beğendi. Kur'an ve dinin buyruklarını öğrendiler. Bir kısmı sonra Vedâ haccına katıldı.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "gassanheyet",
+    "uzre",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "gassanheyet",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/259",
+     "ne": "Heyet ve at.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "becile",
+   "tur": "Y",
+   "ad": "Cerîr b. Abdullah'ın gelişi",
+   "yil": "631-632",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Becîle'den Cerîr b. Abdullah yüz elli kişiyle geldi ve söz verdi.",
+   "dt": "Namaz kılmaya, zekât vermeye ve her müslümanın iyiliğini istemeye söz verdiğini kendisi anlatır. Ahmes kolundan iki yüz elli kişi de Kays b. Azre'yle geldi.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Cerîr b. Abdullah",
+    "Kays b. Azre"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 57",
+     "bukhari:57",
+     "Cerîr'in verdiği söz."
+    ]
+   ],
+   "zi": [
+    "aliyemen",
+    "zulhalasa",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "<zulhalasa",
+   "belge": "coklu",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/261",
+     "ne": "Heyet, sayılar ve söz.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "Buhârî"
+  },
+  {
+   "id": "hasamheyet",
+   "tur": "Y",
+   "ad": "Has'am heyeti",
+   "yil": "631-632",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Zülhalasa yıkıldıktan sonra Has'am'dan As'as b. Zahr ile Enes b. Müdrik bir grupla geldi.",
+   "dt": "“Allah'a, elçisine ve ondan gelene inandık. Bize uyacağımız bir yazı yaz” dediler. Yazıya Cerîr b. Abdullah da tanık oldu.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "As'as b. Zahr",
+    "Enes b. Müdrik",
+    "Cerîr b. Abdullah"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "zulhalasa",
+    "hanife",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "zulhalasa",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/261",
+     "ne": "Heyet ve yazı.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "vailhucr",
+   "tur": "Y",
+   "ad": "Hadramut'tan Vâil b. Hucr",
+   "yil": "631-632",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Hadramut'un ileri gelenlerinden Vâil b. Hucr geldi. Sevinçten halk namaza çağrılır gibi toplandı.",
+   "dt": "Muâviye onu konaklayacağı yere yürüyerek götürdü, ayağı sıcaktan yandı. Vâil ne ayakkabısını verdi ne de bineğine aldı: “Sen kralların ardına binecek biri değilsin. Devemin gölgesinde yürü.” Dönerken toprakları için yazı aldı.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Vâil b. Hucr",
+    "Muâviye b. Ebû Süfyân"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "kinde",
+    "himyer",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "kinde",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/262",
+     "ne": "Karşılama, yoldaki konuşma ve yazı.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "muharipheyet",
+   "tur": "Y",
+   "ad": "Muhârib heyeti",
+   "yil": "Şubat-Mart 632",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Muhârib'den on kişi Vedâ haccı yılında geldi. Vaktiyle panayırlarda Peygamber'e en kaba davrananlar onlardı.",
+   "dt": "Peygamber içlerinden birini tanıdı. Adam “Sana inanıncaya kadar beni yaşatan Allah'a hamdolsun” dedi. Peygamber “Bu gönüller Allah'ın elindedir” diye karşılık verdi.",
+   "kay": [
+    "İbn Sa'd, 1. cilt",
+    "İbn Kayyim, 3. cilt"
+   ],
+   "ki": [
+    "Sevâ b. Hâris",
+    "Huzeyme b. Sevâ",
+    "Bilâl-i Habeşî"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "muhammedebubekir",
+    "neha",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "<veda",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/227",
+     "ne": "Heyet ve konuşma.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    },
+    {
+     "eser": "zad",
+     "yer": "3/579",
+     "ne": "Muhârib heyeti.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Kayyim"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "neha",
+   "tur": "Y",
+   "ad": "Neha' heyeti",
+   "yil": "631-632",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Neha' kabilesi önce iki elçi gönderdi: Ertât b. Şerâhîl ile Cüheyş.",
+   "dt": "Peygamber ikisini beğendi ve “Geride sizin gibileri var mı?” diye sordu. “Yetmiş kişi var, hepsi bizden üstün” dediler. Kabilelerine bereket duası etti.",
+   "kay": [
+    "İbn Sa'd, 1. cilt",
+    "İbn Kayyim, 3. cilt"
+   ],
+   "ki": [
+    "Ertât b. Şerâhîl",
+    "Cüheyş (Erkam)"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "muharipheyet",
+    "veda",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "muharipheyet",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/260",
+     "ne": "İki elçi ve dua.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    },
+    {
+     "eser": "zad",
+     "yer": "3/599",
+     "ne": "Neha' heyeti.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Kayyim"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "ansheyet",
+   "tur": "Y",
+   "ad": "Ansli konuk",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Ans kabilesinden biri Peygamber akşam yemeği yerken geldi ve sofraya çağrıldı.",
+   "dt": "Peygamber “İsteyerek mi geldin, korkarak mı?” diye sordu. Adam “İstesem elinde mal yok. Korksam, ordularının ulaşamayacağı bir yerdeyim. Ama uyarıldım ve korktum, bana ‘Allah'a inan’ denildi, inandım” dedi.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "cuheyneheyet",
+    "firaz",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "suffe",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/258",
+     "ne": "Sofradaki konuşma.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "firaz",
+   "tur": "Y",
+   "ad": "Zübâb'ın Firâz putunu kırması",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Yemen ve Medine",
+   "anl": "Sa'dü'l-aşîre'den Zübâb, Peygamber'in ortaya çıktığını duyunca kabilesinin Firâz adlı putunu parçaladı.",
+   "dt": "Ardından gelip müslüman oldu ve olanı bir şiirle anlattı.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Zübâb"
+   ],
+   "yn": [],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "ansheyet",
+    "kelbheyet",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "ansheyet",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/257",
+     "ne": "Putun kırılması ve şiir.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "kelbheyet",
+   "tur": "Y",
+   "ad": "Kelb ve Cerm'den gelenler",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Kelb'den Abdüamr b. Cebele ile Âsım, Cerm'den Aska' b. Şüreyh ile Hevze b. Amr ayrı ayrı gelip müslüman oldu.",
+   "dt": "Kelbliler, Peygamber'in “Beni barındıran, yardım eden ve bana inanan için hayır vardır” dediğini aktarır. Cermliler yazı aldı.",
+   "kay": [
+    "İbn Sa'd, 1. cilt",
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Abdüamr b. Cebele",
+    "Aska' b. Şüreyh",
+    "Hevze b. Amr"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "firaz",
+    "kayshemdan",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "firaz",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/252",
+     "ne": "Kelb heyeti.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    },
+    {
+     "eser": "ibnsad",
+     "yer": "1/253",
+     "ne": "Cerm heyeti.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "eslemheyet",
+   "tur": "Y",
+   "ad": "Eslem heyeti",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Eslem'den Umeyre b. Efsâ bir grupla geldi ve “Bize Arapların değerini bileceği bir yer ver” dedi.",
+   "dt": "“Biz Ensar'ın kardeşleriyiz, darlıkta da bollukta da yanındayız” diye söz verdiler. Peygamber “Eslem'e Allah esenlik versin, Gıfâr'ı bağışlasın” diye dua etti ve zekât kurallarını bildiren bir yazı yazdırdı.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Umeyre b. Efsâ",
+    "Sâbit b. Kays"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "kayshemdan",
+    "abdadi",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "kelbheyet",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/265",
+     "ne": "Heyet, dua ve yazı.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "abdadi",
+   "tur": "Y",
+   "ad": "Abd b. Adî heyeti",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Mekke çevresinde oturan Abd b. Adî kolundan bir grup geldi. “Seninle savaşmak istemiyoruz” dediler.",
+   "dt": "“Kureyş'ten başkasıyla savaşırsan yanındayız, ama Kureyş'le savaşmayız. Yanlışlıkla birimizi öldürürsen diyetini verirsin, biz de öyle yaparız” dediler. Peygamber kabul etti, onlar da müslüman oldu.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Hâris b. Ühbân",
+    "Uveymir b. Ahrem"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "eslemheyet",
+    "abdullahzubeyr",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "eslemheyet",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/232",
+     "ne": "Heyet ve şartlar.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "umanheyet",
+   "tur": "Y",
+   "ad": "Uman, Mehre ve Gāfik heyetleri",
+   "yil": "630-632",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Uman Ezdi'nden, Mehre'den, Gāfik'ten ve Bârik'ten gruplar ayrı ayrı gelip müslüman oldu.",
+   "dt": "Umanlılar yanlarına işlerini yürütecek birini istedi, Müdrik b. Hût gönüllü oldu. Seleme b. İyâz “Allah'ın bizi birleştirmesi için dua et” dedi. Mehreli Mehrî b. Ebyad'a kavmine saldırılmayacağını bildiren yazı verildi. Bârik'in yazısı yolda kalan yolcuya üç gün konukluk hakkı tanıyordu.",
+   "kay": [
+    "İbn Sa'd, 1. cilt",
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Müdrik b. Hût",
+    "Seleme b. İyâz",
+    "Mehrî b. Ebyad",
+    "Cüleyha b. Şeccâr"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "munzirsava",
+    "sima",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "umanelci",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/264",
+     "ne": "Uman, Gāfik ve Bârik heyetleri.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    },
+    {
+     "eser": "ibnsad",
+     "yer": "1/266",
+     "ne": "Mehre heyeti ve yazısı.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "kayshemdan",
+   "tur": "Y",
+   "ad": "Hemdanlı Kays'ın Mekke'ye gelişi",
+   "yil": "Mekke dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Mekke",
+   "anl": "Bir rivayete göre Hemdan'dan Kays b. Mâlik Mekke'de Peygamber'e geldi ve ona yardım etmek istediğini söyledi.",
+   "dt": "Kavmine gidip onları İslam'a çağırdı, kabul ettiler. Geri dönüp haber verince Peygamber “Sözünü tuttun, Allah da sana karşılığını versin” dedi.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Kays b. Mâlik"
+   ],
+   "yn": [
+    "Mekke"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "kelbheyet",
+    "eslemheyet",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "firaz",
+   "belge": "tartismali",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/256",
+     "ne": "Kabilenin kendi anlatımı.",
+     "ayrilik": "Hemdan'ın müslüman oluşunu Hz. Ali'nin Yemen görevine bağlayan yaygın bilgiyle uyuşmaz.",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "dn": "İbn Sa'd"
   }
  ]
 }
