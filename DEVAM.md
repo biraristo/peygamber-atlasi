@@ -8,7 +8,7 @@
 |---|---|---|
 | Sıralamalar | Bitti. 60 liste, sekiz soy | `devam/siralamalar.md`, `siralama/rapor.md` |
 | Kıssa verisi | 439 bölümün hepsi listede, 3.009 tanık. Derveze'nin tefsiri işlendi. 206 komşu rivayet okunmadı | `devam/kissalar.md` |
-| Yöntem ve bağlar | Mûsâ (93 bölüm, 227 bağ), İbrâhim (44 bölüm, 110 bağ), Nûh (34 bölüm, 85 bağ), Yûsuf (3 bölüm, 17 bağ) ve Îsâ (38 bölüm, 99 bağ) yazıldı ve belgelere işlendi. **Sırada Âdem ve Lût var** | `devam/sistem.md` |
+| Yöntem ve bağlar | Mûsâ (93 bölüm, 227 bağ), İbrâhim (44 bölüm, 110 bağ), Nûh (34 bölüm, 85 bağ), Yûsuf (3 bölüm, 17 bağ), Îsâ (38 bölüm, 99 bağ), Âdem (36 bölüm, 73 bağ) ve Lût (24 bölüm, 56 bağ) yazıldı ve belgelere işlendi. **Sırada Sâlih ve Hûd var** | `devam/sistem.md` |
 | Yayın taraması | 113 eser, 46 site ve 253 iddia kayıtlı. Berlin'deki Corpus Coranicum'un iniş sırasına göre yorumu okunuyor, 15 sure kaldı | `devam/yayinlar.md`, `kaynak-taramasi/acik-tezler.md` |
 | Uzman kontrolü | Başlamadı. Bir tefsir uzmanı gerekli | |
 | Site | Başlamadı. Proje sahibi istemeden başlanmaz | |
@@ -16,8 +16,8 @@
 ## Sıradaki adımlar
 
 1. `python3 sistem/araclar/sistem.py denetle` çalıştır. Bu not yazılırken 0 hata vardı.
-2. **Önceki araştırmaların sonuçlarını** her peygamberde önce topla, sonra bizim sınamamızla karşılaştır. İlk beş peygamberin tablosu proje dosyasının 8. bölümünde.
-3. **Âdem'in ve Lût'un bağlarını yaz,** sonra ötekiler, birer birer. Yol `devam/sistem.md` içinde, "Bir peygamber için sıra" başlığında.
+2. **Önceki araştırmaların sonuçlarını** her peygamberde önce topla, sonra bizim sınamamızla karşılaştır. İlk yedi peygamberin tablosu proje dosyasının 8. bölümünde.
+3. **Sâlih'in ve Hûd'un bağlarını yaz,** sonra ötekiler, birer birer. Yol `devam/sistem.md` içinde, "Bir peygamber için sıra" başlığında.
 4. Corpus Coranicum'un kalan surelerini oku, sonra `kaynak-taramasi/acik-tezler.md` içindeki tezlere geç. Tam sıra `devam/yayinlar.md` içinde.
 5. 206 komşu rivayeti oku (`devam/kissalar.md`).
 6. Derveze'nin, yayınların ve Corpus Coranicum'un yeni açıklamalarını Mûsâ, İbrâhim ve Nûh bağlarına kat.
@@ -39,6 +39,8 @@ Makale bir tefsiri aktarıyorsa önce `taniklar.veri.csv` içinde aynı ayet ve 
 - **Mûsâ Medine'de kendi topluluğuyla daha çok anlatılıyor,** ama öteki peygamberlerde de aynı kayma var.
 - **Nûh'ta dikkat çeken bulgu:** "İnananları kovacak değilim" sözü (Hûd 27-31, Şuarâ 111-115), Kureyş önderlerinin yoksul müminleri kovma isteğine karşılık geliyor. Güven orta, yıl vermiyor.
 - **Yûsuf suresi için sekiz ayrı açıklama sınandı, ikisi ayakta kaldı.** Müslümanların kıssa istemesi üzerine inmesi (orta) ve Peygamber'in kendi akrabasından düşmanlık görmesi (düşük). Boykot, Hüzün Yılı ve hicret planı gösterilemedi, çünkü üçünde de yıl için bağımsız kanıt yok.
+- **Âdem kıssası her surede başka bir yönüyle anlatılıyor.** Sâd'da büyüklenen Kureyş önderlerine, A'râf'ta Kâbe'yi çıplak tavaf edenlere, Kehf'te yoksulları küçümseyenlere, Tâhâ'da Peygamber'in kendisine.
+- **Lût'ta uyarı somuttur:** Kureyş kervanları o yıkıntıların yanından geçiyordu (Sâffât 137-138). Kovma tehdidi ise bir yıla bağlanamadı.
 - **"İlk işaret edilen peygamber Yûnus'tur" sonucunu** yalnız rivayet listeleri veriyor.
 
 ## Kitap arayışı

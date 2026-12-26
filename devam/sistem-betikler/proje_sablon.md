@@ -140,7 +140,7 @@ Dönem ve olay bağının güveni, tarihin güvenini aşamaz.
 - **Dönem bağı:** Gösterilemedi. "Sabret" öğüdü Mekke'nin bütün yıllarına uyar
 - **Yenilik:** Sıralama kesinleşmeden "ilk işaret" denemez
 
-## 7. Katman karşılaştırması: Mûsâ, İbrâhim, Nûh, Yûsuf ve Îsâ
+## 7. Katman karşılaştırması: Mûsâ, İbrâhim, Nûh, Yûsuf, Îsâ, Âdem ve Lût
 
 ### Mûsâ: 93 bölümün sonucu
 
@@ -272,6 +272,66 @@ Yûsuf surenin kendisinde, En'âm 84-90'da ve Mü'min 34'te geçiyor. Üçü de 
 
 **Rol değişti mi?** Kendi topluluğunun ayrılığa düşmesi Medine'de çok artıyor (Mekke'de 58 ayetten 3'ü, Medine'de 82 ayetten 23'ü). Mûsâ ve İbrâhim'deki gibi bu da ona özgü değil. Mucizelerin yalnız Medine'de anlatıldığı görüşü ayrıca sınanmadı.
 
+### Âdem: 36 bölümün sonucu
+
+Âdem'in, İblis'in, Âdem'in iki oğlunun ve ilk yaratılışın geçtiği bütün bölümler incelendi, 73 bağ yazıldı. 35 bölümde kime söylendiği bulundu: 5'inde ayetin kendisi gösteriyor, 22'sinde güven orta, 8'inde düşük. Leyl 3 için muhatap söyleyen bir tefsir görülmedi. Düşük kalanların çoğu, yaratılışı tek cümleyle anan ayetler.
+
+| | Mekke sureleri (26 bölüm) | Medine sureleri (7 bölüm) |
+|---|---|---|
+| En çok kime? | Karşı çıkanlara 23, Peygamber'e 4, Kitap ehline 3 | Kitap ehline 4, inananlara 3 |
+| Dönem ya da olay bağı | 10 iddiadan 4'ü ayakta | 9 iddiadan 4'ü ayakta |
+
+Yeri tartışmalı üç bölüm (Hac, Rahmân, İnsân) tabloda yok; oradaki iki iddia gösterilemedi.
+
+**Aynı kıssa her yerde başka bir şey söylüyor:**
+
+| Bölüm | Kime? | Kıssanın öne çıkardığı yön | Güven |
+|---|---|---|---|
+| Sâd 71-85 | "Kitap aramızdan ona mı indirildi?" diyen Mekke önderlerine | İblis'in büyüklenmesi | Orta |
+| A'râf 11-32 | Kâbe'yi çıplak tavaf eden müşriklere | Şeytanın Âdem'in giysisini soyması | Orta |
+| Kehf 50 | Yoksul Müslümanlarla oturmak istemeyen önderlere | İblis'in soyuyla övünmesi | Orta |
+| Tâhâ 115-123 | Vahyi okumada acele eden Peygamber'e | Âdem'in unutması | Orta |
+| İsrâ 61-65 | Kıskanılan Peygamber'e | İblis'in kıskançlığı | Orta |
+| Bakara 30-39 | Medine Yahudilerine ve müşriklere | Bile bile karşı gelme; halifelik ve isimler | Orta |
+| Mâide 27-32 | Peygamber'e kötülük kuran Yahudilere | Kardeşin kardeşi kıskanması | Orta |
+
+**O sırada ne oluyordu?**
+
+| Neler oluyordu? | Hangi bölüm? | Bağ | Neden? |
+|---|---|---|---|
+| Kâbe çıplak tavaf ediliyordu | A'râf 26-27 ve 31-32 | **Var, orta** | Müslim'de İbn Abbas'tan gelen rivayet 31. ayeti buna bağlar. Âdet eskidir, yıl vermez |
+| Önderler yoksul Müslümanların kovulmasını istiyordu | Kehf 50 | **Var, orta** | Râzî ile İbn Âşûr açıkça söyler; istek aynı surenin 28. ayetinde de var |
+| Medine'de Îsâ'nın kim olduğu tartışılıyordu | Âl-i İmrân 59 | **Var, orta** | Tartışmayı 61. ayet anar |
+| Medine'de Yahudilerle tartışılıyordu | Bakara 30-39, Mâide 27-32 | Var, düşük | Ayetler hemen ardından Yahudilere döner, ama klasik dayanak az kişi |
+| Ebû Bekir, Bilâl'i satın alıp azat etti | Leyl 3 | Var, düşük | Rivayet surenin başı içindir; sağlamlık hükmü bulunamadı |
+| Miraç haberi | İsrâ 61-65 | Gösterilemedi | Yalnız bir modern yazar söyler |
+| Bilâl'in fetihte okuduğu ezan | Hucurât 13 | Gösterilemedi | Rivayet kesik, ikinci bir anlatı başka olay gösterir |
+| Bir Yahudi topluluğunun Peygamber'i öldürmeye kalkması | Mâide 27-32 | Gösterilemedi | Benzerlik güçlü, ama bu ayetler için rivayet yok |
+
+**Çürüyen:** Necm 32'nin ölen Yahudi çocukları üzerine inmesi. Rivayet zayıf, sure Mekke'dedir.
+
+### Lût: 24 bölümün sonucu
+
+56 bağ yazıldı. 24 bölümün hepsinde kime söylendiği bulundu: 13'ünde ayetin kendisi gösteriyor, 10'unda güven orta, 1'inde düşük.
+
+| | Mekke sureleri (21 bölüm) | Medine sureleri (2 bölüm) |
+|---|---|---|
+| En çok kime? | Karşı çıkanlara 19, Peygamber'e 18, inananlara 4 | İkiyüzlülere 1, inkârcılara 1 |
+| Dönem ya da olay bağı | 7 iddiadan 1'i ayakta, düşük güvenle | 3 iddiadan 2'si ayakta |
+
+Hac suresindeki tek bölüm tabloda yok; onun iddiası düşük güvenle ayakta.
+
+**Kıssa o gün ne söylüyordu?** Kureyş kervanları Şam'a giderken Lût kavminin yıkıntılarından geçiyordu. Kur'an bunu onlara doğrudan söyler: "Sabah akşam onların yanından geçiyorsunuz, düşünmüyor musunuz?" (Sâffât 137-138; ayrıca Hicr 76, Furkān 40). Mekkelilere anlatılan öteki sonlardan farkı budur: kendi gözleriyle gördükleri bir yer.
+
+**O sırada ne oluyordu?**
+
+- **Göç:** İbrâhim'in "Rabbime göç ediyorum" sözü (Ankebût 26) Müslümanların baskıdan kaçtığı yıllara bağlanıyor (düşük). Habeşistan mı Medine mi olduğu ayırt edilemiyor.
+- **Peygamber'in iki eşine kırılması:** Lût'un karısı onlara örnek gösteriliyor (Tahrîm 10, orta). İbn Atıyye karşı çıkar: örnek inkârcılar içindir.
+- **Medine'nin son yıllarındaki ikiyüzlüler:** Alt üst olan kentler onlara uyarı (Tevbe 70, orta).
+- **Kovma tehdidi gösterilemedi.** "Onları kentinizden çıkarın" sözü hicret öncesine çok benziyor. Ama aynı tehdit Kur'an'da bütün elçilere yöneltilir (İbrâhim 13), bu yüzden bir yıl göstermez.
+
+**Rol değişti mi?** Lût'ta beş sıralama soyunun hiçbirinde belirgin bir değişim yok. Âdem'de ölçülemedi, çünkü bu ölçüm kavmine giden elçiler için kuruldu.
+
 ### Mûsâ'nın ilk beş durağında deneme sonucu
 
 | Durak | Tarih | Kime ne söylüyor? | Bağın güveni |
@@ -330,7 +390,7 @@ Bu tablo ilk sürümdeki 15 duraktır, hepsi sınandı. "Durum" sütunu, ilk sü
 
 Mûsâ bölümlerinin hepsi işlendi. İlk seçkide olmayan sureler: Âl-i İmrân, Nisâ, En'âm, Enfâl, Tevbe, Hûd, İbrâhim, Nahl, İsrâ, Meryem, Enbiyâ, Hac, Mü'minûn, Furkān, Neml, Ankebût, Secde, Sâffât, Sâd, Fussılet, Şûrâ, Duhân, Câsiye, Ahkāf, Fetih, Kāf, Zâriyât, Tûr, Hadîd, Saf, Cum'a, Tahrîm, Hâkka, Nâziât, Burûc, Fecr ve Tîn. Bazılarında yalnız Firavun, İsrâiloğulları ya da Tûr dağı anılır.
 
-İbrâhim, Nûh, Yûsuf ve Îsâ da işlendi. Sıra öteki peygamberlerde.
+İbrâhim, Nûh, Yûsuf, Îsâ, Âdem ve Lût da işlendi. Sıra öteki peygamberlerde.
 
 ## 8. Kaynaklar
 
@@ -354,6 +414,8 @@ Fikir yeni değil. Klasik müfessirler kıssaların Peygamber'in durumuna ne sö
 | Nûh | Karşı çıkanlara uyarı, Peygamber'e sabır (Taberî, İbn Atıyye, Râzî, Bikāî, İbn Âşûr, Derveze). 'İnananları kovacak değilim' sözü Kureyş'in isteğine benzer (Râzî, İbn Kesîr, Bikāî, Derveze) | Mekke'de Nûh da Muhammed gibi uyarıcıdır (Sinai). İnananlara sabır (Küçükvar (t, ö)) | Mevdûdî Nûh suresini ilk yıllara, Câbirî çok sonraya koyar. Erdoğan gemiyi hicrete hazırlık sayar ve bu bağı ilk kendisinin kurduğunu yazar | Uyarı ve sabır tutuyor. Yoksullarla ilgili bağ ayakta (orta). Hicret gösterilemedi |
 | Yûsuf | Kendi akrabasından düşmanlık gören Peygamber'e teselli (İbn İshak, Taberî, İbn Atıyye, Râzî, İbn Kesîr, Bikāî, İbn Âşûr) | Yûsuf Muhammed'in örneğidir; baskı altındakileri yüreklendirir (Akbar, Cuciniello, Rizk (t), Dönmez) | Yıl: boykottan önce (Sipahioğlu (t)), boykot (Dönmez), Hüzün Yılı ya da öldürme planı (Döner ve Aldanma), geç Mekke (Mevdûdî, Akbar) | Teselli tutuyor (orta). Önerilen yılların hiçbiri gösterilemedi |
 | Îsâ ve Meryem | Hristiyanlara ve Yahudilere cevap (Taberî, Râzî, Bikāî, İbn Âşûr, Derveze). Mekke'de Kureyş'in itirazına cevap (Taberî, Mâverdî, İbn Kesîr). Âl-i İmrân'ın başı Necran heyetiyle ilgili (müfessirlerin çoğu) | Zuhruf 57-65 Mekke müşriklerine cevap (Zellentin; Neuwirth ve ekibi). Meryem 34-40 Hristiyanlara değil, Allah'a çocuk yakıştıran müşriklere karşı (Neuwirth ve ekibi) | Meryem suresinin yılı: göçten önce (Mevdûdî), 615 (Çalışkan (t)), yaklaşık 618 (Abdel Haleem), Medine (Topal). Necran heyetinin yılı: hicretin 2., 9. ya da 10. yılı | Muhataplar uyuşuyor. Zuhruf bağı ayakta (orta). Necran ile Habeşistan gösterilemedi |
+| Âdem ve İblis | Sâd'da Kureyş'in büyüklenmesine cevap (Taberî, Âlûsî, Derveze). Bakara'da Medine Yahudilerine dokundurma (Taberî) | Her sure kıssanın başka bir yönünü öne çıkarır (Kılınçlı). Tâhâ'da Âdem'e ve Peygamber'e aynı "sıkıntı çekme" sözü söylenir (Speyer). Hicr teselli eder, Sâd kibri kınar (Neuwirth ve ekibi) | Bakara 30-39 müşriklere mi Yahudilere mi (İbn Âşûr ile Taberî). Derveze özel bir iniş rivayeti görmez | Muhataplar uyuşuyor. Çıplak tavaf ve yoksullar bağı ayakta (orta). Miraç gösterilemedi |
+| Lût | Mekkelilere uyarı, kovulmak istenen Peygamber'e teselli (Taberî, Bikāî, İbn Âşûr) | Hicr'de baskı altındaki topluluğun kurtuluş umudu (Neuwirth ve ekibi) | Kovma tehdidi bütün elçilerde ortak bir kalıptır (Speyer). İbn Âşûr'a göre Lût kavmi Kureyş'e tam benzemez | Uyarı ve teselli tutuyor. Kovma tehdidi bir yıla bağlanamadı |
 
 **Hepsinden çıkan sonuç:** Klasik müfessirlerle modern araştırmacılar kıssanın kime ve ne için anlatıldığında büyük ölçüde birleşiyor. Hangi yıl ya da olay üzerine anlatıldığında ayrılıyorlar. Yıl verenlerin çoğu tarihi kıssanın içeriğinden çıkarıyor. Aynı içerikten farklı yılların çıkması bu yolun güvenilmez olduğunu gösteriyor; Sipahioğlu ile Çonkor da Mevdûdî'nin tarihlerinde bu sorunu göstermiş.
 - **Döngü sorunu literatürde de var.** Tâhâ, içindeki hicret temasına bakılarak Habeşistan göçüne tarihlenmiş, sonra bu göçü anlattığı söylenmiş.
@@ -411,6 +473,8 @@ Fikir yeni değil. Klasik müfessirler kıssaların Peygamber'in durumuna ne sö
 | Nûh'un 34 bölümünde tanık ve bağ | İlk tur tamam: @@TN@@ tanık, 85 bağ. İkinci tur ve uzman gözü gerekli |
 | Yûsuf'un 3 bölümünde tanık ve bağ | İlk tur tamam: @@TY@@ tanık, 17 bağ. İkinci tur ve uzman gözü gerekli |
 | Îsâ'nın 38 bölümünde tanık ve bağ | İlk tur tamam: @@TS@@ tanık, 99 bağ. İkinci tur ve uzman gözü gerekli |
+| Âdem'in 36 bölümünde tanık ve bağ | İlk tur tamam: @@TA@@ tanık, 73 bağ. İkinci tur ve uzman gözü gerekli |
+| Lût'un 24 bölümünde tanık ve bağ | İlk tur tamam: @@TL@@ tanık, 56 bağ. İkinci tur ve uzman gözü gerekli |
 | Ayetler indiğinde neler yaşanıyordu? | Mûsâ, İbrâhim, Nûh, Yûsuf ve Îsâ'nın bütün bölümleri için yazıldı |
 | Sıralama listeleri | 60 liste sistemde, tarihler ve kayma bunlarla ölçüldü |
 | Kitap ve makale taraması | İlk tur tamam, tam metin okuması sürüyor |
