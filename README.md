@@ -4,13 +4,11 @@ Kur'an'daki peygamber kıssalarını iniş sırasına göre inceleyen bir araşt
 
 Depo gizli tutulmalıdır, çünkü kayıtlarda telifli eserlerden alıntılar var.
 
-## Başka bir Claude hesabında devam etmek
+## Claude ve ChatGPT ile sırayla çalışma
 
-1. Öteki Claude hesabında GitHub'ı aynı GitHub hesabıyla bağla.
-2. Yeni bir proje ya da oturum aç, bu depoyu ekle.
-3. İlk mesaj olarak şunu yaz:
+Güncel kopyada `python3 devam/devir.py` çalıştır. [Tek devir kaydı](DEVAM.md) · [Kesinti ve bağlantısız aktarım](devam/ortak-calisma.md) · [Araştırma denetimi](devam/arastirma-denetimi.md) · [Ayet ve kaynak sorguları](sistem/yontem/inceleme.md)
 
-> Depodaki CLAUDE.md ve DEVAM.md dosyalarını oku. Projeye kaldığı yerden devam et.
+İlk mesaj olarak “Güncel devir kaydını oku, ortak çalışma düzenine göre sıradaki işi üstlen ve sürdür” yeterlidir. Bu yalnızca en güncel dosyaları gören oturumda geçerlidir.
 
 ## Nerede ne var?
 

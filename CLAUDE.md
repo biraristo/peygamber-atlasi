@@ -1,6 +1,6 @@
 # Peygamber atlası: çalışma kuralları
 
-Önce `DEVAM.md` dosyasını oku: durum, kalan işler ve sıradaki adım orada. Sonra `vahiy-zaman-cizgisi-proje.md` ve `sistem/yontem/yontem.md`.
+Önce `python3 devam/devir.py` çalıştır ve `devam/ortak-calisma.md` içindeki ortak devir düzenini uygula. `DEVAM.md` dosyasını oku: durum, kalan işler ve sıradaki adım orada. Sonra `vahiy-zaman-cizgisi-proje.md` ve `sistem/yontem/yontem.md`.
 
 ## Proje
 

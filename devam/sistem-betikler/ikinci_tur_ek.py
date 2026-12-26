@@ -92,5 +92,14 @@ if __name__=="__main__":
         if any(b["pasaj_id"]==p and b["iddia"]==q["iddia"] for b in B): continue
         i=max(int(b["bag_id"][-4:]) for b in B if b["bag_id"].startswith("BG-ibrahim-"))+1
         B.insert(max(j for j,x in enumerate(B) if x["bag_id"].startswith("BG-ibrahim-"))+1,dict(q,bag_id=f"BG-ibrahim-{i:04d}",pasaj_id=p,ayet_bas=ab,ayet_son=an)); n+=1
+    # Yalnız aynı eski kanıt dizisi ve karar yeniden üretildiyse düzeltmeyi yinele.
+    # Yeni araştırmanın sonucunu veya ek bir tanığı asla ezme.
+    dizin = {b["bag_id"]: b for b in B}
+    with (IS.parent / "guven-gecmisi.csv").open(encoding="utf-8", newline="") as f:
+        for g in csv.DictReader(f):
+            b = dizin.get(g["bag_id"])
+            if (b and b["taniklar"] == g["taniklar"] and b["guven"] == g["eski_guven"]
+                    and b["gerekce"] == g["eski_gerekce"] and b["sonuc"] == "ayakta"):
+                b.update(guven=g["yeni_guven"], gerekce=g["yeni_gerekce"])
     with open(f"{V}/baglar.sistem.csv","w",encoding="utf-8",newline="") as f: w=csv.DictWriter(f,al,lineterminator="\n"); w.writeheader(); w.writerows(B)
     print(n,"bağ eklendi")

@@ -1,6 +1,24 @@
 # Devam notu
 
-26 Aralık 2026. Çalışma önceki Claude hesabında haftalık kota dolduğu için burada bırakıldı. O hesaptaki sohbetler bu depodan görünmez; bilinmesi gereken her şey bu dosyada ve `devam/` klasöründedir. Kota dolana kadar iş kolları çalışmayı sürdürdü. Bu dosya ile `devam/` altındaki bir not çelişirse `devam/` altındaki daha günceldir.
+## Claude ve ChatGPT için güncel devir
+
+<!-- atlas-devir -->
+- Sıra = 1
+- Durum = açık
+- Yazan = ChatGPT
+- İş = MUSA-05
+- Son kayıt = 26 Aralık 2026. Sekiz Derveze eşleştirmesi, iki yayın karşılaştırması, üç aktarım kökü ve dokuz güven düzeltmesi tamamlandı. Kilitli tarihlere dokunulmadı.
+- Sıradaki adım = Mâide 41–45 için BG-musa-0068 ve BG-musa-0070 dosyalarını aç. T-okuma-1150 ile 1156’yı T-kissa-0107…0113 ile karşılaştır. Zina ve kan davası rivayetlerini ayır. İçerikten çıkarımı bağımsız tarih kanıtı sayma.
+- Dayanak = devam/karsilastirma-01.md
+<!-- atlas-devir -->
+
+[Devir kuralı](devam/ortak-calisma.md) · [Güncel tarama](devam/arastirma-denetimi.md) · [Güven geçmişi](devam/guven-gecmisi.csv)
+
+İş sırası için yukarıdaki kayıt, sayılar için güncel CSV ve denetim esas alınır. Bundan sonraki açık işler, Burûc 17–18 için Vâhidî’nin İbn Abbas nispetini araştırmak, 3:46’nın motifini kontrol etmek ve ikinci turda geri kalanları incelemektir. İşin bir kısmı tamamlandıysa sıra numarasıyla yeni ara kayıt bırak.
+
+## Önceki oturumun özeti
+
+26 Aralık 2026. Aşağıdaki özet önceki sürüme aittir. Ayrıntılar her iş kolunun notundadır.
 
 ## Kısaca durum
 
