@@ -179,6 +179,17 @@ Küme sayısını `sistem.py tanik-say` hesaplar. Bir bağın yanında hep iki s
 
 Uzun bölümlerde tefsirin tamamı değil, ilgili cümleleri bütün hâlinde okunur. Bu kayıtlar `cumle-okundu` diye ayrılır. Kanıt sayılırlar, ama yüksek güven için en az bir tanığın bölümü baştan sona okunmuş olmalıdır.
 
+### Bir çalışmanın ağırlığı
+
+Dil ve sayı ölçü değildir. Kaynaklar şu sırayla okunur ve aktarılır:
+
+1. **Temel eserler:** Erken ve kendinden sonrakilerin dayandığı tefsir, hadis ve siyer kitapları (Mukātil, İbn İshak, Buhârî, Taberî, Râzî gibi).
+2. **Alanın ana çalışmaları:** Kur'an'ın tarihlenmesi ve kıssalar üzerine başka araştırmacıların tartıştığı uzman eserleri (Nöldeke, Bell, Neuwirth, Sinai, Derveze, Câbirî, İbn Âşûr gibi).
+3. **Hakemli makaleler ve doktora tezleri.**
+4. **Yüksek lisans tezleri, tanıtım yazıları, siteler.** Yeni bir kanıt gösteriyorlarsa kullanılır, yalnız görüş bildiriyorlarsa ağırlık taşımaz.
+
+Bu sıra kimin önce okunup nasıl sunulacağını belirler, kanıtın yerine geçmez. Büyük bir ad da tarihi kıssanın içeriğinden çıkarıyorsa döngü kuralı ona da uygulanır. Hangi basamakta olursa olsun, yalnız özeti görülen çalışma açıkça işaretlenir.
+
 Tefsirlerin hepsi olaydan yüzyıllar sonradır. Bağımsız küme sayısı ne olursa olsun, yalnız müfessire dayanan bağ "orta"yı aşamaz.
 
 ## 7. Bağ
