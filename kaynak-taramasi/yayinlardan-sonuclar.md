@@ -207,6 +207,15 @@ Bu soru yeni değil. Klasik müfessirler ve modern araştırmacılar yüzyıllar
 
 **Sonuç:** İlk dinleyenler bu adı tanıyordu: hem eski şiir hem Süveyd rivayeti bunu gösteriyor. Kureyş'in sorduğu rivayeti bununla uyumlu, ama bu onu kanıtlamaz. Karşılaştırılacak bir olay olmadığı için benzerlik kurulamaz. Genç Müslümanların müşrik ana babalarıyla yaşadığı gerilim bağı akla yakın, ama rivayetin hangi ayete ait olduğu tartışmalı.
 
+## Yönteme yöneltilen itiraz
+
+- **Destek:** Tottoli'nin 2023 tarihli el kitabı da aynı ortak sonucu verir: ceza kıssaları Peygamber'i avutur, çağdaşlarını uyarır (s. 28).
+- **İtiraz:** Pregill, Klar ve Tottoli (2017, s. 19-20), kıssaları Peygamber'in hayatıyla açıklama yönteminin gözden düştüğünü yazar. Nedeni, siyer rivayetlerinin güvenilirliği üzerine kuşkulardır.
+- **Câbirî'nin bütün kıssaları kapsayan modeli:** İlk aşamada Mekkelilere gözdağı, ikincide peygamberlere övgü, üçüncüde Yahudi ve Hristiyanlarla tartışma vardır. Yûnus 71'i suikast planına, Mü'min 26'yı Ebû Cehil'e, Sâd'ı Kureyş'in mal teklifine bağlar (Korkmaz 2020, s. 167-172).
+- **Câbirî'ye itiraz:** Aşamalar metinden çıkarılmamış, ona dışarıdan uygulanmıştır (Hiccî 2019). Dönemlemesi siyerle de çelişir (Çonkor 2018).
+
+**Sonuç:** "Avutma ve uyarı" düzeyi sağlam. Tek bir kişi ya da olayla eşleme ise yorum. Siyere dayanan her bağda rivayetin güveni ayrıca yazılmalı. Câbirî'nin dönemleri bağımsız tarih oyu sayılmamalı.
+
 ## Projeye önerilen
 
 - Bağ notu verirken önce söz eşleşmesine bakılmalı, olay benzerliği ikinci sırada kalmalı.
@@ -235,12 +244,13 @@ Bu soru yeni değil. Klasik müfessirler ve modern araştırmacılar yüzyıllar
 | Eser | Neden önemli | Durum |
 |---|---|---|
 | M. S. Stern, "Muhammad and Joseph", JNES 44/3 (1985), 193-204 | Yûsuf ile Muhammed'i ilk ayrıntılı eşleyenlerden, sonrakiler ona dayanır | Ücretli |
-| Roberto Tottoli, *Biblical Prophets in the Qur'an and Muslim Literature* (2002) | Bütün kıssalar için temel kitap | Açık kopya bulunamadı; Rizk'in aktarımıyla biliniyor |
+| Roberto Tottoli, *Biblical Prophets in the Qur'an and Muslim Literature* (2002) | Bütün kıssalar için temel kitap | Ağdaki kopyanın izinli olduğu görülemedi, kullanılmadı. Yazarın 2023 el kitabı ile 2017 ortak makalesi okundu |
 | Joseph Witztum, *The Syriac Milieu of the Quran* (2011) | Yûsuf'un zindan konuşması | Okunmadı; Rizk'in aktarımıyla biliniyor |
 | Zishan Ghaffar, *Der Koran in seinem religions- und weltgeschichtlichen Kontext* (2019) | Bizans-Sâsânî savaşı bağı | Açık kopya bulunamadı |
 | Angelika Neuwirth, "The House of Abraham and the House of Amram" (2010) | Âl-i İmrân ile Meryem | Okunmadı |
-| W. M. Watt, *Muhammad at Mecca* (1953); Rudi Paret, *Mohammed und der Koran* (1957) | Mekke dönemi okuması | Okunmadı, yasal açık kopya aranmadı |
-| Muhammed Âbid el-Câbirî, *Medhal ile'l-Kur'ân* ve *Fehmu'l-Kur'ân* | Kıssaları davetin aşamalarına göre sıralar | Yalnız bir eleştiri yazısından biliniyor |
+| W. M. Watt, *Muhammad at Mecca* (1953) | Mekke dönemi okuması | Archive.org'daki resmî kopya yalnız ödünç veriliyor, ötekinin izni görülemedi |
+| Rudi Paret, *Mohammed und der Koran* (1957) | Mekke dönemi okuması | Yasal açık kopya bulunamadı |
+| Muhammed Âbid el-Câbirî, *Medhal ile'l-Kur'ân* ve *Fehmu'l-Kur'ân* | Kıssaları davetin aşamalarına göre sıralar | Yalnız izni görülemeyen kopyalar var. Görüşleri Korkmaz, Hiccî ve Çonkor'un aktarımıyla yazıldı |
 | Carlos Segovia, *The Quranic Noah* (2015); David Marshall, "Christianity in the Qur'an" | Nûh; Îsâ | Ağda bulunan kopyaların izinli olduğu görülemedi, kullanılmadı |
 | Tor Andræ, *Mohammed, sein Leben und sein Glaube* (1932) | Klasik biyografi | Açık, ama metni makineyle okunamayacak kadar bozuk |
 | Holger Zellentin, "Trialogical Anthropology" (2017); Nicolai Sinai, "Religious Poetry from the Quranic Milieu" (BSOAS 2011) | Âdem; Semûd kıssasının Kur'an'dan önceki biçimi | Ağdaki kopyaların izinli olduğu görülemedi, dayanak yapılmadı |
@@ -279,3 +289,7 @@ Bu soru yeni değil. Klasik müfessirler ve modern araştırmacılar yüzyıllar
 - Cuciniello, Eyyûb: https://static.fscire.it/d0/1a/paop_3-1_2025_1cuciniello.pdf
 - Vorpahl, Yûnus: https://publishup.uni-potsdam.de/opus4-ubp/files/9960/pardes22_31-48.pdf
 - Rad ve arkadaşları, Yûnus: https://jcis.ut.ac.ir/article_104621_31f7b583673a697ab5b7bb649ce306e1.pdf
+- Korkmaz, Câbirî üzerine: https://dergipark.org.tr/tr/download/article-file/1251606
+- Hiccî, Câbirî üzerine: https://tafsir.net/article/5214.pdf
+- Tottoli 2023: https://unora.unior.it/retrieve/b4055182-fd59-428b-b93a-3fede4db1f35/2023%20Tottoli_The%20Qur_an%20A%20Guidebook.pdf
+- Pregill, Klar ve Tottoli 2017: https://core.ac.uk/download/482004026.pdf

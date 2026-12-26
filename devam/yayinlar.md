@@ -20,7 +20,7 @@ Bu iş kitapları, makaleleri, tezleri ve araştırma sitelerini tarar. İşe ya
 
 - **Okunacak sonuç: `kaynak-taramasi/yayinlardan-sonuclar.md`.** Bütün peygamberler ve Lokmân için klasik ile modern görüş yan yana; dayanakları ve açılamayan eserler orada.
 - Nöldeke-Schwally I, Horovitz, Speyer, Snouck Hurgronje, Grimme II ve Bell 1926'nın yalnız ilgili sayfaları okundu. Archive.org'da metin `/stream/` adresinden açılıyor, `/download/` adresi ağ iznine takılıyor.
-- **Kalan:** Sprenger ve Muir (açık, yalnız kelime aranarak tarandı, kayda girmedi); Hirschfeld 1902'nin kalan bölümleri; Watt, Paret, Câbirî ve Tottoli'nin yasal açık kopyaları.
+- **Kalan:** Sprenger ve Muir (açık, yalnız kelime aranarak tarandı, kayda girmedi); Hirschfeld 1902'nin kalan bölümleri. Watt, Paret, Câbirî ve Tottoli 2002 arandı, izinli açık kopya bulunamadı; yerlerine açık makaleler okundu.
 - Makale alıntısı eklerken: `python3 -I araclar/tanik_ekle.py ../tanik15.jsonl METIN_KLASORU`.
 
 ## Corpus Coranicum: kıssa surelerinin hepsi okundu
@@ -41,7 +41,7 @@ Berlin-Brandenburg Bilimler Akademisi'nin iniş sırasına göre Almanca Kur'an 
 
 ## Biten
 
-- Güncel toplam: 132 eser, 393 iddia, metinle karşılaştırılmış 219 alıntı. Aşağıdaki sayılar ilk turdandır.
+- Güncel toplam: 136 eser, 408 iddia, metinle karşılaştırılmış 219 alıntı. Aşağıdaki sayılar ilk turdandır.
 - Sipahioğlu ve Çalışkan tezleri okundu. Dünya dillerinden Kalbasi 2025, Sanei 2025, Varzandeh-Dewi 2023, Akbar 2022, Rizk 2021, Cuciniello 2019 ve başkaları okundu (`ham/notes12.jsonl`, `notes13.jsonl`; her kaydın `durum` alanı ne kadar okunduğunu söyler).
 - 3.756 kaynakça kaydı çıkarıldı: `ham/kaynakca.tsv`, `ham/atif.txt`.
 - Araç özetiyle okunup tabloya girmeyenler: `kaynak-taramasi/kayda-girmemis-bulgular.md`.
