@@ -1,0 +1,8679 @@
+{
+ "aciklama": "Sıra, beş sıralama çizgisinin ortancasıdır; kesin iniş sırası değildir. Her çizginin tek oyu vardır, ama Nöldeke, Muir ve ayet uzunluğu ölçümü birbirinden tam bağımsız değildir: üçü de kısa ayetli sureyi eski sayar. Mekke surelerinin yılı bilinmiyor: “yil” alanı yalnız mümkün olan en geniş aralıktır, ilk, orta ve son ayrımı sıralamadan çıkar ve evrelere yazılan yıllar Muhammad Ali ile Doğrul'un bölümlemesinden alınmış kaba sınırlardır. “bolumler” içinde tur=ayri, surenin geri kalanından ayrı indiği söylenen ayetlerdir; tur=olay, yılı bilinen bir olaya bağlı ayetlerdir. Bölümlerde yer=Medine, hicretten sonrası demektir. Muhammad Ali yalnız dönem verir, sıra vermez.",
+ "evreler": [
+  {
+   "id": "mekke-ilk",
+   "ad": "Mekke'nin ilk yılları",
+   "yil": "yaklaşık 610-614"
+  },
+  {
+   "id": "mekke-orta",
+   "ad": "Mekke'nin orta yılları",
+   "yil": "yaklaşık 614-619"
+  },
+  {
+   "id": "mekke-son",
+   "ad": "Mekke'nin son yılları",
+   "yil": "yaklaşık 620-622"
+  },
+  {
+   "id": "medine-ilk",
+   "ad": "Medine'nin ilk yılları",
+   "yil": "622-627"
+  },
+  {
+   "id": "medine-son",
+   "ad": "Medine'nin son yılları",
+   "yil": "627-632"
+  }
+ ],
+ "sureler": [
+  {
+   "no": 1,
+   "ad": "Fâtiha",
+   "ayet": 7,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 25,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    5,
+    47
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 5,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 47,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 6,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 28,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin ilk yıllarına koyuyor. Mekke'de namaz kılındığı ve Hicr suresi onu andığı için erken sayılır.",
+   "ayrilik": "Çoğunluk Mekke der. Mücâhid Medine der. İki kez indiğini söyleyenler de var. En erken yer: Rivayet listeleri 5. sıraya koyar. En geç yer: Nöldeke çizgisi 47. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 2,
+   "ad": "Bakara",
+   "ayet": 286,
+   "yer": "Medine",
+   "evre": "medine-ilk",
+   "sira": 95,
+   "yil": [
+    622,
+    629
+   ],
+   "sira_araligi": [
+    87,
+    101
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 87,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 91,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 95,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 101,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-ilk"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Medine'ye koyuyor.",
+   "ayrilik": "",
+   "bolumler": [
+    {
+     "bas": 109,
+     "son": 109,
+     "ne": "Bağışlayıp hoş görmeyi isteyen ayet. Mekke'de indiği söylenir.",
+     "yil": [
+      610,
+      622
+     ],
+     "yer": "Mekke",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "Süyûtî kimin söylediğini ve delilini yazmaz.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 113,
+     "son": 113,
+     "ne": "Necran heyeti: Yahudilerle Necranlıların birbirine “Sizin dayanağınız yok” demesini aktarır.",
+     "yil": [
+      631,
+      631
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "necran"
+    },
+    {
+     "bas": 125,
+     "son": 125,
+     "ne": "“İbrâhim'in makamında namaz yeri edinin” sözü. Ömer'in önerisi üzerine Mekke'de indiği anlatılır.",
+     "yil": [
+      629,
+      632
+     ],
+     "yer": "yolda",
+     "dayanak": "İtkân (Câbir; Ömer)",
+     "guven": "dusuk",
+     "itiraz": "İbnü'l-Hassâr üç yolculuktan hangisi olduğunu belirleyemez: 629 umresi, fetih ya da Vedâ haccı.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 142,
+     "son": 150,
+     "ne": "Kıblenin Kâbe'ye dönmesi: Yönün Kâbe'ye çevrilmesini ve itirazları anlatır.",
+     "yil": [
+      624,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "kible"
+    },
+    {
+     "bas": 177,
+     "son": 177,
+     "ne": "Kıblenin Kâbe'ye dönmesi: İyiliğin yüzü doğuya ya da batıya çevirmek olmadığını söyler.",
+     "yil": [
+      624,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "kible"
+    },
+    {
+     "bas": 183,
+     "son": 185,
+     "ne": "Ramazan orucunun farz kılınması: Ramazan orucunu buyurur.",
+     "yil": [
+      624,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "oruc"
+    },
+    {
+     "bas": 187,
+     "son": 187,
+     "ne": "Ramazan orucunun farz kılınması: Oruç gecelerini kolaylaştırır.",
+     "yil": [
+      624,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "oruc"
+    },
+    {
+     "bas": 194,
+     "son": 194,
+     "ne": "Kaza umresi: “Haram ay haram aya karşılıktır” der. Bir yıl önce alıkonan umrenin ertesi yıl aynı ayda yapılmasıyla açıklanır.",
+     "yil": [
+      629,
+      629
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "umre"
+    },
+    {
+     "bas": 196,
+     "son": 196,
+     "ne": "Hudeybiye anlaşması: Alıkonulursa kurban kesip ihramdan çıkmayı söyler.",
+     "yil": [
+      628,
+      628
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "hudeybiye"
+    },
+    {
+     "bas": 207,
+     "son": 207,
+     "ne": "Suheyb'in malını bırakıp göçmesi: “Allah'ın hoşnutluğu için kendini satan” kişiyi över. Rivayetler Suheyb'i anar.",
+     "yil": [
+      622,
+      622
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "suheyb"
+    },
+    {
+     "bas": 214,
+     "son": 214,
+     "ne": "Hendek kuşatması: “Öncekilerin çektiğini çekmeden mi cennete gireceksiniz?” der. Hendek'teki sıkıntıya bağlanır.",
+     "yil": [
+      627,
+      627
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "hendek"
+    },
+    {
+     "bas": 217,
+     "son": 218,
+     "ne": "Abdullah b. Cahş seriyyesi: “Haram ayda savaşmayı soruyorlar” diye başlar, insanları yurdundan çıkarmanın daha ağır olduğunu söyler.",
+     "yil": [
+      624,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "nahlebatn"
+    },
+    {
+     "bas": 256,
+     "son": 256,
+     "ne": "Nadîroğullarının sürülmesi: Medinelilerin Nadîr yanında büyüyen çocukları vardı. “Dinde zorlama yoktur” ayeti onlara bağlanır.",
+     "yil": [
+      625,
+      625
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "nadir"
+    },
+    {
+     "bas": 272,
+     "son": 272,
+     "ne": "“Onları doğru yola getirmek sana düşmez” ayeti. Mekke'de indiği söylenir.",
+     "yil": [
+      610,
+      622
+     ],
+     "yer": "Mekke",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "Süyûtî kimin söylediğini ve delilini yazmaz.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 278,
+     "son": 280,
+     "ne": "Faiz ayetleri. İbn Abbas ile Ömer onları inen son ayetlerden sayar.",
+     "yil": [
+      630,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Buhârî: İbn Abbas; İbn Mâce: Ömer)",
+     "guven": "yuksek",
+     "itiraz": "Hangi ayetin en son olduğu tartışmalıdır, geç indiği değil.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 281,
+     "son": 281,
+     "ne": "“Allah'a döneceğiniz günden sakının” ayeti. İnen son ayet sayılır.",
+     "yil": [
+      631,
+      632
+     ],
+     "yer": "yolda",
+     "dayanak": "İtkân (Nesâî: İbn Abbas; Beyhakî: Vedâ haccında Minâ)",
+     "guven": "yuksek",
+     "itiraz": "Başka “son ayet” adayları da vardır: 4:176, 5:3, 9:128.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 282,
+     "son": 282,
+     "ne": "Borç yazma ayeti. En son inenlerden sayılır.",
+     "yil": [
+      630,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (İbn Şihâb; Saîd b. Müseyyeb)",
+     "guven": "orta",
+     "itiraz": "Haber Peygamber'i görmemiş kişilerden gelir.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 3,
+   "ad": "Âl-i İmrân",
+   "ayet": 200,
+   "yer": "Medine",
+   "evre": "medine-ilk",
+   "sira": 98,
+   "yil": [
+    624,
+    629
+   ],
+   "sira_araligi": [
+    89,
+    102
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 89,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 97,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 102,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 96,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-ilk"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Medine'ye koyuyor.",
+   "ayrilik": "",
+   "bolumler": [
+    {
+     "bas": 1,
+     "son": 4,
+     "ne": "Necran heyeti: Surenin başının bu heyetle tartışma üzerine indiği anlatılır.",
+     "yil": [
+      631,
+      631
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "necran"
+    },
+    {
+     "bas": 1,
+     "son": 83,
+     "ne": "Meryem ve Îsâ kıssasını da içeren baş bölüm. Necran Hıristiyanlarının heyetine bağlanır.",
+     "yil": [
+      624,
+      629
+     ],
+     "yer": "Medine",
+     "dayanak": "İbn Âşûr, Âl-i İmrân girişi (Kurtubî ve siyerciler)",
+     "guven": "orta",
+     "itiraz": "Heyetin geldiği yıl tartışmalıdır. Sınır da yaklaşıktır, “seksen kadar ayet” denir.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 12,
+     "son": 13,
+     "ne": "Kaynukāoğullarının çıkarılması: “Yenileceksiniz” der ve Bedir'i örnek gösterir. Çarşıdaki uyarıdan sonra indiği anlatılır.",
+     "yil": [
+      624,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "kaynuka"
+    },
+    {
+     "bas": 59,
+     "son": 64,
+     "ne": "Necran heyeti: Îsâ'yı Âdem'e benzetir ve karşılıklı lanetleşmeye çağırır.",
+     "yil": [
+      631,
+      631
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "necran"
+    },
+    {
+     "bas": 96,
+     "son": 96,
+     "ne": "Kıblenin Kâbe'ye dönmesi: İnsanlar için kurulan ilk evin Mekke'deki olduğunu söyler. Hangi yönün üstün olduğu tartışmasına bağlanır.",
+     "yil": [
+      624,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "kible"
+    },
+    {
+     "bas": 100,
+     "son": 103,
+     "ne": "Evs ile Hazrec'i birbirine düşürme: “Ayrılmayın, düşmandınız, kalplerinizi birleştirdi” der.",
+     "yil": [
+      622,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "fitne"
+    },
+    {
+     "bas": 113,
+     "son": 114,
+     "ne": "Abdullah b. Selâm'ın Müslüman olması: Kitap ehli içinde geceleri ibadet eden doğru bir topluluğu anlatır.",
+     "yil": [
+      622,
+      623
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "selam"
+    },
+    {
+     "bas": 121,
+     "son": 122,
+     "ne": "Uhud savaşı: Sabah evinden çıkıp askerleri yerleştirmesiyle başlar.",
+     "yil": [
+      625,
+      625
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "uhud"
+    },
+    {
+     "bas": 122,
+     "son": 122,
+     "ne": "Abdullah b. Übey'in geri dönmesi: O sırada neredeyse çözülecek iki kabileyi, Selime ile Hâriseoğullarını anlatır.",
+     "yil": [
+      625,
+      625
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "uhudayril"
+    },
+    {
+     "bas": 123,
+     "son": 127,
+     "ne": "Bedir savaşı: Bedir'i adıyla anar, zayıfken yardım gördüklerini söyler.",
+     "yil": [
+      624,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "bedir"
+    },
+    {
+     "bas": 128,
+     "son": 128,
+     "ne": "Peygamber'in yaralanması: “Bu işte senin elinde bir şey yok” der. Müslim yaralanma anındaki söz üzerine indiğini aktarır.",
+     "yil": [
+      625,
+      625
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "okculat"
+    },
+    {
+     "bas": 139,
+     "son": 143,
+     "ne": "Uhud savaşı: Yaralanan ve üzülen Müslümanları yatıştırır.",
+     "yil": [
+      625,
+      625
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "uhud"
+    },
+    {
+     "bas": 144,
+     "son": 144,
+     "ne": "“Muhammed öldürüldü” haberi: “O ölür ya da öldürülürse geri mi döneceksiniz?” diye sorar.",
+     "yil": [
+      625,
+      625
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "olduhaberi"
+    },
+    {
+     "bas": 152,
+     "son": 155,
+     "ne": "Uhud savaşı: Okçuların yerini bırakmasını ve bozulmayı anlatır.",
+     "yil": [
+      625,
+      625
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "uhud"
+    },
+    {
+     "bas": 161,
+     "son": 161,
+     "ne": "Bedir ganimetinin paylaşılması: Bir peygamberin ganimetten gizlice almayacağını söyler. Bedir'de kaybolan bir örtü üzerine indiği anlatılır.",
+     "yil": [
+      624,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "ganimet"
+    },
+    {
+     "bas": 165,
+     "son": 168,
+     "ne": "Uhud savaşı: “Bu nereden başımıza geldi?” sorusuna cevap verir.",
+     "yil": [
+      625,
+      625
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "uhud"
+    },
+    {
+     "bas": 166,
+     "son": 167,
+     "ne": "Abdullah b. Übey'in geri dönmesi: “Savaşmayı bilseydik peşinizden gelirdik” sözünü aktarır.",
+     "yil": [
+      625,
+      625
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "uhudayril"
+    },
+    {
+     "bas": 169,
+     "son": 171,
+     "ne": "Uhud şehitleri: Allah yolunda ölenlerin Rableri katında diri olduğunu söyler.",
+     "yil": [
+      625,
+      625
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "sehitler"
+    },
+    {
+     "bas": 172,
+     "son": 174,
+     "ne": "Hamrâülesed takibi: Yaralandıktan sonra çağrıya uyanları över.",
+     "yil": [
+      625,
+      625
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "hamraulesed"
+    },
+    {
+     "bas": 181,
+     "son": 181,
+     "ne": "“Allah yoksul, biz zenginiz” sözü: Sözü olduğu gibi aktarır.",
+     "yil": [
+      622,
+      625
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "finhas"
+    },
+    {
+     "bas": 199,
+     "son": 199,
+     "ne": "Necâşî'nin ölümü: Kitap ehlinden inananlar olduğunu söyler. İkiyüzlülerin itirazına cevap diye anlatılır.",
+     "yil": [
+      630,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "necasi"
+    }
+   ]
+  },
+  {
+   "no": 4,
+   "ad": "Nisâ",
+   "ayet": 176,
+   "yer": "Medine",
+   "evre": "medine-ilk",
+   "sira": 104,
+   "yil": [
+    624,
+    632
+   ],
+   "sira_araligi": [
+    92,
+    107
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 92,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 100,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 104,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 107,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-son"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Medine'ye koyuyor.",
+   "ayrilik": "Nehhâs Mekke der. Süyûtî Hz. Âişe'nin sözüyle reddeder: Bu sure indiğinde Peygamber'in yanındaydı.",
+   "bolumler": [
+    {
+     "bas": 3,
+     "son": 3,
+     "ne": "Uhud'dan sonra miras kuralları: Yetim kızlar konusunda adaletten korkulursa başka kadınlarla evlenmeyi söyler. Âişe'nin açıklaması budur.",
+     "yil": [
+      625,
+      625
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "miras"
+    },
+    {
+     "bas": 7,
+     "son": 7,
+     "ne": "Uhud'dan sonra miras kuralları: Kadınların da mirasta payı olduğunu söyler.",
+     "yil": [
+      625,
+      625
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "miras"
+    },
+    {
+     "bas": 11,
+     "son": 11,
+     "ne": "Uhud'dan sonra miras kuralları: Kızların ve eşin payını belirler. Buhârî ayeti Câbir'in sorusuna bağlar.",
+     "yil": [
+      625,
+      625
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "miras"
+    },
+    {
+     "bas": 24,
+     "son": 24,
+     "ne": "Huneyn savaşı: Evtâs'ta esir alınan evli kadınlar üzerine sorulan soruya bağlanır.",
+     "yil": [
+      630,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "huneyn"
+    },
+    {
+     "bas": 33,
+     "son": 33,
+     "ne": "Muhacir ile ensarın kardeşliği: “Yeminle bağlandıklarınız” sözünü İbn Abbas bu kardeşlikle açıklar.",
+     "yil": [
+      622,
+      623
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "kardeslik"
+    },
+    {
+     "bas": 43,
+     "son": 43,
+     "ne": "Teyemmümün gelmesi: Aynı izni verir. Hangi ayetin o gün indiği tartışılır.",
+     "yil": [
+      626,
+      627
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "teyemmum"
+    },
+    {
+     "bas": 51,
+     "son": 54,
+     "ne": "Yahudi önderlerin Kureyş'i haklı bulması: “Bunlar inananlardan daha doğru yolda” sözünü aktarır.",
+     "yil": [
+      624,
+      627
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "onder"
+    },
+    {
+     "bas": 58,
+     "son": 58,
+     "ne": "Kâbe'nin anahtarı: Emanetin sahibine verilmesini ister. Anahtarın geri verilmesine bağlanır.",
+     "yil": [
+      630,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "anahtar"
+    },
+    {
+     "bas": 88,
+     "son": 88,
+     "ne": "Uhud savaşı: Yoldan dönenler hakkında ikiye bölünmelerini anlatır.",
+     "yil": [
+      625,
+      625
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "uhud"
+    },
+    {
+     "bas": 94,
+     "son": 94,
+     "ne": "Selam veren adamın öldürülmesi: “Size selam verene inanmış değilsin demeyin” der.",
+     "yil": [
+      628,
+      631
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "bedevi"
+    },
+    {
+     "bas": 97,
+     "son": 97,
+     "ne": "Bedir savaşı: Mekke'de kalıp müşriklerin ordusuyla gelen ve ölen Müslümanlar için indiği anlatılır.",
+     "yil": [
+      624,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "bedir"
+    },
+    {
+     "bas": 97,
+     "son": 99,
+     "ne": "Müslümanların Medine'ye göçü: Göç edebilecekken Mekke'de kalanları uyarır, güçsüzleri ayrı tutar.",
+     "yil": [
+      622,
+      622
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "medinegoc"
+    },
+    {
+     "bas": 101,
+     "son": 102,
+     "ne": "Zâtürrikā' seferi ve korku namazı: Korku namazının nasıl kılınacağını anlatır.",
+     "yil": [
+      625,
+      626
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "rika"
+    },
+    {
+     "bas": 105,
+     "son": 113,
+     "ne": "Tu'me'nin hırsızlığı: “Hainleri savunma” der ve suçunu suçsuza atanı kınar.",
+     "yil": [
+      625,
+      627
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "tume"
+    },
+    {
+     "bas": 128,
+     "son": 128,
+     "ne": "Eşleri arasındaki sıra: Kocasından ayrılık korkan kadına anlaşma yolunu açar. Sevde'nin sırasını Âişe'ye bırakmasına bağlanır.",
+     "yil": [
+      627,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "siraesler"
+    },
+    {
+     "bas": 176,
+     "son": 176,
+     "ne": "Çocuğu olmayanın mirası. Berâ b. Âzib inen son ayetin bu olduğunu söyler.",
+     "yil": [
+      630,
+      632
+     ],
+     "yer": "yolda",
+     "dayanak": "İtkân (Buhârî ve Müslim: Berâ)",
+     "guven": "yuksek",
+     "itiraz": "Son ayet için başka adaylar da vardır.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 5,
+   "ad": "Mâide",
+   "ayet": 120,
+   "yer": "Medine",
+   "evre": "medine-son",
+   "sira": 109,
+   "yil": [
+    624,
+    632
+   ],
+   "sira_araligi": [
+    104,
+    114
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 111,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 114,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 104,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 107,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-son"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Medine'ye koyuyor.",
+   "ayrilik": "",
+   "bolumler": [
+    {
+     "bas": 3,
+     "son": 3,
+     "ne": "“Bugün dininizi tamamladım” sözü. Vedâ haccında, Arafat'ta, cuma günü indi.",
+     "yil": [
+      632,
+      632
+     ],
+     "yer": "yolda",
+     "dayanak": "İtkân (Buhârî ve Müslim: Ömer)",
+     "guven": "yuksek",
+     "itiraz": "Gadîr-i Hum'da indiğini söyleyen rivayeti Süyûtî sağlam bulmaz.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 11,
+     "son": 11,
+     "ne": "Bir topluluğun Peygamber'e saldırmak istemesi. Zâtürrikā' seferine bağlanır.",
+     "yil": [
+      625,
+      626
+     ],
+     "yer": "yolda",
+     "dayanak": "İtkân (Taberî: Katâde)",
+     "guven": "orta",
+     "itiraz": "Başka rivayetler olayı Nadîr'e bağlar.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 33,
+     "son": 33,
+     "ne": "Ureyneliler olayı: Yol kesip kan dökenlerin cezasını belirler.",
+     "yil": [
+      628,
+      628
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "ureyne"
+    },
+    {
+     "bas": 51,
+     "son": 52,
+     "ne": "Kaynukāoğullarının çıkarılması: Ubâde bağını koparırken Abdullah b. Übey'in “Başımıza bir şey gelmesinden korkarız” demesini anlatır.",
+     "yil": [
+      624,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "kaynuka"
+    }
+   ]
+  },
+  {
+   "no": 6,
+   "ad": "En'âm",
+   "ayet": 165,
+   "yer": "Mekke",
+   "evre": "mekke-son",
+   "sira": 89,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    55,
+    96
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 55,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 88,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 73,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 96,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-son"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin son yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Rivayet listeleri 55. sıraya koyar. En geç yer: Ayet uzunluğu ölçümü 96. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 20,
+     "son": 20,
+     "ne": "Kitap verilenlerin onu oğulları gibi tanıması.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "İbnü'l-Hassâr En'âm'dan ayet ayıran haberleri sağlam bulmaz; sure bütün indi denir.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 91,
+     "son": 91,
+     "ne": "“Allah hiç kimseye bir şey indirmedi” diyen Yahudiye cevap.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (İbn Ebû Hâtim; Kelbî)",
+     "guven": "orta",
+     "itiraz": "Sure bütün indi diyen görüş yaygındır.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 93,
+     "son": 94,
+     "ne": "Yalancı peygamberlik iddiası. Müseylime'ye bağlanır.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân",
+     "guven": "dusuk",
+     "itiraz": "Olay sonradan ayete uygulanmış olabilir.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 114,
+     "son": 114,
+     "ne": "Kitap verilenlerin Kur'an'ın indirildiğini bilmesi.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "Delili verilmez.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 151,
+     "son": 153,
+     "ne": "“Gelin, Rabbinizin size neyi yasakladığını okuyayım” diye başlayan buyruklar.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Nehhâs: İbn Abbas; Süyûtî zinciri iyi bulur)",
+     "guven": "orta",
+     "itiraz": "Surenin bütün indiğini söyleyen rivayetle çatışır.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 7,
+   "ad": "A'râf",
+   "ayet": 206,
+   "yer": "Mekke",
+   "evre": "mekke-son",
+   "sira": 88,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    39,
+    94
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 39,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 86,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 94,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 84,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-son"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin son yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Rivayet listeleri 39. sıraya koyar. En geç yer: Muir 94. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 163,
+     "son": 172,
+     "ne": "Deniz kıyısındaki kent ve cumartesi yasağı.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Katâde yalnız 163. ayet der; başkaları 172'ye kadar)",
+     "guven": "dusuk",
+     "itiraz": "Ayrım “onlara sor” sözünün Yahudilere dönük olmasından çıkarılmış olabilir.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 8,
+   "ad": "Enfâl",
+   "ayet": 75,
+   "yer": "Medine",
+   "evre": "medine-ilk",
+   "sira": 94,
+   "yil": [
+    624,
+    625
+   ],
+   "sira_araligi": [
+    88,
+    98
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 88,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 95,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 98,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 94,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-ilk"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "yuksek",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Medine'ye koyuyor. Sure Bedir savaşını anlatır. Savaş Mart 624'tedir.",
+   "ayrilik": "",
+   "bolumler": [
+    {
+     "bas": 1,
+     "son": 1,
+     "ne": "Bedir ganimetinin paylaşılması: “Sana ganimetleri soruyorlar” diye başlar.",
+     "yil": [
+      624,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "ganimet"
+    },
+    {
+     "bas": 5,
+     "son": 19,
+     "ne": "Bedir savaşı: Yola çıkışı, melek yardımını, yağmuru ve savaşı anlatır.",
+     "yil": [
+      624,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "bedir"
+    },
+    {
+     "bas": 27,
+     "son": 27,
+     "ne": "Ebû Lübâbe'nin kendini direğe bağlaması: Emanete hainliği yasaklar. Ebû Lübâbe ayetin kendisi için indiğini anlatır.",
+     "yil": [
+      627,
+      627
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "ebululabe"
+    },
+    {
+     "bas": 30,
+     "son": 30,
+     "ne": "Mekkelilerin öldürme planı. Mukātil Mekke'de indiğini söyler.",
+     "yil": [
+      622,
+      622
+     ],
+     "yer": "Mekke",
+     "dayanak": "İtkân (Mukātil)",
+     "guven": "dusuk",
+     "itiraz": "Süyûtî reddeder: İbn Abbas'tan sahih haber ayetin Medine'de, olaydan sonra indiğini söyler.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 41,
+     "son": 41,
+     "ne": "Bedir ganimetinin paylaşılması: Beşte birin nasıl ayrılacağını belirler.",
+     "yil": [
+      624,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "ganimet"
+    },
+    {
+     "bas": 41,
+     "son": 48,
+     "ne": "Bedir savaşı: İki ordunun yerini ve karşılaşmayı anlatır.",
+     "yil": [
+      624,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "bedir"
+    },
+    {
+     "bas": 64,
+     "son": 64,
+     "ne": "Ömer Müslüman olunca indiği söylenir.",
+     "yil": [
+      615,
+      617
+     ],
+     "yer": "Mekke",
+     "dayanak": "İtkân (Bezzâr: İbn Abbas; İbnü'l-Arabî doğru bulur)",
+     "guven": "dusuk",
+     "itiraz": "Sure bütünüyle Bedir sonrasını anlatır.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 67,
+     "son": 71,
+     "ne": "Bedir esirleri: Fidye almaktan ötürü uyarır, sonra alınanı helal sayar ve esirlere seslenir.",
+     "yil": [
+      624,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "esir"
+    }
+   ]
+  },
+  {
+   "no": 9,
+   "ad": "Tevbe",
+   "ayet": 129,
+   "yer": "Medine",
+   "evre": "medine-son",
+   "sira": 114,
+   "yil": [
+    630,
+    632
+   ],
+   "sira_araligi": [
+    104,
+    113
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 113,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 113,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 113,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 104,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-son"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "yuksek",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Medine'ye koyuyor. Huneyn'i adıyla anar (630), Tebük seferini anlatır (630), başı 631 haccında okundu.",
+   "ayrilik": "",
+   "bolumler": [
+    {
+     "bas": 1,
+     "son": 5,
+     "ne": "Ebû Bekir'in yönettiği hac: Hacda okunan bildirinin metnidir.",
+     "yil": [
+      631,
+      631
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "hac9"
+    },
+    {
+     "bas": 25,
+     "son": 27,
+     "ne": "Huneyn savaşı: Huneyn'i adıyla anar, çokluğa güvenmeyi ve bozulmayı anlatır.",
+     "yil": [
+      630,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "huneyn"
+    },
+    {
+     "bas": 28,
+     "son": 28,
+     "ne": "Ebû Bekir'in yönettiği hac: Müşriklerin o yıldan sonra Mescid-i Harâm'a yaklaşmasını yasaklar.",
+     "yil": [
+      631,
+      631
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "hac9"
+    },
+    {
+     "bas": 38,
+     "son": 42,
+     "ne": "Tebük seferi: “Çıkın denince yere çakılıp kaldınız” der, sıcağı ve uzaklığı anlatır.",
+     "yil": [
+      630,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "tebuk"
+    },
+    {
+     "bas": 40,
+     "son": 40,
+     "ne": "Sevr mağarası: Mağarayı, yanındaki arkadaşını ve “Üzülme, Allah bizimle” sözünü anlatır.",
+     "yil": [
+      622,
+      622
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "magara"
+    },
+    {
+     "bas": 49,
+     "son": 49,
+     "ne": "İzin isteyip geride kalanlar: “Bana izin ver, beni sınamaya düşürme” sözünü aktarır.",
+     "yil": [
+      630,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "ced"
+    },
+    {
+     "bas": 65,
+     "son": 66,
+     "ne": "Yolda alay edenler: “Şakalaşıp eğleniyorduk” sözünü aktarır.",
+     "yil": [
+      630,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "yolalay"
+    },
+    {
+     "bas": 79,
+     "son": 79,
+     "ne": "Yardım verenlerle alay: Çok verenle de az verenle de alay edenleri kınar.",
+     "yil": [
+      630,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "sadaka"
+    },
+    {
+     "bas": 81,
+     "son": 81,
+     "ne": "Tebük seferi: “Sıcakta çıkmayın” diyenleri anlatır.",
+     "yil": [
+      630,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "tebuk"
+    },
+    {
+     "bas": 84,
+     "son": 84,
+     "ne": "Abdullah b. Übey'in ölümü: Onlardan ölenin namazını kılmamasını söyler. Cenazeden sonra indi.",
+     "yil": [
+      631,
+      631
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "ubeyolum"
+    },
+    {
+     "bas": 92,
+     "son": 92,
+     "ne": "Binek bulamayıp ağlayanlar: “Gözlerinden yaş akarak döndüler” diye onları anlatır.",
+     "yil": [
+      630,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "aglayanlar"
+    },
+    {
+     "bas": 106,
+     "son": 106,
+     "ne": "Geride kalan üç kişi: İşleri Allah'ın kararına bırakılanları anlatır. Bu üç kişiyle açıklanır.",
+     "yil": [
+      630,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "ucler"
+    },
+    {
+     "bas": 107,
+     "son": 110,
+     "ne": "Zararlı mescidin yıktırılması: Mescidi, yapılış nedenini ve orada namaz kılmamasını anlatır.",
+     "yil": [
+      630,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "dirar"
+    },
+    {
+     "bas": 108,
+     "son": 108,
+     "ne": "Kubâ'ya varış ve ilk mescit: “İlk günden saygı üzerine kurulan mescit” der. Kubâ ya da Peygamber'in Medine'deki mescidi olduğu söylenir.",
+     "yil": [
+      622,
+      622
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "kuba"
+    },
+    {
+     "bas": 113,
+     "son": 114,
+     "ne": "Ortak koşanlar için bağışlanma dilememe. Ebû Tâlib'in ölümüne bağlanır.",
+     "yil": [
+      619,
+      620
+     ],
+     "yer": "Mekke",
+     "dayanak": "Buhârî ve Müslim; İtkân",
+     "guven": "orta",
+     "itiraz": "Başka rivayet, annesinin mezarını ziyaret ettiği yolculuğa bağlar. İbn Âşûr surenin çok sonra indiğini hatırlatır.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 117,
+     "son": 117,
+     "ne": "Tebük seferi: “Güçlük anında ona uyanları” bağışladığını söyler.",
+     "yil": [
+      630,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "tebuk"
+    },
+    {
+     "bas": 118,
+     "son": 118,
+     "ne": "Geride kalan üç kişi: “Geri bırakılan üç kişinin” bağışlandığını söyler.",
+     "yil": [
+      630,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "ucler"
+    },
+    {
+     "bas": 128,
+     "son": 129,
+     "ne": "Surenin son iki ayeti. İbnü'l-Feres Mekke'de indiğini aktarır.",
+     "yil": [
+      610,
+      622
+     ],
+     "yer": "Mekke",
+     "dayanak": "İtkân (İbnü'l-Feres)",
+     "guven": "dusuk",
+     "itiraz": "Süyûtî garip bulur: Übey b. Kâ'b bu iki ayeti en son inenler sayar.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 10,
+   "ad": "Yûnus",
+   "ayet": 109,
+   "yer": "Mekke",
+   "evre": "mekke-son",
+   "sira": 87,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    51,
+    90
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 51,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 84,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 72,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 90,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-son"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin son yıllarına koyuyor.",
+   "ayrilik": "İbn Abbas'tan iki ayrı söz gelir. Yaygın olan Mekke'dir. En erken yer: Rivayet listeleri 51. sıraya koyar. En geç yer: Ayet uzunluğu ölçümü 90. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 40,
+     "son": 40,
+     "ne": "İnanan ve inanmayanlar. Yahudiler için indiği söylenir.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden); İbn Âşûr (Kelbî)",
+     "guven": "dusuk",
+     "itiraz": "İbn Âşûr karşı çıkar.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 41,
+     "son": 109,
+     "ne": "Kırktan sonrası. Nûh, Mûsâ ve Yûnus'un kavmi bu bölümdedir.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (İbnü'l-Feres; Sehâvî)",
+     "guven": "dusuk",
+     "itiraz": "Sıralamaların hepsi sureyi Mekke'ye koyar. İbn Âşûr yanlış bulur.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 94,
+     "son": 95,
+     "ne": "“Senden önce kitabı okuyanlara sor” ayetleri.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân; İbn Âşûr (Mukātil 94-95, İbn Abbas 94-97)",
+     "guven": "dusuk",
+     "itiraz": "Medine denmesi, Kitap ehlinin anılmasından çıkarılmış olabilir.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 11,
+   "ad": "Hûd",
+   "ayet": 123,
+   "yer": "Mekke",
+   "evre": "mekke-son",
+   "sira": 80,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    52,
+    74
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 52,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 74,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 71,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 74,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-son"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin son yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Rivayet listeleri 52. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin son yıllarına koyar.",
+   "bolumler": [
+    {
+     "bas": 12,
+     "son": 12,
+     "ne": "Vahyin bir bölümünü bırakma kaygısı.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "İbn Âşûr Mekke'de indiğini açık bulur.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 17,
+     "son": 17,
+     "ne": "“Önünde Mûsâ'nın kitabı” ayeti. Abdullah b. Selâm'a bağlanır.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân; İbn Âşûr (İbn Atıyye)",
+     "guven": "dusuk",
+     "itiraz": "İbn Âşûr bütün sureyi Mekke'ye koyar.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 114,
+     "son": 114,
+     "ne": "Günün iki ucunda namaz. Ebü'l-Yeser olayı üzerine indi.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Süyûtî yolları sahih bulur)",
+     "guven": "yuksek",
+     "itiraz": "Kimi yorumcu ayetin daha önce indiğini, o gün yalnız okunduğunu düşünür.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 12,
+   "ad": "Yûsuf",
+   "ayet": 111,
+   "yer": "Mekke",
+   "evre": "mekke-son",
+   "sira": 83,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    53,
+    81
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 53,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 76,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 70,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 81,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-son"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin son yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Rivayet listeleri 53. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin son yıllarına koyar.",
+   "bolumler": [
+    {
+     "bas": 1,
+     "son": 3,
+     "ne": "Surenin ilk üç ayeti.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Ebû Hayyân)",
+     "guven": "dusuk",
+     "itiraz": "Süyûtî “çok zayıf, bakılmaz” der.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 13,
+   "ad": "Ra'd",
+   "ayet": 43,
+   "yer": "tartışmalı",
+   "evre": "mekke-son",
+   "sira": 91,
+   "yil": [
+    613,
+    629
+   ],
+   "sira_araligi": [
+    90,
+    103
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 96,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 90,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 92,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 103,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-son"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin son yıllarına koyuyor.",
+   "ayrilik": "İbn Abbas, Câbir ve Mısır listesi Medine der. Kelbî, Nöldeke, Muir, Derveze ve Câbirî Mekke der. En erken yer: Muhammad Ali Mekke'nin son yıllarına koyar. En geç yer: Ayet uzunluğu ölçümü 103. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 8,
+     "son": 13,
+     "ne": "Yıldırım ve gebelik ayetleri. Âmir ile Erbed'in gelişine bağlanır.",
+     "yil": [
+      630,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Taberânî: Enes)",
+     "guven": "orta",
+     "itiraz": "Sureyi baştan Medine'ye koyanlar için bu bir ayrılık sayılmaz.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 31,
+     "son": 31,
+     "ne": "Dağların yürütülmesi isteği. Katâde sureyi Medine'ye koyar ama bu ayeti ayırır.",
+     "yil": [
+      610,
+      622
+     ],
+     "yer": "Mekke",
+     "dayanak": "İtkân (Katâde)",
+     "guven": "orta",
+     "itiraz": "Sureyi Mekke'ye koyanlar için bu bir ayrılık sayılmaz.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 43,
+     "son": 43,
+     "ne": "“Kitap bilgisi olan kişi” sözü. Abdullah b. Selâm kendisi için indiğini söyler.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (İbn Merdûye: Cündeb)",
+     "guven": "dusuk",
+     "itiraz": "Saîd b. Cübeyr karşı çıkar: “Bu sure Mekkî iken nasıl o olur?”",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 14,
+   "ad": "İbrâhîm",
+   "ayet": 52,
+   "yer": "Mekke",
+   "evre": "mekke-son",
+   "sira": 82,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    72,
+    88
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 72,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 76,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 72,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 88,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-son"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "yuksek",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin son yıllarına koyuyor.",
+   "ayrilik": "",
+   "bolumler": [
+    {
+     "bas": 28,
+     "son": 29,
+     "ne": "Allah'ın nimetini inkârla değiştirenler.",
+     "yil": [
+      624,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Katâde)",
+     "guven": "orta",
+     "itiraz": "Bedir'de ölen Kureyş önderlerine yorulduğu için ayrılmış olabilir.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 15,
+   "ad": "Hicr",
+   "ayet": 99,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 54,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    52,
+    64
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 54,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 53,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 64,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 52,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-son"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Ayet uzunluğu ölçümü 52. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin son yıllarına koyar.",
+   "bolumler": [
+    {
+     "bas": 24,
+     "son": 24,
+     "ne": "Öne geçenler ve geride kalanlar. Namaz saflarına bağlanır.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Tirmizî)",
+     "guven": "dusuk",
+     "itiraz": "Ayrımı Süyûtî kendisi önerir. Ayetin çevresi yaratılışı anlatır.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 87,
+     "son": 87,
+     "ne": "“Sana tekrarlanan yediyi verdik” ayeti.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "Süyûtî aynı ayeti Fâtiha'nın Mekke'de indiğine delil sayar.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 16,
+   "ad": "Nahl",
+   "ayet": 128,
+   "yer": "Mekke",
+   "evre": "mekke-son",
+   "sira": 84,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    70,
+    91
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 70,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 73,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 91,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 78,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-son"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin son yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Rivayet listeleri 70. sıraya koyar. En geç yer: Muir 91. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 41,
+     "son": 125,
+     "ne": "Göç edenlerden sonrası. İbrâhim ve cumartesi ayetleri bu bölümdedir.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Katâde; Câbir b. Zeyd)",
+     "guven": "dusuk",
+     "itiraz": "Süyûtî karşı çıkar: Osman b. Ebü'l-Âs'ın 90. ayet için anlattığı buna uymaz.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 126,
+     "son": 128,
+     "ne": "Aynıyla karşılık verme ve sabır. Hamza'nın ölümüne bağlanır.",
+     "yil": [
+      625,
+      630
+     ],
+     "yer": "yolda",
+     "dayanak": "İtkân (İbn Abbas; Şa'bî; Ebû Hüreyre)",
+     "guven": "yuksek",
+     "itiraz": "Yıl tartışmalı: Uhud (625) ya da Übey b. Kâ'b'a göre Mekke'nin fethi (630).",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 17,
+   "ad": "İsrâ",
+   "ayet": 111,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 76,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    50,
+    85
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 50,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 69,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 85,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 74,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Rivayet listeleri 50. sıraya koyar. En geç yer: Muir 85. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 60,
+     "son": 60,
+     "ne": "Gösterilen görüntü ve lanetli ağaç.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "Buhârî'de İbn Abbas görüntüyü İsrâ gecesiyle açıklar; bu Mekke'dir.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 73,
+     "son": 81,
+     "ne": "Az kalsın kandırılması ve yurttan çıkarılmak istenmesi.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân; 76. ayet için Tebük diyen bir rivayet var",
+     "guven": "dusuk",
+     "itiraz": "İbn Âşûr karşı çıkar. 80. ayet hicrete de bağlanır.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 85,
+     "son": 85,
+     "ne": "Ruh sorusu. İbn Mes'ûd Medine'de, Yahudilerin sorusu üzerine indiğini anlatır.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Buhârî: İbn Mes'ûd)",
+     "guven": "orta",
+     "itiraz": "İbn Abbas'tan gelen haber soruyu Mekke'de Kureyş'e sordurur.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 88,
+     "son": 88,
+     "ne": "İnsanlar ve cinler toplansa benzerini getiremez.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "Çevresindeki ayetler Mekkelilerle tartışmadır.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 107,
+     "son": 109,
+     "ne": "Önceden bilgi verilenlerin secdeye kapanması.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân; İbn Âşûr (107-111)",
+     "guven": "dusuk",
+     "itiraz": "İbn Âşûr karşı çıkar.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 18,
+   "ad": "Kehf",
+   "ayet": 110,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 75,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    66,
+    80
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 69,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 70,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 66,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 80,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muhammad Ali Mekke'nin orta yıllarına koyar. En geç yer: Ayet uzunluğu ölçümü 80. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 1,
+     "son": 8,
+     "ne": "Surenin başı, “kupkuru toprak” sözüne kadar.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "Delili verilmez.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 28,
+     "son": 28,
+     "ne": "Sabah akşam yakaranlarla birlikte kalma.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "Aynı istek Mekke'deki yoksullar için de anlatılır (Müslim, 6:52 ile).",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 107,
+     "son": 110,
+     "ne": "Surenin son ayetleri.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "Muâviye son ayeti “inen son ayet” sayar; İbn Kesîr bunu sorunlu bulur.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 19,
+   "ad": "Meryem",
+   "ayet": 98,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 59,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    44,
+    65
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 44,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 58,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 65,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 63,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin orta yıllarına koyuyor. Ca'fer bu sureyi Habeşistan'da Necâşî'ye okudu (Ahmed). Surenin en azından başı Habeşistan yıllarında biliniyordu.",
+   "ayrilik": "En erken yer: Muhammad Ali Mekke'nin ilk yıllarına koyar. En geç yer: Muir 65. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 58,
+     "son": 58,
+     "ne": "Secde ayeti.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "Delili verilmez.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 71,
+     "son": 71,
+     "ne": "Herkesin cehenneme uğraması.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "Delili verilmez.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 20,
+   "ad": "Tâhâ",
+   "ayet": 135,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 56,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    45,
+    69
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 45,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 55,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 69,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 62,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muhammad Ali Mekke'nin ilk yıllarına koyar. En geç yer: Muir 69. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 130,
+     "son": 130,
+     "ne": "Söylenenlere sabret, tesbih et.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "Delili verilmez.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 131,
+     "son": 131,
+     "ne": "Başkalarına verilene göz dikmeme. Bir Yahudiden borç un istenmesine bağlanır.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Bezzâr ve Ebû Ya'lâ: Ebû Râfi')",
+     "guven": "dusuk",
+     "itiraz": "Ayrımı Süyûtî önerir; ayet önceki ayetin devamıdır.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 21,
+   "ad": "Enbiyâ",
+   "ayet": 112,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 72,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    65,
+    85
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 73,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 65,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 85,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 66,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muhammad Ali Mekke'nin orta yıllarına koyar. En geç yer: Muir 85. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 44,
+     "son": 44,
+     "ne": "Yeryüzünün uçlarından eksiltilmesi.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "Delili verilmez.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 22,
+   "ad": "Hac",
+   "ayet": 78,
+   "yer": "tartışmalı",
+   "evre": "mekke-son",
+   "sira": 90,
+   "yil": [
+    613,
+    629
+   ],
+   "sira_araligi": [
+    84,
+    107
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 104,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 107,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 84,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 86,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-son"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin son yıllarına koyuyor.",
+   "ayrilik": "İbn Abbas, Câbir, Mısır listesi ve Nöldeke Medine der. Grimme, Muir, Derveze ve Câbirî Mekke der. Çoğunluğa göre sure karışıktır. En erken yer: Muir 84. sıraya koyar. En geç yer: Nöldeke çizgisi 107. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 1,
+     "son": 2,
+     "ne": "Kıyamet sarsıntısı. Bir yolculukta indiği anlatılır.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "yolda",
+     "dayanak": "İtkân (Tirmizî: İmrân b. Husayn)",
+     "guven": "orta",
+     "itiraz": "Yılı belli değil. Kelbî yoluyla Benî Mustalik seferi denir. İbn Âşûr surenin başını Mekkî sayar.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 19,
+     "son": 22,
+     "ne": "Çekişen iki taraf. Bedir'de teke tek dövüşenler için indi.",
+     "yil": [
+      624,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "Buhârî ve Müslim (Ebû Zer); İtkân (Nehhâs: İbn Abbas)",
+     "guven": "yuksek",
+     "itiraz": "Sureyi baştan Medine'ye koyanlar için bu bir ayrılık sayılmaz.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 39,
+     "son": 40,
+     "ne": "Savaşa ilk izin.",
+     "yil": [
+      622,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Tirmizî: İbn Abbas); ayetin sözü yurttan çıkarılmayı anar",
+     "guven": "yuksek",
+     "itiraz": "Hicret yolunda mı, Medine'de mi indiği tartışılır.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 52,
+     "son": 55,
+     "ne": "Şeytanın elçinin okuyuşuna söz katması.",
+     "yil": [
+      615,
+      622
+     ],
+     "yer": "Mekke",
+     "dayanak": "İtkân (Katâde); İbn Âşûr (İbn Abbas, Dahhâk, Hasan)",
+     "guven": "dusuk",
+     "itiraz": "Garânik anlatısıyla bağlıdır, o anlatının kendisi tartışmalıdır.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 23,
+   "ad": "Mü'minûn",
+   "ayet": 118,
+   "yer": "Mekke",
+   "evre": "mekke-son",
+   "sira": 81,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    59,
+    78
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 74,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 64,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 78,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 59,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-son"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin son yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Ayet uzunluğu ölçümü 59. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin son yıllarına koyar.",
+   "bolumler": [
+    {
+     "bas": 64,
+     "son": 77,
+     "ne": "Varlıklıların azapla yakalanması ve kıtlık.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "Kıtlık rivayeti Mekke yılları için de anlatılır.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 24,
+   "ad": "Nûr",
+   "ayet": 64,
+   "yer": "Medine",
+   "evre": "medine-ilk",
+   "sira": 106,
+   "yil": [
+    624,
+    629
+   ],
+   "sira_araligi": [
+    100,
+    105
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 103,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 105,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 104,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 100,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-son"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "yuksek",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Medine'ye koyuyor. Âişe'ye atılan iftirayı anlatır (627).",
+   "ayrilik": "",
+   "bolumler": [
+    {
+     "bas": 11,
+     "son": 20,
+     "ne": "İfk olayı: İftirayı ve onu yayanları anlatır, Âişe'yi temize çıkarır.",
+     "yil": [
+      627,
+      627
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "ifk"
+    },
+    {
+     "bas": 22,
+     "son": 22,
+     "ne": "İfk olayı: Ebû Bekir iftiraya karışan Mistah'a yardımı kesmeye yemin edince bağışlamasını ister.",
+     "yil": [
+      627,
+      627
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "ifk"
+    }
+   ]
+  },
+  {
+   "no": 25,
+   "ad": "Furkân",
+   "ayet": 77,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 69,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    42,
+    69
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 42,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 66,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 69,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 66,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "Çoğunluk Mekke der. Yalnız Dahhâk Medine der. En erken yer: Rivayet listeleri 42. sıraya koyar. En geç yer: Muir 69. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 68,
+     "son": 70,
+     "ne": "Ortak koşmayan, cana kıymayan, tövbe edenler.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "Buhârî'de İbn Abbas bu ayetleri Mekkî sayar.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 26,
+   "ad": "Şuarâ",
+   "ayet": 227,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 58,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    47,
+    63
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 47,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 56,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 63,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 47,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-son"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Ayet uzunluğu ölçümü 47. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin son yıllarına koyar.",
+   "bolumler": [
+    {
+     "bas": 197,
+     "son": 197,
+     "ne": "İsrâiloğulları bilginlerinin onu bilmesi.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (İbnü'l-Feres)",
+     "guven": "dusuk",
+     "itiraz": "Kitap ehlinin anılmasından çıkarılmış olabilir.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 224,
+     "son": 227,
+     "ne": "Şairler. İnanan şairleri ayrı tutar.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Nehhâs: İbn Abbas)",
+     "guven": "orta",
+     "itiraz": "Medineli şairlere bağlanır; yılı bilinmez.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 27,
+   "ad": "Neml",
+   "ayet": 93,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 74,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    48,
+    70
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 48,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 69,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 66,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 70,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-son"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Rivayet listeleri 48. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin son yıllarına koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 28,
+   "ad": "Kasas",
+   "ayet": 88,
+   "yer": "Mekke",
+   "evre": "mekke-son",
+   "sira": 85,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    49,
+    86
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 49,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 78,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 74,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 86,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-son"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin son yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Rivayet listeleri 49. sıraya koyar. En geç yer: Ayet uzunluğu ölçümü 86. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 52,
+     "son": 55,
+     "ne": "Kitap verilip inananlar. Habeşistan'dan gelenlere bağlanır.",
+     "yil": [
+      625,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Taberânî: İbn Abbas)",
+     "guven": "dusuk",
+     "itiraz": "Başka anlatı, Mekke'ye gelen Habeş heyetine bağlar.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 85,
+     "son": 85,
+     "ne": "“Seni dönülecek yere döndürecek” sözü. Hicret yolunda, Cuhfe'de indiği anlatılır.",
+     "yil": [
+      622,
+      622
+     ],
+     "yer": "yolda",
+     "dayanak": "İtkân (İbn Ebû Hâtim: Dahhâk)",
+     "guven": "orta",
+     "itiraz": "Dahhâk olayın tanığı değildir.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 29,
+   "ad": "Ankebût",
+   "ayet": 69,
+   "yer": "Mekke",
+   "evre": "mekke-son",
+   "sira": 86,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    77,
+    93
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 85,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 81,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 93,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 77,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin son yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muhammad Ali Mekke'nin orta yıllarına koyar. En geç yer: Muir 93. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 1,
+     "son": 11,
+     "ne": "İnananların sınanması. 11. ayet ikiyüzlüleri anar.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Taberî'nin iniş sebebi)",
+     "guven": "orta",
+     "itiraz": "Mekke'de işkence görenler için indiği de söylenir.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 56,
+     "son": 56,
+     "ne": "Müslümanların Medine'ye göçü: “Yeryüzüm geniştir” diyerek ibadet edilebilen yere göçü gösterir.",
+     "yil": [
+      622,
+      622
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "medinegoc"
+    },
+    {
+     "bas": 60,
+     "son": 60,
+     "ne": "Rızkını taşımayan canlılar.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (İbn Ebû Hâtim)",
+     "guven": "dusuk",
+     "itiraz": "Göçe çağrı ayetinin hemen ardındandır, göçten önce de olabilir.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 30,
+   "ad": "Rûm",
+   "ayet": 60,
+   "yer": "Mekke",
+   "evre": "mekke-son",
+   "sira": 79,
+   "yil": [
+    613,
+    622
+   ],
+   "sira_araligi": [
+    63,
+    84
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 84,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 74,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 63,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 72,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin son yıllarına koyuyor. İlk ayetler Rumların yakın bir yerde yenildiğini söyler. Şam bölgesi 613-614'te düştü.",
+   "ayrilik": "En erken yer: Muir 63. sıraya koyar. En geç yer: Rivayet listeleri 84. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 1,
+     "son": 5,
+     "ne": "Rumların yenilgisi ve üstün geleceği. Bir rivayet ayetleri Bedir gününe koyar.",
+     "yil": [
+      624,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Tirmizî: Ebû Saîd)",
+     "guven": "dusuk",
+     "itiraz": "Metin yenmeyi gelecekte olacak diye anlatır. Rivayet fiili başka türlü okur.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 31,
+   "ad": "Lokmân",
+   "ayet": 34,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 78,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    56,
+    82
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 57,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 82,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 56,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 80,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muir 56. sıraya koyar. En geç yer: Nöldeke çizgisi 82. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 27,
+     "son": 29,
+     "ne": "Denizler mürekkep olsa Allah'ın sözleri bitmez.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Nehhâs: İbn Abbas)",
+     "guven": "orta",
+     "itiraz": "Yahudilerin sorusuna bağlanır; yılı bilinmez.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 32,
+   "ad": "Secde",
+   "ayet": 30,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 77,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    47,
+    75
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 75,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 71,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 47,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 69,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muir 47. sıraya koyar. En geç yer: Rivayet listeleri 75. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 16,
+     "son": 16,
+     "ne": "Yataklarından kalkıp dua edenler.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Bezzâr: Bilâl)",
+     "guven": "dusuk",
+     "itiraz": "Tek rivayete dayanır.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 18,
+     "son": 20,
+     "ne": "İnananla yoldan çıkan bir olmaz.",
+     "yil": [
+      624,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Nehhâs: İbn Abbas)",
+     "guven": "orta",
+     "itiraz": "Ali ile Velîd arasındaki tartışmaya bağlanır.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 33,
+   "ad": "Ahzâb",
+   "ayet": 73,
+   "yer": "Medine",
+   "evre": "medine-ilk",
+   "sira": 103,
+   "yil": [
+    622,
+    632
+   ],
+   "sira_araligi": [
+    90,
+    107
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 90,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 103,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 107,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 93,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-son"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "yuksek",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Medine'ye koyuyor. Hendek kuşatmasını (627) ve Zeyneb'le evliliği anlatır.",
+   "ayrilik": "",
+   "bolumler": [
+    {
+     "bas": 4,
+     "son": 5,
+     "ne": "Zeyneb bint Cahş ile evliliği: Evlatlığın gerçek oğul olmadığını söyler.",
+     "yil": [
+      625,
+      627
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "zeyneb"
+    },
+    {
+     "bas": 6,
+     "son": 6,
+     "ne": "Muhacir ile ensarın kardeşliği: Aynı hükmü yineler, mirası akrabaya bırakır.",
+     "yil": [
+      622,
+      623
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "kardeslik"
+    },
+    {
+     "bas": 9,
+     "son": 25,
+     "ne": "Hendek kuşatması: Kuşatmayı, korkuyu, rüzgârı ve ikiyüzlülerin sözlerini anlatır.",
+     "yil": [
+      627,
+      627
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "hendek"
+    },
+    {
+     "bas": 23,
+     "son": 23,
+     "ne": "Enes b. Nadr'ın sözünü tutması: Sözünde duranları anlatır. Arkadaşları ayetin Enes ve benzerleri için indiğini düşünürdü.",
+     "yil": [
+      625,
+      625
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "enes"
+    },
+    {
+     "bas": 26,
+     "son": 27,
+     "ne": "Kurayzaoğulları: Kalelerinden indirilmelerini ve sonucu anlatır.",
+     "yil": [
+      627,
+      627
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "kurayza"
+    },
+    {
+     "bas": 36,
+     "son": 36,
+     "ne": "Zeyneb bint Cahş ile evliliği: Allah ve elçisi karar verince başka seçenek olmadığını söyler. Zeyneb'in Zeyd'le evlenmeye ilk karşı çıkışına bağlanır.",
+     "yil": [
+      625,
+      627
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "zeyneb"
+    },
+    {
+     "bas": 37,
+     "son": 40,
+     "ne": "Zeyneb bint Cahş ile evliliği: Zeyd'i adıyla anar, evliliği ve nedenini anlatır.",
+     "yil": [
+      625,
+      627
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "zeyneb"
+    },
+    {
+     "bas": 51,
+     "son": 51,
+     "ne": "Eşleri arasındaki sıra: Dilediğini öne alma, dilediğini erteleme hakkı verir.",
+     "yil": [
+      627,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "siraesler"
+    },
+    {
+     "bas": 53,
+     "son": 53,
+     "ne": "Düğün yemeği ve perde ayeti: Yemekten sonra oturup kalmamalarını, eşlerinden perde arkasından istemelerini söyler.",
+     "yil": [
+      625,
+      627
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "hicab"
+    }
+   ]
+  },
+  {
+   "no": 34,
+   "ad": "Sebe'",
+   "ayet": 54,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 60,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    54,
+    84
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 58,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 84,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 54,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 81,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muhammad Ali Mekke'nin orta yıllarına koyar. En geç yer: Nöldeke çizgisi 84. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 6,
+     "son": 6,
+     "ne": "Bilgi verilenlerin onu gerçek görmesi.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "Kitap ehlinin anılmasından çıkarılmış olabilir.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 15,
+     "son": 19,
+     "ne": "Sebe' halkının bahçeleri. Ferve'nin 9. yıldaki gelişine bağlanır.",
+     "yil": [
+      630,
+      631
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Tirmizî: Ferve; İbnü'l-Hassâr)",
+     "guven": "dusuk",
+     "itiraz": "İbnü'l-Hassâr'ın kendisi, Ferve'nin daha önce inmiş ayetleri anmış olabileceğini söyler.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 35,
+   "ad": "Fâtır",
+   "ayet": 45,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 67,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    43,
+    93
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 43,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 86,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 64,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 93,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Rivayet listeleri 43. sıraya koyar. En geç yer: Ayet uzunluğu ölçümü 93. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 36,
+   "ad": "Yâsîn",
+   "ayet": 83,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 62,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    41,
+    65
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 41,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 60,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 65,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 58,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "Medine diyen zayıf bir söz vardır. En erken yer: Rivayet listeleri 41. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin orta yıllarına koyar.",
+   "bolumler": [
+    {
+     "bas": 12,
+     "son": 12,
+     "ne": "Bırakılan izlerin yazılması. Selimeoğullarının mescide yakın taşınmak istemesine bağlanır.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Tirmizî: Ebû Saîd)",
+     "guven": "orta",
+     "itiraz": "Ayet daha önce inmiş ve o gün okunmuş da olabilir.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 47,
+     "son": 47,
+     "ne": "“Allah'ın doyuracağını biz mi doyuralım?” diyenler.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "İkiyüzlülere yorulduğu için ayrılmıştır.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 37,
+   "ad": "Sâffât",
+   "ayet": 182,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 51,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    36,
+    63
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 56,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 52,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 63,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 36,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Ayet uzunluğu ölçümü 36. sıraya koyar. En geç yer: Muir 63. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 38,
+   "ad": "Sâd",
+   "ayet": 88,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 57,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    38,
+    68
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 38,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 59,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 68,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 56,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "Medine diyen tek bir söz vardır, ötekiler Mekke'de birleşir. En erken yer: Rivayet listeleri 38. sıraya koyar. En geç yer: Muir 68. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 39,
+   "ad": "Zümer",
+   "ayet": 75,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 61,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    47,
+    84
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 59,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 79,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 47,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 84,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muir 47. sıraya koyar. En geç yer: Ayet uzunluğu ölçümü 84. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 10,
+     "son": 10,
+     "ne": "“Allah'ın yeryüzü geniştir” ayeti.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Sehâvî)",
+     "guven": "dusuk",
+     "itiraz": "Habeşistan'a göçe de bağlanır.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 23,
+     "son": 23,
+     "ne": "Sözlerin en güzeli.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (İbnü'l-Cezerî)",
+     "guven": "dusuk",
+     "itiraz": "Delili verilmez.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 53,
+     "son": 55,
+     "ne": "“Rahmetten umut kesmeyin” ayetleri. Hamza'yı öldüren Vahşî'ye bağlanır.",
+     "yil": [
+      625,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Nehhâs: İbn Abbas)",
+     "guven": "orta",
+     "itiraz": "Buhârî'de İbn Abbas ayeti çok günah işlemiş müşriklere bağlar, ad vermez.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 40,
+   "ad": "Mü'min",
+   "ayet": 85,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 73,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    60,
+    82
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 60,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 78,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 67,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 82,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muhammad Ali Mekke'nin orta yıllarına koyar. En geç yer: Ayet uzunluğu ölçümü 82. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 56,
+     "son": 57,
+     "ne": "Delilsiz tartışanlar. Yahudilerin Deccâl sözüne bağlanır.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (İbn Ebû Hâtim: Ebü'l-Âliye)",
+     "guven": "dusuk",
+     "itiraz": "Aynı söz surenin 35. ayetinde Mekkeliler için geçer.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 41,
+   "ad": "Fussilet",
+   "ayet": 54,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 63,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    60,
+    78
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 61,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 71,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 60,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 78,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muhammad Ali Mekke'nin orta yıllarına koyar. En geç yer: Ayet uzunluğu ölçümü 78. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 42,
+   "ad": "Şûrâ",
+   "ayet": 53,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 70,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    62,
+    85
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 62,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 82,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 66,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 85,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muhammad Ali Mekke'nin orta yıllarına koyar. En geç yer: Ayet uzunluğu ölçümü 85. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 24,
+     "son": 27,
+     "ne": "“Allah'a karşı yalan uydurdu” sözü ve rızkın ölçüsü. Ensar'a ve Suffe'dekilere bağlanır.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Taberânî ve Hâkim)",
+     "guven": "dusuk",
+     "itiraz": "İki ayrı iniş sebebi anlatılır.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 39,
+     "son": 41,
+     "ne": "Saldırıya uğrayınca karşılık verenler.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (İbnü'l-Feres)",
+     "guven": "dusuk",
+     "itiraz": "Savaş izni Medine'de geldiği için ayrılmış olabilir.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 43,
+   "ad": "Zuhruf",
+   "ayet": 89,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 64,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    61,
+    70
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 63,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 61,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 70,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 62,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "yuksek",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "",
+   "bolumler": [
+    {
+     "bas": 45,
+     "son": 45,
+     "ne": "“Senden önceki elçilere sor.” İsrâ gecesi Kudüs'te indiği söylenir.",
+     "yil": [
+      619,
+      621
+     ],
+     "yer": "yolda",
+     "dayanak": "İtkân (İbn Habîb)",
+     "guven": "dusuk",
+     "itiraz": "Medine'de indiği de söylenir. İkisinin de delili verilmez.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 44,
+   "ad": "Duhân",
+   "ayet": 59,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 53,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    48,
+    64
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 64,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 53,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 63,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 48,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "yuksek",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "",
+   "bolumler": []
+  },
+  {
+   "no": 45,
+   "ad": "Câsiye",
+   "ayet": 37,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 68,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    62,
+    72
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 65,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 72,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 62,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 71,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muhammad Ali Mekke'nin orta yıllarına koyar. En geç yer: Nöldeke çizgisi 72. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 14,
+     "son": 14,
+     "ne": "İnanmayanları bağışlama.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Sehâvî: Katâde)",
+     "guven": "dusuk",
+     "itiraz": "Bağışlama buyruğu savaş izninden öncesine daha çok uyar.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 46,
+   "ad": "Ahkâf",
+   "ayet": 35,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 71,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    64,
+    102
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 66,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 88,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 64,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 102,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muhammad Ali Mekke'nin orta yıllarına koyar. En geç yer: Ayet uzunluğu ölçümü 102. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 10,
+     "son": 10,
+     "ne": "“İsrâiloğulları'ndan bir tanık.” Abdullah b. Selâm'ın Müslüman oluşuna bağlanır.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Taberânî: Avf b. Mâlik, zinciri sahih)",
+     "guven": "orta",
+     "itiraz": "Mesrûk ile Şa'bî karşı çıkar: ayet Mekke'de indi, tanık o değil.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 15,
+     "son": 18,
+     "ne": "Ana babaya iyilik.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Sehâvî)",
+     "guven": "dusuk",
+     "itiraz": "Delili verilmez.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 35,
+     "son": 35,
+     "ne": "“Kararlı elçiler gibi sabret.”",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Sehâvî)",
+     "guven": "dusuk",
+     "itiraz": "Delili verilmez.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 47,
+   "ad": "Muhammed",
+   "ayet": 38,
+   "yer": "Medine",
+   "evre": "medine-ilk",
+   "sira": 96,
+   "yil": [
+    622,
+    629
+   ],
+   "sira_araligi": [
+    88,
+    97
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 95,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 96,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 97,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 88,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-ilk"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Medine'ye koyuyor.",
+   "ayrilik": "Mekke diyen tek bir söz vardır, Süyûtî garip bulur.",
+   "bolumler": [
+    {
+     "bas": 13,
+     "son": 13,
+     "ne": "“Seni çıkaran kentten güçlü nice kent.” Hicret yolunda Mekke'ye bakarken indiği anlatılır.",
+     "yil": [
+      622,
+      622
+     ],
+     "yer": "yolda",
+     "dayanak": "İtkân (Sehâvî)",
+     "guven": "orta",
+     "itiraz": "Söz “denilir ki” diye aktarılır.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 48,
+   "ad": "Fetih",
+   "ayet": 29,
+   "yer": "Medine",
+   "evre": "medine-son",
+   "sira": 108,
+   "yil": [
+    628,
+    629
+   ],
+   "sira_araligi": [
+    104,
+    111
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 111,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 108,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 106,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 104,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-son"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "yuksek",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Medine'ye koyuyor. Ağaç altındaki söz verme ve Mekke'den alıkonma Hudeybiye'dir (Mart 628).",
+   "ayrilik": "",
+   "bolumler": [
+    {
+     "bas": 1,
+     "son": 3,
+     "ne": "Hudeybiye anlaşması: “Sana açık bir fetih verdik” der. Dönüş yolunda indi.",
+     "yil": [
+      628,
+      628
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "hudeybiye"
+    },
+    {
+     "bas": 10,
+     "son": 10,
+     "ne": "Ağaç altındaki söz: Ona söz verenlerin Allah'a söz verdiğini söyler.",
+     "yil": [
+      628,
+      628
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "ridvan"
+    },
+    {
+     "bas": 18,
+     "son": 19,
+     "ne": "Ağaç altındaki söz: “Ağacın altında sana söz verirken” diyerek olayı anar.",
+     "yil": [
+      628,
+      628
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "ridvan"
+    },
+    {
+     "bas": 18,
+     "son": 21,
+     "ne": "Hayber seferi: Ağaç altında söz verenlere “yakın bir fetih” ve ganimet vaat eder. Bu fetih Hayber'dir.",
+     "yil": [
+      628,
+      628
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "hayber"
+    },
+    {
+     "bas": 24,
+     "son": 24,
+     "ne": "Elçilerin gidip gelmesi: Mekke'nin yanı başında iki tarafın elinin çekilmesini anlatır. Baskına gelenlerin yakalanıp bırakılmasına bağlanır.",
+     "yil": [
+      628,
+      628
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "elciler"
+    },
+    {
+     "bas": 24,
+     "son": 27,
+     "ne": "Hudeybiye anlaşması: Ellerin çekilmesini, Mekke'den alıkonmayı ve rüyayı anlatır.",
+     "yil": [
+      628,
+      628
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "hudeybiye"
+    }
+   ]
+  },
+  {
+   "no": 49,
+   "ad": "Hucurât",
+   "ayet": 18,
+   "yer": "Medine",
+   "evre": "medine-son",
+   "sira": 113,
+   "yil": [
+    624,
+    632
+   ],
+   "sira_araligi": [
+    103,
+    112
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 107,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 112,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 112,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 103,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-son"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Medine'ye koyuyor.",
+   "ayrilik": "Mekke diyen aykırı bir söz vardır.",
+   "bolumler": [
+    {
+     "bas": 1,
+     "son": 5,
+     "ne": "Temîm heyetinin seslenmesi: Sesini yükseltmemeyi söyler ve odaların arkasından bağıranları kınar.",
+     "yil": [
+      630,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "temim"
+    },
+    {
+     "bas": 6,
+     "son": 6,
+     "ne": "Velîd b. Ukbe'nin yanlış haberi: “Yoldan çıkmış biri haber getirirse araştırın” der.",
+     "yil": [
+      630,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "velidukbe"
+    },
+    {
+     "bas": 13,
+     "son": 13,
+     "ne": "Üstünlük soyda değil. Fetih günü Bilâl'in ezanına bağlanır.",
+     "yil": [
+      630,
+      630
+     ],
+     "yer": "yolda",
+     "dayanak": "İtkân (Vâhidî: İbn Ebû Müleyke)",
+     "guven": "orta",
+     "itiraz": "Tanık olayı görmemiştir.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 14,
+     "son": 17,
+     "ne": "Heyetler yılı: “İnandık” diyen bedevîlere “Boyun eğdik deyin” der. Esed kabilesinin gelişine bağlanır.",
+     "yil": [
+      630,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "heyet"
+    }
+   ]
+  },
+  {
+   "no": 50,
+   "ad": "Kâf",
+   "ayet": 45,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 52,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    34,
+    62
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 34,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 53,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 62,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 57,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muhammad Ali Mekke'nin ilk yıllarına koyar. En geç yer: Muir 62. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 38,
+     "son": 38,
+     "ne": "“Bize yorgunluk dokunmadı.” Yahudilerin dinlenme sözüne cevap sayılır.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Hâkim)",
+     "guven": "dusuk",
+     "itiraz": "Kitap ehlinin anılmasından çıkarılmış olabilir.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 51,
+   "ad": "Zâriyât",
+   "ayet": 60,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 47,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    42,
+    67
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 67,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 42,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 64,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 48,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muhammad Ali Mekke'nin ilk yıllarına koyar. En geç yer: Rivayet listeleri 67. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 52,
+   "ad": "Tûr",
+   "ayet": 49,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 48,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    41,
+    76
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 76,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 41,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 62,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 48,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muhammad Ali Mekke'nin ilk yıllarına koyar. En geç yer: Rivayet listeleri 76. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 53,
+   "ad": "Necm",
+   "ayet": 62,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 39,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    23,
+    47
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 23,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 28,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 47,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 35,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin ilk yıllarına koyuyor. İbn Mes'ûd, sure okunurken secde etmeyen Mekkelinin sonradan Bedir'de öldürüldüğünü anlatır (Buhârî ve Müslim). Demek ki hicretten öncedir.",
+   "ayrilik": "En erken yer: Rivayet listeleri 23. sıraya koyar. En geç yer: Muir 47. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 32,
+     "son": 32,
+     "ne": "Büyük günahlardan kaçınanlar.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân",
+     "guven": "dusuk",
+     "itiraz": "Mekke'de ceza hükmü olmadığı düşüncesine dayanır. İbn Âşûr benimsemez.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 33,
+     "son": 41,
+     "ne": "Yüz çevirip az veren kişi.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "Çoğu rivayet Mekke'deki Velîd b. Muğîre'ye bağlar.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 54,
+   "ad": "Kamer",
+   "ayet": 55,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 49,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    37,
+    51
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 37,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 49,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 51,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 49,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin orta yıllarına koyuyor. Hz. Âişe 46. ayet indiğinde Mekke'de oyun çağında bir kız olduğunu söyler (Buhârî).",
+   "ayrilik": "En erken yer: Muhammad Ali Mekke'nin ilk yıllarına koyar. En geç yer: Muir 51. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 45,
+     "son": 45,
+     "ne": "“O topluluk bozulacak.” Bedir günü indiği söylenir.",
+     "yil": [
+      624,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (İbnü'l-Feres)",
+     "guven": "dusuk",
+     "itiraz": "Süyûtî reddeder: ayet Mekke'de indi, Peygamber onu Bedir'de okudu. Hz. Âişe de Mekke der.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 54,
+     "son": 55,
+     "ne": "Surenin son iki ayeti.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "Kafiye bütün surede aynıdır, ayrılık işareti yok.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 55,
+   "ad": "Rahmân",
+   "ayet": 78,
+   "yer": "tartışmalı",
+   "evre": "mekke-orta",
+   "sira": 46,
+   "yil": [
+    610,
+    629
+   ],
+   "sira_araligi": [
+    40,
+    97
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 97,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 44,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 44,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 40,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 2 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "İbn Abbas, Câbir ve Mısır listesi Medine der. Çoğunluk Mekke der, cinlerin dinlediğini anlatan rivayet de buna uyar. En erken yer: Muhammad Ali Mekke'nin ilk yıllarına koyar. En geç yer: Rivayet listeleri 97. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 29,
+     "son": 29,
+     "ne": "“Göklerde ve yerde olan ondan ister.”",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Sehâvî)",
+     "guven": "dusuk",
+     "itiraz": "Delili verilmez.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 56,
+   "ad": "Vâkıa",
+   "ayet": 96,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 44,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    26,
+    46
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 46,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 38,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 45,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 26,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Ayet uzunluğu ölçümü 26. sıraya koyar. En geç yer: Rivayet listeleri 46. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 39,
+     "son": 40,
+     "ne": "Öncekilerden ve sonrakilerden çok kişi.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "Nesefî hicret yolunda indi der; Süyûtî dayanak bulamaz.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 75,
+     "son": 82,
+     "ne": "Yıldızların yerlerine yemin ve yağmuru yıldıza bağlama.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Müslim'deki iniş sebebi)",
+     "guven": "orta",
+     "itiraz": "82. ayet için Tebük (630) diyen bir rivayet de var.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 57,
+   "ad": "Hadîd",
+   "ayet": 29,
+   "yer": "Medine",
+   "evre": "medine-ilk",
+   "sira": 100,
+   "yil": [
+    624,
+    629
+   ],
+   "sira_araligi": [
+    94,
+    102
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 94,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 99,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 102,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 100,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-son"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Medine'ye koyuyor.",
+   "ayrilik": "Çoğunluk Medine der. Başının Mekke'de indiğini söyleyenler vardır.",
+   "bolumler": [
+    {
+     "bas": 1,
+     "son": 9,
+     "ne": "Surenin başı. Ömer'in kız kardeşinin evinde okuduğu sayfa sayılır.",
+     "yil": [
+      610,
+      617
+     ],
+     "yer": "Mekke",
+     "dayanak": "İtkân (Bezzâr: Ömer); İbn Atıyye ve İbn Âşûr",
+     "guven": "orta",
+     "itiraz": "Aynı olay için Tâhâ da anlatılır.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 10,
+     "son": 10,
+     "ne": "Mekke'nin fethi: Fetihten önce verip savaşanların daha üstün olduğunu söyler.",
+     "yil": [
+      630,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "fetih"
+    },
+    {
+     "bas": 16,
+     "son": 16,
+     "ne": "“Kalplerin yumuşama zamanı gelmedi mi?”",
+     "yil": [
+      613,
+      618
+     ],
+     "yer": "Mekke",
+     "dayanak": "İtkân (İbn Mes'ûd: Müslüman oluşundan dört yıl sonra; Müslim)",
+     "guven": "orta",
+     "itiraz": "İbn Abbas ile Enes ayeti çok daha geçe koyar.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 58,
+   "ad": "Mücâdele",
+   "ayet": 22,
+   "yer": "Medine",
+   "evre": "medine-son",
+   "sira": 107,
+   "yil": [
+    624,
+    632
+   ],
+   "sira_araligi": [
+    100,
+    112
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 106,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 106,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 100,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 112,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-ilk"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Medine'ye koyuyor.",
+   "ayrilik": "",
+   "bolumler": [
+    {
+     "bas": 1,
+     "son": 4,
+     "ne": "Havle'nin kocasını şikâyeti: “Seninle tartışan kadının sözünü Allah işitti” diye başlar, çözümü verir.",
+     "yil": [
+      626,
+      629
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "zihar"
+    },
+    {
+     "bas": 7,
+     "son": 7,
+     "ne": "Üç kişinin gizli konuşmasında dördüncü Allah'tır.",
+     "yil": [
+      610,
+      622
+     ],
+     "yer": "Mekke",
+     "dayanak": "İtkân (İbnü'l-Feres)",
+     "guven": "dusuk",
+     "itiraz": "Sonraki ayet aynı konuyu Medine'de sürdürür.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 59,
+   "ad": "Haşr",
+   "ayet": 24,
+   "yer": "Medine",
+   "evre": "medine-ilk",
+   "sira": 101,
+   "yil": [
+    624,
+    629
+   ],
+   "sira_araligi": [
+    100,
+    102
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 101,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 102,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 102,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 100,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-ilk"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "yuksek",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Medine'ye koyuyor. Sürülen Kitap ehli Nadîr kabilesidir (Ağustos 625).",
+   "ayrilik": "",
+   "bolumler": [
+    {
+     "bas": 2,
+     "son": 7,
+     "ne": "Nadîroğullarının sürülmesi: Sürülmeyi, evlerin yıkılmasını ve kalan malın paylaşımını anlatır.",
+     "yil": [
+      625,
+      625
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "nadir"
+    },
+    {
+     "bas": 5,
+     "son": 5,
+     "ne": "Hurmaların kesilmesi: Kesilenin de bırakılanın da Allah'ın izniyle olduğunu söyler.",
+     "yil": [
+      625,
+      625
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "hurma"
+    },
+    {
+     "bas": 11,
+     "son": 12,
+     "ne": "Nadîroğullarının sürülmesi: İkiyüzlülerin onlara “Sizinle çıkarız” diye söz verip tutmamasını anlatır.",
+     "yil": [
+      625,
+      625
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "nadir"
+    }
+   ]
+  },
+  {
+   "no": 60,
+   "ad": "Mümtehine",
+   "ayet": 13,
+   "yer": "Medine",
+   "evre": "medine-son",
+   "sira": 111,
+   "yil": [
+    624,
+    632
+   ],
+   "sira_araligi": [
+    91,
+    112
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 91,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 110,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 109,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 112,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-son"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Medine'ye koyuyor. Hudeybiye'den sonra göç eden kadınları (628) ve fetih öncesindeki mektubu (630) anlatır.",
+   "ayrilik": "En erken yer: Rivayet listeleri 91. sıraya koyar. En geç yer: Ayet uzunluğu ölçümü 112. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 1,
+     "son": 3,
+     "ne": "Hâtıb'ın gizli mektubu: “Düşmanlarımı dost edinip onlara haber göndermeyin” der.",
+     "yil": [
+      630,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "hatib"
+    },
+    {
+     "bas": 10,
+     "son": 11,
+     "ne": "Göç eden kadınlar: Göç eden kadınların sınanmasını ve geri verilmemesini söyler.",
+     "yil": [
+      628,
+      628
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "hicretkadin"
+    },
+    {
+     "bas": 12,
+     "son": 12,
+     "ne": "Kadınların söz vermesi: Kadınların hangi şartlarla söz vereceğini sayar.",
+     "yil": [
+      630,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "kadinbiat"
+    }
+   ]
+  },
+  {
+   "no": 61,
+   "ad": "Saf",
+   "ayet": 14,
+   "yer": "Medine",
+   "evre": "medine-ilk",
+   "sira": 99,
+   "yil": [
+    622,
+    629
+   ],
+   "sira_araligi": [
+    90,
+    109
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 109,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 98,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 106,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 90,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Medine'ye koyuyor.",
+   "ayrilik": "Süyûtî Medine'yi seçer. Mekke diyen de vardır. En erken yer: Ayet uzunluğu ölçümü 90. sıraya koyar. En geç yer: Rivayet listeleri 109. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 62,
+   "ad": "Cuma",
+   "ayet": 11,
+   "yer": "Medine",
+   "evre": "medine-ilk",
+   "sira": 97,
+   "yil": [
+    622,
+    629
+   ],
+   "sira_araligi": [
+    94,
+    109
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 109,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 94,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 100,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 94,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-ilk"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Medine'ye koyuyor.",
+   "ayrilik": "Süyûtî Medine'yi doğru bulur, çünkü olayı anlatan Ebû Hüreyre hicretten sonra Müslüman oldu.",
+   "bolumler": []
+  },
+  {
+   "no": 63,
+   "ad": "Münâfikûn",
+   "ayet": 11,
+   "yer": "Medine",
+   "evre": "medine-ilk",
+   "sira": 105,
+   "yil": [
+    624,
+    629
+   ],
+   "sira_araligi": [
+    96,
+    105
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 105,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 104,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 104,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 96,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-ilk"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "yuksek",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Medine'ye koyuyor. Abdullah b. Übey'in Müreysî' seferindeki sözünü aktarır (627).",
+   "ayrilik": "",
+   "bolumler": [
+    {
+     "bas": 5,
+     "son": 8,
+     "ne": "“Üstün olan aşağı olanı çıkaracak” sözü: Sözü olduğu gibi aktarır.",
+     "yil": [
+      627,
+      627
+     ],
+     "yer": "Medine",
+     "dayanak": "Ayet olayı kendisi anlatır",
+     "guven": "yuksek",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "ubeysoz"
+    }
+   ]
+  },
+  {
+   "no": 64,
+   "ad": "Tegâbün",
+   "ayet": 18,
+   "yer": "Medine",
+   "evre": "medine-ilk",
+   "sira": 93,
+   "yil": [
+    622,
+    629
+   ],
+   "sira_araligi": [
+    74,
+    109
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 109,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 93,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 74,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 74,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Medine'ye koyuyor.",
+   "ayrilik": "Medine de denir, sonu dışında Mekke de. En erken yer: Ayet uzunluğu ölçümü 74. sıraya koyar. En geç yer: Rivayet listeleri 109. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 14,
+     "son": 18,
+     "ne": "Eş ve çocuklar uyarısı. Sureyi Mekke'ye koyanlar bu bölümü ayırır.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Nehhâs: İbn Abbas; Tirmizî)",
+     "guven": "orta",
+     "itiraz": "Sureyi Medine'ye koyanlar için ayrılık yok. Sınır yaklaşıktır, kaynak “sonu” der.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 65,
+   "ad": "Talâk",
+   "ayet": 12,
+   "yer": "Medine",
+   "evre": "medine-ilk",
+   "sira": 102,
+   "yil": [
+    624,
+    632
+   ],
+   "sira_araligi": [
+    99,
+    110
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 99,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 101,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 102,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 110,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-son"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Medine'ye koyuyor.",
+   "ayrilik": "",
+   "bolumler": []
+  },
+  {
+   "no": 66,
+   "ad": "Tahrîm",
+   "ayet": 12,
+   "yer": "Medine",
+   "evre": "medine-son",
+   "sira": 110,
+   "yil": [
+    624,
+    632
+   ],
+   "sira_araligi": [
+    108,
+    112
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 108,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 109,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 111,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 112,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-son"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Medine'ye koyuyor.",
+   "ayrilik": "",
+   "bolumler": [
+    {
+     "bas": 11,
+     "son": 12,
+     "ne": "Firavun'un karısı ve Meryem. Katâde Medine bölümünü onuncu ayete kadar sayar.",
+     "yil": [
+      610,
+      622
+     ],
+     "yer": "Mekke",
+     "dayanak": "İtkân (Katâde)",
+     "guven": "dusuk",
+     "itiraz": "10. ayetle aynı örnek dizisidir, bölünmesi zor.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 67,
+   "ad": "Mülk",
+   "ayet": 30,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 65,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    46,
+    77
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 77,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 63,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 46,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 66,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "Medine diyen garip bir söz vardır. İbn Abbas'tan “üç ayet dışında Mekke” sözü de gelir, hangi üç ayet olduğu yazılmaz. En erken yer: Muhammad Ali Mekke'nin ilk yıllarına koyar. En geç yer: Rivayet listeleri 77. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 68,
+   "ad": "Kalem",
+   "ayet": 52,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 38,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    2,
+    60
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 2,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 22,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 60,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 46,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Rivayet listeleri 2. sıraya koyar. En geç yer: Muir 60. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 17,
+     "son": 33,
+     "ne": "Bahçe sahipleri.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Sehâvî); Kurtubî (İbn Abbas, Katâde)",
+     "guven": "dusuk",
+     "itiraz": "Sıralamalar sureyi bütün olarak Mekke'ye koyar.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 48,
+     "son": 50,
+     "ne": "Balığın arkadaşı Yûnus.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Sehâvî); Kurtubî (İbn Abbas, Katâde)",
+     "guven": "dusuk",
+     "itiraz": "Sıralamalar sureyi bütün olarak Mekke'ye koyar.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 69,
+   "ad": "Hâkka",
+   "ayet": 52,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 45,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    36,
+    78
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 78,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 36,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 58,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 39,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muhammad Ali Mekke'nin ilk yıllarına koyar. En geç yer: Rivayet listeleri 78. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 70,
+   "ad": "Meâric",
+   "ayet": 44,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 42,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    32,
+    79
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 79,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 32,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 41,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 33,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Nöldeke çizgisi 32. sıraya koyar. En geç yer: Rivayet listeleri 79. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 71,
+   "ad": "Nûh",
+   "ayet": 28,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 55,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    52,
+    71
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 71,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 52,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 62,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 54,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muhammad Ali Mekke'nin ilk yıllarına koyar. En geç yer: Rivayet listeleri 71. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 72,
+   "ad": "Cin",
+   "ayet": 28,
+   "yer": "Mekke",
+   "evre": "mekke-orta",
+   "sira": 66,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    40,
+    64
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 40,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 63,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 64,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 64,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-orta"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Rivayet listeleri 40. sıraya koyar. En geç yer: Muir 64. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 73,
+   "ad": "Müzzemmil",
+   "ayet": 20,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 37,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    3,
+    56
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 3,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 22,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 48,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 56,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Rivayet listeleri 3. sıraya koyar. En geç yer: Ayet uzunluğu ölçümü 56. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 10,
+     "son": 11,
+     "ne": "Söylenenlere sabret, onları bana bırak.",
+     "yil": [
+      622,
+      624
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (İsfahânî); Hz. Âişe'ye bağlanan söz Bedir öncesi der",
+     "guven": "dusuk",
+     "itiraz": "İbn Atıyye siyer bilgisine aykırı bulur.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 20,
+     "son": 20,
+     "ne": "Gece namazını hafifletir. Surenin başından bir yıl sonra indi.",
+     "yil": [
+      610,
+      614
+     ],
+     "yer": "Mekke",
+     "dayanak": "İtkân (Hâkim: Hz. Âişe); Müslim",
+     "guven": "yuksek",
+     "itiraz": "Medine'de indi diyen İbnü'l-Feres'i Süyûtî bu sözle reddeder. Ayrılığı kesin, yılı değil.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 74,
+   "ad": "Müddessir",
+   "ayet": 56,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 7,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    2,
+    23
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 4,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 2,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 23,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 17,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Nöldeke çizgisi 2. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin ilk yıllarına koyar.",
+   "bolumler": [
+    {
+     "bas": 11,
+     "son": 56,
+     "ne": "Kur'an'a “büyü” diyen kişi ve cehennem.",
+     "yil": [
+      611,
+      615
+     ],
+     "yer": "Mekke",
+     "dayanak": "Ayet açık bir karşı çıkmayı anlatır; ilk yedi ayet bundan öncedir (Buhârî ve Müslim: Câbir)",
+     "guven": "orta",
+     "itiraz": "Süyûtî, surenin bütün indiğini düşünür.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 75,
+   "ad": "Kıyâmet",
+   "ayet": 40,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 32,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    24,
+    40
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 31,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 29,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 40,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 24,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "yuksek",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "",
+   "bolumler": []
+  },
+  {
+   "no": 76,
+   "ad": "İnsân",
+   "ayet": 31,
+   "yer": "tartışmalı",
+   "evre": "mekke-orta",
+   "sira": 50,
+   "yil": [
+    610,
+    629
+   ],
+   "sira_araligi": [
+    37,
+    98
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 98,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 52,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 37,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 57,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 2 tanesi sureyi Mekke'nin orta yıllarına koyuyor.",
+   "ayrilik": "İbn Abbas, Câbir ve Mısır listesi Medine der. Nöldeke, Muir, Derveze ve Câbirî Mekke der. En erken yer: Muhammad Ali Mekke'nin ilk yıllarına koyar. En geç yer: Rivayet listeleri 98. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 24,
+     "son": 24,
+     "ne": "“Günahkâra ve nanköre uyma.” Sureyi Mekke'ye koyanların kimi bu ayeti ayırır.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "Delili verilmez.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 77,
+   "ad": "Mürselât",
+   "ayet": 50,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 34,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    14,
+    35
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 33,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 30,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 35,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 14,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor. İbn Mes'ûd surenin Minâ'da bir mağarada, yanlarındayken indiğini anlatır (Buhârî ve Müslim).",
+   "ayrilik": "En erken yer: Ayet uzunluğu ölçümü 14. sıraya koyar. En geç yer: Muir 35. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 48,
+     "son": 48,
+     "ne": "“Eğilin” denince eğilmeyenler.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (İbnü'l-Feres)",
+     "guven": "dusuk",
+     "itiraz": "İbn Mes'ûd bütün surenin Minâ'da bir mağarada indiğini anlatır.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 78,
+   "ad": "Nebe",
+   "ayet": 40,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 40,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    20,
+    80
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 80,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 31,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 35,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 20,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Ayet uzunluğu ölçümü 20. sıraya koyar. En geç yer: Rivayet listeleri 80. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 79,
+   "ad": "Nâziât",
+   "ayet": 46,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 41,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    19,
+    81
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 81,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 28,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 50,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 19,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Ayet uzunluğu ölçümü 19. sıraya koyar. En geç yer: Rivayet listeleri 81. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 80,
+   "ad": "Abese",
+   "ayet": 42,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 20,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    12,
+    28
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 24,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 21,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 28,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 12,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Ayet uzunluğu ölçümü 12. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin ilk yıllarına koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 81,
+   "ad": "Tekvîr",
+   "ayet": 29,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 16,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    7,
+    29
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 7,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 22,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 29,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 8,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Rivayet listeleri 7. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin ilk yıllarına koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 82,
+   "ad": "İnfitâr",
+   "ayet": 19,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 27,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    11,
+    82
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 82,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 23,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 11,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 28,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muir 11. sıraya koyar. En geç yer: Rivayet listeleri 82. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 83,
+   "ad": "Mutaffifîn",
+   "ayet": 36,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 43,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    34,
+    86
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 86,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 35,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 34,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 34,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "Rivayet listelerinin çoğu Mekke'nin sonuna koyar. İbn Abbas'tan sahih bir söz Medine'ye ilk gelişe koyar. En erken yer: Muhammad Ali Mekke'nin ilk yıllarına koyar. En geç yer: Rivayet listeleri 86. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 1,
+     "son": 6,
+     "ne": "Ölçüde hile yapanlar. Peygamber Medine'ye gelince indiği anlatılır.",
+     "yil": [
+      622,
+      623
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Nesâî: İbn Abbas, zinciri sahih)",
+     "guven": "orta",
+     "itiraz": "Rivayet sureyi bölmez; altı ayetlik sınır başkasınındır.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 84,
+   "ad": "İnşikâk",
+   "ayet": 25,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 28,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    20,
+    83
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 83,
+     "evre": "mekke-son"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 23,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 30,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 20,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Ayet uzunluğu ölçümü 20. sıraya koyar. En geç yer: Rivayet listeleri 83. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 85,
+   "ad": "Burûc",
+   "ayet": 22,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 35,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    23,
+    39
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 27,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 23,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 33,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 39,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "yuksek",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "",
+   "bolumler": []
+  },
+  {
+   "no": 86,
+   "ad": "Târık",
+   "ayet": 17,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 31,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    21,
+    36
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 36,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 21,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 31,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 23,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "yuksek",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "",
+   "bolumler": []
+  },
+  {
+   "no": 87,
+   "ad": "A'lâ",
+   "ayet": 19,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 13,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    8,
+    25
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 8,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 20,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 25,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 20,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor. Berâ b. Âzib bu sureyi Peygamber Medine'ye gelmeden öğrendiğini söyler (Buhârî).",
+   "ayrilik": "Çoğunluk Mekke der. Bayram namazına yoranlar Medine der. En erken yer: Rivayet listeleri 8. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin ilk yıllarına koyar.",
+   "bolumler": [
+    {
+     "bas": 14,
+     "son": 15,
+     "ne": "Arınma ve namaz. Fitre ile bayram namazına bağlanır.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (Beyhakî: İbn Ömer)",
+     "guven": "dusuk",
+     "itiraz": "Berâ b. Âzib sureyi Peygamber Medine'ye gelmeden öğrendi (Buhârî).",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 88,
+   "ad": "Gâşiye",
+   "ayet": 26,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 33,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    11,
+    68
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 68,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 31,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 27,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 11,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Ayet uzunluğu ölçümü 11. sıraya koyar. En geç yer: Rivayet listeleri 68. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 89,
+   "ad": "Fecr",
+   "ayet": 30,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 17,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    10,
+    25
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 10,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 22,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 14,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 25,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "Çoğunluk Mekke der. Medine diyen de vardır. En erken yer: Rivayet listeleri 10. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin ilk yıllarına koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 90,
+   "ad": "Beled",
+   "ayet": 20,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 26,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    15,
+    35
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 35,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 21,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 15,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 28,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "Medine diyen vardır. Süyûtî surenin “bu şehir” sözünün buna uymadığını söyler. En erken yer: Muir 15. sıraya koyar. En geç yer: Rivayet listeleri 35. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 5,
+     "son": 20,
+     "ne": "İlk dört ayetten sonrası.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (sahibi verilmeden)",
+     "guven": "dusuk",
+     "itiraz": "İbn Âşûr karşı çıkar.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 91,
+   "ad": "Şems",
+   "ayet": 15,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 10,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    5,
+    26
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 26,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 20,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 5,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 12,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muir 5. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin ilk yıllarına koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 92,
+   "ad": "Leyl",
+   "ayet": 21,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 1,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    9,
+    20
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 9,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 20,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 12,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 12,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "Çoğunluk Mekke der. Hurma ağacı olayına bağlayanlar Medine der. En erken yer: Rivayet listeleri 9. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin ilk yıllarına koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 93,
+   "ad": "Duhâ",
+   "ayet": 11,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 3,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    11,
+    16
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 11,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 14,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 16,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 12,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Rivayet listeleri 11. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin ilk yıllarına koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 94,
+   "ad": "İnşirâh",
+   "ayet": 8,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 2,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    5,
+    17
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 12,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 14,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 17,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 5,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Ayet uzunluğu ölçümü 5. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin ilk yıllarına koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 95,
+   "ad": "Tîn",
+   "ayet": 8,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 23,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    9,
+    28
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 28,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 20,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 9,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 28,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muir 9. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin ilk yıllarına koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 96,
+   "ad": "Alak",
+   "ayet": 19,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 5,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    1,
+    19
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 1,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 1,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 19,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 17,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Rivayet listeleri 1. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin ilk yıllarına koyar.",
+   "bolumler": [
+    {
+     "bas": 1,
+     "son": 5,
+     "ne": "İnen ilk ayetler. Hira mağarasında geldi.",
+     "yil": [
+      610,
+      610
+     ],
+     "yer": "Mekke",
+     "dayanak": "Buhârî ve Müslim (Hz. Âişe); İtkân",
+     "guven": "yuksek",
+     "itiraz": "“İlk Müddessir” diyen Câbir'in sözü, vahyin kesilmesinden sonrasına yorulur.",
+     "tur": "ayri",
+     "olay": ""
+    },
+    {
+     "bas": 6,
+     "son": 19,
+     "ne": "Namaz kılanı engelleyen kişi. Ebû Cehil'e bağlanır, surenin başından sonra indi.",
+     "yil": [
+      613,
+      622
+     ],
+     "yer": "Mekke",
+     "dayanak": "İtkân (surenin başı ile gerisi ayrı indi)",
+     "guven": "yuksek",
+     "itiraz": "Ayrılığı kesin sayılır, yılı bilinmez.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 97,
+   "ad": "Kadir",
+   "ayet": 5,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 21,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    20,
+    48
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 25,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 20,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 26,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 48,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "Çoğunluk Mekke der. Vâkıdî onu Medine'de inen ilk sure sayar. En erken yer: Nöldeke çizgisi 20. sıraya koyar. En geç yer: Ayet uzunluğu ölçümü 48. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 98,
+   "ad": "Beyyine",
+   "ayet": 8,
+   "yer": "tartışmalı",
+   "evre": "medine-ilk",
+   "sira": 92,
+   "yil": [
+    610,
+    629
+   ],
+   "sira_araligi": [
+    69,
+    100
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 100,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 92,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 98,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 69,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Medine'ye koyuyor.",
+   "ayrilik": "İbn Abbas, Câbir, Mısır listesi, Nöldeke ve Muir Medine der. Grimme ve Bâzergân Mekke der. En erken yer: Muhammad Ali Mekke'nin ilk yıllarına koyar. En geç yer: Rivayet listeleri 100. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 99,
+   "ad": "Zilzâl",
+   "ayet": 8,
+   "yer": "tartışmalı",
+   "evre": "mekke-ilk",
+   "sira": 29,
+   "yil": [
+    610,
+    629
+   ],
+   "sira_araligi": [
+    4,
+    93
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 93,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 22,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 4,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 30,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "dusuk",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "İbn Abbas, Câbir ve Mısır listesi Medine der. Nöldeke, Muir, Derveze ve Câbirî Mekke der. En erken yer: Muir 4. sıraya koyar. En geç yer: Rivayet listeleri 93. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 100,
+   "ad": "Âdiyât",
+   "ayet": 11,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 11,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    3,
+    28
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 14,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 20,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 3,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 28,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "İki görüş vardır. Medine diyenler bir akın rivayetine dayanır. En erken yer: Muir 3. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin ilk yıllarına koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 101,
+   "ad": "Kâria",
+   "ayet": 11,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 24,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    7,
+    30
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 30,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 21,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 7,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 28,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muir 7. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin ilk yıllarına koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 102,
+   "ad": "Tekâsür",
+   "ayet": 8,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 12,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    10,
+    25
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 16,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 20,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 10,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 25,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "Yaygın görüş Mekke'dir. Süyûtî Medine'yi seçer. En erken yer: Muir 10. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin ilk yıllarına koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 103,
+   "ad": "Asr",
+   "ayet": 3,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 14,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    1,
+    46
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 13,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 20,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 1,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 46,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muir 1. sıraya koyar. En geç yer: Ayet uzunluğu ölçümü 46. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 104,
+   "ad": "Hümeze",
+   "ayet": 9,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 9,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    11,
+    32
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 32,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 20,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 11,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 14,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muir 11. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin ilk yıllarına koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 105,
+   "ad": "Fîl",
+   "ayet": 5,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 15,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    13,
+    29
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 19,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 20,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 13,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 29,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor. Fil olayını anlatır, ama olay surenin inişinden yaklaşık kırk yıl öncedir. İniş yılını göstermez.",
+   "ayrilik": "En erken yer: Muir 13. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin ilk yıllarına koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 106,
+   "ad": "Kureyş",
+   "ayet": 4,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 4,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    6,
+    29
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 29,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 12,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 6,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 16,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Muir 6. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin ilk yıllarına koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 107,
+   "ad": "Mâûn",
+   "ayet": 7,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 6,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    13,
+    43
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 17,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 16,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 43,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 13,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "İki görüş vardır. En erken yer: Ayet uzunluğu ölçümü 13. sıraya koyar. En geç yer: Muir 43. sıraya koyar.",
+   "bolumler": [
+    {
+     "bas": 4,
+     "son": 7,
+     "ne": "Gösteriş için namaz kılanlar.",
+     "yil": [
+      622,
+      632
+     ],
+     "yer": "Medine",
+     "dayanak": "İtkân (ilk üç ayet Mekke, gerisi Medine)",
+     "guven": "dusuk",
+     "itiraz": "İkiyüzlülere yorulduğu için ayrılmıştır.",
+     "tur": "ayri",
+     "olay": ""
+    }
+   ]
+  },
+  {
+   "no": 108,
+   "ad": "Kevser",
+   "ayet": 3,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 8,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    5,
+    19
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 15,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 19,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 18,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 5,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "Listeler Mekke'ye koyar. Süyûtî Medine'yi seçer, çünkü Müslim'de Enes indiği ana tanık olduğunu anlatır. En erken yer: Ayet uzunluğu ölçümü 5. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin ilk yıllarına koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 109,
+   "ad": "Kâfirûn",
+   "ayet": 6,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 36,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    18,
+    45
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 18,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 45,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 42,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 20,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 3 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "En erken yer: Rivayet listeleri 18. sıraya koyar. En geç yer: Nöldeke çizgisi 45. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 110,
+   "ad": "Nasr",
+   "ayet": 3,
+   "yer": "Medine",
+   "evre": "medine-son",
+   "sira": 112,
+   "yil": [
+    622,
+    632
+   ],
+   "sira_araligi": [
+    32,
+    111
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 103,
+     "evre": "medine-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 111,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Muir",
+     "sira": 32,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 111,
+     "evre": "medine-son"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "medine-son"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Medine'ye koyuyor. Yeri yıla göre değişir: fetih (630) ya da İbn Ömer'e göre Vedâ haccı (632). Müslim'de İbn Abbas onu inen son sure sayar.",
+   "ayrilik": "En erken yer: Muir 32. sıraya koyar. En geç yer: Muhammad Ali Medine'nin son yıllarına koyar.",
+   "bolumler": [
+    {
+     "bas": 1,
+     "son": 3,
+     "ne": "Mekke'nin fethi: Yardımın ve fethin gelişini anlatır.",
+     "yil": [
+      630,
+      630
+     ],
+     "yer": "Medine",
+     "dayanak": "İniş sebebi rivayeti",
+     "guven": "orta",
+     "itiraz": "",
+     "tur": "olay",
+     "olay": "fetih"
+    }
+   ]
+  },
+  {
+   "no": 111,
+   "ad": "Tebbet",
+   "ayet": 5,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 19,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    6,
+    28
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 6,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 16,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muir",
+     "sira": 24,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 28,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 5 tanesi sureyi Mekke'nin ilk yıllarına koyuyor. Ebû Leheb'in Safâ tepesindeki sözüne cevap sayılır. Açık davetin başıdır.",
+   "ayrilik": "En erken yer: Rivayet listeleri 6. sıraya koyar. En geç yer: Muhammad Ali Mekke'nin ilk yıllarına koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 112,
+   "ad": "İhlâs",
+   "ayet": 4,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 18,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    1,
+    42
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 22,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 42,
+     "evre": "mekke-orta"
+    },
+    {
+     "ad": "Muir",
+     "sira": 22,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 1,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "ayrisik",
+   "guven": "orta",
+   "dayanak": "5 çizgiden 4 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "İki görüş vardır, iki iniş sebebi çatışır. Süyûtî Medine'yi seçer. En erken yer: Ayet uzunluğu ölçümü 1. sıraya koyar. En geç yer: Nöldeke çizgisi 42. sıraya koyar.",
+   "bolumler": []
+  },
+  {
+   "no": 113,
+   "ad": "Felak",
+   "ayet": 5,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 30,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    20,
+    34
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 20,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 34,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 28,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "uyumlu",
+   "guven": "orta",
+   "dayanak": "4 çizgiden 4 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "Listelerin çoğu Mekke'ye koyar. Süyûtî Lebîd'in büyüsüne bağlayıp Medine'yi seçer.",
+   "bolumler": []
+  },
+  {
+   "no": 114,
+   "ad": "Nâs",
+   "ayet": 6,
+   "yer": "Mekke",
+   "evre": "mekke-ilk",
+   "sira": 22,
+   "yil": [
+    610,
+    622
+   ],
+   "sira_araligi": [
+    10,
+    34
+   ],
+   "soylar": [
+    {
+     "ad": "Rivayet listeleri",
+     "sira": 21,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Nöldeke çizgisi",
+     "sira": 34,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Ayet uzunluğu ölçümü",
+     "sira": 10,
+     "evre": "mekke-ilk"
+    },
+    {
+     "ad": "Muhammad Ali",
+     "sira": null,
+     "evre": "mekke-ilk"
+    }
+   ],
+   "uyum": "kismen",
+   "guven": "orta",
+   "dayanak": "4 çizgiden 4 tanesi sureyi Mekke'nin ilk yıllarına koyuyor.",
+   "ayrilik": "Listelerin çoğu Mekke'ye koyar. Süyûtî Lebîd'in büyüsüne bağlayıp Medine'yi seçer. En erken yer: Ayet uzunluğu ölçümü 10. sıraya koyar. En geç yer: Nöldeke çizgisi 34. sıraya koyar.",
+   "bolumler": []
+  }
+ ]
+}

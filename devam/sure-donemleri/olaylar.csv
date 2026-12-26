@@ -1,0 +1,111 @@
+sure,bas,son,en_erken,en_gec,sinif,olay_id,olay_adi,ne
+2,113,113,631,631,R,necran,Necran heyeti,Yahudilerle Necranlıların birbirine “Sizin dayanağınız yok” demesini aktarır.
+2,142,150,624,624,A,kible,Kıblenin Kâbe'ye dönmesi,Yönün Kâbe'ye çevrilmesini ve itirazları anlatır.
+2,177,177,624,624,R,kible,Kıblenin Kâbe'ye dönmesi,İyiliğin yüzü doğuya ya da batıya çevirmek olmadığını söyler.
+2,183,185,624,624,A,oruc,Ramazan orucunun farz kılınması,Ramazan orucunu buyurur.
+2,187,187,624,624,R,oruc,Ramazan orucunun farz kılınması,Oruç gecelerini kolaylaştırır.
+2,194,194,629,629,R,umre,Kaza umresi,“Haram ay haram aya karşılıktır” der. Bir yıl önce alıkonan umrenin ertesi yıl aynı ayda yapılmasıyla açıklanır.
+2,196,196,628,628,R,hudeybiye,Hudeybiye anlaşması,Alıkonulursa kurban kesip ihramdan çıkmayı söyler.
+2,207,207,622,622,R,suheyb,Suheyb'in malını bırakıp göçmesi,“Allah'ın hoşnutluğu için kendini satan” kişiyi över. Rivayetler Suheyb'i anar.
+2,214,214,627,627,R,hendek,Hendek kuşatması,“Öncekilerin çektiğini çekmeden mi cennete gireceksiniz?” der. Hendek'teki sıkıntıya bağlanır.
+2,217,218,624,624,R,nahlebatn,Abdullah b. Cahş seriyyesi,"“Haram ayda savaşmayı soruyorlar” diye başlar, insanları yurdundan çıkarmanın daha ağır olduğunu söyler."
+2,256,256,625,625,R,nadir,Nadîroğullarının sürülmesi,Medinelilerin Nadîr yanında büyüyen çocukları vardı. “Dinde zorlama yoktur” ayeti onlara bağlanır.
+3,1,4,631,631,R,necran,Necran heyeti,Surenin başının bu heyetle tartışma üzerine indiği anlatılır.
+3,12,13,624,624,R,kaynuka,Kaynukāoğullarının çıkarılması,“Yenileceksiniz” der ve Bedir'i örnek gösterir. Çarşıdaki uyarıdan sonra indiği anlatılır.
+3,59,64,631,631,R,necran,Necran heyeti,Îsâ'yı Âdem'e benzetir ve karşılıklı lanetleşmeye çağırır.
+3,96,96,624,624,R,kible,Kıblenin Kâbe'ye dönmesi,İnsanlar için kurulan ilk evin Mekke'deki olduğunu söyler. Hangi yönün üstün olduğu tartışmasına bağlanır.
+3,100,103,622,624,R,fitne,Evs ile Hazrec'i birbirine düşürme,"“Ayrılmayın, düşmandınız, kalplerinizi birleştirdi” der."
+3,113,114,622,623,R,selam,Abdullah b. Selâm'ın Müslüman olması,Kitap ehli içinde geceleri ibadet eden doğru bir topluluğu anlatır.
+3,121,122,625,625,A,uhud,Uhud savaşı,Sabah evinden çıkıp askerleri yerleştirmesiyle başlar.
+3,122,122,625,625,R,uhudayril,Abdullah b. Übey'in geri dönmesi,"O sırada neredeyse çözülecek iki kabileyi, Selime ile Hâriseoğullarını anlatır."
+3,123,127,624,624,A,bedir,Bedir savaşı,"Bedir'i adıyla anar, zayıfken yardım gördüklerini söyler."
+3,128,128,625,625,R,okculat,Peygamber'in yaralanması,“Bu işte senin elinde bir şey yok” der. Müslim yaralanma anındaki söz üzerine indiğini aktarır.
+3,139,143,625,625,A,uhud,Uhud savaşı,Yaralanan ve üzülen Müslümanları yatıştırır.
+3,144,144,625,625,R,olduhaberi,“Muhammed öldürüldü” haberi,“O ölür ya da öldürülürse geri mi döneceksiniz?” diye sorar.
+3,152,155,625,625,A,uhud,Uhud savaşı,Okçuların yerini bırakmasını ve bozulmayı anlatır.
+3,161,161,624,624,R,ganimet,Bedir ganimetinin paylaşılması,Bir peygamberin ganimetten gizlice almayacağını söyler. Bedir'de kaybolan bir örtü üzerine indiği anlatılır.
+3,165,168,625,625,A,uhud,Uhud savaşı,“Bu nereden başımıza geldi?” sorusuna cevap verir.
+3,166,167,625,625,A,uhudayril,Abdullah b. Übey'in geri dönmesi,“Savaşmayı bilseydik peşinizden gelirdik” sözünü aktarır.
+3,169,171,625,625,R,sehitler,Uhud şehitleri,Allah yolunda ölenlerin Rableri katında diri olduğunu söyler.
+3,172,174,625,625,R,hamraulesed,Hamrâülesed takibi,Yaralandıktan sonra çağrıya uyanları över.
+3,181,181,622,625,R,finhas,"“Allah yoksul, biz zenginiz” sözü",Sözü olduğu gibi aktarır.
+3,199,199,630,630,R,necasi,Necâşî'nin ölümü,Kitap ehlinden inananlar olduğunu söyler. İkiyüzlülerin itirazına cevap diye anlatılır.
+4,3,3,625,625,R,miras,Uhud'dan sonra miras kuralları,Yetim kızlar konusunda adaletten korkulursa başka kadınlarla evlenmeyi söyler. Âişe'nin açıklaması budur.
+4,7,7,625,625,R,miras,Uhud'dan sonra miras kuralları,Kadınların da mirasta payı olduğunu söyler.
+4,11,11,625,625,R,miras,Uhud'dan sonra miras kuralları,Kızların ve eşin payını belirler. Buhârî ayeti Câbir'in sorusuna bağlar.
+4,24,24,630,630,R,huneyn,Huneyn savaşı,Evtâs'ta esir alınan evli kadınlar üzerine sorulan soruya bağlanır.
+4,33,33,622,623,R,kardeslik,Muhacir ile ensarın kardeşliği,“Yeminle bağlandıklarınız” sözünü İbn Abbas bu kardeşlikle açıklar.
+4,43,43,626,627,R,teyemmum,Teyemmümün gelmesi,Aynı izni verir. Hangi ayetin o gün indiği tartışılır.
+4,51,54,624,627,R,onder,Yahudi önderlerin Kureyş'i haklı bulması,“Bunlar inananlardan daha doğru yolda” sözünü aktarır.
+4,58,58,630,630,R,anahtar,Kâbe'nin anahtarı,Emanetin sahibine verilmesini ister. Anahtarın geri verilmesine bağlanır.
+4,88,88,625,625,R,uhud,Uhud savaşı,Yoldan dönenler hakkında ikiye bölünmelerini anlatır.
+4,94,94,628,631,R,bedevi,Selam veren adamın öldürülmesi,“Size selam verene inanmış değilsin demeyin” der.
+4,97,97,624,624,R,bedir,Bedir savaşı,Mekke'de kalıp müşriklerin ordusuyla gelen ve ölen Müslümanlar için indiği anlatılır.
+4,97,99,622,622,R,medinegoc,Müslümanların Medine'ye göçü,"Göç edebilecekken Mekke'de kalanları uyarır, güçsüzleri ayrı tutar."
+4,101,102,625,626,A,rika,Zâtürrikā' seferi ve korku namazı,Korku namazının nasıl kılınacağını anlatır.
+4,105,113,625,627,R,tume,Tu'me'nin hırsızlığı,“Hainleri savunma” der ve suçunu suçsuza atanı kınar.
+4,128,128,627,630,R,siraesler,Eşleri arasındaki sıra,Kocasından ayrılık korkan kadına anlaşma yolunu açar. Sevde'nin sırasını Âişe'ye bırakmasına bağlanır.
+5,3,3,632,632,R,veda,Vedâ haccı,"“Bugün dininizi tamamladım” der. Ömer, Arafat'ta cuma günü indiğini söyler."
+5,33,33,628,628,R,ureyne,Ureyneliler olayı,Yol kesip kan dökenlerin cezasını belirler.
+5,51,52,624,624,R,kaynuka,Kaynukāoğullarının çıkarılması,Ubâde bağını koparırken Abdullah b. Übey'in “Başımıza bir şey gelmesinden korkarız” demesini anlatır.
+8,1,1,624,624,A,ganimet,Bedir ganimetinin paylaşılması,“Sana ganimetleri soruyorlar” diye başlar.
+8,5,19,624,624,A,bedir,Bedir savaşı,"Yola çıkışı, melek yardımını, yağmuru ve savaşı anlatır."
+8,27,27,627,627,R,ebululabe,Ebû Lübâbe'nin kendini direğe bağlaması,Emanete hainliği yasaklar. Ebû Lübâbe ayetin kendisi için indiğini anlatır.
+8,30,30,622,622,A,plan,Öldürme planı,"Kararı anlatır: hapsetmek, öldürmek ya da çıkarmak."
+8,41,41,624,624,A,ganimet,Bedir ganimetinin paylaşılması,Beşte birin nasıl ayrılacağını belirler.
+8,41,48,624,624,A,bedir,Bedir savaşı,İki ordunun yerini ve karşılaşmayı anlatır.
+8,67,71,624,624,A,esir,Bedir esirleri,"Fidye almaktan ötürü uyarır, sonra alınanı helal sayar ve esirlere seslenir."
+9,1,5,631,631,A,hac9,Ebû Bekir'in yönettiği hac,Hacda okunan bildirinin metnidir.
+9,25,27,630,630,A,huneyn,Huneyn savaşı,"Huneyn'i adıyla anar, çokluğa güvenmeyi ve bozulmayı anlatır."
+9,28,28,631,631,A,hac9,Ebû Bekir'in yönettiği hac,Müşriklerin o yıldan sonra Mescid-i Harâm'a yaklaşmasını yasaklar.
+9,38,42,630,630,A,tebuk,Tebük seferi,"“Çıkın denince yere çakılıp kaldınız” der, sıcağı ve uzaklığı anlatır."
+9,40,40,622,622,A,magara,Sevr mağarası,"Mağarayı, yanındaki arkadaşını ve “Üzülme, Allah bizimle” sözünü anlatır."
+9,49,49,630,630,R,ced,İzin isteyip geride kalanlar,"“Bana izin ver, beni sınamaya düşürme” sözünü aktarır."
+9,65,66,630,630,R,yolalay,Yolda alay edenler,“Şakalaşıp eğleniyorduk” sözünü aktarır.
+9,79,79,630,630,R,sadaka,Yardım verenlerle alay,Çok verenle de az verenle de alay edenleri kınar.
+9,81,81,630,630,A,tebuk,Tebük seferi,“Sıcakta çıkmayın” diyenleri anlatır.
+9,84,84,631,631,R,ubeyolum,Abdullah b. Übey'in ölümü,Onlardan ölenin namazını kılmamasını söyler. Cenazeden sonra indi.
+9,92,92,630,630,R,aglayanlar,Binek bulamayıp ağlayanlar,“Gözlerinden yaş akarak döndüler” diye onları anlatır.
+9,106,106,630,630,R,ucler,Geride kalan üç kişi,İşleri Allah'ın kararına bırakılanları anlatır. Bu üç kişiyle açıklanır.
+9,107,110,630,630,A,dirar,Zararlı mescidin yıktırılması,"Mescidi, yapılış nedenini ve orada namaz kılmamasını anlatır."
+9,108,108,622,622,R,kuba,Kubâ'ya varış ve ilk mescit,“İlk günden saygı üzerine kurulan mescit” der. Kubâ ya da Peygamber'in Medine'deki mescidi olduğu söylenir.
+9,117,117,630,630,A,tebuk,Tebük seferi,“Güçlük anında ona uyanları” bağışladığını söyler.
+9,118,118,630,630,A,ucler,Geride kalan üç kişi,“Geri bırakılan üç kişinin” bağışlandığını söyler.
+13,13,13,631,631,R,amirerbed,Âmir ile Erbed'in öldürme düzeni,Yıldırımların dilediğine çarptığını söyler. Erbed'in ölümüne bağlanır.
+16,126,128,625,625,R,hamzaolum,Hamza'nın öldürülmesi,"Karşılık verilecekse aynıyla verilmesini, sabrın daha iyi olduğunu söyler."
+17,80,80,622,622,R,cikis,Mekke'den ayrılması,"“Beni doğrulukla girdir, doğrulukla çıkar” duasıdır. Çoğu tefsir Medine'ye giriş ve Mekke'den çıkış der."
+22,19,19,624,624,R,bedir,Bedir savaşı,"Çekişen iki tarafı anlatır. Ebû Zer, teke tek dövüşen altı kişi için indiğini söyler."
+22,39,40,623,623,A,izin,Savaşa izin verilmesi,Saldırıya ve haksızlığa uğrayanlara savaş izni verir.
+24,11,20,627,627,A,ifk,İfk olayı,"İftirayı ve onu yayanları anlatır, Âişe'yi temize çıkarır."
+24,22,22,627,627,R,ifk,İfk olayı,Ebû Bekir iftiraya karışan Mistah'a yardımı kesmeye yemin edince bağışlamasını ister.
+28,85,85,622,622,R,cikis,Mekke'den ayrılması,“Seni dönülecek yere döndürecek” der. Yolda Cuhfe'de indiği anlatılır.
+29,56,56,622,622,R,medinegoc,Müslümanların Medine'ye göçü,“Yeryüzüm geniştir” diyerek ibadet edilebilen yere göçü gösterir.
+33,4,5,625,627,R,zeyneb,Zeyneb bint Cahş ile evliliği,Evlatlığın gerçek oğul olmadığını söyler.
+33,6,6,622,623,R,kardeslik,Muhacir ile ensarın kardeşliği,"Aynı hükmü yineler, mirası akrabaya bırakır."
+33,9,25,627,627,A,hendek,Hendek kuşatması,"Kuşatmayı, korkuyu, rüzgârı ve ikiyüzlülerin sözlerini anlatır."
+33,23,23,625,625,R,enes,Enes b. Nadr'ın sözünü tutması,Sözünde duranları anlatır. Arkadaşları ayetin Enes ve benzerleri için indiğini düşünürdü.
+33,26,27,627,627,A,kurayza,Kurayzaoğulları,Kalelerinden indirilmelerini ve sonucu anlatır.
+33,36,36,625,627,R,zeyneb,Zeyneb bint Cahş ile evliliği,Allah ve elçisi karar verince başka seçenek olmadığını söyler. Zeyneb'in Zeyd'le evlenmeye ilk karşı çıkışına bağlanır.
+33,37,40,625,627,A,zeyneb,Zeyneb bint Cahş ile evliliği,"Zeyd'i adıyla anar, evliliği ve nedenini anlatır."
+33,51,51,627,630,R,siraesler,Eşleri arasındaki sıra,"Dilediğini öne alma, dilediğini erteleme hakkı verir."
+33,53,53,625,627,A,hicab,Düğün yemeği ve perde ayeti,"Yemekten sonra oturup kalmamalarını, eşlerinden perde arkasından istemelerini söyler."
+48,1,3,628,628,A,hudeybiye,Hudeybiye anlaşması,“Sana açık bir fetih verdik” der. Dönüş yolunda indi.
+48,10,10,628,628,A,ridvan,Ağaç altındaki söz,Ona söz verenlerin Allah'a söz verdiğini söyler.
+48,18,19,628,628,A,ridvan,Ağaç altındaki söz,“Ağacın altında sana söz verirken” diyerek olayı anar.
+48,18,21,628,628,R,hayber,Hayber seferi,Ağaç altında söz verenlere “yakın bir fetih” ve ganimet vaat eder. Bu fetih Hayber'dir.
+48,24,24,628,628,R,elciler,Elçilerin gidip gelmesi,Mekke'nin yanı başında iki tarafın elinin çekilmesini anlatır. Baskına gelenlerin yakalanıp bırakılmasına bağlanır.
+48,24,27,628,628,A,hudeybiye,Hudeybiye anlaşması,"Ellerin çekilmesini, Mekke'den alıkonmayı ve rüyayı anlatır."
+49,1,5,630,630,R,temim,Temîm heyetinin seslenmesi,Sesini yükseltmemeyi söyler ve odaların arkasından bağıranları kınar.
+49,6,6,630,630,R,velidukbe,Velîd b. Ukbe'nin yanlış haberi,“Yoldan çıkmış biri haber getirirse araştırın” der.
+49,14,17,630,632,R,heyet,Heyetler yılı,“İnandık” diyen bedevîlere “Boyun eğdik deyin” der. Esed kabilesinin gelişine bağlanır.
+57,10,10,630,630,R,fetih,Mekke'nin fethi,Fetihten önce verip savaşanların daha üstün olduğunu söyler.
+58,1,4,626,629,A,zihar,Havle'nin kocasını şikâyeti,"“Seninle tartışan kadının sözünü Allah işitti” diye başlar, çözümü verir."
+59,2,7,625,625,A,nadir,Nadîroğullarının sürülmesi,"Sürülmeyi, evlerin yıkılmasını ve kalan malın paylaşımını anlatır."
+59,5,5,625,625,A,hurma,Hurmaların kesilmesi,Kesilenin de bırakılanın da Allah'ın izniyle olduğunu söyler.
+59,11,12,625,625,A,nadir,Nadîroğullarının sürülmesi,İkiyüzlülerin onlara “Sizinle çıkarız” diye söz verip tutmamasını anlatır.
+60,1,3,630,630,R,hatib,Hâtıb'ın gizli mektubu,“Düşmanlarımı dost edinip onlara haber göndermeyin” der.
+60,10,11,628,628,A,hicretkadin,Göç eden kadınlar,Göç eden kadınların sınanmasını ve geri verilmemesini söyler.
+60,12,12,630,630,A,kadinbiat,Kadınların söz vermesi,Kadınların hangi şartlarla söz vereceğini sayar.
+63,5,8,627,627,A,ubeysoz,“Üstün olan aşağı olanı çıkaracak” sözü,Sözü olduğu gibi aktarır.
+83,1,3,622,623,R,tarti,Ölçü ve tartıda hile,"Alırken tam, verirken eksik ölçenleri uyarır."
+110,1,3,630,630,R,fetih,Mekke'nin fethi,Yardımın ve fethin gelişini anlatır.

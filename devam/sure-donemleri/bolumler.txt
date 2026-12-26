@@ -1,0 +1,109 @@
+# sure|bas|son|ilk sözleri (denetim için)|yer|en erken|en geç|ne|dayanak|güven|itiraz
+# Dayanakta "İtkân" Süyûtî'nin el-İtkân'ıdır; aktardığı kişi parantezdedir. Güven bölümün AYRI zamanda indiği iddiasınadır.
+2|109|109|فاعفوا واصفحوا|Mekke|610|622|Bağışlayıp hoş görmeyi isteyen ayet. Mekke'de indiği söylenir.|İtkân (sahibi verilmeden)|dusuk|Süyûtî kimin söylediğini ve delilini yazmaz.
+2|272|272|ليس عليك هداهم|Mekke|610|622|“Onları doğru yola getirmek sana düşmez” ayeti. Mekke'de indiği söylenir.|İtkân (sahibi verilmeden)|dusuk|Süyûtî kimin söylediğini ve delilini yazmaz.
+2|125|125|واتخذوا من مقام|yolda|629|632|“İbrâhim'in makamında namaz yeri edinin” sözü. Ömer'in önerisi üzerine Mekke'de indiği anlatılır.|İtkân (Câbir; Ömer)|dusuk|İbnü'l-Hassâr üç yolculuktan hangisi olduğunu belirleyemez: 629 umresi, fetih ya da Vedâ haccı.
+2|278|280|اتقوا الله وذروا ما بقي|Medine|630|632|Faiz ayetleri. İbn Abbas ile Ömer onları inen son ayetlerden sayar.|İtkân (Buhârî: İbn Abbas; İbn Mâce: Ömer)|yuksek|Hangi ayetin en son olduğu tartışmalıdır, geç indiği değil.
+2|281|281|واتقوا يوما ترجعون|yolda|631|632|“Allah'a döneceğiniz günden sakının” ayeti. İnen son ayet sayılır.|İtkân (Nesâî: İbn Abbas; Beyhakî: Vedâ haccında Minâ)|yuksek|Başka “son ayet” adayları da vardır: 4:176, 5:3, 9:128.
+2|282|282|تداينتم بدين|Medine|630|632|Borç yazma ayeti. En son inenlerden sayılır.|İtkân (İbn Şihâb; Saîd b. Müseyyeb)|orta|Haber Peygamber'i görmemiş kişilerden gelir.
+3|1|83||Medine|624|629|Meryem ve Îsâ kıssasını da içeren baş bölüm. Necran Hıristiyanlarının heyetine bağlanır.|İbn Âşûr, Âl-i İmrân girişi (Kurtubî ve siyerciler)|orta|Heyetin geldiği yıl tartışmalıdır. Sınır da yaklaşıktır, “seksen kadar ayet” denir.
+4|176|176|يستفتونك قل الله يفتيكم|yolda|630|632|Çocuğu olmayanın mirası. Berâ b. Âzib inen son ayetin bu olduğunu söyler.|İtkân (Buhârî ve Müslim: Berâ)|yuksek|Son ayet için başka adaylar da vardır.
+5|3|3|اليوم أكملت لكم|yolda|632|632|“Bugün dininizi tamamladım” sözü. Vedâ haccında, Arafat'ta, cuma günü indi.|İtkân (Buhârî ve Müslim: Ömer)|yuksek|Gadîr-i Hum'da indiğini söyleyen rivayeti Süyûtî sağlam bulmaz.
+5|11|11|اذكروا نعمت الله عليكم إذ هم قوم|yolda|625|626|Bir topluluğun Peygamber'e saldırmak istemesi. Zâtürrikā' seferine bağlanır.|İtkân (Taberî: Katâde)|orta|Başka rivayetler olayı Nadîr'e bağlar.
+6|20|20|الذين آتيناهم الكتاب يعرفونه|Medine|622|632|Kitap verilenlerin onu oğulları gibi tanıması.|İtkân (sahibi verilmeden)|dusuk|İbnü'l-Hassâr En'âm'dan ayet ayıran haberleri sağlam bulmaz; sure bütün indi denir.
+6|91|91|وما قدروا الله حق قدره|Medine|622|632|“Allah hiç kimseye bir şey indirmedi” diyen Yahudiye cevap.|İtkân (İbn Ebû Hâtim; Kelbî)|orta|Sure bütün indi diyen görüş yaygındır.
+6|93|94|ومن أظلم ممن افترى على الله|Medine|622|632|Yalancı peygamberlik iddiası. Müseylime'ye bağlanır.|İtkân|dusuk|Olay sonradan ayete uygulanmış olabilir.
+6|114|114|يعلمون أنه منزل من ربك|Medine|622|632|Kitap verilenlerin Kur'an'ın indirildiğini bilmesi.|İtkân (sahibi verilmeden)|dusuk|Delili verilmez.
+6|151|153|قل تعالوا أتل|Medine|622|632|“Gelin, Rabbinizin size neyi yasakladığını okuyayım” diye başlayan buyruklar.|İtkân (Nehhâs: İbn Abbas; Süyûtî zinciri iyi bulur)|orta|Surenin bütün indiğini söyleyen rivayetle çatışır.
+7|163|172|واسألهم عن القرية|Medine|622|632|Deniz kıyısındaki kent ve cumartesi yasağı.|İtkân (Katâde yalnız 163. ayet der; başkaları 172'ye kadar)|dusuk|Ayrım “onlara sor” sözünün Yahudilere dönük olmasından çıkarılmış olabilir.
+8|30|30|وإذ يمكر بك الذين كفروا|Mekke|622|622|Mekkelilerin öldürme planı. Mukātil Mekke'de indiğini söyler.|İtkân (Mukātil)|dusuk|Süyûtî reddeder: İbn Abbas'tan sahih haber ayetin Medine'de, olaydan sonra indiğini söyler.
+8|64|64|يا أيها النبي حسبك الله|Mekke|615|617|Ömer Müslüman olunca indiği söylenir.|İtkân (Bezzâr: İbn Abbas; İbnü'l-Arabî doğru bulur)|dusuk|Sure bütünüyle Bedir sonrasını anlatır.
+9|113|114|ما كان للنبي والذين آمنوا|Mekke|619|620|Ortak koşanlar için bağışlanma dilememe. Ebû Tâlib'in ölümüne bağlanır.|Buhârî ve Müslim; İtkân|orta|Başka rivayet, annesinin mezarını ziyaret ettiği yolculuğa bağlar. İbn Âşûr surenin çok sonra indiğini hatırlatır.
+9|128|129|لقد جاءكم رسول من أنفسكم|Mekke|610|622|Surenin son iki ayeti. İbnü'l-Feres Mekke'de indiğini aktarır.|İtkân (İbnü'l-Feres)|dusuk|Süyûtî garip bulur: Übey b. Kâ'b bu iki ayeti en son inenler sayar.
+10|40|40|ومنهم من يؤمن به|Medine|622|632|İnanan ve inanmayanlar. Yahudiler için indiği söylenir.|İtkân (sahibi verilmeden); İbn Âşûr (Kelbî)|dusuk|İbn Âşûr karşı çıkar.
+10|41|109||Medine|622|632|Kırktan sonrası. Nûh, Mûsâ ve Yûnus'un kavmi bu bölümdedir.|İtkân (İbnü'l-Feres; Sehâvî)|dusuk|Sıralamaların hepsi sureyi Mekke'ye koyar. İbn Âşûr yanlış bulur.
+10|94|95|فإن كنت في شك|Medine|622|632|“Senden önce kitabı okuyanlara sor” ayetleri.|İtkân; İbn Âşûr (Mukātil 94-95, İbn Abbas 94-97)|dusuk|Medine denmesi, Kitap ehlinin anılmasından çıkarılmış olabilir.
+11|12|12|فلعلك تارك|Medine|622|632|Vahyin bir bölümünü bırakma kaygısı.|İtkân (sahibi verilmeden)|dusuk|İbn Âşûr Mekke'de indiğini açık bulur.
+11|17|17|أفمن كان على بينة من ربه|Medine|622|632|“Önünde Mûsâ'nın kitabı” ayeti. Abdullah b. Selâm'a bağlanır.|İtkân; İbn Âşûr (İbn Atıyye)|dusuk|İbn Âşûr bütün sureyi Mekke'ye koyar.
+11|114|114|وأقم الصلاة طرفي النهار|Medine|622|632|Günün iki ucunda namaz. Ebü'l-Yeser olayı üzerine indi.|İtkân (Süyûtî yolları sahih bulur)|yuksek|Kimi yorumcu ayetin daha önce indiğini, o gün yalnız okunduğunu düşünür.
+12|1|3|تلك آيات الكتاب المبين|Medine|622|632|Surenin ilk üç ayeti.|İtkân (Ebû Hayyân)|dusuk|Süyûtî “çok zayıf, bakılmaz” der.
+13|8|13|الله يعلم ما تحمل|Medine|630|632|Yıldırım ve gebelik ayetleri. Âmir ile Erbed'in gelişine bağlanır.|İtkân (Taberânî: Enes)|orta|Sureyi baştan Medine'ye koyanlar için bu bir ayrılık sayılmaz.
+13|31|31|ولا يزال الذين كفروا تصيبهم|Mekke|610|622|Dağların yürütülmesi isteği. Katâde sureyi Medine'ye koyar ama bu ayeti ayırır.|İtkân (Katâde)|orta|Sureyi Mekke'ye koyanlar için bu bir ayrılık sayılmaz.
+13|43|43|ومن عنده علم الكتاب|Medine|622|632|“Kitap bilgisi olan kişi” sözü. Abdullah b. Selâm kendisi için indiğini söyler.|İtkân (İbn Merdûye: Cündeb)|dusuk|Saîd b. Cübeyr karşı çıkar: “Bu sure Mekkî iken nasıl o olur?”
+14|28|29|ألم تر إلى الذين بدلوا|Medine|624|632|Allah'ın nimetini inkârla değiştirenler.|İtkân (Katâde)|orta|Bedir'de ölen Kureyş önderlerine yorulduğu için ayrılmış olabilir.
+15|24|24|ولقد علمنا المستقدمين|Medine|622|632|Öne geçenler ve geride kalanlar. Namaz saflarına bağlanır.|İtkân (Tirmizî)|dusuk|Ayrımı Süyûtî kendisi önerir. Ayetin çevresi yaratılışı anlatır.
+15|87|87|ولقد آتيناك سبعا|Medine|622|632|“Sana tekrarlanan yediyi verdik” ayeti.|İtkân (sahibi verilmeden)|dusuk|Süyûtî aynı ayeti Fâtiha'nın Mekke'de indiğine delil sayar.
+16|41|125|والذين هاجروا في الله|Medine|622|632|Göç edenlerden sonrası. İbrâhim ve cumartesi ayetleri bu bölümdedir.|İtkân (Katâde; Câbir b. Zeyd)|dusuk|Süyûtî karşı çıkar: Osman b. Ebü'l-Âs'ın 90. ayet için anlattığı buna uymaz.
+16|126|128|وإن عاقبتم|yolda|625|630|Aynıyla karşılık verme ve sabır. Hamza'nın ölümüne bağlanır.|İtkân (İbn Abbas; Şa'bî; Ebû Hüreyre)|yuksek|Yıl tartışmalı: Uhud (625) ya da Übey b. Kâ'b'a göre Mekke'nin fethi (630).
+17|60|60|وما جعلنا الرؤيا|Medine|622|632|Gösterilen görüntü ve lanetli ağaç.|İtkân (sahibi verilmeden)|dusuk|Buhârî'de İbn Abbas görüntüyü İsrâ gecesiyle açıklar; bu Mekke'dir.
+17|73|81|وإن كادوا ليفتنونك|Medine|622|632|Az kalsın kandırılması ve yurttan çıkarılmak istenmesi.|İtkân; 76. ayet için Tebük diyen bir rivayet var|dusuk|İbn Âşûr karşı çıkar. 80. ayet hicrete de bağlanır.
+17|85|85|ويسألونك عن الروح|Medine|622|632|Ruh sorusu. İbn Mes'ûd Medine'de, Yahudilerin sorusu üzerine indiğini anlatır.|İtkân (Buhârî: İbn Mes'ûd)|orta|İbn Abbas'tan gelen haber soruyu Mekke'de Kureyş'e sordurur.
+17|88|88|قل لئن اجتمعت الإنس|Medine|622|632|İnsanlar ve cinler toplansa benzerini getiremez.|İtkân (sahibi verilmeden)|dusuk|Çevresindeki ayetler Mekkelilerle tartışmadır.
+17|107|109|إن الذين أوتوا العلم من قبله|Medine|622|632|Önceden bilgi verilenlerin secdeye kapanması.|İtkân; İbn Âşûr (107-111)|dusuk|İbn Âşûr karşı çıkar.
+18|1|8|جرزا|Medine|622|632|Surenin başı, “kupkuru toprak” sözüne kadar.|İtkân (sahibi verilmeden)|dusuk|Delili verilmez.
+18|28|28|واصبر نفسك|Medine|622|632|Sabah akşam yakaranlarla birlikte kalma.|İtkân (sahibi verilmeden)|dusuk|Aynı istek Mekke'deki yoksullar için de anlatılır (Müslim, 6:52 ile).
+18|107|110|إن الذين آمنوا وعملوا|Medine|622|632|Surenin son ayetleri.|İtkân (sahibi verilmeden)|dusuk|Muâviye son ayeti “inen son ayet” sayar; İbn Kesîr bunu sorunlu bulur.
+19|58|58|من النبيين من ذرية آدم|Medine|622|632|Secde ayeti.|İtkân (sahibi verilmeden)|dusuk|Delili verilmez.
+19|71|71|وإن منكم إلا واردها|Medine|622|632|Herkesin cehenneme uğraması.|İtkân (sahibi verilmeden)|dusuk|Delili verilmez.
+20|130|130|فاصبر على ما يقولون|Medine|622|632|Söylenenlere sabret, tesbih et.|İtkân (sahibi verilmeden)|dusuk|Delili verilmez.
+20|131|131|ولا تمدن عينيك|Medine|622|632|Başkalarına verilene göz dikmeme. Bir Yahudiden borç un istenmesine bağlanır.|İtkân (Bezzâr ve Ebû Ya'lâ: Ebû Râfi')|dusuk|Ayrımı Süyûtî önerir; ayet önceki ayetin devamıdır.
+21|44|44|أفلا يرون أنا نأتي الأرض|Medine|622|632|Yeryüzünün uçlarından eksiltilmesi.|İtkân (sahibi verilmeden)|dusuk|Delili verilmez.
+22|1|2|زلزلة الساعة|yolda|622|632|Kıyamet sarsıntısı. Bir yolculukta indiği anlatılır.|İtkân (Tirmizî: İmrân b. Husayn)|orta|Yılı belli değil. Kelbî yoluyla Benî Mustalik seferi denir. İbn Âşûr surenin başını Mekkî sayar.
+22|19|22|هذان خصمان|Medine|624|624|Çekişen iki taraf. Bedir'de teke tek dövüşenler için indi.|Buhârî ve Müslim (Ebû Zer); İtkân (Nehhâs: İbn Abbas)|yuksek|Sureyi baştan Medine'ye koyanlar için bu bir ayrılık sayılmaz.
+22|39|40|أذن للذين يقاتلون|Medine|622|624|Savaşa ilk izin.|İtkân (Tirmizî: İbn Abbas); ayetin sözü yurttan çıkarılmayı anar|yuksek|Hicret yolunda mı, Medine'de mi indiği tartışılır.
+22|52|55|وما أرسلنا من قبلك من رسول|Mekke|615|622|Şeytanın elçinin okuyuşuna söz katması.|İtkân (Katâde); İbn Âşûr (İbn Abbas, Dahhâk, Hasan)|dusuk|Garânik anlatısıyla bağlıdır, o anlatının kendisi tartışmalıdır.
+23|64|77|حتى إذا أخذنا مترفيهم|Medine|622|632|Varlıklıların azapla yakalanması ve kıtlık.|İtkân (sahibi verilmeden)|dusuk|Kıtlık rivayeti Mekke yılları için de anlatılır.
+25|68|70|والذين لا يدعون|Medine|622|632|Ortak koşmayan, cana kıymayan, tövbe edenler.|İtkân (sahibi verilmeden)|dusuk|Buhârî'de İbn Abbas bu ayetleri Mekkî sayar.
+26|197|197|أولم يكن لهم آية أن يعلمه|Medine|622|632|İsrâiloğulları bilginlerinin onu bilmesi.|İtkân (İbnü'l-Feres)|dusuk|Kitap ehlinin anılmasından çıkarılmış olabilir.
+26|224|227|والشعراء يتبعهم|Medine|622|632|Şairler. İnanan şairleri ayrı tutar.|İtkân (Nehhâs: İbn Abbas)|orta|Medineli şairlere bağlanır; yılı bilinmez.
+28|52|55|الذين آتيناهم الكتاب|Medine|625|632|Kitap verilip inananlar. Habeşistan'dan gelenlere bağlanır.|İtkân (Taberânî: İbn Abbas)|dusuk|Başka anlatı, Mekke'ye gelen Habeş heyetine bağlar.
+28|85|85|إن الذي فرض عليك القرآن|yolda|622|622|“Seni dönülecek yere döndürecek” sözü. Hicret yolunda, Cuhfe'de indiği anlatılır.|İtkân (İbn Ebû Hâtim: Dahhâk)|orta|Dahhâk olayın tanığı değildir.
+29|1|11|أحسب الناس|Medine|622|632|İnananların sınanması. 11. ayet ikiyüzlüleri anar.|İtkân (Taberî'nin iniş sebebi)|orta|Mekke'de işkence görenler için indiği de söylenir.
+29|60|60|وكأين من دابة|Medine|622|632|Rızkını taşımayan canlılar.|İtkân (İbn Ebû Hâtim)|dusuk|Göçe çağrı ayetinin hemen ardındandır, göçten önce de olabilir.
+30|1|5|غلبت الروم|Medine|624|624|Rumların yenilgisi ve üstün geleceği. Bir rivayet ayetleri Bedir gününe koyar.|İtkân (Tirmizî: Ebû Saîd)|dusuk|Metin yenmeyi gelecekte olacak diye anlatır. Rivayet fiili başka türlü okur.
+31|27|29|ولو أنما في الأرض|Medine|622|632|Denizler mürekkep olsa Allah'ın sözleri bitmez.|İtkân (Nehhâs: İbn Abbas)|orta|Yahudilerin sorusuna bağlanır; yılı bilinmez.
+32|16|16|تتجافى جنوبهم|Medine|622|632|Yataklarından kalkıp dua edenler.|İtkân (Bezzâr: Bilâl)|dusuk|Tek rivayete dayanır.
+32|18|20|أفمن كان مؤمنا|Medine|624|632|İnananla yoldan çıkan bir olmaz.|İtkân (Nehhâs: İbn Abbas)|orta|Ali ile Velîd arasındaki tartışmaya bağlanır.
+34|6|6|ويرى الذين أوتوا العلم|Medine|622|632|Bilgi verilenlerin onu gerçek görmesi.|İtkân (sahibi verilmeden)|dusuk|Kitap ehlinin anılmasından çıkarılmış olabilir.
+34|15|19|لقد كان لسبإ|Medine|630|631|Sebe' halkının bahçeleri. Ferve'nin 9. yıldaki gelişine bağlanır.|İtkân (Tirmizî: Ferve; İbnü'l-Hassâr)|dusuk|İbnü'l-Hassâr'ın kendisi, Ferve'nin daha önce inmiş ayetleri anmış olabileceğini söyler.
+36|12|12|إنا نحن نحيي الموتى|Medine|622|632|Bırakılan izlerin yazılması. Selimeoğullarının mescide yakın taşınmak istemesine bağlanır.|İtkân (Tirmizî: Ebû Saîd)|orta|Ayet daha önce inmiş ve o gün okunmuş da olabilir.
+36|47|47|وإذا قيل لهم أنفقوا|Medine|622|632|“Allah'ın doyuracağını biz mi doyuralım?” diyenler.|İtkân (sahibi verilmeden)|dusuk|İkiyüzlülere yorulduğu için ayrılmıştır.
+39|10|10|قل يا عباد الذين آمنوا|Medine|622|632|“Allah'ın yeryüzü geniştir” ayeti.|İtkân (Sehâvî)|dusuk|Habeşistan'a göçe de bağlanır.
+39|23|23|الله نزل أحسن الحديث|Medine|622|632|Sözlerin en güzeli.|İtkân (İbnü'l-Cezerî)|dusuk|Delili verilmez.
+39|53|55|قل يا عبادي|Medine|625|632|“Rahmetten umut kesmeyin” ayetleri. Hamza'yı öldüren Vahşî'ye bağlanır.|İtkân (Nehhâs: İbn Abbas)|orta|Buhârî'de İbn Abbas ayeti çok günah işlemiş müşriklere bağlar, ad vermez.
+40|56|57|إن الذين يجادلون|Medine|622|632|Delilsiz tartışanlar. Yahudilerin Deccâl sözüne bağlanır.|İtkân (İbn Ebû Hâtim: Ebü'l-Âliye)|dusuk|Aynı söz surenin 35. ayetinde Mekkeliler için geçer.
+42|24|27|أم يقولون افترى|Medine|622|632|“Allah'a karşı yalan uydurdu” sözü ve rızkın ölçüsü. Ensar'a ve Suffe'dekilere bağlanır.|İtkân (Taberânî ve Hâkim)|dusuk|İki ayrı iniş sebebi anlatılır.
+42|39|41|والذين إذا أصابهم البغي|Medine|622|632|Saldırıya uğrayınca karşılık verenler.|İtkân (İbnü'l-Feres)|dusuk|Savaş izni Medine'de geldiği için ayrılmış olabilir.
+43|45|45|واسأل من أرسلنا|yolda|619|621|“Senden önceki elçilere sor.” İsrâ gecesi Kudüs'te indiği söylenir.|İtkân (İbn Habîb)|dusuk|Medine'de indiği de söylenir. İkisinin de delili verilmez.
+45|14|14|قل للذين آمنوا يغفروا|Medine|622|632|İnanmayanları bağışlama.|İtkân (Sehâvî: Katâde)|dusuk|Bağışlama buyruğu savaş izninden öncesine daha çok uyar.
+46|10|10|قل أرأيتم إن كان من عند الله|Medine|622|632|“İsrâiloğulları'ndan bir tanık.” Abdullah b. Selâm'ın Müslüman oluşuna bağlanır.|İtkân (Taberânî: Avf b. Mâlik, zinciri sahih)|orta|Mesrûk ile Şa'bî karşı çıkar: ayet Mekke'de indi, tanık o değil.
+46|15|18|ووصينا الإنسان|Medine|622|632|Ana babaya iyilik.|İtkân (Sehâvî)|dusuk|Delili verilmez.
+46|35|35|فاصبر كما صبر|Medine|622|632|“Kararlı elçiler gibi sabret.”|İtkân (Sehâvî)|dusuk|Delili verilmez.
+47|13|13|وكأين من قرية هي أشد|yolda|622|622|“Seni çıkaran kentten güçlü nice kent.” Hicret yolunda Mekke'ye bakarken indiği anlatılır.|İtkân (Sehâvî)|orta|Söz “denilir ki” diye aktarılır.
+49|13|13|يا أيها الناس إنا خلقناكم|yolda|630|630|Üstünlük soyda değil. Fetih günü Bilâl'in ezanına bağlanır.|İtkân (Vâhidî: İbn Ebû Müleyke)|orta|Tanık olayı görmemiştir.
+50|38|38|ولقد خلقنا السماوات|Medine|622|632|“Bize yorgunluk dokunmadı.” Yahudilerin dinlenme sözüne cevap sayılır.|İtkân (Hâkim)|dusuk|Kitap ehlinin anılmasından çıkarılmış olabilir.
+53|32|32|الذين يجتنبون|Medine|622|632|Büyük günahlardan kaçınanlar.|İtkân|dusuk|Mekke'de ceza hükmü olmadığı düşüncesine dayanır. İbn Âşûr benimsemez.
+53|33|41|أفرأيت الذي تولى|Medine|622|632|Yüz çevirip az veren kişi.|İtkân (sahibi verilmeden)|dusuk|Çoğu rivayet Mekke'deki Velîd b. Muğîre'ye bağlar.
+54|45|45|سيهزم الجمع|Medine|624|624|“O topluluk bozulacak.” Bedir günü indiği söylenir.|İtkân (İbnü'l-Feres)|dusuk|Süyûtî reddeder: ayet Mekke'de indi, Peygamber onu Bedir'de okudu. Hz. Âişe de Mekke der.
+54|54|55|إن المتقين|Medine|622|632|Surenin son iki ayeti.|İtkân (sahibi verilmeden)|dusuk|Kafiye bütün surede aynıdır, ayrılık işareti yok.
+55|29|29|يسأله|Medine|622|632|“Göklerde ve yerde olan ondan ister.”|İtkân (Sehâvî)|dusuk|Delili verilmez.
+56|39|40|ثلة من الأولين|Medine|622|632|Öncekilerden ve sonrakilerden çok kişi.|İtkân (sahibi verilmeden)|dusuk|Nesefî hicret yolunda indi der; Süyûtî dayanak bulamaz.
+56|75|82|فلا أقسم بمواقع النجوم|Medine|622|632|Yıldızların yerlerine yemin ve yağmuru yıldıza bağlama.|İtkân (Müslim'deki iniş sebebi)|orta|82. ayet için Tebük (630) diyen bir rivayet de var.
+57|1|9|سبح لله|Mekke|610|617|Surenin başı. Ömer'in kız kardeşinin evinde okuduğu sayfa sayılır.|İtkân (Bezzâr: Ömer); İbn Atıyye ve İbn Âşûr|orta|Aynı olay için Tâhâ da anlatılır.
+57|16|16|ولا يكونوا كالذين|Mekke|613|618|“Kalplerin yumuşama zamanı gelmedi mi?”|İtkân (İbn Mes'ûd: Müslüman oluşundan dört yıl sonra; Müslim)|orta|İbn Abbas ile Enes ayeti çok daha geçe koyar.
+58|7|7|ما يكون من نجوى|Mekke|610|622|Üç kişinin gizli konuşmasında dördüncü Allah'tır.|İtkân (İbnü'l-Feres)|dusuk|Sonraki ayet aynı konuyu Medine'de sürdürür.
+64|14|18|يا أيها الذين آمنوا إن من أزواجكم|Medine|622|632|Eş ve çocuklar uyarısı. Sureyi Mekke'ye koyanlar bu bölümü ayırır.|İtkân (Nehhâs: İbn Abbas; Tirmizî)|orta|Sureyi Medine'ye koyanlar için ayrılık yok. Sınır yaklaşıktır, kaynak “sonu” der.
+66|11|12|وضرب الله مثلا للذين آمنوا|Mekke|610|622|Firavun'un karısı ve Meryem. Katâde Medine bölümünü onuncu ayete kadar sayar.|İtkân (Katâde)|dusuk|10. ayetle aynı örnek dizisidir, bölünmesi zor.
+68|17|33|إنا بلوناهم|Medine|622|632|Bahçe sahipleri.|İtkân (Sehâvî); Kurtubî (İbn Abbas, Katâde)|dusuk|Sıralamalar sureyi bütün olarak Mekke'ye koyar.
+68|48|50|فاصبر|Medine|622|632|Balığın arkadaşı Yûnus.|İtkân (Sehâvî); Kurtubî (İbn Abbas, Katâde)|dusuk|Sıralamalar sureyi bütün olarak Mekke'ye koyar.
+73|10|11|واصبر على ما يقولون|Medine|622|624|Söylenenlere sabret, onları bana bırak.|İtkân (İsfahânî); Hz. Âişe'ye bağlanan söz Bedir öncesi der|dusuk|İbn Atıyye siyer bilgisine aykırı bulur.
+73|20|20|إن ربك يعلم|Mekke|610|614|Gece namazını hafifletir. Surenin başından bir yıl sonra indi.|İtkân (Hâkim: Hz. Âişe); Müslim|yuksek|Medine'de indi diyen İbnü'l-Feres'i Süyûtî bu sözle reddeder. Ayrılığı kesin, yılı değil.
+74|11|56|ذرني ومن خلقت|Mekke|611|615|Kur'an'a “büyü” diyen kişi ve cehennem.|Ayet açık bir karşı çıkmayı anlatır; ilk yedi ayet bundan öncedir (Buhârî ve Müslim: Câbir)|orta|Süyûtî, surenin bütün indiğini düşünür.
+76|24|24|فاصبر لحكم ربك|Medine|622|632|“Günahkâra ve nanköre uyma.” Sureyi Mekke'ye koyanların kimi bu ayeti ayırır.|İtkân (sahibi verilmeden)|dusuk|Delili verilmez.
+77|48|48|وإذا قيل لهم اركعوا|Medine|622|632|“Eğilin” denince eğilmeyenler.|İtkân (İbnü'l-Feres)|dusuk|İbn Mes'ûd bütün surenin Minâ'da bir mağarada indiğini anlatır.
+83|1|6|ويل للمطففين|Medine|622|623|Ölçüde hile yapanlar. Peygamber Medine'ye gelince indiği anlatılır.|İtkân (Nesâî: İbn Abbas, zinciri sahih)|orta|Rivayet sureyi bölmez; altı ayetlik sınır başkasınındır.
+87|14|15|قد أفلح من تزكى|Medine|622|632|Arınma ve namaz. Fitre ile bayram namazına bağlanır.|İtkân (Beyhakî: İbn Ömer)|dusuk|Berâ b. Âzib sureyi Peygamber Medine'ye gelmeden öğrendi (Buhârî).
+90|5|20|أيحسب|Medine|622|632|İlk dört ayetten sonrası.|İtkân (sahibi verilmeden)|dusuk|İbn Âşûr karşı çıkar.
+96|1|5|اقرأ باسم ربك|Mekke|610|610|İnen ilk ayetler. Hira mağarasında geldi.|Buhârî ve Müslim (Hz. Âişe); İtkân|yuksek|“İlk Müddessir” diyen Câbir'in sözü, vahyin kesilmesinden sonrasına yorulur.
+96|6|19|إن الإنسان ليطغى|Mekke|613|622|Namaz kılanı engelleyen kişi. Ebû Cehil'e bağlanır, surenin başından sonra indi.|İtkân (surenin başı ile gerisi ayrı indi)|yuksek|Ayrılığı kesin sayılır, yılı bilinmez.
+107|4|7|فويل للمصلين|Medine|622|632|Gösteriş için namaz kılanlar.|İtkân (ilk üç ayet Mekke, gerisi Medine)|dusuk|İkiyüzlülere yorulduğu için ayrılmıştır.
