@@ -3,16 +3,18 @@
 ## Claude ve ChatGPT için güncel devir
 
 <!-- atlas-devir -->
-- Sıra = 3
+- Sıra = 9
 - Durum = açık
-- Yazan = Claude
-- İş = MUSA-05
-- Son kayıt = ChatGPT'nin 3.2 paketi denetlendi ve ana dala eklendi. MUSA-05 araştırmasına henüz başlanmadı. Derlemeden gelen 30 kaydın söz sahibi ayrıca kontrol edilmeli.
-- Sıradaki adım = Mâide 41–45 için BG-musa-0068 ve BG-musa-0070 dosyalarını aç. T-okuma-1150 ile 1156’yı T-kissa-0107…0113 ile karşılaştır. Zina ve kan davası rivayetlerini ayır. İçerikten çıkarımı bağımsız tarih kanıtı sayma.
-- Dayanak = devam/devir-3-2-kontrol.md
+- Yazan = ChatGPT
+- İş = HARITA-08
+- Son kayıt = 3.5 sürümüne 13 harita, 220 konum işareti ve Vahiy dizinleri eklendi. 439 pasajda siyer karşılaştırması açılıyor. Yerel sürüm.
+- Sıradaki adım = KAYNAK-07 işine dön. BG-salih-0026 ve BG-suleyman-0002 için asıl tanıkları, T-sistem-0242 dipnotunu ve T-kissa-0458 ile 0891 aktarımlarını denetle.
+- Dayanak = devam/harita-35.md
 <!-- atlas-devir -->
 
 [Devir kuralı](devam/ortak-calisma.md) · [Güncel tarama](devam/arastirma-denetimi.md) · [Güven geçmişi](devam/guven-gecmisi.csv)
+
+[Mâide incelemesi](devam/maide-05.md) ve [ayet dizini](devam/ayet-atlasi.md) bu çalışma dalında birleştirildi. [30 atfın incelemesi](devam/nispet-34.md) ve [3.4 kullanım notu](devam/atlas-34.md) eklendi.
 
 İş sırası için yukarıdaki kayıt, sayılar için güncel CSV ve denetim esas alınır. Bundan sonraki açık işler, Burûc 17–18 için Vâhidî’nin İbn Abbas nispetini araştırmak, 3:46’nın motifini kontrol etmek ve ikinci turda geri kalanları incelemektir. İşin bir kısmı tamamlandıysa sıra numarasıyla yeni ara kayıt bırak.
 
@@ -66,7 +68,7 @@ Makale bir tefsiri aktarıyorsa önce `taniklar.veri.csv` içinde aynı ayet ve 
 
 ## Siyer ve tarih eserleri
 
-`kaynak-taramasi/siyer/` klasöründe 403 olay için 61 eserden okunmuş 1.423 söz var. Eserlerin ayrıldığı yerler ve ayet bağlarının bu eserlerdeki karşılığı da orada. Nasıl okunacağı `OKU.md` içinde. Kayıtlar `sistem/veri/` tablolarına aktarılmadı.
+`kaynak-taramasi/siyer/` klasöründe 403 olay için 59 eserden kısmen okunmuş 1.423 söz var. Eserlerin ayrıldığı yerler ve ayet bağlarının bu eserlerdeki karşılığı da orada. Nasıl okunacağı `OKU.md` içinde. Kayıtlar `sistem/veri/` tablolarına aktarılmadı.
 
 ## Kitap arayışı
 

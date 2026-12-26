@@ -48,7 +48,9 @@ TABAN = {
 def veri_kur(**degisen):
     """Taban veriyi, verilen tabloları değiştirerek geçici klasöre yazar ve yükler."""
     tablolar = {**TABAN, **degisen}
-    klasor = Path(tempfile.mkdtemp())
+    gecici = tempfile.TemporaryDirectory()
+    unittest.addModuleCleanup(gecici.cleanup)
+    klasor = Path(gecici.name)
     for ad, satirlar in tablolar.items():
         with (klasor / f"{ad}.test.csv").open("w", encoding="utf-8", newline="") as f:
             w = csv.DictWriter(f, [s["ad"] for s in sistem.TABLOLAR[ad]["sutunlar"]])

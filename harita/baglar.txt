@@ -1,0 +1,76 @@
+# mekân | ayet veya aralık | coğrafi yorum | ilgili siyer dosyaları | kısmi okumalar
+hicr|15:80-84 7:73-79 11:61-68 17:59 26:141-159 27:45-53 54:23-32 91:11-15 89:9|Hicr adı 15:80’de geçer. Diğer bölümler Semûd anlatısına göre ilişkilendirildi. Nebatî mezarları devenin veya kıssadaki evlerin yerini kanıtlamaz.|tebuk|hicr
+medyen|7:85-93 11:84-95 28:22-28 29:36-37 20:40 28:45|Şuayb’ın çağrısı ve Mûsâ’nın yolculuğunda Medyen adı geçer. İşaret bölgenin geleneksel karşılığıdır. Kuyunun kesin yeri ve kızların babasının kimliği açık bırakıldı.||
+tur|2:63 2:93 19:52-53 20:9-14 20:80 28:29-35 28:46 52:1 95:2|Tûr ve Tuvâ anlatısı. Cebel Mûsâ ile özdeşleştirme gelenekseldir. Bu nokta vahyin yerini kesinleştirmez.||
+lut|7:80-84 11:77-83 15:61-77 26:160-175 27:54-58 29:28-35 37:133-138 54:33-40|Lût kavmi için Ölüdeniz çevresi önerilir. Yerleşimin tam konumu belirlenmiş değildir.||
+beytullahm|19:22-26|Îsâ’nın doğumuyla ilişkilendirilen geleneksel yer. Ayette şehrin adı yoktur.||
+halil|11:69-74 51:24-30|İbrâhim’in misafirleri için bölgesel gelenek. Kur’an şehir adı vermez.||
+kudus|17:1 2:142-144 3:37-41 19:2-11 38:21-26 34:12-14|İsrâ ve kıble için Beytülmakdis bağlamı. Zekeriyyâ, Dâvûd ve Süleyman için geleneksel şehir ilişkisi. Bu bağlantılar aynı kesinlikte değildir.|isra kible|isra kible
+rakim|18:9-26|Kehf anlatısıyla ilişkilendirilen adaylardan biri. Ashâb-ı Kehf’in mağarası kesin olarak teşhis edilmiş değildir.||
+mekke|14:35-41 48:24 90:1-2 106:1-4|İbrâhim’in duasındaki şehir ve Kureyş’in yurdu. Şehir işareti bölgesel bağlamı gösterir.|hamza omer huzun-yili fetih yoksullari-kovma nadr-oykuleri kitlik ibnuz-zibara ebu-talib-basvuru mekke-hristiyan bilal-azat utbe sad-annesi|dogum elciler hamza omer haticeolum bilal yoksul leheb utbe kitlik fetih
+mekke.kabe|2:125-129 2:144 3:96-97 14:37 22:26-29 17:1 106:3|İbrâhim ve İsmâil’in temelleri yükseltmesi, kıble ve hac. Mescid-i Harâm’la ilgili ayetlerde merkez referansı.|kible kabe-saldirisi fetih isra|kabe kible putlar anahtar ezanfetih
+mekke.makam|2:125 3:97|Makâm-ı İbrâhim adı metinde geçer. Tarihî yerleşim çizimi temsilîdir.|omer-makam|makam
+mekke.hacer||Kâbe’nin onarımındaki hakemlik anlatısı.||kabe
+mekke.safa|2:158 17:59 26:214|Safâ adı 2:158’de geçer. İsrâ 59’la ilişki İbn Abbas rivayetinden, yakınları uyarma bağlantısı siyer anlatısından gelir.|acik-davet safa-istegi|safa yakinlar safamerve
+mekke.merve|2:158|Metinde Safâ ve Merve birlikte anılır.||safamerve
+mekke.mesa|2:158|Sa‘y hattı, iki tepe arasındaki mekânsal bağlamdır.||safamerve
+mekke.hiramagara|96:1-5|İlk vahiy rivayetinde Hira. Ayetler mağaranın adını vermez.|ilk-vahiy|hira vahiy
+hira|96:1-5|İlk vahyin siyer bağlamı.|ilk-vahiy|hira vahiy
+mekke.sevrmagara|9:40|Ayette mağara anılır. Sevr adı siyer aktarımından gelir.|hicret|magara
+sevr|9:40|Hicret sırasında sığınılan mağara için dağ referansı.|hicret|magara
+mekke.sib||Boykotun geçtiği mahalle yaklaşık gösterilir.|boykot|boykot boykotson
+mekke.erkam||İlk Müslümanların buluşma yeri olarak aktarılan ev.||erkam
+mekke.hatice||Hatice’nin evi için tarihî tarif.||hatice
+mekke.nedve|8:30|Toplantı yeri, siyer yorumu. Ayet binayı adlandırmaz.||plan
+mekke.akabe||Görüşmelerin geleneksel bölgesi.|akabe|akabe1 akabe2
+akabe||Akabe biatları.|akabe|akabe1 akabe2
+mekke.mina|2:203|Sayılı günlerin hac bağlamı. Mekân tefsir ve uygulama üzerinden ilişkilendirildi.|veda|veda
+mina|2:203|Hac bağlamı.|veda|veda
+mekke.muzdelife|2:198|Meş‘ar-i Harâm bağlamı.|veda|veda
+muzdelife|2:198|Meş‘ar-i Harâm bağlamı.|veda|veda
+arafat|2:198|Arafat adı ayette geçer.|veda|veda
+mekke.rahme|2:198|Arafat ovası için referans. Ayet belirli bir tepe göstermez.|veda|veda
+taif||Tâif yolculuğu ve daha sonraki kuşatma ayrı olaylardır.|taif|taif taifkus
+taif.bag||Tâif yolculuğunda bağ anlatısı.|taif|taif
+taif.ordugah||Kuşatma bağlamı.||taifkus
+nahle|46:29-32 72:1-2|Dinleme anlatısının yerle bağlantısı rivayete dayanır.|nahle|nahle
+medine|9:101 33:13 63:8|Yesrib ve Medine bağlamı. Kent ölçeği tam olay yeri vermez.|hicret heyetler necran yahudi-davasi zeyneb es-kirginligi kaynuka-uyari yahudi-konusmalari nadir-girisimi|medine necran recm zeyneb ila kaynuka nadir
+medine.mescid||Mescid-i Nebevî ve meclis bağlamı.|minber-sorulari|mescit minber ezan
+medine.hucreler|49:4-5|Odalarla ilgili hitap. Çizim yaklaşık.|vefat|vefat defin
+medine.suffe||Suffe’de barınma.||suffe
+medine.sakife||Vefat sonrası toplantı.||sakife
+kuba|9:108|Takvâ üzerine kurulan mescit için Kubâ yorumu. Alternatif görüşler vardır.|hicret|kuba
+medine.kuba|9:108|Kubâ yorumu. Ayette özel ad geçmez.|hicret|kuba
+kibleteyn|2:142-150|Kıble değişimine ilişkin yer geleneği.|kible|kible
+medine.kibleteyn|2:142-150|Yer geleneği, ilk emrin indiği nokta olarak kesinleştirilemez.|kible|kible
+bedir|3:123 8:5-12 8:41-44|Bedir adı Âl-i İmrân 123’te geçer. Diğer pasajlar savaşın bağlamına göre gösterilir.|bedir|bedir esir ganimet
+bedir.kuyular|8:11|Su ve karargâh bağlamı. Ayet belirli bir kuyu adı vermez.|bedir|bedir
+bedir.aris||Karargâh anlatısı.|bedir|bedir
+bedir.udvedunya|8:42|Yakın yamaç, ordunun konumu için model.|bedir|bedir
+bedir.udvekusva|8:42|Uzak yamaç, ordunun konumu için model.|bedir|bedir
+bedir.kervan|8:42|Kervanın aşağıda kalması. Hat temsilîdir.|bedir|bedir
+uhud|3:121-122 3:152-155 3:165-168|Uhud bağlamı. 3:123’te Bedir hatırlatılır.|uhud|uhud okculat
+medine.uhud|3:121-122 3:152-155|Uhud sahası.|uhud|uhud
+medine.rumat|3:152|Okçuların mevzii siyerden hareketle gösterilir.|uhud|okculat
+medine.sehitlik|3:169-171|Şehitler bağlamı. Ayet mezar yeri vermez.|uhud|sehitler hamzaolum
+hendek|33:9-13 33:22-25|Kuşatma bağlamı.|hendek|hendek
+medine.hendek|33:9-13 33:22-25|Hendek hattının yaklaşık bölümü.|hendek|hendek
+hudeybiye|48:1-3 48:18 48:24-27|Antlaşma ve Rıdvan biatı.|hudeybiye|hudeybiye ridvan
+hudeybiye.secere|48:18|Ağaç anılıyor. Bugünkü konumunun tespiti yapılamaz.|hudeybiye|ridvan
+hudeybiye.antlasma|48:24-27|Antlaşmanın bağlamı.|hudeybiye|hudeybiye
+hudeybiye.kuyu||Konaklama bölgesi.|hudeybiye|hudeybiye
+huneyn|9:25-26|Huneyn adı 25. ayette geçer.||huneyn
+cirane.huneyn|9:25-26|Huneyn vadisinin temsilî konumu.||huneyn
+cirane||Huneyn sonrasında toplanma.||cirane
+cirane.ganimet||Ganimet paylaşımı.||cirane
+hayber|48:20|Hayber yorumu. Ayet adı açıkça vermez.|hayber|hayber
+tebuk|9:38-42 9:117-118|Sefer bağlamı. Her ayetin iniş yeri Tebük kabul edilmez.|tebuk|tebuk ucler
+hamraulesed|3:172-174|Uhud sonrasındaki takip anlatısı.||hamraulesed
+mute||Mûte seferi.||mute
+fedek||Fedek’le yapılan anlaşma.||fedek
+gadir||Gadîr-i Hum anlatısı.||gadir
+reci||Recî‘ vakası.||reci
+maune||Bi’rimaûne vakası.||maune
+ebva||Ebvâ seferi.||ebva
+buvat||Buvât seferi.||buvat
+ummumabed||Hicret yolculuğunda konaklama.|hicret|ummumabed

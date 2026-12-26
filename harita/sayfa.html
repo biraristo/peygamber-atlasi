@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Peygamber Atlası · Kıssa ve Siyer</title>
+<style>/*STIL*/</style>
+<body>
+<header>
+<a class="brand" href="#ana"><svg width="38" height="38" viewBox="-20 -20 40 40" fill="none" stroke="currentColor"><circle r="16"/><path d="M0-19 5-5 19 0 5 5 0 19-5 5-19 0-5-5Z"/><path fill="currentColor" d="M0-19V0L-5-5M19 0H0L5-5M0 19V0L5 5M-19 0H0L-5 5"/><circle r="11" stroke-dasharray="1 3"/></svg>Peygamber Atlası</a>
+<nav><a href="#ana">Harita</a><a href="#kissa">Kıssalar</a><a href="#siyer">Siyer</a><a href="#ayet">Ayetler</a></nav>
+<div id="tools"><button id="geri" aria-label="Önceki sayfa">←</button><button id="ara">⌕ &nbsp; Ara</button><a href="#bilgi" aria-label="Yöntem ve kaynaklar">ⓘ</a></div>
+</header>
+<main>
+<section id="map" aria-label="Etkileşimli harita">
+<canvas id="c" tabindex="0" aria-label="Yön tuşlarıyla kaydırın. Artı ve eksi ile yakınlaşın. Noktalara yer listesinden de ulaşabilirsiniz."></canvas>
+<div id="ust"><select id="bolge" aria-label="Bölge"></select><button id="yerler">Yerler</button><select id="yol" aria-label="Güzergâhlar"></select><button id="kabile" hidden>Mahalleler</button></div>
+<div id="durum"></div><div id="zoom"><button id="plus" aria-label="Yakınlaştır">+</button><button id="minus" aria-label="Uzaklaştır">−</button><button id="fit" aria-label="Görünümü sıfırla" title="Görünümü sıfırla">⌖</button></div>
+<div id="alt"><span><i></i>Seçili</span><span><i></i>Yer</span><span><i></i>Yaklaşık</span><span id="olcek"></span></div>
+</section>
+<article id="a" tabindex="-1"><h2>Atlas açılıyor…</h2><p>Haritalar ve ayet dizini yükleniyor.</p></article>
+</main>
+<dialog id="dlg"><form method="dialog"><strong id="dt">Atlas içinde ara</strong><button aria-label="Kapat">✕</button></form><input id="q" type="search" placeholder="Sâlih, Medyen, Bedir veya 17:59" aria-label="Ara"><div id="sonuc"></div></dialog>
+<script id="data" type="text/plain">/*VERI*/</script><script>const images=/*RESIM*/;
+/*KOD*/
+</script>
+</body></html>

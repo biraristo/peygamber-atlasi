@@ -162,6 +162,13 @@ def kok_bul(veri):
     return kokler, donguler
 
 
+def derleme_hukmu(t):
+    # 3.4 kaynak taraması: sistem/ayetler/nispet.csv ve devam/nispet-34.md.
+    # Eski fişi değiştirmeden derleme alıntısını ayrı bir yazar oyu sayma.
+    # Gerçek köke bağlanmış bir aktarım, çözülmüş kökü üzerinden değerlendirilir.
+    return t["kaynak_id"] == "mevsuat-mesur"
+
+
 class TanikDizini:
     """Bir veri anında kökleri bir kez çöz. Veri değişirse dizini yeniden oluştur."""
 
@@ -173,7 +180,8 @@ class TanikDizini:
                       if b["derece"] in ("metin-aktarimi", "surekli-basvuru", "gorus-takibi")}
         self.gecerli = {i for i, k in self.kok.items() if i not in self.dongu and
                         (k in self.r or (k in self.t and self.t[k]["soz_kimin"] == "yazarin-kendi-sozu"
-                                        and self.t[k]["kok"] == "kendi"))}
+                                        and self.t[k]["kok"] == "kendi"
+                                        and not derleme_hukmu(self.t[k])))}
 
     def ayni(self, a, b):
         x, y = self.kok[a], self.kok[b]
