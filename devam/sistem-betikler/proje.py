@@ -9,5 +9,5 @@ satir="\n".join(f"| {yil(r).replace('623.9-624.2','623 sonu-624 başı')} | {r['
 metin=open(f"{IS}/proje_sablon.md",encoding="utf-8").read().replace("@@OLAYLAR@@",satir)
 import glob
 t=[r["pasaj_id"] for f in glob.glob(V+"taniklar.*.csv") for r in csv.DictReader(open(f,encoding="utf-8",newline=""))]
-for k,q in(("@@TM@@","-musa"),("@@TI@@","-ibrahim"),("@@TN@@","-nuh"),("@@TY@@","-yusuf"),("@@TS@@","-isa"),("@@TA@@","-adem"),("@@TL@@","-lut")): metin=metin.replace(k,str(sum(x.endswith(q) for x in t)))
+for k,q in(("@@TM@@","-musa"),("@@TI@@","-ibrahim"),("@@TN@@","-nuh"),("@@TY@@","-yusuf"),("@@TS@@","-isa"),("@@TA@@","-adem"),("@@TL@@","-lut"),("@@TSA@@","-salih"),("@@THU@@","-hud"),("@@TSU@@","-suayb")): metin=metin.replace(k,str(sum(x.endswith(q) for x in t)))
 open(f"{KOK}/vahiy-zaman-cizgisi-proje.md","w",encoding="utf-8").write(metin)

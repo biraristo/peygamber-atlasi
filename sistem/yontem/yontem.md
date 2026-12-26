@@ -306,6 +306,8 @@ Nöldeke soyu çıkarılınca birinci ve üçüncü sıra değişmiyor. İkinci 
 
 **Lût'ta:** Üç konunun hiçbirinde kayma gösterilemedi (beş soyun hiçbirinde belirgin değil). Âdem'de kodlanmış sure altıdan az olduğu için ölçülmedi.
 
+**Sâlih, Hûd ve Şuayb'da:** Üç konunun hiçbirinde kayma gösterilemedi. Hûd'da Allah ile elçisi arasındaki ilişkide beş soydan biri belirgin çıktı; on beş ölçümde bir tanesi rastlantıyla da beklenir. Kendi topluluğunun payı Hûd'da hiç değişmiyor (0,00), çünkü bütün bölümler kavmine karşı duruşunu anlatıyor.
+
 - **Birinci sıra**, ilk varsayımın yarısını doğruluyor: kendi topluluğuyla uğraşan elçi Medine'de öne çıkıyor. Ama öteki peygamberlere toplu bakınca da aynısı görülüyor.
 - **Üçüncü sıra** beklenmedik bir bulgu. Allah'ın Mûsâ'yı çağırdığı, yatıştırdığı, ona mucize ve kitap verdiği sahneler Medine'de azalıyor, öteki peygamberlerde azalmıyor. Örneğin çağrı ve görevlendirme Mekke'de 39 ayette, Medine'de hiç yok; korku ve yalvarış 26 ayete karşı 1. Karşılaştırmadan Hz. Îsâ çıkarılınca da sonuç aynı kalıyor. Yine de Medine'deki Mûsâ ayetleri az (107) ve bu soru önceden sorulmamıştı, birkaç konu birden denenirken çıktı. O yüzden **keşif** sayılır, kesin bulgu değil; ayrı bir sınamayla doğrulanmalı.
 - **Mekke içinde** gelenek listeleri belirgin bir değişim göstermiyor (+0,17), metne bakan listeler gösteriyor. Aradaki fark, uzun ayetli surelerin hem geç sayılmasından hem topluluk konularını daha çok işlemesinden gelebilir. Şimdilik "Mekke yılları boyunca Mûsâ değişti" denemez.
@@ -507,6 +509,21 @@ Mekke'de 9 bölüm karşı çıkanlara, 4 bölüm Peygamber'e, 2 bölüm Kitap e
 4. **Sâd 71-85 için olay bağı yarım kaldı.** Sağlam rivayet surenin başını Ebû Tâlib'e başvuruya bağlar, Taberî kıssayı o baştaki söze bağlar. Surenin tek seferde indiği gösterilirse bağ güçlenir.
 5. **Bir bölümün Âdem'le ilgisi tartışmalı olabilir:** A'râf 189-190 (kimi müfessire göre Kusay b. Kilâb), Beled 3, Leyl 3, Fussılet 29.
 
+### Sâlih'in 23, Hûd'un 20 ve Şuayb'ın 9 bölümünde sonuç
+
+| | Sâlih | Hûd | Şuayb |
+|---|---|---|---|
+| Bağ | 53 | 40 | 24 |
+| Muhatap bağı | 42, hepsi ayakta | 34, hepsi ayakta | 17, hepsi ayakta |
+| Bölümün en güçlü muhatabı | 10 ayette açık, 13 orta | 10 ayette açık, 9 orta, 1 düşük | 5 ayette açık, 4 orta |
+| Dönem ya da olay bağı | 11: 4 ayakta, 7 gösterilemedi | 6: 2 ayakta, 4 gösterilemedi | 7: 4 ayakta, 3 gösterilemedi |
+
+1. **İki yeni koşul:** `KS-yol-kesme` (Kureyş'in gelenleri Peygamber'den uzak tutması, 613-622) ve `KS-himaye` (Peygamber'in kabilesinin korumasında olması, 613-620). İki yeni olay: `O-safa-istegi`, `O-utbe`.
+2. **Okunmak inmek değildir.** Utbe rivayetinde Peygamber Fussılet'i okur. Kalıp `olayda-okundu` olduğu için olay bağı `gosterilemedi` kalır, ama rivayet sözün nasıl duyulduğuna tanıktır.
+3. **Kendi denediğimiz bağ açıkça işaretlenir.** Tevbe 70 ile Tebük yolundaki Hicr geçişi arasında kaynak bulunamadı. Dayanak `yorum`, sonuç `gosterilemedi` yazıldı.
+4. **Safâ rivayeti sağlam, sure tarihi geniş.** Bu yüzden İsrâ 59'un olay bağı ayakta ama güveni orta. Derveze'nin itirazı karşı tanık olarak duruyor.
+5. **Hûd 7:74 tek başına zayıf:** Ayet için muhatap belirten bir tefsir görülmedi, bağ içinde geçtiği kıssaya dayanıyor (düşük).
+
 ### Açık kalan üç soru
 
 1. **Mâide ne zaman?** Buhârî'ye göre Mikdâd, Bedir günü (624) "Mûsâ'nın kavmi gibi, sen ve Rabbin gidin savaşın demeyiz" dedi. Bu söz Kur'an'da yalnız Mâide 24'te var, Mâide ise geç sayılıyor. Ya bu bölüm surenin geri kalanından eski, ya kıssa başka yoldan biliniyordu, ya da rivayetin sözü sonradan ayete göre biçimlendi.
@@ -542,7 +559,7 @@ Bunlar doğadan gelmez, karar vermek için seçilmiştir. Değiştirilirse sonu�
 ## 12. Bilinen zayıflıklar
 
 - **Kodlayan ve sınayan Claude'dur.** İki ayrı tur bile aynı modelin alışkanlıklarını paylaşır. Yukarıdaki 0,94 gibi oranlar bu yüzden iki ayrı insanın uyuşması gibi okunmamalıdır. Uzman örneklemi bunun için gereklidir.
-- **Bağların çoğunda ikinci göz yok.** Mûsâ'nın 227, İbrâhim'in 110, Nûh'un 85, Yûsuf'un 17, Îsâ'nın 99, Âdem'in 73, Lût'un 56 bağı bir kez yazıldı ve bir kez denetlendi. Ayet işaretlerinde olduğu gibi ikinci bir tur yapılmalı.
+- **Bağların çoğunda ikinci göz yok.** Mûsâ'nın 227, İbrâhim'in 110, Nûh'un 85, Yûsuf'un 17, Îsâ'nın 99, Âdem'in 73, Lût'un 56, Sâlih'in 53, Hûd'un 40, Şuayb'ın 24 bağı bir kez yazıldı ve bir kez denetlendi. Ayet işaretlerinde olduğu gibi ikinci bir tur yapılmalı.
 - **"Bulunamadı" çoğu yerde "taramada görülmedi" demektir.** Arama tablosundaki 4145 "bulunamadı" kaydının 3900'den çoğunda bölümün tamamı okunmadı. Bağlardaki "yalnız şu müfessir söyler" sözü de bu sınır içinde okunmalı. Ahzâb 69'da olduğu gibi, özgün metne bakınca yeni tanık çıkabilir. Bir bağın hükmü böyle bir kayda dayanacaksa önce metin baştan sona okunur.
 - **Yeni bulunan tanıkların yalnız cümlesi okundu.** Sure başı ve sonu taraması, amaç bildiren sözcüklerle yapıldı. Başka sözle kurulan bağlar gözden kaçmış olabilir.
 - **Tam körlük yok.** Kodlayan surelerin yaygın tarihini zaten bilir.

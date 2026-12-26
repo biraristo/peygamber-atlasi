@@ -140,7 +140,7 @@ Dönem ve olay bağının güveni, tarihin güvenini aşamaz.
 - **Dönem bağı:** Gösterilemedi. "Sabret" öğüdü Mekke'nin bütün yıllarına uyar
 - **Yenilik:** Sıralama kesinleşmeden "ilk işaret" denemez
 
-## 7. Katman karşılaştırması: Mûsâ, İbrâhim, Nûh, Yûsuf, Îsâ, Âdem ve Lût
+## 7. Katman karşılaştırması: on peygamber
 
 ### Mûsâ: 93 bölümün sonucu
 
@@ -332,6 +332,35 @@ Hac suresindeki tek bölüm tabloda yok; onun iddiası düşük güvenle ayakta.
 
 **Rol değişti mi?** Lût'ta beş sıralama soyunun hiçbirinde belirgin bir değişim yok. Âdem'de ölçülemedi, çünkü bu ölçüm kavmine giden elçiler için kuruldu.
 
+### Sâlih, Hûd ve Şuayb: 52 bölümün sonucu
+
+Bu üçü Arap topraklarının elçileri. Hûd Âd'a, Sâlih Semûd'a, Şuayb Medyen'e ve Eyke halkına gönderildi. Toplam 117 bağ yazıldı ve 52 bölümün hepsinde kime söylendiği bulundu.
+
+| | Sâlih | Hûd | Şuayb |
+|---|---|---|---|
+| Bölüm ve bağ | 23 bölüm, 53 bağ | 20 bölüm, 40 bağ | 9 bölüm, 24 bağ |
+| En güçlü muhatap | 10'unda ayette açık, 13'ünde orta | 10'unda ayette açık, 9'unda orta, 1'inde düşük | 5'inde ayette açık, 4'ünde orta |
+| Mekke'de en çok kime? | Karşı çıkanlara 21, Peygamber'e 14, inananlara 4 | Karşı çıkanlara 18, Peygamber'e 12, inananlara 1 | Karşı çıkanlara 7, Peygamber'e 5, inananlara 2 |
+| Dönem ya da olay bağı | 11 iddiadan 4'ü ayakta | 6 iddiadan 2'si ayakta | 7 iddiadan 4'ü ayakta |
+
+**Kıssa o gün ne söylüyordu?** "Yüz çevirirlerse de ki: Sizi Âd ile Semûd'un yıldırımı gibi bir yıldırımla uyardım" (Fussılet 13). Muhatap ayette yazılı: Mekkeliler. Kervanlar Semûd'un oyulmuş evlerinin ve Medyen'in yanından geçiyordu; Ankebût 38 "yurtlarından size belli olmuştur" der. Semûd'un "Aramızdan ona mı verildi?" sözü (Kamer 25) ile Mekke önderlerinin sözü (Sâd 8) aynıdır.
+
+**O sırada ne oluyordu?**
+
+- **Safâ tepesini altın yap isteği (Sâlih, İsrâ 59, orta):** Mekkeliler bu mucizeyi istedi. İbn Abbas'ın anlattığına göre ayet bunun üzerine indi ve Semûd'a verilen deveyi hatırlattı. Mucizeyi görüp de inanmazlarsa sonları onlar gibi olacaktı. Hâkim ile Zehebî rivayeti sahih sayar, Derveze ayetin o istek üzerine indiğini düşünmez.
+- **Yolların tutulması (Şuayb, A'râf 86, orta):** Medyenliler yol başlarında oturup Şuayb'a gelenleri korkutuyordu. İbn Atıyye ile Zemahşerî "Kureyş de Peygamber'e böyle yapardı" der. Bu öge başka hiçbir elçinin kıssasında yok.
+- **Kabilesinin koruduğu elçi (Şuayb, Hûd 91, düşük):** "Kabilen olmasa seni taşlardık." Peygamber'i de Ebû Tâlib ile kabilesi koruyordu (Şinkītî, Sipahioğlu). Sure bu korumanın bittiği yıllardan sonra da inmiş olabilir.
+- **Küçümsenen inananlar (Sâlih, A'râf 75-76, düşük):** İbn Âşûr bunu Kureyş önderlerinin yoksul müminlere bakışına benzetir.
+- **Medine'nin son yıllarındaki ikiyüzlüler (Tevbe 70, orta)** ve **savaş izninin verildiği yıllar (Hac 42-44, düşük):** üç kavim de bu listelerde anılır.
+
+**Gösterilemeyenler:**
+
+- **Öldürme planı (Neml 48-51).** Dokuz kişi Sâlih'i gece öldürmeye yemin eder. İbn Âşûr "sanırım" diyerek bunu Peygamber'e kurulan tuzağa bağlar. Rivayet yok, sure de iniş listelerinde hicretten epey önce yer alıyor.
+- **Utbe'nin elçiliği (Fussılet 13).** Peygamber bu ayeti Utbe'ye okudu, Utbe korkup susmasını istedi. Rivayet ayetin o gün indiğini değil, okunduğunu söyler. Yine de sözün Mekke'de nasıl duyulduğunu gösterir.
+- **Tebük yolu (Tevbe 70).** Ordu Semûd'un yıkıntılarından geçti ve Peygamber onları uyardı. Ayeti bu geçişe bağlayan bir kaynak görülmedi.
+
+**Rol değişti mi?** Üçünde de belirgin bir değişim yok. Beş sıralama soyunun hiçbiri üç konuda ortak bir kayma göstermiyor.
+
 ### Mûsâ'nın ilk beş durağında deneme sonucu
 
 | Durak | Tarih | Kime ne söylüyor? | Bağın güveni |
@@ -390,7 +419,7 @@ Bu tablo ilk sürümdeki 15 duraktır, hepsi sınandı. "Durum" sütunu, ilk sü
 
 Mûsâ bölümlerinin hepsi işlendi. İlk seçkide olmayan sureler: Âl-i İmrân, Nisâ, En'âm, Enfâl, Tevbe, Hûd, İbrâhim, Nahl, İsrâ, Meryem, Enbiyâ, Hac, Mü'minûn, Furkān, Neml, Ankebût, Secde, Sâffât, Sâd, Fussılet, Şûrâ, Duhân, Câsiye, Ahkāf, Fetih, Kāf, Zâriyât, Tûr, Hadîd, Saf, Cum'a, Tahrîm, Hâkka, Nâziât, Burûc, Fecr ve Tîn. Bazılarında yalnız Firavun, İsrâiloğulları ya da Tûr dağı anılır.
 
-İbrâhim, Nûh, Yûsuf, Îsâ, Âdem ve Lût da işlendi. Sıra öteki peygamberlerde.
+İbrâhim, Nûh, Yûsuf, Îsâ, Âdem, Lût, Sâlih, Hûd ve Şuayb da işlendi. Sıra öteki peygamberlerde.
 
 ## 8. Kaynaklar
 
@@ -416,6 +445,9 @@ Fikir yeni değil. Klasik müfessirler kıssaların Peygamber'in durumuna ne sö
 | Îsâ ve Meryem | Hristiyanlara ve Yahudilere cevap (Taberî, Râzî, Bikāî, İbn Âşûr, Derveze). Mekke'de Kureyş'in itirazına cevap (Taberî, Mâverdî, İbn Kesîr). Âl-i İmrân'ın başı Necran heyetiyle ilgili (müfessirlerin çoğu) | Zuhruf 57-65 Mekke müşriklerine cevap (Zellentin; Neuwirth ve ekibi). Meryem 34-40 Hristiyanlara değil, Allah'a çocuk yakıştıran müşriklere karşı (Neuwirth ve ekibi) | Meryem suresinin yılı: göçten önce (Mevdûdî), 615 (Çalışkan (t)), yaklaşık 618 (Abdel Haleem), Medine (Topal). Necran heyetinin yılı: hicretin 2., 9. ya da 10. yılı | Muhataplar uyuşuyor. Zuhruf bağı ayakta (orta). Necran ile Habeşistan gösterilemedi |
 | Âdem ve İblis | Sâd'da Kureyş'in büyüklenmesine cevap (Taberî, Âlûsî, Derveze). Bakara'da Medine Yahudilerine dokundurma (Taberî) | Her sure kıssanın başka bir yönünü öne çıkarır (Kılınçlı). Tâhâ'da Âdem'e ve Peygamber'e aynı "sıkıntı çekme" sözü söylenir (Speyer). Hicr teselli eder, Sâd kibri kınar (Neuwirth ve ekibi) | Bakara 30-39 müşriklere mi Yahudilere mi (İbn Âşûr ile Taberî). Derveze özel bir iniş rivayeti görmez | Muhataplar uyuşuyor. Çıplak tavaf ve yoksullar bağı ayakta (orta). Miraç gösterilemedi |
 | Lût | Mekkelilere uyarı, kovulmak istenen Peygamber'e teselli (Taberî, Bikāî, İbn Âşûr) | Hicr'de baskı altındaki topluluğun kurtuluş umudu (Neuwirth ve ekibi) | Kovma tehdidi bütün elçilerde ortak bir kalıptır (Speyer). İbn Âşûr'a göre Lût kavmi Kureyş'e tam benzemez | Uyarı ve teselli tutuyor. Kovma tehdidi bir yıla bağlanamadı |
+| Sâlih | Mekkelilere uyarı, tuzakla karşılaşan Peygamber'e güç (Taberî, Bikāî, İbn Âşûr, Derveze) | Geçmişin, Peygamber'in kendi mücadelesine ayna yapıldığı ilk örnek Şems suresidir (Horovitz) | Neml'deki suikast: İbn Âşûr ile Halefullah Mekke'deki plana bağlar, Neuwirth ve ekibi gerçek bir plan gerekmediğini yazar | Uyarı tutuyor. Safâ isteği ayakta (orta). Öldürme planı gösterilemedi |
+| Hûd | Kureyş'e, kendilerinden güçlü bir kavmin sonu; Peygamber'e teselli (Taberî, Râzî, Bikāî, İbn Âşûr) | Mekkeliler Âd ile Semûd'un başına gelenle açıkça korkutulur (Horovitz, Speyer) | Hirschfeld'e göre amaç, bu haberleri bilmenin mucize olduğunu göstermek | Uyarı ayette yazılı. Hiçbir Mekke olayı gösterilemedi |
+| Şuayb | Baskı gören Müslümanlara umut, Kureyş'e uyarı (İbn Âşûr, Taberî, Derveze) | Korunan elçi Peygamber'in durumuna benzer (Sipahioğlu (t)) | Kovma tehdidi bütün elçilere yöneltilir (Speyer) | Yolların tutulması ayakta (orta), kabile koruması düşük |
 
 **Hepsinden çıkan sonuç:** Klasik müfessirlerle modern araştırmacılar kıssanın kime ve ne için anlatıldığında büyük ölçüde birleşiyor. Hangi yıl ya da olay üzerine anlatıldığında ayrılıyorlar. Yıl verenlerin çoğu tarihi kıssanın içeriğinden çıkarıyor. Aynı içerikten farklı yılların çıkması bu yolun güvenilmez olduğunu gösteriyor; Sipahioğlu ile Çonkor da Mevdûdî'nin tarihlerinde bu sorunu göstermiş.
 - **Döngü sorunu literatürde de var.** Tâhâ, içindeki hicret temasına bakılarak Habeşistan göçüne tarihlenmiş, sonra bu göçü anlattığı söylenmiş.
@@ -475,10 +507,11 @@ Fikir yeni değil. Klasik müfessirler kıssaların Peygamber'in durumuna ne sö
 | Îsâ'nın 38 bölümünde tanık ve bağ | İlk tur tamam: @@TS@@ tanık, 99 bağ. İkinci tur ve uzman gözü gerekli |
 | Âdem'in 36 bölümünde tanık ve bağ | İlk tur tamam: @@TA@@ tanık, 73 bağ. İkinci tur ve uzman gözü gerekli |
 | Lût'un 24 bölümünde tanık ve bağ | İlk tur tamam: @@TL@@ tanık, 56 bağ. İkinci tur ve uzman gözü gerekli |
-| Ayetler indiğinde neler yaşanıyordu? | Mûsâ, İbrâhim, Nûh, Yûsuf ve Îsâ'nın bütün bölümleri için yazıldı |
+| Sâlih (23), Hûd (20) ve Şuayb'ın (9) bölümlerinde tanık ve bağ | İlk tur tamam: @@TSA@@, @@THU@@ ve @@TSU@@ tanık; 53, 40 ve 24 bağ. İkinci tur ve uzman gözü gerekli |
+| Ayetler indiğinde neler yaşanıyordu? | Bağı yazılan on peygamber için yazıldı |
 | Sıralama listeleri | 60 liste sistemde, tarihler ve kayma bunlarla ölçüldü |
 | Kitap ve makale taraması | İlk tur tamam, tam metin okuması sürüyor |
-| Öteki peygamberler | Tanıkların çoğu toplandı, bağlar yazılmadı. Sırada Âdem ve Lût var |
+| Öteki peygamberler | Tanıkların çoğu toplandı, bağlar yazılmadı. Sırada İshak, Yâkûb, Hârûn ve İsmâil var |
 | 114 surenin tarih aralığı | Tamam. Mekke sureleri için yıl verilemiyor |
 | Uzman kontrolü | Başlamadı, bir tefsir uzmanı gerekli |
 
