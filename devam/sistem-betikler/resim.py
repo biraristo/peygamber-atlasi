@@ -24,8 +24,8 @@ for b in sorted(B,key=lambda b:list(IL).index(b["sonuc"]) if b["sonuc"] in IL el
 bos=[]
 for p,r in P.items():
     if r["peygamber"] not in Q: continue
-    for h,le,al in SURE.get(int(r["sure_no"]),[])+BOLUM.get(p,[]):
-        yeni.setdefault((p,h),satir(p,h,"arka-plan",le,al))
+    for h,le,al,*il in SURE.get(int(r["sure_no"]),[])+BOLUM.get(p,[]):
+        yeni.setdefault((p,h),satir(p,h,(il+["arka-plan"])[0],le,al,*il[1:]))
     if not any(k[0]==p for k in yeni): bos.append(p)
 hepsi=[x for x in eski if P[x["pasaj_id"]]["peygamber"] not in Q]+list(yeni.values())
 hepsi.sort(key=lambda x:x["pasaj_id"])

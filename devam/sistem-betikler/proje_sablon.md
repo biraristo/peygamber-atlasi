@@ -140,7 +140,7 @@ Dönem ve olay bağının güveni, tarihin güvenini aşamaz.
 - **Dönem bağı:** Gösterilemedi. "Sabret" öğüdü Mekke'nin bütün yıllarına uyar
 - **Yenilik:** Sıralama kesinleşmeden "ilk işaret" denemez
 
-## 7. Katman karşılaştırması: Mûsâ, İbrâhim, Nûh ve Yûsuf
+## 7. Katman karşılaştırması: Mûsâ, İbrâhim, Nûh, Yûsuf ve Îsâ
 
 ### Mûsâ: 93 bölümün sonucu
 
@@ -237,6 +237,41 @@ Yûsuf surenin kendisinde, En'âm 84-90'da ve Mü'min 34'te geçiyor. Üçü de 
 
 **Dikkat:** Boykot, Hüzün Yılı ve öldürme planı aynı sure için önerilen üç ayrı yıl demek. Benzerlik bulmak kolay olduğu için her biri kendi içinde inandırıcı görünüyor.
 
+### Îsâ: 38 bölümün sonucu
+
+Îsâ'nın, Meryem'in ve Hristiyanların geçtiği bütün bölümler incelendi, 99 bağ yazıldı. 38 bölümün hepsinde kime söylendiği bulundu: 22'sinde ayetin kendisi gösteriyor, 14'ünde güven orta, 2'sinde düşük.
+
+| | Mekke sureleri (11 bölüm) | Medine sureleri (27 bölüm) |
+|---|---|---|
+| En çok kime? | Karşı çıkanlara 9, Peygamber'e 4, Kitap ehline 2 | Kitap ehline 21, inananlara 12, Peygamber'e 7 |
+| Dönem ya da olay bağı | 7 iddiadan 3'ü ayakta | 33 iddiadan 19'u ayakta |
+
+**Kıssa kime ne söylüyordu?**
+
+- **Mekke'de müşriklere:** Allah çocuk edinmez, Îsâ yalnız nimet verilmiş bir kuldur (Meryem 35, Zuhruf 59).
+- **Medine'de Hristiyanlara:** Îsâ tanrı ya da Allah'ın oğlu değildir, "üç" demeyin (Âl-i İmrân 59-61, Nisâ 171, Mâide 72-77).
+- **Medine'de Yahudilere:** Meryem'e iftira ettiniz, Îsâ'yı yalanladınız, şimdi Muhammed'e aynısını yapıyorsunuz (Bakara 87, Nisâ 156-159).
+- **Medine'de inananlara:** Havariler gibi Allah'ın yardımcıları olun (Saf 14).
+
+**O sırada ne oluyordu?** En açık karşılıklar:
+
+| Neler oluyordu? | Hangi bölüm? | Bağ | Neden? |
+|---|---|---|---|
+| Kureyş "Hristiyanlar da Îsâ'ya tapıyor, bizim tanrılarımız mı iyi, o mu?" diye itiraz etti | Zuhruf 57-65 | **Var, orta** | İtirazı ayet kendisi anlatır, birden çok rivayet yolu destekler |
+| Aynı itiraz | Enbiyâ 98-103 | Var, düşük | Rivayet hasen, ama ayet itirazı anmaz; İbn Âşûr ile Derveze karşı çıkar |
+| Kureyş önderleri Peygamber'i hasta amcası Ebû Tâlib'e şikâyet etti | Sâd 7 | **Var, orta** | Rivayetteki söz ayettekinin aynısı. "Son din"in Hristiyanlık olup olmadığı tartışmalı |
+| Medine'de Îsâ'nın kim olduğu Peygamber'le tartışılıyordu | Âl-i İmrân 42-63 | **Var, orta** | Tartışmayı 61. ayet kendisi anar |
+| Necran'dan Hristiyan heyeti geldi | Âl-i İmrân 42-63 | Gösterilemedi | Müfessirlerin çoğu söyler, içerik uyar. Ama heyetin yılı (çoğunlukla 630-631) surenin yılıyla (624-629) tutmuyor |
+| Müslümanlar Habeşistan'a göç etti | Meryem 16-40 | Gösterilemedi | Surenin orada okunduğu anlatılır; göç için indiği anlatılmaz |
+| "Allah'ın en sevdiği iş hangisi?" sorusu ve savaşa çağrı | Saf 6 ve 14 | **Var, orta** | Sahih rivayet surenin bütünü için |
+| Peygamber iki eşine kırıldı | Tahrîm 12 | **Var, orta** | Sure eşlerle açılır, dört kadın örneğiyle kapanır |
+
+**Mekke'deki fark:** Mûsâ, İbrâhim, Nûh ve Yûsuf'ta Mekke dönemi için belli bir olay çok zor bulunuyordu. Zuhruf'ta bulundu, çünkü ayet tartışmayı kendisi aktarıyor. Yılı yine bilinmiyor.
+
+**Çürüyenler:** Bakara 135-141'in Necran heyetiyle, Tevbe 111'in Akabe'de, Tevbe 30'un kıble değişince inmesi.
+
+**Rol değişti mi?** Kendi topluluğunun ayrılığa düşmesi Medine'de çok artıyor (Mekke'de 58 ayetten 3'ü, Medine'de 82 ayetten 23'ü). Mûsâ ve İbrâhim'deki gibi bu da ona özgü değil. Mucizelerin yalnız Medine'de anlatıldığı görüşü ayrıca sınanmadı.
+
 ### Mûsâ'nın ilk beş durağında deneme sonucu
 
 | Durak | Tarih | Kime ne söylüyor? | Bağın güveni |
@@ -295,7 +330,7 @@ Bu tablo ilk sürümdeki 15 duraktır, hepsi sınandı. "Durum" sütunu, ilk sü
 
 Mûsâ bölümlerinin hepsi işlendi. İlk seçkide olmayan sureler: Âl-i İmrân, Nisâ, En'âm, Enfâl, Tevbe, Hûd, İbrâhim, Nahl, İsrâ, Meryem, Enbiyâ, Hac, Mü'minûn, Furkān, Neml, Ankebût, Secde, Sâffât, Sâd, Fussılet, Şûrâ, Duhân, Câsiye, Ahkāf, Fetih, Kāf, Zâriyât, Tûr, Hadîd, Saf, Cum'a, Tahrîm, Hâkka, Nâziât, Burûc, Fecr ve Tîn. Bazılarında yalnız Firavun, İsrâiloğulları ya da Tûr dağı anılır.
 
-İbrâhim, Nûh ve Yûsuf da işlendi. Sıra Îsâ'da, sonra ötekilerde.
+İbrâhim, Nûh, Yûsuf ve Îsâ da işlendi. Sıra öteki peygamberlerde.
 
 ## 8. Kaynaklar
 
@@ -318,6 +353,7 @@ Fikir yeni değil. Klasik müfessirler kıssaların Peygamber'in durumuna ne sö
 | İbrâhim | Mekke'de putlara tapanlara cevap; Medine'de onu sahiplenen Kitap ehline cevap (Taberî, Râzî, Ebû Hayyân, Ebüssuûd, İbn Âşûr). Kâbe bölümü kıblenin değişmesiyle ilgili (Ebû Hayyân, Bikāî, İbn Âşûr) | Kâbe bölümü kıbleyle ilgili (Neuwirth, Stefanidis'in aktarımıyla). Fark, dinleyenlerin değişmesinden gelir (Nîlsâz ve Celâlî; Soylu (t, ö), Gimaeva (t, ö)) | Kocaer (t, ö) sahneleri Mekke'nin beş aşamasına dağıtır | Muhataplar uyuşuyor. Kıble bağı ayakta (orta). Mekke içinde aşama gösterilemedi |
 | Nûh | Karşı çıkanlara uyarı, Peygamber'e sabır (Taberî, İbn Atıyye, Râzî, Bikāî, İbn Âşûr, Derveze). 'İnananları kovacak değilim' sözü Kureyş'in isteğine benzer (Râzî, İbn Kesîr, Bikāî, Derveze) | Mekke'de Nûh da Muhammed gibi uyarıcıdır (Sinai). İnananlara sabır (Küçükvar (t, ö)) | Mevdûdî Nûh suresini ilk yıllara, Câbirî çok sonraya koyar. Erdoğan gemiyi hicrete hazırlık sayar ve bu bağı ilk kendisinin kurduğunu yazar | Uyarı ve sabır tutuyor. Yoksullarla ilgili bağ ayakta (orta). Hicret gösterilemedi |
 | Yûsuf | Kendi akrabasından düşmanlık gören Peygamber'e teselli (İbn İshak, Taberî, İbn Atıyye, Râzî, İbn Kesîr, Bikāî, İbn Âşûr) | Yûsuf Muhammed'in örneğidir; baskı altındakileri yüreklendirir (Akbar, Cuciniello, Rizk (t), Dönmez) | Yıl: boykottan önce (Sipahioğlu (t)), boykot (Dönmez), Hüzün Yılı ya da öldürme planı (Döner ve Aldanma), geç Mekke (Mevdûdî, Akbar) | Teselli tutuyor (orta). Önerilen yılların hiçbiri gösterilemedi |
+| Îsâ ve Meryem | Hristiyanlara ve Yahudilere cevap (Taberî, Râzî, Bikāî, İbn Âşûr, Derveze). Mekke'de Kureyş'in itirazına cevap (Taberî, Mâverdî, İbn Kesîr). Âl-i İmrân'ın başı Necran heyetiyle ilgili (müfessirlerin çoğu) | Zuhruf 57-65 Mekke müşriklerine cevap (Zellentin; Neuwirth ve ekibi). Meryem 34-40 Hristiyanlara değil, Allah'a çocuk yakıştıran müşriklere karşı (Neuwirth ve ekibi) | Meryem suresinin yılı: göçten önce (Mevdûdî), 615 (Çalışkan (t)), yaklaşık 618 (Abdel Haleem), Medine (Topal). Necran heyetinin yılı: hicretin 2., 9. ya da 10. yılı | Muhataplar uyuşuyor. Zuhruf bağı ayakta (orta). Necran ile Habeşistan gösterilemedi |
 
 **Hepsinden çıkan sonuç:** Klasik müfessirlerle modern araştırmacılar kıssanın kime ve ne için anlatıldığında büyük ölçüde birleşiyor. Hangi yıl ya da olay üzerine anlatıldığında ayrılıyorlar. Yıl verenlerin çoğu tarihi kıssanın içeriğinden çıkarıyor. Aynı içerikten farklı yılların çıkması bu yolun güvenilmez olduğunu gösteriyor; Sipahioğlu ile Çonkor da Mevdûdî'nin tarihlerinde bu sorunu göstermiş.
 - **Döngü sorunu literatürde de var.** Tâhâ, içindeki hicret temasına bakılarak Habeşistan göçüne tarihlenmiş, sonra bu göçü anlattığı söylenmiş.
@@ -374,10 +410,11 @@ Fikir yeni değil. Klasik müfessirler kıssaların Peygamber'in durumuna ne sö
 | İbrâhim'in 44 bölümünde tanık ve bağ | İlk tur tamam: @@TI@@ tanık, 110 bağ. İkinci tur ve uzman gözü gerekli |
 | Nûh'un 34 bölümünde tanık ve bağ | İlk tur tamam: @@TN@@ tanık, 85 bağ. İkinci tur ve uzman gözü gerekli |
 | Yûsuf'un 3 bölümünde tanık ve bağ | İlk tur tamam: @@TY@@ tanık, 17 bağ. İkinci tur ve uzman gözü gerekli |
-| Ayetler indiğinde neler yaşanıyordu? | Mûsâ, İbrâhim, Nûh ve Yûsuf'un bütün bölümleri için yazıldı |
+| Îsâ'nın 38 bölümünde tanık ve bağ | İlk tur tamam: @@TS@@ tanık, 99 bağ. İkinci tur ve uzman gözü gerekli |
+| Ayetler indiğinde neler yaşanıyordu? | Mûsâ, İbrâhim, Nûh, Yûsuf ve Îsâ'nın bütün bölümleri için yazıldı |
 | Sıralama listeleri | 60 liste sistemde, tarihler ve kayma bunlarla ölçüldü |
 | Kitap ve makale taraması | İlk tur tamam, tam metin okuması sürüyor |
-| Öteki peygamberler | Tanıkların çoğu toplandı, bağlar yazılmadı. Sırada Îsâ var |
+| Öteki peygamberler | Tanıkların çoğu toplandı, bağlar yazılmadı. Sırada Âdem ve Lût var |
 | 114 surenin tarih aralığı | Tamam. Mekke sureleri için yıl verilemiyor |
 | Uzman kontrolü | Başlamadı, bir tefsir uzmanı gerekli |
 

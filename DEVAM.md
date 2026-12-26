@@ -8,7 +8,7 @@
 |---|---|---|
 | Sıralamalar | Bitti. 60 liste, sekiz soy | `devam/siralamalar.md`, `siralama/rapor.md` |
 | Kıssa verisi | 439 bölümün hepsi listede, 3.009 tanık. Derveze'nin tefsiri işlendi. 206 komşu rivayet okunmadı | `devam/kissalar.md` |
-| Yöntem ve bağlar | Mûsâ (93 bölüm, 227 bağ), İbrâhim (44 bölüm, 110 bağ), Nûh (34 bölüm, 85 bağ) ve Yûsuf (3 bölüm, 17 bağ) yazıldı ve belgelere işlendi. **Sırada Îsâ var** | `devam/sistem.md` |
+| Yöntem ve bağlar | Mûsâ (93 bölüm, 227 bağ), İbrâhim (44 bölüm, 110 bağ), Nûh (34 bölüm, 85 bağ), Yûsuf (3 bölüm, 17 bağ) ve Îsâ (38 bölüm, 99 bağ) yazıldı ve belgelere işlendi. **Sırada Âdem ve Lût var** | `devam/sistem.md` |
 | Yayın taraması | 113 eser, 46 site ve 253 iddia kayıtlı. Berlin'deki Corpus Coranicum'un iniş sırasına göre yorumu okunuyor, 15 sure kaldı | `devam/yayinlar.md`, `kaynak-taramasi/acik-tezler.md` |
 | Uzman kontrolü | Başlamadı. Bir tefsir uzmanı gerekli | |
 | Site | Başlamadı. Proje sahibi istemeden başlanmaz | |
@@ -16,8 +16,8 @@
 ## Sıradaki adımlar
 
 1. `python3 sistem/araclar/sistem.py denetle` çalıştır. Bu not yazılırken 0 hata vardı.
-2. **Önceki araştırmaların sonuçlarını** her peygamberde önce topla, sonra bizim sınamamızla karşılaştır. İlk dört peygamberin tablosu proje dosyasının 8. bölümünde.
-3. **Îsâ'nın bağlarını yaz,** sonra ötekiler, birer birer. Yol `devam/sistem.md` içinde, "Bir peygamber için sıra" başlığında.
+2. **Önceki araştırmaların sonuçlarını** her peygamberde önce topla, sonra bizim sınamamızla karşılaştır. İlk beş peygamberin tablosu proje dosyasının 8. bölümünde.
+3. **Âdem'in ve Lût'un bağlarını yaz,** sonra ötekiler, birer birer. Yol `devam/sistem.md` içinde, "Bir peygamber için sıra" başlığında.
 4. Corpus Coranicum'un kalan surelerini oku, sonra `kaynak-taramasi/acik-tezler.md` içindeki tezlere geç. Tam sıra `devam/yayinlar.md` içinde.
 5. 206 komşu rivayeti oku (`devam/kissalar.md`).
 6. Derveze'nin, yayınların ve Corpus Coranicum'un yeni açıklamalarını Mûsâ, İbrâhim ve Nûh bağlarına kat.

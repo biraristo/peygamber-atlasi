@@ -48,6 +48,12 @@ NE={
 "O-zeyneb":"Peygamber, evlatlığı Zeyd'in boşadığı Zeyneb'le evlendi; bu çok konuşuldu.",
 "O-es-kirginligi":"Peygamber iki eşine kırıldı ve bir ay eşlerinden ayrı durdu.",
 "O-istigfar-sorusu":"Bir Müslüman, müşrik ölen ana babası için bağışlanma diledi.",
+"KS-hristiyan-tartisma":"Medine'de Hristiyanlarla Îsâ'nın kim olduğu tartışılıyordu.",
+"O-ibnuz-zibara":"İbnü'z-Zibârâ ve Kureyş, 'Hristiyanlar Îsâ'ya tapıyor; o da mı ateşte?' diyerek Peygamber'e itiraz etti.",
+"O-ebu-talib-basvuru":"Kureyş önderleri Peygamber'i amcası Ebû Tâlib'e şikâyet etti; Peygamber onlardan tek bir söz istedi, kalkıp gittiler.",
+"O-necran-sorusu":"Peygamber Mugīre b. Şu'be'yi Necran'a gönderdi; oradaki Hristiyanlar ona Meryem suresinden bir söz sordu.",
+"O-mekke-hristiyan":"Peygamber'in Mekke'de Hristiyan bir toplulukla Îsâ üzerine görüştüğü tahmin edilir.",
+"O-ifk":"Peygamber'in eşi Âişe'ye iftira edildi, ayetlerle aklandı.",
 "O-en-sevgili-is":"Bir grup sahabi 'Allah'ın en sevdiği iş hangisi?' diye konuştu.",
 }
 YIL="Mekke'nin bütün açık çağrı yıllarına uyar, yıl göstermez."
@@ -146,3 +152,5 @@ SURE={
 BOLUM={}
 for p in ("017-002-008-musa","017-003-003-nuh"):
     BOLUM[p]=[("O-bizans-yenilgisi","Kudüs'teki tapınağın iki kez yıkılması 4-8. ayetlerde anlatılır. Corpus Coranicum yorumu bunu Kudüs'ün 614'te düşmesinin yankısı olarak okur.","Ayetler 614'ü anmaz. Yorumcular bağı varsayım sayar; tefsirlerin çoğu eski yıkımları anlar.")]
+# Dördüncü öğe ilişki türüdür (yazılmazsa arka-plan), beşincisi tanıktır.
+BOLUM["019-016-040-isa"]=[("O-necran-sorusu","Hristiyanlar 'Ey Hârûn'un kız kardeşi' (28) sözünü sordu, Peygamber adın önceki iyi kişilerden alındığını söyledi (Müslim).","Bu, surenin inişini değil, yıllar sonra Hristiyanlarla nasıl konuşulduğunu gösterir. Heyetin gelişi ayrı bir olaydır.","sonraki-kullanim","T-sistem-0183")]
