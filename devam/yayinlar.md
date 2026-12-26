@@ -1,6 +1,6 @@
 # Yayın taraması: kaldığımız yer
 
-Son güncelleme: 26 Aralık 2026, 11:35 (İstanbul)
+Son güncelleme: 26 Aralık 2026 (alanın temel eserleri okunduktan sonra)
 
 Bu iş kitapları, makaleleri, tezleri ve araştırma sitelerini tarar. İşe yarayanı okur, sayfa numarasıyla kayda geçirir.
 
@@ -14,22 +14,34 @@ Bu iş kitapları, makaleleri, tezleri ve araştırma sitelerini tarar. İşe ya
 - 26 Aralık, 11:25: "Sadece bu konu üzerinde yoğunlaşan projeler bile vardır yani. Onları bul". Sonuç: `kaynak-taramasi/projeler.md`.
 - Sci-Hub önerdi. Yasal olmadığı için kullanılmadı ve kendisine söylendi.
 
-## Tam kaldığımız yer: Corpus Coranicum
+- 26 Aralık, 12:01: "Önemli olan dilde değil akademide ki ağırlık. Yani klasik eserler modern çalışmalar vs her şeyi kapsayan bir çalışma olmalı". Okuma sırası buna göre: önce temel klasik ve modern eserler.
+
+## Yayınlardan çıkan sonuç
+
+- **Okunacak sonuç: `kaynak-taramasi/yayinlardan-sonuclar.md`.** Bütün peygamberler ve Lokmân için klasik ile modern görüş yan yana; dayanakları ve açılamayan eserler orada.
+- Nöldeke-Schwally I, Horovitz, Speyer, Snouck Hurgronje, Grimme II ve Bell 1926'nın yalnız ilgili sayfaları okundu. Archive.org'da metin `/stream/` adresinden açılıyor, `/download/` adresi ağ iznine takılıyor.
+- **Kalan:** Sprenger ve Muir (açık, yalnız kelime aranarak tarandı, kayda girmedi); Hirschfeld 1902'nin kalan bölümleri; Watt, Paret, Câbirî ve Tottoli'nin yasal açık kopyaları.
+- Makale alıntısı eklerken: `python3 -I araclar/tanik_ekle.py ../tanik15.jsonl METIN_KLASORU`.
+
+## Corpus Coranicum: kıssa surelerinin hepsi okundu
 
 Berlin-Brandenburg Bilimler Akademisi'nin iniş sırasına göre Almanca Kur'an yorumu. Bulunan projeler içinde konuya en yakın olanı.
 
 - Metinler: `kaynak-taramasi/corpus-coranicum/sNNN.txt` (84 sure, açıklaması `OKU.md`). Lisans CC BY-SA 4.0, kaynak gösterilmeli.
 - Yeniden indirme: `git clone --depth 1 https://github.com/telota/corpus-coranicum-tei`, sonra `python3 -I araclar/cc.py KAYNAK CIKIS`. Okuma: `python3 -I araclar/ccanaliz.py KLASOR 017 018`.
-- Tarihleme, içerik ve durum bölümleri okunup kaydedilen sureler: 15, 20, 23, 26, 36, 37, 38, 44, 50, 53, 54, 71. Tâhâ'nın (20) son "durum" bölümü yarım kaldı.
-- Okunan ama kıssa için ayrı kayıt gerektirmeyen: 51, 69.
-- **Sıradaki:** 17, 18, 19, 21, 25, 27, 43, 68, 73, 79, 85, 87, 89, 91, 105. Ayet ayet yorumlar henüz okunmadı.
+- **Okunacak sonuç: `kaynak-taramasi/corpus-coranicum-sonuc.md`.** Kime söylendiği, neye cevap olduğu ve o sırada ne olduğu, sure sure tabloda.
+- Tarihleme, içerik ve durum bölümleri okunup kaydedilen sureler: 15, 17, 18, 19, 20, 21, 23, 25, 26, 27, 36, 37, 38, 43, 44, 50, 53, 54, 68, 71, 73, 79, 85, 87, 89, 91, 105. Okunan ama kıssa için ayrı kayıt gerektirmeyen: 51, 69.
+- 17, 18, 19, 21, 25, 27 ve 43'ün ayet ayet yorumunda yalnız kıssa bölümlerinin durum, dönem ve olayla ilgili paragrafları okundu.
+- **Kalan:** bu yedi surenin öteki yorum paragrafları; 15, 20, 23, 26, 36, 37, 38, 44, 50, 54 ve 71'in ayet ayet yorumları.
+- En yeni bulgu: İsrâ, Kehf ve Neml'in Bizans ile Sâsânî savaşına (610'dan sonra) ve Kudüs'ün 614'te alınmasına cevap olarak okunması. Üçü de aynı ekipten ve Ghaffar 2019'dan çıkar, tek kaynak sayılır. Ghaffar'ın kitabı okunmadı, açık kopyası aranmalı.
+- Bu savaş sistemde `O-bizans-yenilgisi` (611-619) olarak kayıtlı. İsrâ 2-8, Kehf 83-98 ve Neml 15-44 ile bağı, karşı kanıtlarıyla birlikte sistem kolunun işi.
 - Geç Mekke surelerinin yalnız bölüm planı var, Medine sureleri yok.
-- Alıntı eklerken `tanik*.jsonl` satırına `dosya` (ör. `cc/s017`) ve `yer` yazılır. Metinler `/home/user/pdf/cc/` altında aranır; yeni makinede oraya kopyala.
+- Alıntı eklerken `tanik*.jsonl` satırına `dosya` (ör. `cc/s017`) ve `yer` yazılır. Metinler `/home/user/pdf/cc/` altında aranır; yeni makinede oraya kopyala. Makale metinleri elde yoksa `araclar/tanik_ekle.py` yalnız yeni Corpus Coranicum alıntılarını denetleyip tablonun sonuna ekler; `tanik.py` o durumda öteki alıntıları düşürür.
 - Uyarı: bu yorumun sure sırası kısmen kıssalara dayanır, bağımsız tarih kanıtı sayılmaz.
 
 ## Biten
 
-- Güncel toplam: 113 eser, 253 iddia, metinle karşılaştırılmış 118 alıntı. Aşağıdaki sayılar ilk turdandır.
+- Güncel toplam: 132 eser, 393 iddia, metinle karşılaştırılmış 219 alıntı. Aşağıdaki sayılar ilk turdandır.
 - Sipahioğlu ve Çalışkan tezleri okundu. Dünya dillerinden Kalbasi 2025, Sanei 2025, Varzandeh-Dewi 2023, Akbar 2022, Rizk 2021, Cuciniello 2019 ve başkaları okundu (`ham/notes12.jsonl`, `notes13.jsonl`; her kaydın `durum` alanı ne kadar okunduğunu söyler).
 - 3.756 kaynakça kaydı çıkarıldı: `ham/kaynakca.tsv`, `ham/atif.txt`.
 - Araç özetiyle okunup tabloya girmeyenler: `kaynak-taramasi/kayda-girmemis-bulgular.md`.
@@ -56,8 +68,8 @@ Berlin-Brandenburg Bilimler Akademisi'nin iniş sırasına göre Almanca Kur'an 
 
 ## Sıradaki adım
 
-1. Corpus Coranicum'un kalan surelerini oku ve kaydet (yukarıda).
-   - Sonra açık tezler (`acik-tezler.md`): Gözeler, Demirci, Japarakunov, Çonkor, E. Demir, Arslan, Hondi, Halefullah.
+1. Açık tezleri oku ve kaydet.
+   - Açık tezler (`acik-tezler.md`): Gözeler, Demirci, Japarakunov, Çonkor, E. Demir, Arslan, Hondi, Halefullah.
    - Yeni hesabın ortamında ağ izni baştan verilmeli: dspace.ankara.edu.tr, openaccess.marmara.edu.tr, acikerisim.fsm.edu.tr, openaccess.29mayis.edu.tr, ora.ox.ac.uk, dergipark.org.tr, archive.org, gcris.pau.edu.tr, api.crossref.org.
    - Dünya kapsamı için istenecek, henüz istenmemiş izinler: dash.harvard.edu, orca.cardiff.ac.uk, knowledge.uchicago.edu, core.ac.uk, www.mdpi.com, www.degruyterbrill.com, ejournal.uin-suka.ac.id, escholarship.mcgill.ca, digital.ub.uni-paderborn.de, repository.najah.edu, journals.ekb.eg, ensani.ir, jqst.ut.ac.ir, qd.razavi.ac.ir, archimede.unistra.fr, luminosoa.org, mizanproject.org, academiccommons.columbia.edu, etheses.whiterose.ac.uk, api.openalex.org.
 2. Bulunanları oku, kayda geçir, kullanıcıya hangisi bulundu hangisi bulunamadı açıkça söyle.
