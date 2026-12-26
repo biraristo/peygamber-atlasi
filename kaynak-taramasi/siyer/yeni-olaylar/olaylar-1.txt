@@ -1,0 +1,273 @@
+@putlarmekke|Putların Mekke'ye getirilmesi|Doğumundan yüzyıllar önce|once|Mekke|<fil|tek
+A Huzâa önderi Amr b. Luhay, Belkā yöresinde gördüğü putlardan birini Mekke'ye getirdi. Gelenek, İbrâhim'in dininin Mekke'de bozulmasını onunla başlatır.
+D Amr bir iş için Suriye'ye gitmişti. Belkā'daki Meâb'da putlara tapan insanlar gördü ve onlardan bir put istedi. Hübel'i Kâbe'nin içindeki kuyunun başına diktiği anlatılır. Belirli develeri putlara adama âdetini de onun çıkardığı söylenir. Peygamber onu ateşte gördüğünü anlatınca ona çok benzeyen Eksem “Bu benzerlik bana zarar verir mi?” diye sordu. “Hayır, sen inanıyorsun, o inanmıyordu” cevabını aldı.
+P Amr b. Luhay; Eksem b. Cevn
+K ibnhisam 1/76|Suriye yolculuğunu ve putu Belkā'dan getirdiğini bir bilginden aktarır. Eksem'e verilen cevabı da yazar.|
+K ezraki 1/166|Hübel'i Kâbe'deki kuyunun başına Amr'ın diktiğini söyler.|
+@curhum|Cürhüm'ün Mekke'den çıkarılması|Doğumundan yüzyıllar önce|once|Mekke|<fil|tek
+A Kâbe'ye bakan Cürhüm kabilesi haksızlığa sapınca Huzâa ve Bekir oğulları onları Mekke'den çıkardı. Giderken Zemzem'i kapattılar.
+D Cürhümlüler gelenlere zulmediyor, Kâbe'ye sunulan malları yiyordu. Yenilince önderleri Amr b. Hâris, Kâbe'nin iki geyik heykelini ve köşe taşını Zemzem'e gömüp Yemen'e gitti. Kuyunun yeri zamanla unutuldu. İbn İshak, Mekke'nin zulmü barındırmadığını, orada azgınlık edenin sonunda çıkarıldığını söyler.
+P Amr b. Hâris el-Cürhümî
+K ibnhisam 1/113|Savaşın nedenini, Cürhüm'ün yenilmesini ve Zemzem'in kapatılmasını anlatır.|
+@necranates|Necran'da ateş dolu hendek|523 dolayları|once|Necran|<fil|coklu
+A Yemen kralı Zûnüvâs, dinlerinden dönmeyen Necranlı Hristiyanları hendekte yaktırdı. Bürûc suresinin bu olaya değindiği söylenir.
+D Zûnüvâs ordusuyla gelip onları Yahudi olmakla ölmek arasında bıraktı, ölümü seçtiler. İbn İshak ölenlerin yirmi bine yaklaştığını yazar. Müslim'de yer ve kral adı verilmeden bir büyücü, bir rahip ve inanan bir genç anlatılır; kral orada da inananları hendeğe attırır. Bu olay Habeşlilerin Yemen'i almasına, o da Ebrehe'nin Mekke'ye yürümesine giden yolu açtı.
+P Zûnüvâs; Abdullah b. Sâmir
+K ibnhisam 1/35|Zûnüvâs'ı, hendeği ve yirmi bine yakın ölüyü anlatır. Bürûc suresinin 4-8. ayetlerini bu olaya bağlar.|
+H Müslim 3005|muslim:3005|Bir büyücü, bir rahip ve inanan genç anlatılır. Kralın ve yerin adı verilmez.
+N Yılı siyer kitapları vermez. 523, modern araştırmanın tarihlemesidir.
+V 85:4-8|Ayetler ateş dolu hendeğin sahiplerini anlatır. İbn İshak bunu Zûnüvâs'a bağlar, Müslim'deki hadis yer ve ad vermez.
+@kusay|Kusay'ın Kureyş'i Mekke'de toplaması|Doğumundan birkaç kuşak önce|once|Mekke|<fil|coklu
+A Beşinci kuşaktan dedesi Kusay, Kâbe'nin yönetimini Huzâa'dan aldı ve dağınık Kureyş kollarını Mekke'ye yerleştirdi.
+D Kusay kentin toprağını kollar arasında bölüştürdü. Kapısı Kâbe'ye bakan Dârünnedve'yi yaptırdı. Savaş kararı, bayrak bağlama ve kervan çıkarma orada olurdu. Hacılara su ve yemek verme, Kâbe'nin anahtarı ve bayrak onun elindeydi. Kureyş'i birleştirdiği için ona “toplayan” dendi. Peygamber'i öldürme planı da yıllar sonra bu evde konuşulacaktı.
+P Kusay b. Kilâb
+K ibnhisam 1/125|Dârünnedve'yi, “toplayan” adını ve Huzâa'nın çıkarılmasını anlatır.|
+K ibnsad 1/58|Kusay'ın bütün görevleri elinde topladığını ve Mekke'yi kollara bölüştürdüğünü yazar.|
+@mutayyebin|Kureyş'in ikiye ayrılması|Doğumundan birkaç kuşak önce|once|Kâbe|<fil|coklu
+A Kusay'ın torunları Kâbe görevleri için ikiye ayrıldı. Bir taraf ellerini kokuya batırıp ant içti, savaşın eşiğinden anlaşmayla dönüldü.
+D Abdümenâf oğulları, Abdüddâr oğullarının elindeki görevleri istedi. Kâbe'nin yanına koku dolu bir kap koyup ellerini batırdılar ve duvara sürdüler; onlara “kokulananlar” dendi. Karşı taraf da kendi andını içti. Sonunda su ve yemek işi Abdümenâf'a, anahtar, bayrak ve Dârünnedve Abdüddâr'a bırakıldı. Bu paylaşım Peygamber'in zamanına kadar sürdü.
+P Abdümenâf oğulları; Abdüddâr oğulları
+K ibnhisam 1/132|İki tarafın andını ve savaş düzenine geçildiğini anlatır.|
+K ibnsad 1/63|Öteki tarafın ellerini kana batırdığını ekler, görev paylaşımını yazar.|Abdüddâr oğullarının andı burada kanla, İbn Hişâm'da yalnız sözledir.
+@hasimticaret|Hâşim'in yaz ve kış kervanları|Doğumundan birkaç kuşak önce|once|Mekke|<fil|coklu
+A Büyük dedesi Hâşim, Kureyş için kışın Yemen'e, yazın Suriye'ye giden iki ticaret yolculuğunu başlattı.
+D Asıl adı Amr'dı. Kıtlık yılında Suriye'den un ve ekmek getirip Mekkelilere et suyunda ufaladı, “ufalayan” anlamındaki Hâşim adı oradan kaldı. Kışın Yemen ve Habeşistan'a, yazın Gazze'ye ve kimi zaman Ankara'ya kadar gittiği, krallardan ilgi gördüğü anlatılır. Bir yolculukta Gazze'de öldü. Kureyş suresi bu iki yolculuğu anar.
+P Hâşim b. Abdümenâf
+K ibnhisam 1/136|İki yolculuğu ve et suyuna ekmek doğramayı onun başlattığını, Gazze'de öldüğünü yazar.|
+K ibnsad 1/62|İbn Abbas'tan aktarır. Yolculukların Ankara'ya ve Habeşistan'a uzandığını ekler.|
+V 106:1-2|Sure Kureyş'in kış ve yaz yolculuğunu anar. Kaynaklar bu yolculukları Hâşim'in başlattığını söyler.
+@dedegelis|Dedesinin Mekke'ye getirilmesi|Doğumundan önce|once|Yesrib, Mekke|<fil|tek
+A Hâşim'in oğlu Şeybe, Yesrib'de annesinin yanında büyüdü. Amcası Muttalib onu Mekke'ye getirdi ve adı Abdülmuttalib diye kaldı.
+D Annesi Selmâ, Yesrib'in Neccâr oğullarındandı. Muttalib yeğenini istemeye gelince vermek istemedi. Muttalib “Biz kavmimizin saygın ailesiyiz, burada yabancı kalır” dedi. Çocuk da annesi izin vermeden gitmeyeceğini söyledi, annesi sonunda razı oldu. Onu devesinin arkasında gören Mekkeliler “Muttalib'in kölesi” sandı. Peygamber'in Medine'deki dayıları bu akrabalıktan gelir.
+P Abdülmuttalib; Muttalib b. Abdümenâf; Selmâ bint Amr
+K ibnhisam 1/137|Muttalib'in Selmâ ile konuşmasını ve çocuğun annesinden izin istemesini anlatır.|
+@zemzem|Zemzem'in yeniden bulunması|Doğumundan önce|once|Kâbe|<fil|coklu
+A Dedesi Abdülmuttalib, rüyasında gösterilen yeri kazıp unutulmuş Zemzem kuyusunu buldu.
+D Hicr'de uyurken üst üste birkaç gece “Kaz” diyen bir ses duydu, sonunda kuyunun adı ve yeri söylendi. Tek oğlu Hâris'le kazdı. Kuyunun örgüsü çıkınca Kureyş ortaklık istedi. Suriye yolundaki bir kâhine gitmeye karar verdiler. Çölde suyu biten Abdülmuttalib'e ötekiler su vermedi; ölmeyi beklemek yerine yola çıktığında devesinin altından su kaynadığı anlatılır. Bunu gören Kureyş hakkından vazgeçti.
+P Abdülmuttalib; Hâris b. Abdülmuttalib
+K ibnhisam 1/143|Ali'den aktarır. Rüyayı, Kureyş'in ortaklık isteğini ve çöldeki susuzluğu anlatır.|
+K ibnsad 1/67|Üç gün kazdığını, örgü çıkınca “Bu İsmâil'in kuyusu” dediğini yazar.|
+K belazuri 1/78|İçinden kılıçlar, süs eşyası ve altın gümüş işli bir geyik çıktığını, geyiğin Kâbe'ye asıldığını yazar.|
+@adak|Babasının kurban edilmekten kurtulması|Doğumundan önce|once|Kâbe|<fil|coklu
+A Dedesi, on oğlu olursa birini kurban etmeyi adamıştı. Kura Abdullah'a çıktı, onun yerine yüz deve kesildi.
+D Abdülmuttalib oklarla kura çektirdi, en sevdiği oğlu çıktı. Bıçağı alınca Kureyş toplantı yerlerinden koşup engel oldu. Danıştıkları bir kadın, oğlanla on deve arasında kura çekmelerini söyledi. Kura her seferinde Abdullah'a çıktı, develer onar onar artırıldı. Yüze varınca develere çıktı. Peygamber'in babası böylece sağ kaldı.
+P Abdülmuttalib; Abdullah
+K ibnhisam 1/153|Kurayı, Kureyş'in engel olmasını ve develerin onar onar artırılmasını anlatır.|
+K ibnsad 1/68|Bir başka yolla anlatır. Engel olanların Zühre oğulları olduğunu, kuranın yetmiş küsur devede develere çıktığını yazar.|Engel olan: Kureyş ya da Zühre oğulları. Sayı bu yolda yüzden azdır.
+@anababa|Anne ve babasının evlenmesi|Doğumundan kısa süre önce|once|Mekke|<fil|coklu
+A Abdullah, Zühre oğullarından Âmine bint Vehb ile evlendi.
+D Abdülmuttalib oğlunu Zühre oğullarının önderine götürüp Âmine'yi istedi. İbn İshak onun Kureyş kadınları içinde soyca en üstün olanlardan sayıldığını yazar. Evlilik kısa sürdü; Abdullah bir ticaret yolculuğundan dönemedi.
+P Abdullah; Âmine; Abdülmuttalib
+K ibnhisam 1/156|Âmine'yi babası Vehb'in verdiğini söyler.|Kızı veren: babası Vehb.
+K ibnsad 1/76|Vâkıdî'den aktarır. Âmine'nin amcası Vüheyb'in yanında büyüdüğünü ve ondan istendiğini yazar.|Kızı veren: amcası Vüheyb.
+@babaolum|Babası Abdullah'ın ölümü|Doğumundan önce ya da hemen sonra|once|Yesrib|<dogum|coklu
+A Babası Abdullah, Gazze'den dönen kervanda hastalandı ve Yesrib'de öldü.
+D Yirmi beş yaşlarındaydı. Kervan Yesrib'den geçerken “Dayılarımın yanında kalayım” dedi, Neccâr oğullarının evinde bir ay yattı. Arkadaşları Mekke'ye onsuz döndü. Abdülmuttalib bir oğlunu gönderdi, ama Abdullah'ın öldüğünü öğrendiler. Peygamber babasını hiç görmedi.
+P Abdullah; Abdülmuttalib
+K ibnsad 1/79|Vâkıdî'den aktarır. Gazze'den dönüşü ve dayılarının yanında bir ay hasta yattığını anlatır.|
+K belazuri 1/92|Doğumdan önce öldüğünü daha sağlam bulur. Yedi aylıkken ya da iki yaşını geçmişken öldüğünü söyleyenleri de yazar.|Ölüm zamanı: doğumdan önce, yedi aylıkken ya da iki yaşını geçince. Yolculuk nedeni: ticaret, hurma almak ya da ziyaret.
+@suveybe|Süveybe'nin onu emzirmesi|Doğduğu günler|once|Mekke|dogum|coklu
+A Halîme gelmeden önce onu birkaç gün, Ebû Leheb'in kölesi Süveybe emzirdi.
+D Süveybe'nin o sırada Mesrûh adlı bir oğlu vardı. Daha önce Hamza'yı, sonra Ebû Seleme'yi de emzirmişti. Bu yüzden ikisi onun süt kardeşi oldu. Yıllar sonra Hamza'nın kızıyla evlenmesi önerildiğinde “O, süt kardeşimin kızı” diyecekti. Süveybe'yi ömrü boyunca gözettiği aktarılır.
+P Süveybe; Hamza; Ebû Seleme; Ebû Leheb
+K ibnsad 1/87|Süveybe'nin onu birkaç gün emzirdiğini, Hamza'yı ve Ebû Seleme'yi de emzirdiğini yazar.|
+K beyhaki 1/149|Urve'den, Ebû Leheb'in onu azat ettiğini aktarır. Buhârî'nin de rivayet ettiğini belirtir.|Azat zamanı: bu anlatımda emzirmeden önce, İbn Sa'd'da hicretten sonra.
+H Buhârî 5101|bukhari:5101|“Beni de Ebû Seleme'yi de Süveybe emzirdi” dedi.
+@yemenhabes|Yemen'in Habeşlilerden alınması|570'li yıllar|once|Yemen|dogum|tek
+A Yemenli Seyf b. Zîyezen, İran kralından yardım alıp ülkesindeki Habeş yönetimine son verdi.
+D Seyf önce Bizans'tan, sonra İran'dan yardım istedi. Kisrâ danışmanlarının önerisiyle hapisteki sekiz yüz kişiyi yaşlı komutan Vehriz'le gönderdi: “Ölürlerse istediğin olur, kazanırlarsa ülken büyür.” Sekiz gemiden ikisi battı, altısı Aden kıyısına vardı. Yemen böylece İran valilerine geçti. Peygamber'in mektup gönderdiği yıllarda vali Bâzân'dı.
+P Seyf b. Zîyezen; Kisrâ; Vehriz
+K ibnhisam 1/63|Sekiz yüz tutukluyu, gemileri ve Vehriz'i anlatır.|
+K taberit 2/142|Seyf'in Kisrâ'ya vergi ödeyen bir yönetici yapıldığını İbn İshak'tan aktarır, başka anlatımların da bulunduğunu söyler.|
+@seyfkutlama|Dedesinin Yemen kralını kutlaması|2 yaşlarında|once|Yemen|yemenhabes|zayif
+A Yemen Habeşlilerden kurtulunca Kureyş de Seyf b. Zîyezen'e bir kutlama heyeti gönderdi. Başında Abdülmuttalib'in olduğu anlatılır.
+D Kabileler tek tek gelip kralı kutladı. Rivayete göre Seyf, Kureyş heyetine Harem halkı olduğu için daha çok ilgi gösterdi. Abdülmuttalib'e gelecek peygamberin işaretlerini anlattığı da söylenir. Bu bölüm Seyf'in kendi soyundan gelen kişilerin zinciriyle aktarılır, bu yüzden dikkatle okunmalıdır.
+P Abdülmuttalib; Seyf b. Zîyezen
+K ezraki 1/148|Gelen heyetleri sayar ve Kureyş'e daha çok armağan verildiğini yazar. Olayı doğumdan iki yıl sonraya koyar.|
+K beyhaki 2/9|Haberi Seyf'in torunlarından oluşan bir aile zinciriyle aktarır.|
+@dedeyagmur|Dedesinin yağmur duası|Çocukluk yılları|once|Mekke|sutanne|zayif
+A Kıtlık yıllarında Abdülmuttalib'in, torunu yanındayken Mekke için yağmur duası ettiği anlatılır.
+D Olayı Abdülmuttalib'in yaşıtı Rukayka anlatır. Yıllarca süren kıtlıkta rüyasında bir ses “Aranızdan soylu, uzun boylu, ak tenli birini seçin, halkla birlikte dua etsin” dedi. Tarif Abdülmuttalib'e uyuyordu. Kâbe köşesine dokunup Ebû Kubeys dağına çıktılar, çocuk yaştaki Peygamber de yanlarındaydı. Rivayet onun peygamberliğini önceden haber veren bir rüya olarak aktarılır.
+P Abdülmuttalib; Rukayka bint Ebû Sayfî
+K ibnsad 1/72|Rukayka'nın rüyasını oğlu Mahreme yoluyla aktarır.|
+@buvane|Buvâne bayramına katılmak istememesi|Gençliği|once|Mekke|suriye|tek
+A Kureyş'in her yıl Buvâne putu için yaptığı bayrama katılmak istemedi. Amcası ve halaları ona kızdı.
+D Bunu dadısı Ümmü Eymen anlatır. Putun yanında kurban kesilir, saç kesilir ve bir gün beklenirdi. Halaları “Kavminin bayramına gitmiyorsun, topluluğu çoğaltmıyorsun” dedi. Israr edince gitti, ama korkmuş hâlde geri döndü. Puta yaklaştıkça ak tenli uzun birinin “Geri dur, dokunma” diye seslendiğini söyledi. Rivayete göre bir daha hiçbir put bayramına katılmadı.
+P Ümmü Eymen; Ebû Tâlib
+K ibnsad 1/125|Vâkıdî yoluyla Ümmü Eymen'den aktarır.|
+K seyyidunnas 1/56|Aynı haberi Vâkıdî'den alır.|
+@eglence|Düğün eğlencesinde uyuyakalması|Gençliği|once|Mekke|coban|tek
+A Çobanlık yaparken iki kez Mekke'deki eğlenceye gitmek istedi. İkisinde de uyuyup kaldı.
+D Koyunlarını arkadaşına bırakıp kente indi. Bir düğünden def ve düdük sesleri geliyordu. Oturup dinlerken uyudu, onu güneşin sıcağı uyandırdı. Bir başka gece yine denedi ve aynısı oldu. “Ondan sonra böyle bir şeye bir daha niyetlenmedim” dediği aktarılır.
+P -
+K ibnishak 1/79|Olayı Peygamber'in kendi ağzından aktarır.|
+K kamil 1/639|Aynı anlatımı verir.|
+@nestura|Hatice'nin kervanıyla Suriye'ye gitmesi|25 yaşlarında|once|Busrâ|<hatice|coklu|hatice
+A Hatice'nin malını kölesi Meysere ile birlikte Suriye'ye götürdü. Dürüstlüğü evliliklerine giden yolu açtı.
+D Hatice ona, başkalarına verdiğinin iki katını önerdi. Ebû Tâlib “Bu, Allah'ın gönderdiği bir rızık” dedi. Busrâ'da bir ağacın altında konakladılar. Bir alışverişte karşısındaki “Lât ve Uzzâ üzerine yemin et” deyince “Onların üzerine hiç yemin etmedim” dedi, adam da sözünü kabul etti. Vâkıdî'nin anlatımında rahip Nestûrâ, Meysere'ye onun peygamber olacağını söyler.
+P Hatice; Meysere; Ebû Tâlib; Nestûrâ
+K ibnsad 1/104|Vâkıdî'den aktarır. Rahibi, yemin konusundaki anlaşmazlığı ve Meysere'nin gördüklerini anlatır.|
+K seyyidunnas 1/62|Hatice'nin iki kat pay önerdiğini ve amcalarının kervana onu emanet ettiğini yazar.|
+@kus|Kus b. Sâide'nin Ukâz'daki konuşması|Peygamberlikten önce|once|Ukâz|hilf|zayif
+A Ukâz panayırında kızıl devesinin üstünde konuşan Kus b. Sâide'yi dinledi. Yıllar sonra onu övgüyle andı.
+D Konuşma “Yaşayan ölür, ölen gider, gelecek olan gelir” diye başlar. Kus gökte ve yerde ibretler olduğunu, insanların başka bir dinle sınanacağını söyler. İyâd kabilesinin heyeti Medine'ye gelince Peygamber “Kus ne yaptı?” diye sordu, öldüğünü duyunca bu günü anlattı. İbn Kesîr gördüğü zincirlerden ikisini “garîb” (tek kalmış) diye niteler.
+P Kus b. Sâide
+K beyhaki 2/102|Konuşmanın uzun metnini verir.|
+K bidaye 3/299|İyâd heyetiyle geçen konuşmayı Ubâde b. Sâmit'ten aktarır.|Konuşmayı aktaran burada bir bedevîdir, Peygamber sözleri ezberinde tutmadığını söyler.
+@beldah|Zeyd b. Amr ile yemeği|610'dan önce|once|Mekke|hanifler|coklu
+A Mekke yakınındaki Beldah'ta putlardan uzak duran Zeyd b. Amr ile karşılaştı. Zeyd putlar için kesilen eti yemedi.
+D Sofrada et vardı. Zeyd “Dikili taşlarınız için kestiğinizi yemem, yalnız Allah'ın adıyla kesileni yerim” dedi. Kureyş'i de “Koyunu Allah yarattı, ona suyu ve otu O verdi, siz başkasının adıyla kesiyorsunuz” diye eleştirirdi. Zeyd peygamberlikten birkaç yıl önce öldü. Oğlu Saîd ilk Müslümanlardandır.
+P Zeyd b. Amr
+K ibnsad 3/291|Olayı Abdullah b. Ömer'den aktarır.|
+H Buhârî 3826|bukhari:3826|Zeyd “Dikili taşlarınız için kestiklerinizden yemem” dedi ve Kureyş'in kesimini eleştirdi.
+@ortaklik|Sâib ile ticaret ortaklığı|610'dan önce|once|Mekke|hatice|coklu
+A Peygamberlikten önce Sâib adlı bir Mekkeliyle ortak ticaret yaptı. Ortağı onu “Ne çekişir ne tartışırdı” diye andı.
+D İkisi Mekke'nin fethinde yeniden karşılaştı. Bir anlatımda Peygamber onu “Hoş geldin kardeşim, ortağım” diye karşıladı. Ötekinde oradakiler Sâib'i övünce “Ben onu sizden iyi tanırım” dedi, Sâib de “Ne iyi ortaktın” diye karşılık verdi. Ortağın Sâib mi, yoksa oğlu Abdullah ya da Kays b. Sâib mi olduğu kaynaklarda ayrılır.
+P Sâib b. Ebü's-Sâib
+K sami 5/249|Fetih günündeki karşılaşmayı Ahmed b. Hanbel'den aktarır.|“Ne çekişir ne tartışırdı” sözünü burada Peygamber Sâib için, Ebû Dâvûd'da Sâib onun için söyler.
+K istiab 3/1288|Ortağın kim olduğu konusundaki görüşleri sıralar, Kays b. Sâib rivayetini en doğru bulur.|Ortak: Sâib, Abdullah b. Sâib ya da Kays b. Sâib.
+H Ebû Dâvûd 4836|abudawud:4836|Sâib “Ortağımdın, ne iyi ortaktın, ne çekişir ne tartışırdın” dedi.
+@ucgun|Sözleştiği yerde üç gün beklemesi|610'dan önce|once|Mekke|ortaklik|zayif
+A Alışverişten kalan borcu getireceğini söyleyen Abdullah b. Ebü'l-Hamsâ sözünü unuttu. O, buluşma yerinde üç gün bekledi.
+D Abdullah hatırlayıp üçüncü gün geldiğinde onu aynı yerde buldu. Yalnız “Delikanlı, beni yordun. Üç gündür burada seni bekliyorum” dedi. Olayı Abdullah'ın kendisi anlatır. Ebû Dâvûd, zincirdeki bir ravinin kim olduğunda ayrılık bulunduğunu not eder.
+P Abdullah b. Ebü'l-Hamsâ
+K fakihi 3/327|Olayı aktarır ve buluşma yerinin Mekke'de hangi eve denk geldiğini gösterir.|
+H Ebû Dâvûd 4996|abudawud:4996|“Delikanlı, beni yordun. Üç gündür burada seni bekliyorum” dedi.
+@zeynebevlilik|Kızı Zeyneb'in evlenmesi|610'dan önce|once|Mekke|kasim|tek
+A En büyük kızı Zeyneb, Hatice'nin yeğeni Ebü'l-Âs ile evlendi.
+D Ebü'l-Âs Mekke'nin malı ve güvenilirliğiyle tanınan tüccarlarındandı, annesi Hatice'nin kız kardeşi Hâle'ydi. Evliliği Hatice istedi. Peygamberlik gelince Zeyneb inandı, Ebü'l-Âs eski dininde kaldı. Bu evlilik Bedir'e, gerdanlık olayına ve hicrete kadar uzanan uzun bir hikâyenin başıdır.
+P Zeyneb; Ebü'l-Âs; Hatice
+K ibnhisam 1/651|Evliliği Hatice'nin istediğini ve vahiyden önce olduğunu yazar.|
+@tasselam|Mekke'de bir taşın selam vermesi|610 dolayları|baslangic|Mekke|<vahiy|coklu
+A “Mekke'de peygamber olmadan önce bana selam veren bir taş vardı. Onu şimdi de tanırım” dedi.
+D Söz Câbir b. Semüre'den aktarılır ve Müslim'de yer alır. Tirmizî'deki biçim selamlaşmayı peygamberliğin geldiği gecelere koyar. İbn İshak da vahyin başladığı günlerde ağaçların ve taşların yanından geçerken selam sesi duyduğunu anlatır. Hangi taş olduğu bilinmez.
+P -
+K ibnhisam 1/234|Vahyin başladığı günlerde ağaçların ve taşların ona selam verdiğini aktarır. Belirli bir taştan söz etmez.|
+H Müslim 2277|muslim:2277|“Peygamber olmadan önce bana selam veren bir taşı tanıyorum” dedi.
+H Tirmizî 3624|tirmidhi:3624|Taşın, peygamber gönderildiği gecelerde selam verdiğini söyledi.
+@heyyeban|Yesrib'de beklenen peygamber|Peygamberlikten birkaç yıl önce|once|Yesrib|hanifler|tek
+A Suriye'den gelen Yahudi İbnü'l-Heyyebân, Yesrib'de bir peygamber beklediğini söyledi ve orada öldü.
+D Kurayza oğulları onu çok dindar bulur, kuraklıkta duaya çıkarırdı. O da önce yoksullar için bir ölçek hurma ya da arpa vermelerini isterdi. Ölürken bolluk ülkesinden bu yoksul yere, yakında çıkacak peygamber için geldiğini açıkladı. Yıllar sonra Kurayza kuşatmasının gecesinde üç genç bu sözü hatırlayıp Müslüman oldu.
+P İbnü'l-Heyyebân
+K ibnhisam 1/213|İbn İshak yoluyla Kurayzalı yaşlı birinden aktarır.|
+K ibnsad 1/127|Vâkıdî yoluyla aktarır, sadaka ölçüsünün kişi başına olduğunu söyler.|
+@selamekomsu|Yahudi komşunun ahireti anlatması|Peygamberlikten kısa süre önce|once|Yesrib|heyyeban|tek
+A Yesrib'de bir Yahudi, komşularına ölümden sonraki dirilişi anlattı ve o yönden bir peygamber geleceğini söyledi.
+D Olayı o sırada çocuk olan Selâme b. Selâme anlatır. Topluluk putlara tapıyor ve dirilişe inanmıyordu. Adam “Mekke yönünden bir peygamber çıkacak, bu çocuk ömrü yeterse onu görür” dedi. Peygamber gelince Selâme'nin topluluğu inandı, bunu haber veren komşu inanmadı.
+P Selâme b. Selâme
+K ibnhisam 1/212|Selâme'nin kendi ağzından aktarır.|
+K ibnishak 1/84|Aynı haberi başka bir öğrenci yoluyla verir, konuşmayı peygamberliğin hemen öncesine koyar.|
+@sevad|Kâhin Sevâd'ın rüyaları|610 dolayları|baslangic|Yemen|sihab|zayif
+A Kâhin Sevâd b. Kārib, rüyasında kendisine peygamberin çıktığının haber verildiğini anlattı.
+D Yıllar sonra halife Ömer onu tanıdı ve “Hâlâ kâhinlik yapıyor musun?” diye takıldı. Sevâd kızdı, Ömer “Bizim içinde olduğumuz putperestlik daha büyüktü” diye gönlünü aldı. Sevâd yarı uykuda gelen sesi ve ardından Peygamber'e gidişini anlattı. Buhârî'de kâhinin adı verilmeden kısa bir biçimi vardır. İbn Kesîr o kişinin Sevâd olduğunu söyler.
+P Sevâd b. Kārib; Ömer
+K beyhaki 2/252|Ömer ile Sevâd arasındaki konuşmayı aktarır.|
+K bidaye 3/564|Buhârî'deki adsız kâhinin Sevâd olduğunu söyler, sonra uzun anlatımları sıralar.|
+H Buhârî 3866|bukhari:3866|Ömer eski bir kâhine cininin getirdiği en şaşırtıcı haberi sordu. O da peygamberin çıkışından hemen önceki günü anlattı.
+@abdest|Abdestin ve namazın öğretilmesi|610-613|baslangic|Mekke|duha|tek
+A Cebrâil'in ona abdest almayı ve namaz kılmayı uygulayarak gösterdiği, onun da Hatice'ye öğrettiği anlatılır.
+D Mekke'nin üst yanındaki vadide yerden bir su çıktı. Cebrâil abdest aldı, Peygamber izledi ve aynısını yaptı. Sonra birlikte namaz kıldılar. Eve dönünce Hatice'ye gösterdi. İlk namazlar iki rekâttı. İbn İshak haberi “bilginlerden biri” diyerek adsız bir kaynaktan verir.
+P Cebrâil; Hatice
+K ibnhisam 1/244|Suyun çıkışını, abdesti ve birlikte namazı anlatır. Haberin kaynağının adını vermez.|
+@afif|Afîf'in Kâbe'de gördüğü namaz|610-613|baslangic|Kâbe|abdest|tek
+A Mekke'ye ticarete gelen Afîf el-Kindî, Kâbe'ye yönelip namaz kılan bir erkek, bir kadın ve bir çocuk gördü.
+D Yanındaki Abbas'a “Bu nasıl bir din?” diye sordu. Abbas “Yeğenim Muhammed. Allah'ın onu elçi yaptığını, Kisrâ ile Kayser'in hazinelerinin ona açılacağını söylüyor. Kadın eşi Hatice, çocuk amcasının oğlu Ali” dedi. Afîf yıllar sonra Müslüman oldu ve “O gün inansaydım ikinci kişi ben olurdum” diye hayıflandı.
+P Afîf el-Kindî; Abbas; Hatice; Ali
+K ibnishak 1/137|Afîf'in torunu yoluyla kendi ağzından aktarır.|
+@taliborum|Ebû Tâlib'in onları namazda görmesi|610-613|baslangic|Mekke|afif|tek
+A Ebû Tâlib, yeğeni ile oğlu Ali'yi Mekke vadilerinde gizlice namaz kılarken gördü.
+D “Bu nasıl bir din?” diye sordu. Peygamber “Allah'ın, meleklerinin, elçilerinin ve atamız İbrâhim'in dini” dedi ve onu da çağırdı. Ebû Tâlib “Atalarımın dinini bırakamam, ama ben yaşadıkça sana kimse kötülük yapamaz” cevabını verdi. Ali'ye de “O seni yalnız iyiliğe çağırır, yanından ayrılma” dedi.
+P Ebû Tâlib; Ali
+K ibnhisam 1/246|Üçünün konuşmasını aktarır. İbn İshak haberin kaynağının adını vermez.|
+@sutsagma|İbn Mes'ûd'un koyunları|610-613|baslangic|Mekke|ilkler|coklu
+A Çobanlık yapan genç İbn Mes'ûd ondan süt isteyince “Bana emanet” dedi. Hiç yavrulamamış bir koyundan süt sağıldı.
+D Peygamber ile Ebû Bekir müşriklerden uzaklaşmıştı. İbn Mes'ûd, Ukbe b. Ebû Muayt'ın koyunlarını güdüyordu. Peygamber sütsüz bir koyunun memesini sıvazladı, süt geldi, ikisi de içti. Sonra “Çekil” dedi ve süt kesildi. İbn Mes'ûd bu sözleri öğrenmek isteyince başını okşadı: “Sen öğrenmeye yatkın bir çocuksun.” En büyük Kur'an öğretmenlerinden biri oldu.
+P İbn Mes'ûd; Ebû Bekir; Ukbe b. Ebû Muayt
+K belazuri 11/210|Olayı İbn Mes'ûd'un kendi ağzından aktarır.|
+K bidaye 8/626|Ahmed b. Hanbel'den aktarır, “Sen öğrenmeye yatkın bir çocuksun” sözünü verir.|
+@halidruya|Hâlid b. Saîd'in rüyası|610-613|baslangic|Mekke|sutsagma|coklu
+A Hâlid b. Saîd rüyasında babasının onu ateşe ittiğini, Peygamber'in tuttuğunu gördü ve Müslüman oldu.
+D Rüyayı Ebû Bekir'e anlattı, o da “Bu Allah'ın elçisi, ona uy” dedi. Babası Ebû Uhayha onu buldurup değneğini kırana kadar başına vurdu. “Yiyeceğini keserim” deyince “Beni besleyen Allah” cevabını verdi. Üç gün Mekke sıcağında aç susuz tutuldu, kaçıp gizlendi. Habeşistan'a ikinci göçte ilk yola çıkan oldu.
+P Hâlid b. Saîd; Ebû Uhayha; Ebû Bekir
+K bidaye 4/81|Vâkıdî'den rüyayı ve Ebû Bekir'le konuşmasını aktarır.|
+K ibnsad 4/71|Babasının değneğini ve üç gün susuz bırakılmasını anlatır.|
+@amrabese|Amr b. Abese'nin gelişi|610-613|baslangic|Mekke|ebuzer|coklu
+A Putlara inancını yitiren Amr b. Abese, Mekke'de bir peygamber çıktığını duyup gizlice onu buldu.
+D “Nesin?” diye sordu. “Peygamberim” cevabını alınca neyle gönderildiğini sordu: “Akrabayı gözetmek, putları kırmak ve Allah'ı tek bilmekle.” “Yanında kim var?” “Bir özgür, bir köle.” Bunlar Ebû Bekir ile Bilâl'di. Kalmak istedi, “Şimdi yurduna dön, işimin açığa çıktığını duyunca gel” dendi. Hicretten sonra Medine'ye geldi.
+P Amr b. Abese; Ebû Bekir; Bilâl
+K ibnsad 4/162|Buluşmayı Ukâz'da geçirir.|Yer: Ukâz.
+K taberit 2/315|Amr'ın “Kendimi İslam'ın dörtte biri olarak gördüm” sözünü aktarır, Ebû Zer'in de aynısını söylediğini ekler.|Dördüncü Müslüman: Amr ya da Ebû Zer.
+H Müslim 832|muslim:832|Uzun hadis: “Sana uyuyorum” dedi. “Bugün buna gücün yetmez, yurduna dön, açığa çıktığımı duyunca gel” cevabını aldı.
+@ilkkan|Vadide namaz kılanlara saldırı|610-613|baslangic|Mekke|taliborum|tek
+A Gizlice namaz kılan Müslümanlar bir vadide basıldı. Sa'd b. Ebû Vakkās kendini savunurken bir müşriği yaraladı.
+D Namaz vakti gelince küçük gruplar hâlinde vadilere çekilip gizleniyorlardı. Müşrikler onları görünce alay etti, tartışma kavgaya döndü. Sa'd eline geçen deve çene kemiğiyle birinin başını yardı. İbn İshak bunu “İslam'da dökülen ilk kan” sayar. Erkam'ın evinde toplanmanın bu gibi olaylardan sonra başladığı düşünülür.
+P Sa'd b. Ebû Vakkās
+K ibnhisam 1/263|Kavgayı ve “ilk kan” sözünü verir.|
+K ibnishak 1/147|Aynı anlatımı başka bir öğrenci yoluyla verir.|
+@ebubekirdayak|Ebû Bekir'in Kâbe'de dövülmesi|613-615|baski|Kâbe|<hamza|zayif
+A Ebû Bekir Kâbe'de açıkça konuşma yaptı. Müşrikler onu tanınmaz hâle gelene kadar dövdü.
+D Müslümanlar azdı, Peygamber beklemek istiyordu. Ebû Bekir konuşunca üstlerine saldırdılar. Utbe b. Rebîa yüzüne pabuçla vurdu, burnu yüzünden seçilmez oldu. Kabilesi onu bir örtüyle eve taşıdı ve öleceğini sandı. Akşam kendine gelince ilk sözü “Allah'ın elçisi ne yaptı?” oldu. Onu görene dek yiyip içmemeye ant içti. Annesinin o gün Müslüman olduğu anlatılır.
+P Ebû Bekir; Utbe b. Rebîa; Ümmü'l-Hayr
+K bidaye 4/76|Âişe'den uzun anlatımıyla aktarır.|
+K sami 2/319|Aynı metni aktarır.|
+@ikibagli|Ebû Bekir ile Talha'nın bağlanması|610-615|baski|Mekke|iskence|coklu
+A Nevfel b. Huveylid, Müslüman olan Ebû Bekir ile Talha'yı aynı ipe bağladı.
+D Nevfel “Kureyş'in aslanı” diye anılırdı. İkisinin kabilesi Teym oğulları onları korumadı. Bu yüzden ikisine “birbirine bağlananlar” dendi. Nevfel Bedir'de öldürüldü.
+P Ebû Bekir; Talha; Nevfel b. Huveylid
+K ibnhisam 1/282|Lakabın nedenini ve Nevfel'i Bedir'de Ali'nin öldürdüğünü yazar.|
+K ibnsad 3/161|Teym oğullarının onları korumadığını ekler.|
+@musabev|Mus'ab'ın ailesince hapsedilmesi|613-615|baski|Mekke|erkam|coklu
+A Mekke'nin en iyi giyinen genci Mus'ab b. Umeyr gizlice Müslüman oldu. Ailesi öğrenince onu hapsetti.
+D Zengin annesi ona en ince giysileri giydirirdi, güzel kokusuyla tanınırdı. Erkam'ın evinde inandı ve annesinden gizledi. Osman b. Talha onu namaz kılarken görüp ailesine söyledi. Habeşistan'a göçe kadar kapalı kaldı. Sonra Medine'nin ilk öğretmeni oldu ve Uhud'da kendisini saracak kadar kumaş bulunamadan gömüldü.
+P Mus'ab b. Umeyr; Osman b. Talha
+K ibnsad 3/86|Gençliğini, giyimini ve gizlice inanmasını anlatır.|
+K usd 4/405|Osman b. Talha'nın onu ele verdiğini ve Habeşistan göçüne kadar hapsedildiğini yazar.|
+@osmanbag|Osman'ın amcasınca bağlanması|610-613|baski|Mekke|ikibagli|coklu
+A Osman b. Affân Müslüman olunca amcası Hakem onu bağladı ve dininden dönmesini istedi.
+D Osman, Talha ile birlikte Zübeyr'in ardından gelip inanmıştı. Suriye yolunda yarı uykudayken bir sesin “Ahmed Mekke'de çıktı” dediğini anlatırdı. Hakem “Atalarının dinini yeni bir din için mi bırakıyorsun? Vazgeçene kadar çözmem” dedi. Kararlılığını görünce bıraktı. Annesi de küsüp bir yıl kardeşinin evinde kaldı, sonra umudunu kesip döndü.
+P Osman; Hakem b. Ebü'l-Âs
+K ibnsad 3/40|Vâkıdî'den, Osman'ın yolda duyduğu sesi ve Müslüman oluşunu aktarır.|
+K belazuri 5/482|Hakem'in onu bağlayıp sonunda bıraktığını, annesi Ervâ'nın oğlu dönene kadar onunla yiyip içmemeye ant içtiğini yazar.|
+@husayn|“Kaç tanrıya tapıyorsun?” sorusu|613-622|baski|Mekke|utbe|tartismali
+A Kureyş, saygı duyulan yaşlı Husayn'ı onunla konuşmaya gönderdi. Konuşma Husayn'ın kendi inancını sorgulamasıyla bitti.
+D Peygamber “Bugün kaç tanrıya tapıyorsun?” diye sordu. “Yedi. Altısı yerde, biri gökte.” “Umudunu ve korkunu hangisine bağlıyorsun?” “Göktekine.” Ona, Müslüman olursa iki söz öğreteceğini söyledi. Husayn'ın oğlu İmrân tanınmış sahâbîlerdendir. Babanın Müslüman olup olmadığı tartışılır.
+P Husayn b. Ubeyd; İmrân b. Husayn
+K usd 1/504|Soruyu ve cevabı Tirmizî zinciriyle İmrân'dan aktarır.|
+K isabe 2/87|Müşrik olarak öldüğünü söyleyen rivayeti ve Müslüman olduğunu doğru bulan Taberânî'yi yan yana verir.|Sonu: müşrik öldü ya da Müslüman oldu.
+H Tirmizî 3483|tirmidhi:3483|“Umudunu ve korkunu hangisine bağlıyorsun?” “Göktekine” dedi.
+@agac|Yaralıyken ağacın yanına gelmesi|613-622|baski|Mekke|iskembe|coklu
+A Mekkeliler onu dövüp kana bulamıştı, üzgün oturuyordu. Cebrâil ona bir işaret gösterdi.
+D Enes'in anlattığına göre “Bana şunu şunu yaptılar” dedi. Cebrâil “Sana bir işaret göstereyim mi?” diye sordu ve vadinin ötesindeki ağacı çağırmasını söyledi. Ağaç gelip önünde durdu, “Dön” deyince yerine gitti. “Bu bana yeter” dedi.
+P Cebrâil
+K beyhaki 2/154|Enes'ten aktarır. Olayı Mekke'nin dışında geçirir.|
+K fakihi 4/28|Aynı haberi verir.|
+H İbn Mâce 4028|ibnmajah:4028|Kan içinde üzgün otururken ağaç yanına geldi ve geri döndü. “Bu bana yeter” dedi.
+@ebuselemehimaye|Ebû Seleme'nin dayısına sığınması|615-616|baski|Mekke|osmanhimaye|tek
+A Habeşistan'dan dönen Ebû Seleme, dayısı Ebû Tâlib'in korumasına girdi. Kabilesi buna karşı çıktı.
+D Mahzûm oğulları “Yeğenin Muhammed'i koruyorsun, bizim adamımızı niçin koruyorsun?” dedi. Ebû Tâlib “O kız kardeşimin oğlu. Onu korumazsam kardeşimin oğlunu da korumam” diye karşılık verdi. Beklenmedik biçimde Ebû Leheb araya girdi: “Bu yaşlı adamın üstüne çok geldiniz. Bırakmazsanız ben de onun yanında dururum.” Mahzûmlular çekildi. Ebû Tâlib kardeşini kazanmak için ona şiir söyledi, sonuç vermedi.
+P Ebû Seleme; Ebû Tâlib; Ebû Leheb
+K ibnhisam 1/371|Konuşmaları ve Ebû Leheb'in çıkışını Ebû Seleme'nin ailesinden aktarır.|
+@necasikole|Necâşî'nin çocukken satılması|Göçten önce, yılı bilinmiyor|once|Habeşistan|hanifler|tek
+A Müslümanları koruyacak olan Necâşî, gençliğinde babası öldürülüp köle diye satılmıştı. Sonra tahta geri çağrıldı.
+D Habeşliler babasını öldürüp on iki oğlu olan amcasını kral yaptı. Zeki olan genç amcasının gözüne girince korkup onu bir tüccara sattırdılar. Amcası ölüp oğulları işe yaramaz çıkınca peşinden gidip onu geri getirdiler. Tüccar parasını istedi, genç kral hakkını verdirdi. Âişe, Necâşî'nin “Allah bana ülkemi geri verirken rüşvet almadı ki ben alayım” sözünü bu olayla açıklar.
+P Necâşî
+K ibnhisam 1/339|Zührî ile Urve yoluyla Âişe'den aktarır.|
+K bidaye 4/187|Aynı anlatımı İbn İshak'tan verir.|
+@necasisavas|Necâşî'ye karşı ayaklanma|616 dolayları|baski|Habeşistan|habeselci|tek
+A Müslümanlar Habeşistan'dayken Necâşî'ye karşı bir başkaldırı oldu. Göç edenler onun kazanması için dua etti.
+D Ümmü Seleme “Hakkımızı onun gibi tanımayan biri gelir diye hiç bu kadar üzülmemiştik” der. İki ordu Nil'in ötesinde karşılaştı. Haber getirmek için en gençleri Zübeyr gönüllü oldu; şişirilmiş bir tulumla karşıya yüzdü. Dönerken uzaktan giysisini sallayıp “Müjde, Necâşî kazandı!” diye bağırdı.
+P Necâşî; Zübeyr; Ümmü Seleme
+K ibnhisam 1/338|Ümmü Seleme'den aktarır.|
+K ibnishak 1/216|Zübeyr'in müjdesini ayrıntısıyla verir.|
+@asa|Şair A'şâ'nın yoldan çevrilmesi|613-628|baski|Mekke|tufeyl|tartismali
+A Ünlü şair A'şâ, övgü şiiriyle Müslüman olmaya geliyordu. Kureyşliler onu içki yasağını söyleyerek geri döndürdü.
+D Yolda “Zinayı yasaklıyor” dediler, “Benim ondan isteğim kalmadı” dedi. “İçkiyi de yasaklıyor” deyince duraksadı: “Ona hâlâ gönlüm var. Bu yıl kanana kadar içip gelecek yıl gelirim.” O yıl öldü ve bir daha gelemedi. İbn Hişâm olayı Mekke'ye koyar, oysa içki Medine'de yasaklandı. Bu yüzden zamanı tartışılır.
+P A'şâ
+K ibnhisam 1/388|Şiirini ve yolda çevrilmesini verir.|
+K bidaye 4/253|İbn Hişâm'dan aktarır ve yerini tartışır.|
+@aslan|Uteybe'nin aslana yem olması|613-619|baski|Suriye yolu|kizlar|coklu
+A Ebû Leheb'in oğullarından biri ona hakaret etti. Ardından Suriye yolunda bir aslanın onu öldürdüğü anlatılır.
+D Necm suresini duyunca “Yıldızın Rabbini inkâr ettim” dedi. Peygamber “Allah'ım, ona yarattıklarından birini gönder” diye beddua etti. Havran'da kervandakiler uyurken aslan onları tek tek kokladı ve onu buldu. Ölürken “Muhammed insanların en doğru sözlüsüdür demedim mi?” dediği aktarılır. Oğlanın adı kaynaklarda Uteybe ya da Utbe diye geçer.
+P Uteybe b. Ebû Leheb; Ebû Leheb
+K belazuri 4/303|Bedduayı, Havran'daki aslanı ve son sözünü anlatır.|Ad: burada Uteybe, aynı eserin 1/131 sayfasında Utbe.
+K isabe 6/527|Olayı kervanda bulunan Hebbâr b. Esved'e bağlar. Aslanın uyuyanları tek tek kokladığını söyler.|Ad: Utbe.
