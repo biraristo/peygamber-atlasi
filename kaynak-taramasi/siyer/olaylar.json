@@ -3,8 +3,7 @@
 "okuma": {
 "metin": "olayın geçtiği bölüm baştan sona okundu",
 "kismi": "eserdeki ilgili parça okundu",
-"ikincil": "başka eserden aktarıldı",
-"eslesme": "OKUNMADI. Metin karşılaştırması, olayın geçtiği yerde \"ayni\" alanındaki eserle ortak cümleler taşıdığını gösterdi; okunmuş eser ya da ayrı tanık sayılmaz. \"ne\" bu yüzden boştur, \"kok\" yalnız ad o sayfa çevresinde geçiyorsa yazılır"
+"ikincil": "başka eserden aktarıldı"
 },
 "metin": "OpenITI arşivi; cilt ve sayfa oradaki baskının numarasıdır",
 "bagli": "bu eserin metni, adı verilen eserle ortak cümleler taşır; ayrı bir tanık sayılmaz"
@@ -21008,7 +21007,7 @@
 "eser": "ibnsad",
 "yer": "2/65",
 "ne": "Rebîülâhir 6'da on kişi gider, yüz kişi çevrelerini sarar. Yer Medine'ye yirmi dört mildir.",
-"ayrilik": "Tarih: Rebîülâhir.",
+"ayrilik": "İbn Sa'd ayı Rebîülâhir verir, İbnü'l-Esîr Rebîülevvel. İbn Sa'd'da önce Muhammed b. Mesleme gider.",
 "okuma": "kismi",
 "kok": ""
 },
@@ -21016,80 +21015,80 @@
 "eser": "ibnhibbans",
 "yer": "1/270",
 "ne": "Önce Ebû Ubeyde'nin gittiğini yazar.",
-"ayrilik": "Sıra: önce Ebû Ubeyde.",
+"ayrilik": "İbn Hibbân önce Ebû Ubeyde'yi gönderir. İbn Sa'd'a göre o, öldürülen on kişinin ardından gitti.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "kivam",
 "yer": "2/529",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhibbans",
-"kok": ""
+"ne": "Ebû Ubeyde'nin kırk kişiyle akşam namazından sonra çıkıp sabaha karşı vardığını yazar. Sonra giden on kişiden yalnız Muhammed b. Mesleme yaralı kurtulur.",
+"ayrilik": "Sırayı İbn Hibbân gibi verir, İbn Sa'd'da Muhammed b. Mesleme önce gider.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhibbans"
 },
 {
 "eser": "muntazam",
 "yer": "3/254",
-"ne": "",
+"ne": "Muhammed b. Mesleme'yi yaralı hâlde bir Müslümanın Medine'ye taşıdığını yazar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsad",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsad"
 },
 {
 "eser": "kamil",
 "yer": "2/87",
 "ne": "Rebîülevvel'e koyar.",
-"ayrilik": "Tarih: Rebîülevvel.",
+"ayrilik": "İbnü'l-Esîr ayı Rebîülevvel verir, İbn Sa'd Rebîülâhir.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "nuveyri",
 "yer": "17/204",
-"ne": "",
+"ne": "Birliği altıncı yılın Rebîülâhir ayına koyar, on kişinin yüz kişiyle çevrildiğini yazar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsad",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsad"
 },
 {
 "eser": "seyyidunnas",
 "yer": "2/142",
-"ne": "",
+"ne": "Seferi Rebîülâhir ayına koyar. Ölülerin yerine kırk kişiyle Ebû Ubeyde gönderilir.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsad",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsad"
 },
 {
 "eser": "imta",
 "yer": "1/266",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsad",
-"kok": ""
+"ne": "On kişinin uykuda kuşatıldığını, okla savaştıktan sonra mızraklarla öldürüldüğünü yazar.",
+"ayrilik": "Ayı Rebîülevvel verir, İbn Sa'd Rebîülâhir.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsad"
 },
 {
 "eser": "mevahib",
 "yer": "1/306",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsad",
-"kok": ""
+"ne": "Yalnız Muhammed b. Mesleme'nin kurtulduğunu, Ebû Ubeyde'nin Rebîülâhir'de ölülerin yerine gittiğini yazar.",
+"ayrilik": "İlk birliği Rebîülevvel'e koyar, İbn Sa'd Rebîülâhir der.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsad"
 },
 {
 "eser": "zurkani",
 "yer": "3/121",
-"ne": "",
+"ne": "Ok atışmasını, Muhammed b. Mesleme'nin yaralı düştüğünü ve Müslümanların giysilerinin soyulduğunu aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsad",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsad"
 }
 ],
 "zeydseri": [
@@ -21128,29 +21127,29 @@
 {
 "eser": "kivam",
 "yer": "2/530",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhibbans",
-"kok": ""
+"ne": "Zeyd'in seferlerini Cemûm, Taraf, Hismâ ve Îs diye sıralar. Taraf'ta bedevîler Peygamber geliyor sanıp kaçar, yirmi deve alınır.",
+"ayrilik": "Îs seferini Hismâ'dan sonra anlatır, Vâkıdî önce koyar.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhibbans"
 },
 {
 "eser": "kamil",
 "yer": "2/88",
-"ne": "",
+"ne": "Cemûm'da yer gösteren kadınla tutsak eşinin serbest bırakıldığını, Îs'te Ebü'l-Âs'ın mallarının alındığını yazar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "taberit",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "taberit"
 },
 {
 "eser": "zehebi",
 "yer": "1/236",
-"ne": "",
+"ne": "Cemûm'daki kadını ve eşini, Taraf'ta alınan yirmi deveyi ve Îs seferini kısaca verir. Taraf seferi dört gece sürer.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "taberit",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "taberit"
 },
 {
 "eser": "isabe",
@@ -21166,24 +21165,24 @@
 "eser": "vakidi",
 "yer": "2/553",
 "ne": "Ebü'l-Âs'ı Îs'te alınan esirler arasında sayar.",
-"ayrilik": "Esir alınmıştır.",
+"ayrilik": "Vâkıdî'nin kitabında Ebü'l-Âs Îs'te tutsak alınır. İbn Abdülber'e göre kaçar ve Medine'ye gece kendisi gelir.",
 "okuma": "kismi",
 "kok": "Vâkıdî"
 },
 {
 "eser": "ibnsad",
 "yer": "2/67",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "muntazam",
-"kok": ""
+"ne": "Zeyd'in yüz yetmiş atlıyla Şam'dan dönen kervanı aldığını yazar. Peygamber, Zeyneb'in koruma sözünü önceden bilmediğini söyler ve malları geri verir.",
+"ayrilik": "Ebü'l-Âs burada tutsaklar arasındadır, başka haberlerde kaçıp gelir.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "muntazam"
 },
 {
 "eser": "istiab",
 "yer": "4/1702",
 "ne": "Kaçıp gece Zeyneb'in yanına geldiğini yazar.",
-"ayrilik": "Kaçıp kendisi gelmiştir.",
+"ayrilik": "İbn Abdülber'e göre Ebü'l-Âs kaçıp kendisi gelir. Vâkıdî ile İbn Sa'd onu tutsaklar arasında sayar.",
 "okuma": "kismi",
 "kok": ""
 },
@@ -21198,38 +21197,38 @@
 {
 "eser": "usd",
 "yer": "5/185",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "istiab",
-"kok": ""
+"ne": "Ebü'l-Âs'ın kaçıp gece Zeyneb'in yanına geldiğini, Zeyneb'in sabah namazından sonra onu koruduğunu duyurduğunu aktarır.",
+"ayrilik": "Bu anlatımda tutsak değildir, İbn Sa'd'da tutsaktır.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "istiab"
 },
 {
 "eser": "nuveyri",
 "yer": "17/206",
-"ne": "",
+"ne": "Kervanın alınışını, Safvân'a ait gümüşü ve Zeyneb'in onu korumasını aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "muntazam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "muntazam"
 },
 {
 "eser": "seyyidunnas",
 "yer": "2/145",
-"ne": "",
+"ne": "Seferi altıncı yılın Cemâziyelevvel ayına koyar ve Zeyneb'in korumasını aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "muntazam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "muntazam"
 },
 {
 "eser": "sami",
 "yer": "11/31",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "vakidi",
-"kok": "Vâkıdî"
+"ne": "Ebü'l-Âs'ın seher vakti Zeyneb'e sığındığını, Zeyneb'in kapısında durup yüksek sesle duyurduğunu Vâkıdî'den aktarır.",
+"ayrilik": "Bu anlatımda Medine'ye kendisi gelir, İbn Sa'd'da tutsak getirilir.",
+"okuma": "kismi",
+"kok": "Vâkıdî",
+"bagli": "vakidi"
 }
 ],
 "ummukirfe": [
@@ -21252,20 +21251,20 @@
 {
 "eser": "taberit",
 "yer": "2/643",
-"ne": "",
+"ne": "Zeyd'in ilk seferde yaralanınca öç almaya yemin ettiğini, iyileşince Vâdilkurâ'ya gönderildiğini aktarır. Yaşlı kadın iki deveye bağlanarak öldürülür, kızı Seleme b. Ekva'ın payına düşer.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "suheyli",
 "yer": "7/477",
-"ne": "",
+"ne": "Zeyd'in yeminini, seferi ve kadınla kızının tutsak alınışını İbn İshak'tan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "kamil",
@@ -21278,11 +21277,11 @@
 {
 "eser": "seyyidunnas",
 "yer": "2/147",
-"ne": "",
+"ne": "Kadının iki deveye bağlanarak öldürüldüğünü, kızının soylu bir aileden sayıldığını aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 }
 ],
 "useyr": [
@@ -21298,7 +21297,7 @@
 "eser": "ibnhisam",
 "yer": "2/618",
 "ne": "Adını Yüseyr diye verir.",
-"ayrilik": "Ad: Yüseyr ya da Üseyr.",
+"ayrilik": "Adı eserlerde Yüseyr ya da Üseyr diye geçer.",
 "okuma": "kismi",
 "kok": "İbn İshak"
 },
@@ -21321,65 +21320,65 @@
 {
 "eser": "ilam",
 "yer": "1/210",
-"ne": "",
+"ne": "Yolda pişman olan Yüseyr'in Abdullah b. Üneys'in kılıcına uzandığını, Abdullah'ın onu vurduğunu, kendisinin de başından yaralandığını aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "beyhaki",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "beyhaki"
 },
 {
 "eser": "suheyli",
 "yer": "7/478",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"ne": "Abdullah b. Revâha'nın Hayber'e iki kez gittiğini, birinde Yüseyr'in öldürüldüğünü İbn İshak'tan aktarır.",
+"ayrilik": "Babasının adı Rizâm ya da Râzim diye okunur.",
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "muntazam",
 "yer": "3/262",
-"ne": "",
+"ne": "Ebû Râfi'in öldürülmesinden sonra Yahudilerin onu başa geçirdiğini, onun Gatafân'ı topladığını yazar. Önce üç kişi gizlice bilgi toplamaya gider.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsad",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsad"
 },
 {
 "eser": "iktifa",
 "yer": "1/573",
-"ne": "",
+"ne": "“Peygamber'e gelirsen seni görevlendirir ve ağırlar” sözüyle yola çıkarıldığını İbn İshak'tan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhisam"
 },
 {
 "eser": "zad",
 "yer": "3/318",
-"ne": "",
+"ne": "Hayber'e altı mil kala pişman olduğunu ve öldürüldüğünü yazar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "beyhaki",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "beyhaki"
 },
 {
 "eser": "bidaye",
 "yer": "6/358",
-"ne": "",
+"ne": "Otuz kişilik birliği ve yolda olanları Mûsâ b. Ukbe yoluyla Zührî'den aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "beyhaki",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "beyhaki"
 },
 {
 "eser": "hamis",
 "yer": "2/15",
-"ne": "",
+"ne": "Yanındaki Yahudilerden yalnız birinin kurtulduğunu, Müslümanlardan ölen olmadığını yazar. Peygamber “Allah sizi zalimlerden kurtardı” der.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhisam"
 }
 ],
 "sumame": [
@@ -21394,20 +21393,20 @@
 {
 "eser": "seyyidunnas",
 "yer": "2/112",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "beyhaki",
-"kok": ""
+"ne": "Peygamber'in “Neyin var Sümâme?” sorusuna “Öldürürsen kanı aranan birini öldürürsün, iyilik edersen değer bilene edersin” yanıtını Müslim'den aktarır.",
+"ayrilik": "Hâkim olayı altıncı yılın Muharrem ayına koyar.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "beyhaki"
 },
 {
 "eser": "zehebi",
 "yer": "1/234",
-"ne": "",
+"ne": "Sorunun günlerce yinelendiğini ve sonunda serbest bırakıldığını aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "beyhaki",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "beyhaki"
 },
 {
 "eser": "zad",
@@ -21420,20 +21419,20 @@
 {
 "eser": "bidaye",
 "yer": "7/252",
-"ne": "",
+"ne": "Serbest bırakılınca yakındaki hurmalıkta yıkanıp mescide döndüğünü aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "beyhaki",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "beyhaki"
 },
 {
 "eser": "isabe",
 "yer": "1/411",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "beyhaki",
-"kok": ""
+"ne": "Sümâme'nin umreye gidip “Peygamber izin vermedikçe size Yemâme'den bir buğday tanesi gelmeyecek” dediğini aktarır.",
+"ayrilik": "İbn İshak'ın haberinde önceden Peygamber'i öldürmek istemişti.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "beyhaki"
 }
 ],
 "ureyne": [
@@ -21449,53 +21448,53 @@
 "eser": "ibnhisam",
 "yer": "2/641",
 "ne": "Olayı Zû Kared seferinin dönüşüne koyar.",
-"ayrilik": "Zaman: Zû Kared dönüşü.",
+"ayrilik": "İbn Hişâm olayı Zû Kared seferinin dönüşüne koyar. İbn Sa'd altıncı yılın Şevval ayını verir.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "ibnsad",
 "yer": "2/71",
-"ne": "",
+"ne": "Sekiz kişinin Medine havasından hastalanıp Kubâ yakınındaki develere gönderildiğini, iyileşince çoban Yesâr'ı elini ayağını kesip öldürdüklerini yazar. Olay altıncı yılın Şevval ayındadır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "vakidi",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "vakidi"
 },
 {
 "eser": "belazuri",
 "yer": "1/378",
 "ne": "Şevval'e koyar, kabile için Ureyne de Ukl de dendiğini yazar.",
-"ayrilik": "Kabile: Ureyne ya da Ukl.",
+"ayrilik": "Kabilenin adı Ureyne ya da Ukl diye geçer.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "suheyli",
 "yer": "7/504",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": ""
+"ne": "Peygamber'in onlara develerin sütünü ve idrarını önerdiğini, Kürz'ün onları yakaladığını ve verilen cezayı aktarır.",
+"ayrilik": "Bu anlatımda olay Zû Kared dönüşündedir, İbn Sa'd Şevval ayını verir.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhisam"
 },
 {
 "eser": "nuveyri",
 "yer": "17/213",
-"ne": "",
+"ne": "Olayı Kürz b. Câbir'in seferi olarak, İbn Sa'd'ın sırasıyla aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "vakidi",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "vakidi"
 },
 {
 "eser": "bidaye",
 "yer": "8/22",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": ""
+"ne": "İbn İshak'taki kişilerin, Enes'in anlattığı sekiz kişiyle aynı olduğunu düşünür.",
+"ayrilik": "Kabile Enes'in haberinde Ukl ya da Ureyne'dir, İbn İshak Becîle der.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhisam"
 },
 {
 "eser": "muktefa",
@@ -21508,11 +21507,11 @@
 {
 "eser": "imta",
 "yer": "1/273",
-"ne": "",
+"ne": "Eşekle geçen bir kadının Yesâr'ı bir ağacın altında bulduğunu, halkının onu Kubâ'ya ölü olarak getirdiğini yazar. Peşlerinden yirmi atlı gider.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "vakidi",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "vakidi"
 }
 ],
 "hudeybiye": [
@@ -21861,20 +21860,20 @@
 {
 "eser": "taberit",
 "yer": "2/639",
-"ne": "",
+"ne": "Peygamber'in “Yanında adamları olsa savaş ateşi yakar” sözünü duyan Mekke'deki Müslümanların Îs'e kaçıp ona katıldığını aktarır. Ebû Cendel de gelir, sayıları yetmişe yaklaşır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "suheyli",
 "yer": "6/470",
-"ne": "",
+"ne": "Ebû Basîr'in “Dinimden döndürülmekten korktum” dediğini ve Îs'te Kureyş yolunu kestiklerini aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "muntazam",
@@ -21888,27 +21887,27 @@
 "eser": "usd",
 "yer": "5/36",
 "ne": "Yanında altmış yetmiş Müslümanın toplandığını yazar.",
-"ayrilik": "Sayı: 60-70.",
+"ayrilik": "İbnü'l-Esîr yanındakileri altmış yetmiş kişi sayar. İbn İshak yetmişe yakın der.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "seyyidunnas",
 "yer": "2/170",
-"ne": "",
+"ne": "Ebû Basîr'in sözünü, Peygamber'in yanıtını ve Îs'te toplanan yetmişe yakın kişiyi aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "hamis",
 "yer": "2/25",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": ""
+"ne": "Peygamber'in sözünü Mekke'deki Müslümanlara onunla birleşmeleri için bir işaret sayar.",
+"ayrilik": "Mûsâ b. Ukbe'ye göre Ebû Cendel yetmiş atlıyla kendisi kaçıp gelir.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhisam"
 }
 ],
 "mektup": [
@@ -21916,18 +21915,18 @@
 "eser": "belazuri",
 "yer": "1/531",
 "ne": "Yedinci yılı daha sağlam bulur, altı diyenleri de anar.",
-"ayrilik": "Tarih: 7 ya da 6.",
+"ayrilik": "Mektuplar için yedinci yıl da altıncı yıl da denir. Belâzürî yedinciyi sağlam bulur.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "taberit",
 "yer": "2/644",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "belazuri",
-"kok": ""
+"ne": "Altı elçinin altıncı yılın Zilhicce ayında yola çıktığını, kimin hangi hükümdara gittiğini sayar.",
+"ayrilik": "Belâzürî yedinci yılı daha sağlam bulur.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "belazuri"
 },
 {
 "eser": "muntazam",
@@ -21949,7 +21948,7 @@
 "eser": "nuveyri",
 "yer": "18/156",
 "ne": "Dimyâtî'den on bir elçi sayar.",
-"ayrilik": "Elçi sayısı: 11.",
+"ayrilik": "Dimyâtî elçileri on bir kişi sayar, Taberî'nin aktardığı listede altı kişi vardır.",
 "okuma": "kismi",
 "kok": ""
 }
@@ -22028,7 +22027,7 @@
 "eser": "ibnsad",
 "yer": "2/85",
 "ne": "Ali'nin çarpışmadan önce söylediği dizeyi verir.",
-"ayrilik": "Öldüren: Ali.",
+"ayrilik": "İbn Sa'd'a göre Merhab'ı Ali öldürdü. İbn İshak Muhammed b. Mesleme'yi anar.",
 "okuma": "kismi",
 "kok": ""
 },
@@ -22036,7 +22035,7 @@
 "eser": "yakubi",
 "yer": "2/56",
 "ne": "Ali'nin Merhab'ı öldürdüğünü ve dört arşınlık taş kale kapısını söküp attığını yazar.",
-"ayrilik": "Öldüren: Ali.",
+"ayrilik": "Ya'kūbî öldüren olarak Ali'yi verir, İbn İshak Muhammed b. Mesleme'yi.",
 "okuma": "kismi",
 "kok": ""
 },
@@ -22044,7 +22043,7 @@
 "eser": "bed",
 "yer": "4/226",
 "ne": "Hadisçilere göre Merhab'ı Muhammed b. Mesleme'nin, Şiîlere göre Ali'nin öldürdüğünü yazar. Kapıyı tek başına söktüğü öyküsünü masalcılara bağlar.",
-"ayrilik": "Öldüren: Muhammed b. Mesleme ya da Ali.",
+"ayrilik": "Merhab'ı öldüren için iki söz vardır: Muhammed b. Mesleme ya da Ali.",
 "okuma": "kismi",
 "kok": ""
 },
@@ -22059,35 +22058,35 @@
 {
 "eser": "ibnabdilber",
 "yer": "1/200",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsad",
-"kok": ""
+"ne": "Âmir b. Ekva'ın kendi kılıcıyla yaralanıp öldüğünü, ardından Ali'nin gözleri iyileştirilip sancağı aldığını Seleme'den aktarır. Merhab ile Ali karşılıklı dizeler söyler.",
+"ayrilik": "Bu haberde öldüren Ali'dir, İbn İshak'ta Muhammed b. Mesleme.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsad"
 },
 {
 "eser": "istiab",
 "yer": "2/787",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsad",
-"kok": ""
+"ne": "Âmir için “Yaptığı boşa gitti” denince Peygamber'in “Ona iki kat ödül var” dediğini aktarır. Sonra Ali Merhab'ın karşısına çıkar.",
+"ayrilik": "Bu haberde öldüren Ali'dir, İbn İshak'ta Muhammed b. Mesleme.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsad"
 },
 {
 "eser": "muntazam",
 "yer": "3/296",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsad",
-"kok": ""
+"ne": "Ali'nin Merhab'ın başını yardığını ve kalenin onun eliyle alındığını Seleme'den aktarır.",
+"ayrilik": "Bu haberde öldüren Ali'dir, İbn İshak'ta Muhammed b. Mesleme.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsad"
 },
 {
 "eser": "isabe",
 "yer": "4/567",
 "ne": "Kapı öyküsünün yetmiş kişili biçimini aktaran yolda güvenilmez bir kişi olduğunu yazar.",
-"ayrilik": "Kapı rivayeti zayıf.",
+"ayrilik": "İbn Hacer kapının söküldüğü öyküsünün bu yolunu zayıf bulur.",
 "okuma": "kismi",
 "kok": ""
 }
@@ -22105,24 +22104,24 @@
 "eser": "yakubi",
 "yer": "2/56",
 "ne": "Zeyneb'i Merhab'ın kız kardeşi diye anar.",
-"ayrilik": "Akrabalığı: kız kardeşi.",
+"ayrilik": "Ya'kūbî Zeyneb'i Merhab'ın kız kardeşi sayar, Beyhakī'nin haberi kardeşinin kızı.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "taberit",
 "yer": "3/15",
-"ne": "",
+"ne": "Zeyneb'in “Koyunun neresini sever?” diye sorup zehri en çok kola koyduğunu aktarır. Peygamber lokmayı yutmaz, Bişr b. Berâ yutar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "ibnhibbans",
 "yer": "1/305",
 "ne": "Kadının “Kralsan kurtulurduk, peygambersen haber alırdın” dediğini, Peygamber'in onu bıraktığını yazar.",
-"ayrilik": "Bağışlandı.",
+"ayrilik": "İbn Hibbân'a göre kadın bağışlandı. Bişr ölünce öldürüldüğünü söyleyenler de vardır.",
 "okuma": "kismi",
 "kok": ""
 },
@@ -22130,7 +22129,7 @@
 "eser": "beyhaki",
 "yer": "4/263",
 "ne": "Zeyneb'i Merhab'ın kardeşinin kızı diye anar, eti Safiyye'ye armağan olarak getirdiğini yazar.",
-"ayrilik": "Akrabalığı: yeğeni.",
+"ayrilik": "Bu haberde Zeyneb Merhab'ın kardeşinin kızıdır, Ya'kūbî'de kız kardeşi.",
 "okuma": "kismi",
 "kok": ""
 },
@@ -22138,7 +22137,7 @@
 "eser": "ibnabdilber",
 "yer": "1/204",
 "ne": "Peygamber'in onu öldürmediğini yazar.",
-"ayrilik": "Bağışlandı.",
+"ayrilik": "İbn Abdülber'e göre kadın öldürülmedi. Bişr'e karşılık öldürüldüğünü yazan eserler de vardır.",
 "okuma": "kismi",
 "kok": ""
 },
@@ -22146,44 +22145,44 @@
 "eser": "suheyli",
 "yer": "6/571",
 "ne": "Peygamber'in kadını bağışladığı rivayeti ile öldürttüğü rivayetini yan yana verir.",
-"ayrilik": "Bağışlandı ya da öldürüldü.",
+"ayrilik": "Kadının bağışlandığını söyleyen haber de öldürüldüğünü söyleyen haber de vardır.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "kamil",
 "yer": "2/100",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": ""
+"ne": "Kadının “Peygambersen haber alırsın, kralsan senden kurtuluruz” dediğini, bağışlandığını ve Bişr'in öldüğünü yazar.",
+"ayrilik": "Bişr'e karşılık öldürüldüğünü yazan eserler de vardır.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhisam"
 },
 {
 "eser": "iktifa",
 "yer": "1/482",
-"ne": "",
+"ne": "Zehrin kola konduğunu İbn İshak'tan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhisam"
 },
 {
 "eser": "fusul",
 "yer": "1/168",
 "ne": "Bişr ölünce kadının ona karşılık öldürüldüğünü yazar.",
-"ayrilik": "Bişr'e karşılık öldürüldü.",
+"ayrilik": "İbn Kesîr burada kadının Bişr'e karşılık öldürüldüğünü yazar. İbn Hibbân ve başkaları bağışlandığını söyler.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "bidaye",
 "yer": "6/329",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "beyhaki",
-"kok": ""
+"ne": "Etin Safiyye'ye armağan olarak getirildiğini, Peygamber lokmayı yutunca Bişr'in de yuttuğunu aktarır.",
+"ayrilik": "Bu haberde Peygamber de lokmayı yutar, İbn İshak'ta tükürür. Kadın Merhab'ın kardeşinin kızıdır.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "beyhaki"
 }
 ],
 "safiyye": [
@@ -22206,20 +22205,20 @@
 {
 "eser": "ibnabdilber",
 "yer": "1/197",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhazm",
-"kok": ""
+"ne": "Safiyye'nin önce Dihye'ye verildiğini, sonra yedi baş karşılığında geri alındığını, azat edilmesinin mehri sayıldığını yazar.",
+"ayrilik": "İbn Hazm'ın metninde karşılık dokuz baştır.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhazm"
 },
 {
 "eser": "seyyidunnas",
 "yer": "2/175",
-"ne": "",
+"ne": "Safiyye'nin iki amca kızıyla tutsak alındığını yazar. Azat edilmenin mehir sayılması Peygamber'e özel mi, fıkıhçılar bunda ayrılır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhazm",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhazm"
 },
 {
 "eser": "zad",
@@ -22363,38 +22362,38 @@
 {
 "eser": "zehebi",
 "yer": "1/295",
-"ne": "",
+"ne": "Abbas'ın sevinçten haberi getiren köleyi alnından öpüp azat ettiğini, Haccâc'ın “Üç gün gizle” dediğini aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "fesevi",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "fesevi"
 },
 {
 "eser": "zad",
 "yer": "3/300",
-"ne": "",
+"ne": "Haccâc'ın malını toplamak için dilediğini söyleme izni aldığını Abbas'a açıkladığını aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "fesevi",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "fesevi"
 },
 {
 "eser": "sami",
 "yer": "11/97",
-"ne": "",
+"ne": "Peygamber'in Safiyye'ye azat edilip eşi olmak ya da ailesine dönmek arasında seçim sunduğunu, Haccâc'ın bunu Abbas'a anlattığını aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "fesevi",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "fesevi"
 },
 {
 "eser": "halebi",
 "yer": "2/764",
-"ne": "",
+"ne": "Abbas'ın üç gün sonra Haccâc'ın eşine gidip kocasını sorduğunu aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "fesevi",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "fesevi"
 }
 ],
 "serriye7": [
@@ -22409,11 +22408,11 @@
 {
 "eser": "ibnsad",
 "yer": "2/90",
-"ne": "",
+"ne": "Ömer'in otuz kişi ve Hilâlli bir kılavuzla Türebe'ye gittiğini, gece yürüyüp gündüz gizlendiğini, kimseyi bulamadan döndüğünü yazar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "mevahib",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "mevahib"
 },
 {
 "eser": "belazuri",
@@ -22434,37 +22433,37 @@
 {
 "eser": "muntazam",
 "yer": "3/301",
-"ne": "",
+"ne": "Ömer'in Türebe seferini Şaban ayına koyar, Hevâzin'in haber alıp kaçtığını yazar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "nuveyri",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "nuveyri"
 },
 {
 "eser": "kamil",
 "yer": "2/104",
-"ne": "",
+"ne": "Ömer'in seferini ve Beşîr b. Sa'd'ın Fedek'te arkadaşlarını yitirip ölülerin arasından yaralı döndüğünü yazar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "taberit",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "taberit"
 },
 {
 "eser": "nuveyri",
 "yer": "17/270",
 "ne": "Ebû Bekir'in Kilâb üzerine gittiğini yazar.",
-"ayrilik": "Ebû Bekir'in hedefi: Kilâb.",
+"ayrilik": "Nüveyrî Ebû Bekir'in Kilâb üzerine gittiğini yazar. Kastallânî Müslim'e dayanarak Fezâre'yi doğru bulur.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "seyyidunnas",
 "yer": "2/188",
-"ne": "",
+"ne": "Ömer'in Türebe seferini İbn Sa'd'dan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "mevahib",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "mevahib"
 },
 {
 "eser": "imta",
@@ -22478,27 +22477,27 @@
 "eser": "mevahib",
 "yer": "1/352",
 "ne": "Ebû Bekir'in hedefi için Kilâb ve Fezâre diyenleri verir, Müslim'e dayanarak Fezâre'yi doğru sayar.",
-"ayrilik": "Ebû Bekir'in hedefi: Fezâre.",
+"ayrilik": "Ebû Bekir'in üzerine gittiği topluluk için Kilâb da Fezâre de denir. Kastallânî Fezâre'yi seçer.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "sami",
 "yer": "6/130",
-"ne": "",
+"ne": "Ömer'in Türebe seferini Vâkıdî ile İbn Sa'd'dan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "mevahib",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "mevahib"
 },
 {
 "eser": "zurkani",
 "yer": "3/304",
-"ne": "",
+"ne": "Hayber ile umre arasında beş birlik sayar, ilkini Ömer'in Türebe seferi yapar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "mevahib",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "mevahib"
 }
 ],
 "umre": [
@@ -22532,7 +22531,7 @@
 "eser": "belazuri",
 "yer": "1/445",
 "ne": "İkrime'nin “ihramlıyken evlendi” sözünü Saîd b. Müseyyeb'in yalanladığını aktarır.",
-"ayrilik": "İhramdan çıkınca evlendi.",
+"ayrilik": "Saîd b. Müseyyeb evliliğin ihramdan çıkınca olduğunu söyler, İkrime ihramlıyken olduğunu.",
 "okuma": "kismi",
 "kok": "İkrime"
 },
@@ -22547,17 +22546,17 @@
 {
 "eser": "nuveyri",
 "yer": "18/189",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "istiab",
-"kok": ""
+"ne": "Dünürlüğü Ca'fer'in yaptığını, Meymûne'nin kararı eniştesi Abbas'a bıraktığını yazar.",
+"ayrilik": "Nikâhı ihramlıyken, Serif'te bir araya gelişi ihramsızken gösterir. Meymûne'nin kendi sözüne göre nikâh da ihramsızken oldu.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "istiab"
 },
 {
 "eser": "mevahib",
 "yer": "1/503",
 "ne": "İhramlıyken evlendiği rivayetini verir.",
-"ayrilik": "İhramlıyken evlendi.",
+"ayrilik": "Evliliğin ihramlıyken mi ihramdan çıkınca mı olduğu tartışmalıdır. Meymûne'nin kendi sözüne göre ihramsızdı.",
 "okuma": "kismi",
 "kok": ""
 },
@@ -22565,18 +22564,18 @@
 "eser": "sami",
 "yer": "11/208",
 "ne": "Meymûne'nin kendi sözüne göre ihramsızken evlenildiğini, ayrıca kendini Peygamber'e hibe ettiği rivayetini yazar.",
-"ayrilik": "Üç ayrı anlatım.",
+"ayrilik": "Üç ayrı söz vardır: ihramlıyken, ihramsızken ya da Meymûne'nin kendini mehirsiz sunmasıyla evlenildi.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "zurkani",
 "yer": "4/420",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "mevahib",
-"kok": ""
+"ne": "Meymûne'nin “ihramsızken evlendi” sözünü Müslim'den aktarır. Meymûne sonradan aynı yerde, Serif'te ölür.",
+"ayrilik": "“İhramlıydı” sözünü “Harem sınırı içindeydi” diye yorumlayanlar da vardır.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "mevahib"
 }
 ],
 "halid": [
@@ -22592,18 +22591,18 @@
 "eser": "taberit",
 "yer": "3/29",
 "ne": "Safer 8 der. Amr daha önce Necâşî'nin yanında Müslüman olmuştu.",
-"ayrilik": "Tarih: Safer 8.",
+"ayrilik": "Taberî Medine'ye gelişlerini sekizinci yılın Safer ayına koyar.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "istiab",
 "yer": "3/1185",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "taberit",
-"kok": ""
+"ne": "Peygamber'in Amr, Hâlid ve Osman b. Talha'yı görünce “Mekke size ciğerparelerini attı” dediğini aktarır.",
+"ayrilik": "Sekizinci yılı doğru bulur. Hudeybiye ile Hayber arasında geldiklerini söyleyenler de vardır.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "taberit"
 },
 {
 "eser": "kamil",
@@ -22731,7 +22730,7 @@
 "eser": "vakidi",
 "yer": "2/770",
 "ne": "Peygamber'in, Ebû Ubeyde'yi iki yüz kişiyle desteğe gönderip “ikiniz ayrılmayın” dediğini, Amr'ın “Sen bana desteksin, komutan benim” dediğini yazar.",
-"ayrilik": "Destek: 200 kişi.",
+"ayrilik": "Vâkıdî'ye göre Ebû Ubeyde iki yüz kişiyle desteğe gitti. Zührî'ye göre iki ayrı birlik yola çıktı.",
 "okuma": "kismi",
 "kok": "Vâkıdî"
 },
@@ -22739,7 +22738,7 @@
 "eser": "abdurrezzak",
 "yer": "no 9770",
 "ne": "Zührî'ye göre iki ayrı birlik gönderilmiş, Kelb, Belkayn ve Gassân hedeflenmiştir. Birinin başında Ebû Ubeyde, ötekinin başında Amr vardır.",
-"ayrilik": "Destek değil, iki eş birlik.",
+"ayrilik": "Zührî'ye göre bunlar iki eş birlikti. İbn İshak ile Vâkıdî Ebû Ubeyde'yi destek sayar.",
 "okuma": "kismi",
 "kok": "Zührî"
 },
@@ -22747,7 +22746,7 @@
 "eser": "ibnhisam",
 "yer": "2/623",
 "ne": "Amr'ın, babaannesi Belî'den olduğu için Arapları Şam seferine çağırmak üzere gönderildiğini yazar. Ad, Selsel suyundan gelir.",
-"ayrilik": "Neden: gönül kazanmak ve çağırmak.",
+"ayrilik": "İbn İshak'a göre neden, Amr'ın akrabalarını kazanmaktı. İbn Sa'd'a göre Kudâa Medine'ye saldırmak için toplanıyordu.",
 "okuma": "kismi",
 "kok": "İbn İshak"
 },
@@ -22755,18 +22754,18 @@
 "eser": "ibnsad",
 "yer": "2/99",
 "ne": "Cemâziyelâhir 8'e koyar. Neden, Kudâa'nın Medine çevresine yaklaşmak için toplanmasıdır.",
-"ayrilik": "Neden: toplanan düşman.",
+"ayrilik": "İbn Sa'd nedeni Kudâa'nın toplanmasına bağlar, İbn İshak gönül kazanmaya ve çağrıya.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "taberit",
 "yer": "3/32",
-"ne": "",
+"ne": "Amr'ın Belî ile Uzre yurduna gönderildiğini, korkup destek istediğini aktarır. Ebû Bekir ile Ömer de desteğe gelenler arasındadır, toplam beş yüz kişi olurlar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "ibnhibbans",
@@ -22779,47 +22778,47 @@
 {
 "eser": "kivam",
 "yer": "2/618",
-"ne": "",
+"ne": "Muhacirlerin Amr'a “Sen kendi adamlarının komutanısın” dediğini, onun kabul etmediğini, Ebû Ubeyde'nin Peygamber'in “Ayrılmayın” sözüne uyduğunu aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhibbans",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhibbans"
 },
 {
 "eser": "suheyli",
 "yer": "7/484",
-"ne": "",
+"ne": "Seferi İbn İshak'tan aktarır, adını bir su başına bağlar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "iktifa",
 "yer": "1/576",
-"ne": "",
+"ne": "Seferi İbn İshak'tan aktarır. Amr'ın babaannesi bu yöredendir.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "nuveyri",
 "yer": "17/283",
-"ne": "",
+"ne": "Amr'a beyaz bir sancak verildiğini, üç yüz kişi ve otuz atla çıkıldığını yazar. Sefer sekizinci yılın Cemâziyelâhir ayındadır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsad",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsad"
 },
 {
 "eser": "zad",
 "yer": "3/341",
-"ne": "",
+"ne": "Nedeni Kudâa'nın Medine çevresine yaklaşmak istemesine bağlar, bunu İbn Sa'd'dan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsad",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsad"
 }
 ],
 "habat": [
@@ -22850,64 +22849,64 @@
 {
 "eser": "belazuri",
 "yer": "11/70",
-"ne": "",
+"ne": "Hurmanın önce avuç avuç, sonra tek tek verildiğini, sonunda ağaç yaprağı yendiğini Câbir'den aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsad",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsad"
 },
 {
 "eser": "beyhaki",
 "yer": "4/407",
-"ne": "",
+"ne": "Bir adamın üç kez üçer deve kestiğini, Ebû Ubeyde'nin onu durdurduğunu aktarır. Bu kişinin Kays b. Sa'd olduğu düşünülür.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "zehebi",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "zehebi"
 },
 {
 "eser": "seyyidunnas",
 "yer": "2/206",
-"ne": "",
+"ne": "Balığın bir kaburgası dikilince altından deveye binmiş bir adamın geçtiğini Câbir'den aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "abdurrezzak",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "abdurrezzak"
 },
 {
 "eser": "zehebi",
 "yer": "1/348",
 "ne": "Üç yüz atlının Kureyş kervanını beklemek için gönderildiğini aktarır.",
-"ayrilik": "Amaç: Kureyş kervanı.",
+"ayrilik": "Bu haberde amaç Kureyş kervanını gözlemektir. İbn Kesîr buna bakarak seferi Hudeybiye barışından öncesine koyar.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "zad",
 "yer": "3/343",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "zehebi",
-"kok": ""
+"ne": "Câbir'in haberinde amaç Kureyş kervanını gözlemek olduğu için seferi Hudeybiye barışından önceye koyar.",
+"ayrilik": "Seferin Receb ayında yapıldığı sözünü de yanılma sayar, çünkü Peygamber haram ayda birlik göndermemiştir.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "zehebi"
 },
 {
 "eser": "bidaye",
 "yer": "6/503",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "zehebi",
-"kok": ""
+"ne": "Kervan gözleme sözünden, seferin Hudeybiye barışından önce olduğu sonucunu çıkarır.",
+"ayrilik": "İbn Sa'd ve başkaları sekizinci yılı verir.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "zehebi"
 },
 {
 "eser": "hasais",
 "yer": "1/434",
-"ne": "",
+"ne": "Kişi başına günde bir hurma düştüğünü, onu emip üstüne su içtiklerini Câbir'den aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "zehebi",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "zehebi"
 }
 ],
 "hadira": [
@@ -22923,18 +22922,18 @@
 "eser": "ibnhisam",
 "yer": "2/626",
 "ne": "Muhallim'in selam veren Âmir'i öldürmesine Nisâ 94. ayeti bağlar.",
-"ayrilik": "Ayet: Nisâ 94.",
+"ayrilik": "İbn İshak Nisâ 94'ü bu olaya bağlar.",
 "okuma": "kismi",
 "kok": "İbn İshak"
 },
 {
 "eser": "ibnsad",
 "yer": "2/101",
-"ne": "",
+"ne": "Ebû Katâde'nin sekiz kişiyle, Mekke seferini gizlemek için İdam vadisine gönderildiğini yazar. Yolda Muhallim, selam veren Âmir'i öldürür.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "muntazam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "muntazam"
 },
 {
 "eser": "muhabber",
@@ -22947,38 +22946,38 @@
 {
 "eser": "belazuri",
 "yer": "1/384",
-"ne": "",
+"ne": "Olayı birliğe katılan Abdullah b. Ebû Hadred'in ağzından, İbn İshak yoluyla verir.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "taberit",
 "yer": "3/36",
-"ne": "",
+"ne": "Olayı Mekke'nin alınışından önceye koyar ve İbn Ebû Hadred'den aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "beyhaki",
 "yer": "4/305",
-"ne": "",
+"ne": "Âmir'in Müslüman selamı verdiğini, birliğin durduğunu, Muhallim'in saldırdığını aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "suheyli",
 "yer": "7/487",
-"ne": "",
+"ne": "Olayı İbn Ebû Hadred'in seferi başlığıyla, İbn İshak'tan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "muntazam",
@@ -22991,92 +22990,92 @@
 {
 "eser": "usd",
 "yer": "4/301",
-"ne": "",
+"ne": "Olayı Muhallim'in maddesinde, onun soyunu da vererek anlatır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "iktifa",
 "yer": "1/578",
-"ne": "",
+"ne": "Öldürmenin nedenini aralarındaki eski bir işe bağlar, eşyasının ve devesinin alındığını yazar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhisam"
 },
 {
 "eser": "nuveyri",
 "yer": "17/286",
-"ne": "",
+"ne": "Birliğin, herkes o yöne gidiliyor sansın diye gönderildiğini yazar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "muntazam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "muntazam"
 },
 {
 "eser": "seyyidunnas",
 "yer": "2/207",
-"ne": "",
+"ne": "Olayı İbn Sa'd'dan aktarır. Âmir'in süt tulumu da alınır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "muntazam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "muntazam"
 },
 {
 "eser": "zehebi",
 "yer": "1/305",
-"ne": "",
+"ne": "Olayı Muhallim'in adını taşıyan bir başlıkta, İbn İshak'tan verir.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "bidaye",
 "yer": "6/367",
-"ne": "",
+"ne": "Olayı Muhallim'in Âmir'i öldürdüğü birlik başlığıyla, İbn İshak'tan verir.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "mevahib",
 "yer": "1/368",
-"ne": "",
+"ne": "Hadıra seferinde iki yüz deve ile iki bin koyun alındığını, İdam seferinin Mekke yürüyüşünü gizlediğini yazar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "muntazam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "muntazam"
 },
 {
 "eser": "sami",
 "yer": "6/190",
-"ne": "",
+"ne": "Olayı Ebû Katâde'nin komutasındaki birlikte, İbn İshak'tan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "hamis",
 "yer": "2/76",
-"ne": "",
+"ne": "Hadıra seferini Şaban'a, İdam seferini Ramazan başına koyar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "muntazam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "muntazam"
 },
 {
 "eser": "zurkani",
 "yer": "3/371",
-"ne": "",
+"ne": "Ebû Katâde'nin iki seferini, Necid'e ve İdam'a gidişini art arda verir.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "muntazam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "muntazam"
 }
 ],
 "bozma": [
@@ -23107,11 +23106,11 @@
 {
 "eser": "hamis",
 "yer": "2/77",
-"ne": "",
+"ne": "Saldırıyı Hudeybiye'den yirmi iki ay sonraya, Şaban'a koyar. Safvân ile İkrime'nin tanınmamak için kılık değiştirip gece yardıma gittiğini yazar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsad",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsad"
 }
 ],
 "fetih": [
@@ -23321,7 +23320,7 @@
 "eser": "ezraki",
 "yer": "1/109",
 "ne": "Nisâ 58. ayeti anahtarın geri verilmesine bağlar.",
-"ayrilik": "Ayet: Nisâ 58.",
+"ayrilik": "Ezrakī Nisâ 58'i anahtarın Osman b. Talha'ya geri verilmesine bağlar.",
 "okuma": "kismi",
 "kok": ""
 },
@@ -23329,51 +23328,51 @@
 "eser": "belazuri",
 "yer": "9/403",
 "ne": "Anahtarın önce Abbas'a verilip sonra geri alındığını yazar.",
-"ayrilik": "Önce Abbas'a verildi.",
+"ayrilik": "Bu haberde anahtar önce Abbas'a verilip geri alınır. Öteki anlatımlarda Abbas ya da Ali yalnız ister.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "muntazam",
 "yer": "3/327",
-"ne": "",
+"ne": "Peygamber'in Bilâl'i yollayıp anahtarı getirttiğini, sonra “Alın, bunu sizden ancak zalim alır” diyerek Osman'a geri verdiğini yazar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsad",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsad"
 },
 {
 "eser": "nuveyri",
 "yer": "17/313",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsad",
-"kok": ""
+"ne": "Ali'nin “Hem kapıyı hem su dağıtma işini bize ver” dediğini, Peygamber'in “Bugün iyilik ve söz tutma günü” diyerek anahtarı Osman'a verdiğini aktarır.",
+"ayrilik": "İsteyen burada Ali'dir, başka haberlerde Abbas.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsad"
 },
 {
 "eser": "sifa",
 "yer": "2/105",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ezraki",
-"kok": ""
+"ne": "Abbas'ın iki görevi de istediğini, ardından Nisâ 58'in indiğini aktarır. Ömer ayeti ilk kez o gün duyduğunu söyler.",
+"ayrilik": "İsteyen burada Abbas'tır, İbn İshak'ta Ali.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "ezraki"
 },
 {
 "eser": "mevahib",
 "yer": "1/390",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "hamis",
-"kok": ""
+"ne": "Peygamber'in hicretten önce Osman'a “Bir gün bu anahtarı benim elimde göreceksin” dediğini, o gün bunu hatırlattığını aktarır.",
+"ayrilik": "Başka bir anlatımda Osman o gün kapıyı kilitleyip dama çıkar ve anahtarı vermek istemez.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "hamis"
 },
 {
 "eser": "sami",
 "yer": "5/244",
 "ne": "Anahtarı isteyenin Ali olduğunu yazar.",
-"ayrilik": "İsteyen: Ali.",
+"ayrilik": "Bu haberde anahtarı isteyen Ali'dir, başka haberlerde Abbas.",
 "okuma": "kismi",
 "kok": ""
 },
@@ -23381,18 +23380,18 @@
 "eser": "hamis",
 "yer": "2/88",
 "ne": "İsteyenin Abbas olduğunu, anahtarı Ali'nin geri götürdüğünü yazar.",
-"ayrilik": "İsteyen: Abbas.",
+"ayrilik": "Bu haberde isteyen Abbas'tır, Ali yalnız anahtarı geri götürür. İbn İshak'ta isteyen Ali'dir.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "zurkani",
 "yer": "3/470",
-"ne": "",
+"ne": "Osman'ın, önceden söylenen sözü hatırlayınca “Sen Allah'ın elçisisin” dediğini aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "hamis",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "hamis"
 }
 ],
 "oldurulecek": [
@@ -23400,7 +23399,7 @@
 "eser": "belazuri",
 "yer": "1/357",
 "ne": "Altı erkek ile dört kadını adlarıyla sayar.",
-"ayrilik": "Sayı: 6 erkek, 4 kadın.",
+"ayrilik": "Belâzürî altı erkek ile dört kadın sayar. Sayı ve adlar eserden esere değişir.",
 "okuma": "kismi",
 "kok": ""
 },
@@ -23416,18 +23415,18 @@
 "eser": "mevahib",
 "yer": "1/379",
 "ne": "Şarkıcı Fertenâ'nın Müslüman olduğunu, Sâre için iki ayrı söz bulunduğunu yazar.",
-"ayrilik": "Sâre'nin sonu tartışmalı.",
+"ayrilik": "Sâre'nin Müslüman olduğu da öldürüldüğü de söylenir.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "zurkani",
 "yer": "3/423",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "mevahib",
-"kok": ""
+"ne": "Adları ve sonlarını tek tek sayar: İbn Ebû Serh ile İkrime Müslüman olur, İbn Hatal ile Mikyes öldürülür.",
+"ayrilik": "İbn Hatal'ın iki şarkıcısından hangisinin öldürüldüğü tartışmalıdır.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "mevahib"
 }
 ],
 "safvan": [
@@ -23442,20 +23441,20 @@
 {
 "eser": "taberit",
 "yer": "3/63",
-"ne": "",
+"ne": "Safvân'ın “Bana iki ay süre ver” dediğini, Peygamber'in dört ay verdiğini aktarır. İkrime'yi eşi Ümmü Hakîm Yemen'den geri getirir.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "suheyli",
 "yer": "7/116",
-"ne": "",
+"ne": "Safvân'ın kendisini almaya gelen Umeyr'e “Benden uzak dur, yalancısın” dediğini aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "seyyidunnas",
@@ -23468,11 +23467,11 @@
 {
 "eser": "zad",
 "yer": "3/364",
-"ne": "",
+"ne": "Safvân tam gemiye binecekken Umeyr'in yetişip Peygamber'in sarığını gösterdiğini yazar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "seyyidunnas",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "seyyidunnas"
 },
 {
 "eser": "fusul",
@@ -23693,20 +23692,20 @@
 {
 "eser": "zehebi",
 "yer": "1/383",
-"ne": "",
+"ne": "Kabilenin “Müslüman olduk” diyemeyip “Dinimizi değiştirdik” dediğini, Hâlid'in onları öldürttüğünü aktarır. Peygamber iki kez “Allah'ım, Hâlid'in yaptığından uzağım” der.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "vefa",
-"kok": "İbn Ömer"
+"okuma": "kismi",
+"kok": "İbn Ömer",
+"bagli": "vefa"
 },
 {
 "eser": "bidaye",
 "yer": "6/601",
-"ne": "",
+"ne": "İbn Ömer'in haberini verir, ardından Cahdem'in kabilesini uyardığı sözü İbn İshak'tan ekler.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "vefa",
-"kok": "İbn Ömer"
+"okuma": "kismi",
+"kok": "İbn Ömer",
+"bagli": "vefa"
 },
 {
 "eser": "mevahib",
@@ -23719,20 +23718,20 @@
 {
 "eser": "hamis",
 "yer": "2/97",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "vefa",
-"kok": ""
+"ne": "Hâlid'in savaşmaya değil çağırmaya gönderildiğini yazar. Kabile “Müslümanız, namaz kılıyoruz, mescit yaptık” der.",
+"ayrilik": "Buhârî'nin haberinde ise “Müslüman olduk” diyemezler.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "vefa"
 },
 {
 "eser": "zurkani",
 "yer": "3/492",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "mevahib",
-"kok": ""
+"ne": "Hâlid'in onlara teslim olmalarını söyleyip ellerini bağlattığını yazar.",
+"ayrilik": "“Müslümanız” dedikleri de bunu düzgün söyleyemedikleri de aktarılır.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "mevahib"
 }
 ],
 "huneyn": [
@@ -24095,11 +24094,11 @@
 {
 "eser": "taberit",
 "yer": "3/94",
-"ne": "",
+"ne": "Peygamber'in Attâb'ın yanına, din öğretmesi için Muâz b. Cebel'i bıraktığını aktarır. O yıl hac eski Arap âdetiyle yapılır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhisam"
 },
 {
 "eser": "ibnhazm",
@@ -24112,38 +24111,38 @@
 {
 "eser": "suheyli",
 "yer": "7/254",
-"ne": "",
+"ne": "Attâb'ın Mekke'de bırakılmasını ve sekizinci yıl haccını İbn İshak'tan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhisam"
 },
 {
 "eser": "iktifa",
 "yer": "1/541",
-"ne": "",
+"ne": "Attâb'ın “Peygamber bana günde bir dirhem verdi, kimseye ihtiyacım yok” dediğini aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhisam"
 },
 {
 "eser": "nuveyri",
 "yer": "17/348",
-"ne": "",
+"ne": "Attâb'ın günde bir dirhem aldığını ve o yıl halka haccı yaptırdığını yazar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhisam"
 },
 {
 "eser": "hamis",
 "yer": "2/117",
-"ne": "",
+"ne": "Ci'râne'nin yerini açıklar ve Attâb'ın bir dirhemle yetindiği konuşmayı aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhisam"
 }
 ],
 "fuls": [
@@ -24151,7 +24150,7 @@
 "eser": "vakidi",
 "yer": "3/984",
 "ne": "Ali'nin ensardan yüz elli kişi, yüz deve ve elli atla gönderildiğini yazar.",
-"ayrilik": "Sayı: 150.",
+"ayrilik": "Vâkıdî ve İbn Sa'd'ın elimizdeki metni yüz elli kişi sayar. Kastallânî İbn Sa'd'dan iki yüz aktarır.",
 "okuma": "kismi",
 "kok": "Vâkıdî"
 },
@@ -24167,27 +24166,27 @@
 "eser": "mevahib",
 "yer": "1/415",
 "ne": "Rebîülâhir 9'a koyar, İbn Sa'd'dan iki yüz kişi sayısını aktarır.",
-"ayrilik": "Sayı: 200. İbn Sa'd'ın elimizdeki metninde 150.",
+"ayrilik": "Kastallânî İbn Sa'd'dan iki yüz sayısını aktarır, oysa İbn Sa'd'ın elimizdeki metninde yüz elli yazar.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "hamis",
 "yer": "2/120",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "mevahib",
-"kok": ""
+"ne": "Put yıkılınca hazinesinde üç kılıç bulunduğunu, tutsaklar arasında Adî b. Hâtim'in kız kardeşinin de olduğunu yazar.",
+"ayrilik": "Kızı tutsak edeni Ali değil Hâlid sayan bir söz de aktarır.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "mevahib"
 },
 {
 "eser": "zurkani",
 "yer": "4/48",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "mevahib",
-"kok": ""
+"ne": "Adî'nin kız kardeşi Seffâne'nin bağışlandığını, bunun Adî'nin Müslüman olmasına yol açtığını yazar.",
+"ayrilik": "İbn Sa'd'dan aktarılan bir söze göre onu tutsak eden Hâlid'dir.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "mevahib"
 }
 ],
 "adih": [
@@ -24218,11 +24217,11 @@
 {
 "eser": "imta",
 "yer": "2/46",
-"ne": "",
+"ne": "Seffâne'nin “Babam öldü, beni kurtaracak kişi ortada yok” dediğini, Ali'nin işaretiyle yeniden konuşup bağışlandığını aktarır. Kardeşini gelmeye o özendirir.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "vakidi",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "vakidi"
 }
 ],
 "dimam": [
@@ -24237,11 +24236,11 @@
 {
 "eser": "taberit",
 "yer": "3/124",
-"ne": "",
+"ne": "Dımâm'ın devesini mescidin kapısına bağlayıp “Abdülmuttalib'in oğlu hanginiz?” diye sorduğunu İbn Abbas'tan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsebbe",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsebbe"
 },
 {
 "eser": "beyhaki",
@@ -24254,47 +24253,47 @@
 {
 "eser": "muntazam",
 "yer": "3/216",
-"ne": "",
+"ne": "“Sana sert soracağım, gücenme” dediğini ve sorularını Allah adına yemin isteyerek sorduğunu aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsebbe",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsebbe"
 },
 {
 "eser": "bidaye",
 "yer": "7/286",
-"ne": "",
+"ne": "Beş vakit namaz, oruç ve zekât sorularını, sonunda “İnandım, kavmimin elçisiyim” dediğini Buhârî'den aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "beyhaki",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "beyhaki"
 },
 {
 "eser": "mevahib",
 "yer": "1/590",
-"ne": "",
+"ne": "Soruların sırasını verir, İbn İshak'tan putlarla ilgili bir soru ekler.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "beyhaki",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "beyhaki"
 },
 {
 "eser": "hamis",
 "yer": "2/196",
-"ne": "",
+"ne": "Soruları aktarır, ardından gelen başka heyetleri sayar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "beyhaki",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "beyhaki"
 },
 {
 "eser": "zurkani",
 "yer": "5/196",
-"ne": "",
+"ne": "Soruları Kastallânî'nin metniyle verir.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "beyhaki",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "beyhaki"
 }
 ],
 "abdulkays": [
@@ -24302,7 +24301,7 @@
 "eser": "ibnsad",
 "yer": "1/238",
 "ne": "Yirmi kişinin fetih yılında geldiğini, başlarında Eşec'in olduğunu yazar.",
-"ayrilik": "Tarih: fetih yılı.",
+"ayrilik": "İbn Sa'd gelişi fetih yılına koyar.",
 "okuma": "kismi",
 "kok": ""
 },
@@ -24317,20 +24316,20 @@
 {
 "eser": "nuveyri",
 "yer": "18/66",
-"ne": "",
+"ne": "Peygamber'in Bahreyn halkından yirmi kişi istediğini, Eşec'in başkanlığında gelenleri “Ne iyi topluluk” diye karşıladığını yazar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsad",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsad"
 },
 {
 "eser": "sami",
 "yer": "6/368",
-"ne": "",
+"ne": "Peygamber'in onlar gelmeden “Doğudan, zorlanmadan Müslüman olmuş bir topluluk geliyor” dediğini aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsad",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsad"
 }
 ],
 "tay": [
@@ -24353,145 +24352,145 @@
 {
 "eser": "taberit",
 "yer": "3/145",
-"ne": "",
+"ne": "Heyetin önderinin Zeyd olduğunu, Peygamber'in adını Zeyd el-Hayr'a çevirdiğini ve ona Feyd'i verdiğini aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "beyhaki",
 "yer": "5/337",
-"ne": "",
+"ne": "Peygamber'in Zeyd'i övdüğü sözü ve ona yazılan belgeyi İbn İshak'tan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "ilam",
 "yer": "1/251",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"ne": "Peygamber'in “Medine sıtmasından kurtulursa ne iyi” dediğini, Zeyd'in Ferde suyunda öldüğünü aktarır.",
+"ayrilik": "Tabersî Adî b. Hâtim'i de aynı heyette sayar.",
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "suheyli",
 "yer": "7/401",
-"ne": "",
+"ne": "Heyeti ve Zeyd'in ölümünü İbn İshak'tan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "kamil",
 "yer": "2/164",
-"ne": "",
+"ne": "Zeyd'in dönüşte Necid'de bir köyde sıtmadan öldüğünü yazar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhisam"
 },
 {
 "eser": "iktifa",
 "yer": "1/611",
-"ne": "",
+"ne": "Heyeti ve Peygamber'in övgüsünü İbn İshak'tan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhisam"
 },
 {
 "eser": "nuveyri",
 "yer": "18/76",
-"ne": "",
+"ne": "Heyettekilere beşer okka gümüş, Zeyd'e on iki buçuk okka verildiğini, eşinin belgeyi yok ettiğini yazar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsad",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsad"
 },
 {
 "eser": "seyyidunnas",
 "yer": "2/294",
-"ne": "",
+"ne": "Heyetin gelişini İbn İshak'tan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "zehebi",
 "yer": "1/460",
 "ne": "Medine sıtmasından öldüğü rivayetini verir.",
-"ayrilik": "",
+"ayrilik": "Zeyd'in dönüş yolunda sıtmadan öldüğü yaygındır. Ömer döneminin sonunda öldüğünü söyleyenler de vardır.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "zad",
 "yer": "3/539",
-"ne": "",
+"ne": "Heyetin gelişini ve Peygamber'in övgüsünü İbn İshak'tan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "bidaye",
 "yer": "7/288",
-"ne": "",
+"ne": "Heyetin gelişini ve Peygamber'in övgüsünü İbn İshak'tan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "mevahib",
 "yer": "1/581",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": ""
+"ne": "Zeyd'in Necid sularından birinde sıtmadan öldüğünü yazar.",
+"ayrilik": "İbn Abdülber'den Ömer döneminin sonunda öldüğü sözünü de aktarır.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhisam"
 },
 {
 "eser": "sami",
 "yer": "6/358",
-"ne": "",
+"ne": "Armağanları ve Zeyd'e verilen belgeyi İbn Sa'd'dan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsad",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsad"
 },
 {
 "eser": "hamis",
 "yer": "2/194",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"ne": "Peygamber'in Zeyd'e sıtmadan öleceğini söylediği haberi ekler.",
+"ayrilik": "Dönüşte öldüğü de Ömer döneminin sonunda öldüğü de söylenir.",
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "halebi",
 "yer": "3/256",
-"ne": "",
+"ne": "Zeyd'in şair, konuşmacı ve cömert biri olduğunu yazar. Peygamber elini tutup adını sorar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhisam"
 },
 {
 "eser": "zurkani",
 "yer": "5/158",
-"ne": "",
+"ne": "Tay heyetini altıncı sırada sayar ve Peygamber'in övgüsünü verir.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhisam"
 }
 ],
 "temim": [
@@ -24522,11 +24521,11 @@
 {
 "eser": "bidaye",
 "yer": "7/235",
-"ne": "",
+"ne": "Heyetteki Utârid, Akra', Zibrikān ve Amr b. Ehtem'i sayar. Hucurât 1'i Ebû Bekir ile Ömer'in heyet önünde tartışmasına bağlar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "muktefa",
@@ -24539,20 +24538,20 @@
 {
 "eser": "mevahib",
 "yer": "1/411",
-"ne": "",
+"ne": "On önderin tutsakları için geldiğini, kapıda “Muhammed, dışarı çık” diye bağırdığını yazar. Hucurât 4 bunun üzerine iner ve tutsaklar geri verilir.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "zad",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "zad"
 },
 {
 "eser": "zurkani",
 "yer": "4/33",
-"ne": "",
+"ne": "Aynı olayı Kastallânî'den verir ve Hucurât 4'ü bağlar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "zad",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "zad"
 }
 ],
 "tebuk": [
@@ -24601,11 +24600,11 @@
 {
 "eser": "sami",
 "yer": "5/446",
-"ne": "",
+"ne": "Peygamber'in yüzünü örtüp devesini hızlandırdığını, “Ağlayarak girmeyecekseniz oraya girmeyin” dediğini aktarır. Kuyu suyuyla yoğrulan hamur develere verilir.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "bidaye",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "bidaye"
 }
 ],
 "dirar": [
@@ -24620,35 +24619,35 @@
 {
 "eser": "beyhaki",
 "yer": "5/260",
-"ne": "",
+"ne": "Yapanların “Hastalar ve yağmurlu geceler için mescit yaptık, gel namaz kıldır” dediğini aktarır. Dönüşte vahiy gelince yakılıp yıkılır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "zehebi",
 "yer": "1/434",
-"ne": "",
+"ne": "Çağrıyı ve mescidin içindekiler dağılırken yakılmasını İbn İshak'tan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "zad",
 "yer": "3/480",
-"ne": "",
+"ne": "Mâlik ile Ma'n'ın mescide koşarak gidip onu yaktığını İbn İshak'tan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "semhudi",
 "yer": "3/29",
 "ne": "Yıkmaya Mâlik b. Duhşum ile Ma'n b. Adî'nin ya da kardeşinin gittiğini yazar.",
-"ayrilik": "İkinci kişi: Ma'n ya da kardeşi.",
+"ayrilik": "Mâlik b. Duhşum'un yanında giden kişi Ma'n b. Adî ya da kardeşi Âsım'dır.",
 "okuma": "kismi",
 "kok": ""
 },
@@ -24663,11 +24662,11 @@
 {
 "eser": "zurkani",
 "yer": "4/98",
-"ne": "",
+"ne": "Tevbe 107'yi bu olaya bağlar ve mescidi yapanların on iki kişi olduğunu müfessirlerden aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "mevahib",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "mevahib"
 }
 ],
 "ucler": [
@@ -24868,7 +24867,7 @@
 "eser": "bidaye",
 "yer": "7/379",
 "ne": "Buhârî'nin bölüm başlığına dayanarak gönderilişi Vedâ haccından önceye koyar.",
-"ayrilik": "Tarih: Vedâ haccından önce.",
+"ayrilik": "İbn Kesîr gönderilişi Vedâ haccından önceye koyar.",
 "okuma": "kismi",
 "kok": ""
 },
@@ -24891,11 +24890,11 @@
 {
 "eser": "zurkani",
 "yer": "4/132",
-"ne": "",
+"ne": "Ebû Mûsâ ile Muâz'ın Yemen'in iki ayrı bölgesine, Vedâ haccından önce gönderildiğini yazar. Öğüt “Kolaylaştırın, zorlaştırmayın, müjdeleyin” sözüdür.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "mevahib",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "mevahib"
 }
 ],
 "aliyemen": [
@@ -24903,7 +24902,7 @@
 "eser": "ibnsad",
 "yer": "2/128",
 "ne": "Ramazan 10'a koyar, Ali'nin iki kez gittiğinin söylendiğini yazar.",
-"ayrilik": "Bir mi iki kez mi, tartışmalı.",
+"ayrilik": "Ali'nin Yemen'e bir mi iki kez mi gittiği tartışmalıdır.",
 "okuma": "kismi",
 "kok": ""
 },
@@ -24918,38 +24917,38 @@
 {
 "eser": "irsad",
 "yer": "1/62",
-"ne": "",
+"ne": "Hâlid'in altı ay sonuç alamadığını, Ali'nin onun yerine geçip Peygamber'in mektubunu okuduğunu Berâ'dan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "taberit",
-"kok": "Berâ"
+"okuma": "kismi",
+"kok": "Berâ",
+"bagli": "taberit"
 },
 {
 "eser": "beyhaki",
 "yer": "5/396",
-"ne": "",
+"ne": "Berâ'nın önce Hâlid'le gittiğini, sonra Ali'nin yanında kaldığını aktarır. Hemdân mektubu dinleyip topluca Müslüman olur.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "taberit",
-"kok": "Berâ"
+"okuma": "kismi",
+"kok": "Berâ",
+"bagli": "taberit"
 },
 {
 "eser": "istiab",
 "yer": "3/1121",
-"ne": "",
+"ne": "Hemdân'ın bir günde Müslüman olduğunu ve Ali'nin bunu Peygamber'e yazdığını Berâ'dan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "taberit",
-"kok": "Berâ"
+"okuma": "kismi",
+"kok": "Berâ",
+"bagli": "taberit"
 },
 {
 "eser": "ilam",
 "yer": "1/258",
-"ne": "",
+"ne": "Peygamber'in mektubu okuyunca secdeye kapandığını ve “Hemdân'a selam olsun” dediğini aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "taberit",
-"kok": "Berâ"
+"okuma": "kismi",
+"kok": "Berâ",
+"bagli": "taberit"
 },
 {
 "eser": "kamil",
@@ -24962,65 +24961,65 @@
 {
 "eser": "nuveyri",
 "yer": "17/368",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnsad",
-"kok": ""
+"ne": "Peygamber'in Ali'nin sarığını kendi eliyle sardığını ve “Onlar savaşmadıkça savaşma” dediğini yazar. Yanında üç yüz atlı vardır.",
+"ayrilik": "İki kez gönderildiği sözünü verir, birini onuncu yılın Ramazan ayına koyar.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnsad"
 },
 {
 "eser": "zehebi",
 "yer": "1/463",
-"ne": "",
+"ne": "Hâlid'in yerine Ali'nin geçmesini ve Hemdân'ın Müslüman olmasını Berâ'dan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "taberit",
-"kok": "Berâ"
+"okuma": "kismi",
+"kok": "Berâ",
+"bagli": "taberit"
 },
 {
 "eser": "bidaye",
 "yer": "7/394",
-"ne": "",
+"ne": "Olayı Berâ'nın ağzından verir ve Buhârî'nin de bir bölümünü aktardığını belirtir.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "taberit",
-"kok": "Berâ"
+"okuma": "kismi",
+"kok": "Berâ",
+"bagli": "taberit"
 },
 {
 "eser": "imta",
 "yer": "2/102",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "kamil",
-"kok": ""
+"ne": "Ali'nin Necran'a zekât toplamaya gönderildiğini ve Vedâ haccında Peygamber'e yetiştiğini yazar.",
+"ayrilik": "Hemdân'ın Müslüman olmasını ayrı bir söz olarak ekler.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "kamil"
 },
 {
 "eser": "mevahib",
 "yer": "1/585",
-"ne": "",
+"ne": "Berâ'nın haberini Beyhakī'den verir ve zincirini sağlam sayar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "taberit",
-"kok": "Berâ"
+"okuma": "kismi",
+"kok": "Berâ",
+"bagli": "taberit"
 },
 {
 "eser": "hamis",
 "yer": "2/145",
-"ne": "",
+"ne": "Berâ'nın Ali'nin yanında kalıp ganimetten birkaç okka aldığını aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "taberit",
-"kok": "Berâ"
+"okuma": "kismi",
+"kok": "Berâ",
+"bagli": "taberit"
 },
 {
 "eser": "zurkani",
 "yer": "5/176",
-"ne": "",
+"ne": "Berâ'nın haberini sağlam bir zincirle verir.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "taberit",
-"kok": "Berâ"
+"okuma": "kismi",
+"kok": "Berâ",
+"bagli": "taberit"
 }
 ],
 "hanife": [
@@ -25028,71 +25027,71 @@
 "eser": "ibnhisam",
 "yer": "2/576",
 "ne": "İki anlatım verir. Birinde Müseylime örtülerle sarılı getirilir ve Peygamber “Şu dalı istesen vermem” der. Hanîfeli bir yaşlıya göreyse eşyaların yanında bırakılmıştır.",
-"ayrilik": "Müseylime Peygamber'le görüştü mü, iki anlatım.",
+"ayrilik": "İki söz vardır: Müseylime Peygamber'le konuştu ya da eşyaların yanında kaldı ve görüşmedi.",
 "okuma": "kismi",
 "kok": "İbn İshak"
 },
 {
 "eser": "taberit",
 "yer": "3/137",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"ne": "Müseylime'nin örtülerle saklanarak getirildiğini, Peygamber'in elindeki dal için “Bunu istesen vermem” dediğini aktarır.",
+"ayrilik": "Hanîfeli bir yaşlıya göre ise eşyaların yanında bırakılmıştı.",
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "beyhaki",
 "yer": "5/331",
-"ne": "",
+"ne": "Heyetin “Arkadaşımızı eşyaların başında bıraktık” dediğini, Peygamber'in ona da pay verdiğini aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "suheyli",
 "yer": "7/400",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"ne": "İbn İshak'ın iki anlatımını da verir.",
+"ayrilik": "Birinde Müseylime Peygamber'le konuşur, ötekinde eşyaların yanında kalır.",
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "muntazam",
 "yer": "3/383",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"ne": "İki anlatımı İbn İshak'tan aktarır.",
+"ayrilik": "Müseylime'nin Peygamber'le görüşüp görüşmediği bu iki anlatımda değişir.",
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "iktifa",
 "yer": "1/625",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"ne": "Müseylime'nin örtülerle getirildiği anlatımı ve buna karşı çıkan Hanîfeli yaşlının sözünü aktarır.",
+"ayrilik": "Görüşüp görüşmediği iki anlatımda değişir.",
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "nuveyri",
 "yer": "18/73",
 "ne": "On küsur kişi olduklarını, başlarında Selmâ b. Hanzala'nın bulunduğunu, Müseylime'nin eşyaların yanında kaldığını yazar.",
-"ayrilik": "Görüşmedi.",
+"ayrilik": "Nüveyrî'ye göre Müseylime eşyaların yanında kaldı. Buhârî'deki haberde Peygamber onunla yüz yüze konuşur.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "seyyidunnas",
 "yer": "2/292",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"ne": "Heyetin Neccâroğulları'ndan bir kadının evinde kaldığını yazar ve iki anlatımı verir.",
+"ayrilik": "Görüşüp görüşmediği iki anlatımda değişir.",
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "zehebi",
@@ -25105,37 +25104,37 @@
 {
 "eser": "zad",
 "yer": "3/533",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"ne": "İki anlatımı İbn İshak'tan verir.",
+"ayrilik": "Birinde Müseylime görüşür, ötekinde eşyaların yanında kalır.",
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "mevahib",
 "yer": "1/581",
 "ne": "İki anlatımı, iki kez geldi ya da kibrinden geri kaldı diyerek bağdaştırır.",
-"ayrilik": "İki geliş olabilir.",
+"ayrilik": "Kastallânî iki haberi uzlaştırır: Müseylime iki kez gelmiş ya da kibrinden geride kalmış olabilir.",
 "okuma": "kismi",
 "kok": ""
 },
 {
 "eser": "sami",
 "yer": "6/326",
-"ne": "",
+"ne": "Heyetin ensarlı bir kadının evinde kaldığını ve hurma dalıyla ilgili sözü aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "hamis",
 "yer": "2/194",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"ne": "İki anlatımı İbn İshak'tan verir.",
+"ayrilik": "Birinde Müseylime görüşür, ötekinde eşyaların yanında kalır.",
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "halebi",
@@ -25148,11 +25147,11 @@
 {
 "eser": "zurkani",
 "yer": "5/156",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "mevahib",
-"kok": ""
+"ne": "Sahih kitaplardaki yüz yüze görüşme haberini öne alır. Müseylime iki kez gelmiş ya da kibrinden geride kalmış olabilir.",
+"ayrilik": "İki anlatım bu yorumla uzlaştırılır.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "mevahib"
 }
 ],
 "veda": [
@@ -25271,29 +25270,29 @@
 {
 "eser": "mevahib",
 "yer": "1/435",
-"ne": "",
+"ne": "Seferi Peygamber'in hazırladığı son, Ebû Bekir'in yola çıkardığı ilk birlik diye anar. Emir 26 Safer'de verilir, iki gün sonra hastalık başlar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "muntazam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "muntazam"
 },
 {
 "eser": "hamis",
 "yer": "2/154",
-"ne": "",
+"ne": "Peygamber'in Üsâme'ye “Babanın öldürüldüğü yere git, sabah baskın yap, orada az kal” dediğini aktarır. Sancağı hastayken kendi eliyle bağlar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "muntazam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "muntazam"
 },
 {
 "eser": "zurkani",
 "yer": "4/148",
-"ne": "",
+"ne": "Hastalığın çarşamba günü başladığını ve seferin son birlik olduğunu yazar.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "muntazam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "muntazam"
 }
 ],
 "hastalik": [
@@ -25790,7 +25789,7 @@
 "eser": "ibnhisam",
 "yer": "2/585",
 "ne": "Eş'as seksen atlıyla geldi. Peygamber giysilerindeki ipeği sorunca onu söküp attılar. Eş'as “İkimiz de Âkilü'l-mürâr soyundanız” dedi.",
-"ayrilik": "Sayı: 80.",
+"ayrilik": "İbn İshak heyeti seksen atlı sayar. Taberî'nin aktarımında altmış, İbn Sa'd'da on küsurdur.",
 "okuma": "kismi",
 "kok": "İbn İshak, Zührî"
 },
@@ -25805,92 +25804,92 @@
 {
 "eser": "taberit",
 "yer": "3/138",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak, Zührî"
+"ne": "Heyetin saçlarını tarayıp sürme çekerek, ipek kenarlı giysilerle geldiğini aktarır. Peygamber “Müslüman olmadınız mı, boynunuzdaki ipek ne?” der.",
+"ayrilik": "Sayıyı altmış verir, İbn Hişâm'ın metninde seksendir.",
+"okuma": "kismi",
+"kok": "İbn İshak, Zührî",
+"bagli": "ibnhisam"
 },
 {
 "eser": "beyhaki",
 "yer": "5/370",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak, Zührî"
+"ne": "İpeği yırtıp attıklarını ve Eş'as'ın soy sözüne Peygamber'in güldüğünü aktarır.",
+"ayrilik": "Sayıyı seksen ya da altmış diye verir.",
+"okuma": "kismi",
+"kok": "İbn İshak, Zührî",
+"bagli": "ibnhisam"
 },
 {
 "eser": "suheyli",
 "yer": "7/410",
-"ne": "",
+"ne": "Heyeti ve soy konuşmasını İbn İshak'tan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak, Zührî"
+"okuma": "kismi",
+"kok": "İbn İshak, Zührî",
+"bagli": "ibnhisam"
 },
 {
 "eser": "iktifa",
 "yer": "1/614",
-"ne": "",
+"ne": "Peygamber'in soy sözü için “Bunu Abbas ile Rebîa'ya söyleyin” dediğini aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": ""
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhisam"
 },
 {
 "eser": "nuveyri",
 "yer": "18/87",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"ne": "Heyetin altın işlemeli ipek giysilerle geldiğini yazar.",
+"ayrilik": "Sayı İbn Sa'd'a göre on küsur, İbn İshak'a göre seksendir.",
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "seyyidunnas",
 "yer": "2/301",
-"ne": "",
+"ne": "İpeğin yırtılıp atılmasını İbn İshak'tan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "zad",
 "yer": "3/540",
-"ne": "",
+"ne": "Heyeti ve Peygamber'in soy sözüne gülmesini Zührî'den aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak, Zührî"
+"okuma": "kismi",
+"kok": "İbn İshak, Zührî",
+"bagli": "ibnhisam"
 },
 {
 "eser": "bidaye",
 "yer": "7/312",
-"ne": "",
+"ne": "Soy sözünün nedenini açıklar: Abbas ile Rebîa ticarette saygı görmek için kendilerini Kinde krallarının soyundan gösterirmiş.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak, Zührî"
+"okuma": "kismi",
+"kok": "İbn İshak, Zührî",
+"bagli": "ibnhisam"
 },
 {
 "eser": "sami",
 "yer": "6/276",
-"ne": "",
+"ne": "Heyeti seksen atlı olarak İbn İshak'tan aktarır.",
 "ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 },
 {
 "eser": "halebi",
 "yer": "3/261",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": ""
+"ne": "Bu haberi, giysiye ipek kenar yapmayı uygun gören Şâfiî görüşüyle karşılaştırır.",
+"ayrilik": "Peygamber'in Kindeli bir büyük annesi olduğu için bu sözün söylendiğini savunanlar da vardır.",
+"okuma": "kismi",
+"kok": "",
+"bagli": "ibnhisam"
 }
 ],
 "vahsiumut": [
@@ -25898,7 +25897,7 @@
 "eser": "ibnhisam",
 "yer": "1/476",
 "ne": "Ömer, Zümer 53-55'i eliyle yazıp Mekke'de alıkonan Hişâm b. Âs'a göndermiştir. Ayet, dininden döndürülenler için “tövbeleri kabul olmaz” denmesi üzerine inmiştir.",
-"ayrilik": "Kişi: Hişâm b. Âs. Yaygın anlatımdaysa Vahşî.",
+"ayrilik": "İbn İshak ayeti Hişâm b. Âs gibi Mekke'de alıkonanlara bağlar. Yaygın anlatımda ayet Vahşî için inmiştir.",
 "okuma": "kismi",
 "kok": "İbn İshak"
 },
@@ -25906,7 +25905,7 @@
 "eser": "belazuri",
 "yer": "1/220",
 "ne": "Ayeti Ayyâş ve arkadaşlarına bağlar, bunun onlara kaçma gücü verdiğini yazar.",
-"ayrilik": "Kişi: Ayyâş ve arkadaşları.",
+"ayrilik": "Belâzürî ayeti Ayyâş ile arkadaşlarına bağlar. İbn İshak Hişâm b. Âs'ı, başkaları Vahşî'yi anar.",
 "okuma": "kismi",
 "kok": ""
 },
@@ -25914,27 +25913,27 @@
 "eser": "beyhaki",
 "yer": "2/462",
 "ne": "Ömer'in ağzından yolculuğu verir: Ayyâş'la birlikte çıkmış, Hişâm buluşma yerine gelememiştir.",
-"ayrilik": "Kişi: Hişâm b. Âs.",
+"ayrilik": "Bu haberde ayetin ulaştığı kişi Hişâm b. Âs'tır, yaygın anlatımda Vahşî.",
 "okuma": "kismi",
 "kok": "İbn İshak"
 },
 {
 "eser": "usd",
 "yer": "4/626",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "beyhaki",
-"kok": "İbn İshak"
+"ne": "Dininden döndürülenler için “Tövbeleri kabul edilmez” dendiğini, onların da böyle düşündüğünü ve Zümer 53'ün indiğini Ömer'den aktarır.",
+"ayrilik": "Kişi burada Hişâm b. Âs'tır, yaygın anlatımda Vahşî.",
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "beyhaki"
 },
 {
 "eser": "sami",
 "yer": "3/226",
-"ne": "",
-"ayrilik": "",
-"okuma": "eslesme",
-"ayni": "ibnhisam",
-"kok": "İbn İshak"
+"ne": "Ömer'in ayetleri eliyle yazıp Hişâm'a yolladığını, Hişâm'ın onları Zûtuvâ'da okuyarak anlamaya çalıştığını aktarır.",
+"ayrilik": "Kişi burada Hişâm b. Âs'tır, yaygın anlatımda Vahşî.",
+"okuma": "kismi",
+"kok": "İbn İshak",
+"bagli": "ibnhisam"
 }
 ],
 "melekelci": [
