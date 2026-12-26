@@ -1,6 +1,6 @@
 # Yayın taraması: kaldığımız yer
 
-Son güncelleme: 26 Aralık 2026 (Corpus Coranicum'un kalan sureleri okunduktan sonra)
+Son güncelleme: 26 Aralık 2026 (alanın temel eserleri okunduktan sonra)
 
 Bu iş kitapları, makaleleri, tezleri ve araştırma sitelerini tarar. İşe yarayanı okur, sayfa numarasıyla kayda geçirir.
 
@@ -13,6 +13,15 @@ Bu iş kitapları, makaleleri, tezleri ve araştırma sitelerini tarar. İşe ya
 - 26 Aralık, 11:19: "Kapsamı dünya olarak al". Yalnız Türkçe değil, bütün diller taranacak.
 - 26 Aralık, 11:25: "Sadece bu konu üzerinde yoğunlaşan projeler bile vardır yani. Onları bul". Sonuç: `kaynak-taramasi/projeler.md`.
 - Sci-Hub önerdi. Yasal olmadığı için kullanılmadı ve kendisine söylendi.
+
+- 26 Aralık, 12:01: "Önemli olan dilde değil akademide ki ağırlık. Yani klasik eserler modern çalışmalar vs her şeyi kapsayan bir çalışma olmalı". Okuma sırası buna göre: önce temel klasik ve modern eserler.
+
+## Yayınlardan çıkan sonuç
+
+- **Okunacak sonuç: `kaynak-taramasi/yayinlardan-sonuclar.md`.** Yûsuf, Nûh, Mûsâ, İbrâhim, Îsâ ve Meryem için klasik ile modern görüş yan yana; dayanakları ve açılamayan eserler orada.
+- Nöldeke-Schwally I, Horovitz, Speyer, Snouck Hurgronje, Grimme II ve Bell 1926'nın yalnız ilgili sayfaları okundu. Archive.org'da metin `/stream/` adresinden açılıyor, `/download/` adresi ağ iznine takılıyor.
+- **Kalan:** bu eserlerin öteki peygamberlerle ilgili bölümleri; Hirschfeld 1902, Sprenger ve Muir (açık, yalnız kelime aranarak tarandı, kayda girmedi); Âdem, Hûd, Sâlih, Lût, Şuayb, Dâvûd ve Süleyman için aynı karşılaştırma.
+- Makale alıntısı eklerken: `python3 -I araclar/tanik_ekle.py ../tanik15.jsonl METIN_KLASORU`.
 
 ## Corpus Coranicum: kıssa surelerinin hepsi okundu
 
@@ -32,7 +41,7 @@ Berlin-Brandenburg Bilimler Akademisi'nin iniş sırasına göre Almanca Kur'an 
 
 ## Biten
 
-- Güncel toplam: 113 eser, 287 iddia, metinle karşılaştırılmış 163 alıntı. Aşağıdaki sayılar ilk turdandır.
+- Güncel toplam: 125 eser, 326 iddia, metinle karşılaştırılmış 185 alıntı. Aşağıdaki sayılar ilk turdandır.
 - Sipahioğlu ve Çalışkan tezleri okundu. Dünya dillerinden Kalbasi 2025, Sanei 2025, Varzandeh-Dewi 2023, Akbar 2022, Rizk 2021, Cuciniello 2019 ve başkaları okundu (`ham/notes12.jsonl`, `notes13.jsonl`; her kaydın `durum` alanı ne kadar okunduğunu söyler).
 - 3.756 kaynakça kaydı çıkarıldı: `ham/kaynakca.tsv`, `ham/atif.txt`.
 - Araç özetiyle okunup tabloya girmeyenler: `kaynak-taramasi/kayda-girmemis-bulgular.md`.

@@ -1,10 +1,12 @@
 """Yeni alıntıları, eskilere dokunmadan tanık tablosunun sonuna ekler.
 
 tanik.py bütün alıntıları baştan denetler ve makale metinlerinin hepsini ister.
-Makaleler elde yoksa bu betik yalnız verilen dosyayı işler. Alıntıların Corpus
-Coranicum'dan olması gerekir, çünkü yalnız o metinler depodadır.
+Makaleler elde yoksa bu betik yalnız verilen dosyayı işler. Alıntılar depodaki
+Corpus Coranicum metinlerinde aranır. Başka eserler için metinlerin bulunduğu
+klasör ikinci sırada verilir.
 
 Kullanım: python3 -I tanik_ekle.py ../tanik14.jsonl
+          python3 -I tanik_ekle.py ../tanik15.jsonl /home/user/pdf/yeni
 """
 import csv
 import json
@@ -29,6 +31,7 @@ def kimlikler(dosya, alan):
 
 
 def main():
+    metin_yeri = pathlib.Path(sys.argv[2]) if len(sys.argv) > 2 else METIN
     pasajlar = kimlikler("pasajlar.veri.csv", "pasaj_id")
     birimler = kimlikler("nuzul_birimleri.veri.csv", "birim_id")
     with open(TABLO, encoding="utf-8", newline="") as f:
@@ -43,7 +46,7 @@ def main():
         pasaj, birim = r.get("pasaj", ""), r.get("birim", "")
         ad = r["dosya"].split("/")[-1]
         if ad not in metin:
-            metin[ad] = sade((METIN / f"{ad}.txt").read_text(encoding="utf-8"))
+            metin[ad] = sade((metin_yeri / f"{ad}.txt").read_text(encoding="utf-8", errors="replace"))
         hata = [p for p in r["alinti"].split(" [...] ") if sade(p) not in metin[ad]]
         if hata:
             print("BULUNAMADI", no, hata[0][:90])

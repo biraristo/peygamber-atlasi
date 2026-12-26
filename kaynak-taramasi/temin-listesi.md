@@ -22,3 +22,14 @@ Bu eserler konumuz için önemli, fakat izinli ve açık bir tam metnini bulamad
 | Muhammed Âbid el-Câbirî, *Fehmu'l-Kur'ân* | Nüzul sırasına göre okuma ve farklı bir sıra |
 | Nicolai Sinai, *The Qur'an: A Historical-Critical Introduction* (2017) ve *Unlocking the Medinan Qur'an* (2022) | Mekke ve Medine anlatımlarının farkı |
 | David Marshall, "Punishment Stories", *Encyclopaedia of the Qur'ān* | Helâk kıssalarının dönemlere göre değişimi |
+
+## 26 Aralık'ta eklenenler
+
+| Eser | Neden gerekli | Durum |
+|---|---|---|
+| M. S. Stern, "Muhammad and Joseph", *JNES* 44/3 (1985), 193-204 | Yûsuf ile Muhammed eşlemesinin dayandığı makale | Ücretli |
+| Roberto Tottoli, *Biblical Prophets in the Qur'an and Muslim Literature* (2002) | Bütün kıssalar için temel kitap | Açık kopya bulunamadı |
+| Zishan Ghaffar, *Der Koran in seinem religions- und weltgeschichtlichen Kontext* (2019) | Bizans-Sâsânî savaşı bağı | Açık kopya bulunamadı |
+| Küçükvar, Soylu, Kocaer ve Faydalı tezleri | Nûh, İbrâhim ve Meryem kıssaları siret bağlamında | YÖK'te ücretsiz; buradan indirilemedi, tarayıcıyla indirilebilir |
+
+Tam liste: `yayinlardan-sonuclar.md`.
