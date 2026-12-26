@@ -1,0 +1,188 @@
+@mute
++ibnhisam|İbn İshak seferi hicretin sekizinci yılının Cemâziyelevvel ayına koyar ve elçinin öldürülmesinden söz etmez.
++bed|Makdisî seferin nedenini elçi Hâris b. Umeyr'in öldürülmesi sayar. İbn İshak bir neden vermez.
++muntazam|İbnü'l-Cevzî neden olarak elçinin öldürülmesini gösterir. İbn İshak bir neden vermez.
+kivam|Peygamber'in komutanları sırayla belirlediğini, üç bin kişinin Maân'da iki gece bekleyip Hirakl'in yüz bin askerini tartıştığını yazar. İbn Revâha onları yürümeye özendirir.|
+suheyli|Seferi sekizinci yılın Cemâziyelevvel ayına koyar ve üç komutanın sırasını İbn İshak'tan verir.|
+mevahib|Düşmanın ipek ve altınla donanmış geldiğini yazar. Zeyd mızraklarla ölür, Ca'fer kızıl atından inip savaşır.|
+zurkani|Komutanların yaya savaştığını, Zeyd'in ve ardından Ca'fer'in ölümünü açıklayarak anlatır.|
+@fetih
++ibnhisam|İbn İshak on bin kişi sayar. Urve ile Mûsâ b. Ukbe on iki bin der.
++ibnebuseybe|İbn Ebû Şeybe'de hem on bin hem on iki bin geçer.
++zehebi|Urve ile Mûsâ b. Ukbe on iki bin der, İbn İshak on bin.
+beyhaki|Süleym'den yedi yüz, Müzeyne'den bin kişinin katıldığını yazar. Kureyş haber alamamıştır.|
+suheyli|Kedîd'de orucunu bozduğunu, Merrüzzahrân'a on bin kişiyle indiğini aktarır. Ebû Süfyân, Hakîm ve Büdeyl haber toplamaya çıkar.|
+muntazam|Çıkışı 10 Ramazan çarşamba ikindi sonrasına koyar. On bin ateş yakılır, Kureyş Ebû Süfyân'ı güvence almaya gönderir.|
+vefa|Abbas'ın Ebû Süfyân'ı sesinden tanıdığını yazar. Ebû Süfyân “Yeğeninin hükümdarlığı büyümüş” der, Abbas “Bu peygamberliktir” diye yanıtlar.|
+seyyidunnas|Abbas'ın ailesiyle yolda, Cuhfe'de ya da Zülhuleyfe'de katıldığını yazar.|Abbas'ın katıldığı yer için iki ad verilir.
+bidaye|Abbas'ın “Ebû Süfyân övünmeyi sever, ona bir şey ver” dediğini, evine sığınana güvence verildiğini aktarır.|
+mevahib|Buhârî'den, ateşleri görenlerin “Arefe ateşleri gibi” dediğini aktarır.|
+zurkani|On bin ateşi, Kureyş'in korkusunu ve üç kişinin haber almaya çıkışını açıklar.|
+@ebusufyan
+ibnhisam|“Allah'la birlikte başka tanrı olsaydı bana yararı olurdu” dediğini, elçilik konusunda ise duraksadığını Abbas'tan aktarır. Abbas'ın uyarısıyla tanıklık eder.|
+ibnhibbans|Aynı konuşmayı verir, Ebû Süfyân'ın evine, Kâbe çevresine ve kendi evine sığınana güvence verildiğini ekler.|
+ibnhazm|Konuşmayı kısaltır: duraksama, Abbas'ın uyarısı ve Müslüman oluş.|
+ibnabdilber|Peygamber'in iki sorusunu ve Ebû Süfyân'ın yanıtlarını aktarır.|
+istiab|Olayı onun hayatını anlatırken verir. Silahını bırakana ve Kâbe'ye girene de güvence verildiğini yazar.|
+kivam|Abbas'ın “Boynun vurulmadan tanıklık et” sözünü ve verilen güvenceleri aktarır.|
+suheyli|Konuşmayı İbn İshak'ın sözleriyle verir.|
+iktifa|Konuşmayı ve Abbas'ın onur isteğini aktarır.|
+nuveyri|Konuşmayı ve güvenceyi Abbas'ın ağzından verir.|
+seyyidunnas|Ardından Abbas'tan onu vadinin dar yerinde tutmasının istendiğini, ordunun önünden geçtiğini anlatır.|
+zad|Konuşmayı ve Kâbe çevresine girene verilen güvenceyi aktarır.|
+sifa|Güvenceyi Mekkelilere kimin duyurduğunu tartışır.|İbn İshak'a göre güvenceyi Ebû Süfyân duyurdu. Fâkihî'deki habere göre Abbas, Peygamber'in boz katırıyla gidip duyurdu.
+imta|Ebû Süfyân'ın “Bağışlaman ne büyük” dediğini, elçilik konusunda ise duraksadığını aktarır.|
+@ezanfetih
++belazuri|Sözü kimin söylediği değişir: İbn Hişâm'da Attâb ile Hâris, Belâzürî'de ayrıca Ebû Cehil'in kızı Cüveyriye konuşur.
+ezraki|Cüveyriye bint Ebû Cehil'in “Adın yükseldi, namazı kılarız ama sevdiklerimizi öldürenleri sevmeyiz” dediğini, Hâlid b. Esîd'in babasının bu günü görmediğine sevindiğini aktarır.|Ezrakī'de babası için sevinen kişi Hâlid b. Esîd'dir, İbn Hişâm'da Attâb b. Esîd.
+suheyli|Attâb, Hâris ve Ebû Süfyân'ın Kâbe avlusunda oturduğunu İbn Hişâm'dan aktarır.|
+vefa|Kureyşlilerin öldürülme korkusuyla dağ başlarına çekildiğini, Bilâl öğle ezanını okuyunca konuştuklarını yazar.|
+iktifa|Attâb'ın “Allah Esîd'i bunu duymaktan korudu” sözünü aktarır.|
+nuveyri|Kâbe'deki resimlerin silinmesinin ardından okunan ezanı ve Attâb'ın sözünü verir.|
+seyyidunnas|Kâbe'ye girişi, ezanı ve avludaki konuşmayı aktarır.|
+bidaye|Hâris b. Hişâm'ın “Doğru olduğunu bilsem ona uyardım” dediğini aktarır.|
+imta|Cüveyriye'nin babasına da peygamberliğin sunulduğunu, onun kavmine karşı gelmek istemediğini söylediğini aktarır.|
+hamis|Attâb'ın sözünü ve Hâris'in yanıtını verir.|
+halebi|Konuşanlardan birinin “Muhammed bu kara kargadan başka müezzin bulamadı mı?” dediğini de aktarır. Benzer sözlerin bir önceki yıl umrede de söylendiğini hatırlatır.|Sözün sahibi Attâb ya da Hâlid b. Esîd olarak verilir.
+@putlar
+muntazam|Put sayısını üç yüz altmış verir, en büyüğü Hübel'dir. Değnekle işaret edilen her put yüzüstü düşer. Sonra anahtar için Osman b. Talha çağrılır.|
+vefa|Tavafı deve üstünde yaptığını, sonra Makam'ın arkasında iki rekât kıldığını yazar.|
+sifa|Putların bir bölümünün kurşunla tutturulduğunu, yüzüne işaret edilenin arkaya, arkasına işaret edilenin öne düştüğünü aktarır. İbn İshak'tan putların toplanıp yakıldığını ekler.|
+imta|Tekbirle Mekke'nin çınladığını, Hübel'in kapının önünde, İsâf ile Nâile'nin kurban yerinde durduğunu yazar.|
+hamis|Sayının yılın günlerine denk geldiğini, putların demir ve kurşunla tutturulduğunu yazar. Değnekle gözlerine ya da karınlarına vurulur.|
+zurkani|İsrâ 81'deki “hak” ve “bâtıl” için Kur'an ile şeytan, savaş ile ortak koşma gibi yorumları sıralar.|
+@uzza
++ibnsad|İbn Sa'd'a göre Hâlid iki kez gitti: İlkinde putu yıktı, ikincisinde çıkan siyah kadını öldürdü.
++ezraki|Ezrakī'ye göre Uzzâ Nahle'deki üç ağaçtı. Diyârbekrî üç taş üstüne kurulduğunu, İbn İshak bir tapınak olduğunu yazar.
++hamis|Diyârbekrî Uzzâ'nın üç taş üstüne kurulduğu öyküsünü verir. Ezrakī ve Ebû Nuaym üç ağaçtan söz eder.
+taberit|Tarihi 25 Ramazan verir. Bekçinin “Uzzâ, öfkelen” diye bağırdığını, çıkan Habeşli kadının öldürüldüğünü aktarır.|
+beyhaki|Uzzâ'nın üç ağaç üzerinde olduğunu, Hâlid'in ağaçları kesip yapıyı yıktığını Ebü't-Tufeyl'den verir.|
+kivam|Aynı günlerde Amr'ın Süvâ'ı, Sa'd b. Zeyd'in Menât'ı kırdığını yazar.|
+muntazam|Hâlid'in otuz kişiyle gittiğini, geri gönderilince çıkan kadını ikiye böldüğünü yazar.|
+iktifa|Nahle'deki yapıyı Kureyş, Kinâne ve Mudar'ın saydığı bir tapınak diye tanıtır.|
+nuveyri|Otuz atlıyla gidildiğini, ikinci gidişte çıkan kadının öldürüldüğünü aktarır.|
+zehebi|Üç ağacın kesildiğini ve yapının yıkıldığını Ebü't-Tufeyl'den aktarır.|
+bidaye|Bekçinin kılıcını putun üstüne asıp dağa çıktığını İbn İshak'tan verir.|
+sifa|Tapınmayı Amr b. Rebîa ile Hâris b. Kâ'b'ın başlattığını yazar. Amr'a göre tanrıları yazı Lât'ta, kışı sıcak Tihâme'deki Uzzâ'da geçirirdi.|
+hasais|Bekçilerin kaçarken “Uzzâ, onu çıldırt, kör et” diye bağırdığını aktarır.|
+mevahib|Hâlid'in otuz atlıyla gittiğini, ikinci gidişte çıkan yaşlı kadını öldürdüğünü yazar.|
+zurkani|İki gidişi ve “O Uzzâ'ydı, artık ona tapılmayacak” sözünü açıklar.|
+@huneyn
++vakidi|Vâkıdî “Bugün azlıktan yenilmeyiz” sözünü bir yerde adsız birine, bir yerde Ebû Bekir'e verir.
++yakubi|Ya'kūbî Safvân'dan yüz zırh ödünç alındığını yazar. Başka eserler de bu sayıyı verir.
++sami|Şâmî düşman için dört bin diyenlerin karşısına yirmi dört bin diyenleri koyar.
+ibnsad|Hevâzin'in başındaki Mâlik b. Avf'ın otuz yaşında olduğunu, mallarını ve ailelerini de getirttiğini yazar. Müslümanlar 6 Şevval'de on iki bin kişiyle çıkar.|
+muntazam|Safvân gibi Müslüman olmayanların da katıldığını, ondan yüz zırh ödünç alındığını yazar. Huneyn'e 10 Şevval salı akşamı varılır.|
+iktifa|Kalabalığı görünce söylenen “Azlıktan yenilmeyiz” sözünü Peygamber'e de Bekir oğullarından birine de verenler olduğunu yazar.|Kelâî sözü Peygamber'e veren haberi aktarır, Vâkıdî Ebû Bekir'e ya da adsız birine verir.
+seyyidunnas|Mekke'ye Attâb b. Esîd'in bırakıldığını ve dar vadideki baskını Câbir'den aktarır.|
+@taifkus
++vakidi|Vâkıdî on beş, on sekiz ve on dokuz gün diyenleri verir.
++ibnhibbans|İbn Hibbân on küsur gece der, İbn İshak yirmi küsur gece.
++bed|Makdisî yirmi küsur gece der, İbnü'l-Cevzî on sekiz gün.
++ibnhazm|İbn Hazm on küsur geceyi doğru sayar, İbn İshak yirmi küsur gece der.
++beyhaki|Beyhakī'nin haberinde kaleden yalnız Ebû Bekre çıkar. İbn Sa'd'da birçok köle iner ve azat edilir.
++ibnabdilber|İbn Abdülber hem yirmi küsur hem on küsur gece diyenleri yazar.
++vefa|İbnü'l-Cevzî on sekiz gün der, İbn İshak yirmi küsur gece.
++zad|İbn Kayyim on sekiz gün, yirmi küsur gece ve kırk gün diyen sözleri yan yana verir.
+muntazam|Abdullah b. Ebû Bekir'in burada aldığı ok yarasının sonradan açılıp onu öldürdüğünü yazar. Mancınık kurulur, kaleden inen kölelere özgürlük duyurulur.|Süre için on sekiz ve on beş gün diyenleri verir.
+nuveyri|Ümmü Seleme ile Zeyneb'in çadırlarını, kaleye yaklaşanların üstüne atılan kızgın demirleri anlatır.|Nüveyrî İslam döneminde mancınığı ilk kullananın Tâifliler olduğunu yazar, İbn Hişâm ilk kullananı Peygamber sayar.
+seyyidunnas|Peygamber'in kuşatma boyunca iki çadır arasında namaz kıldığını yazar.|Süre için on yedi, on sekiz, on beş gün ve yirmi küsur gece diyenler vardır. Mekhûl mancınığın kırk gün kurulu kaldığını söyler.
+mevahib|Mancınığı Tufeyl b. Amr'ın getirdiğini ve bunun İslam'da ilk kullanılan mancınık olduğunu yazar.|
+hamis|Mancınığı Tufeyl'in Zülkeffeyn seferinden dönerken getirdiğini, kaleye yaklaşanların kızgın demirle püskürtüldüğünü yazar.|Mekhûl'den kırk gün mancınık atıldığı sözünü de verir.
+zurkani|Mancınığın kurulmasını ve getirenin Tufeyl olduğunu açıklar.|
+@ensarkirgin
+taberit|“Kovulmuştun, barındırdık; yoksuldun, paylaştık demekte haklısınız” diyen konuşmayı ve ensarın sakalları ıslanana dek ağladığını aktarır.|
+ibnhibbans|Konuşmaya “Ensar benim sırdaşımdır” sözünü ekler. Aynı bölümde Zülhuveysıra'nın itirazını da verir.|
+beyhaki|“İnsanlar bir vadiye, ensar başka vadiye gitse ben ensarın yolunu tutarım” sözünü ve duayı aktarır.|
+ibnabdilber|Konuşmayı, dünya malının yeni Müslümanları ısındırmak için verildiği açıklamasıyla aktarır.|
+suheyli|Konuşmayı İbn İshak'tan verir.|
+kamil|Konuşmanın özünü ve ensarın razı oluşunu aktarır.|
+iktifa|Konuşmanın tamamını ve ensarın ağlayışını aktarır.|
+nuveyri|Konuşmayı İbn İshak'tan verir, duayı ve ağlamayı ekler.|
+seyyidunnas|Konuşmayı İbn İshak'tan aktarır.|
+zad|“Ensar içe giyilen giysi, ötekiler dışa giyilendir” benzetmesini ekler.|
+bidaye|Konuşmayı Ebû Saîd el-Hudrî'den gelen yolla aktarır.|
+hamis|Konuşmayı ve ensarın “Peygamber'le dönmeye razıyız” yanıtını aktarır.|
+@ucler
+iktifa|Kâ'b'ın kendi ağzından anlatır: Eşinin ona bakması için izin istemez, ellinci gecenin sabahı Sel' tepesinden “Müjde” sesini duyar.|
+nuveyri|Kâ'b'ın sesi duyar duymaz secdeye kapandığını aktarır.|
+zad|Elli gecenin nasıl geçtiğini Kâ'b'ın sözleriyle verir.|
+bidaye|Yakınlarının Kâ'b'a “Sen de eşin için izin iste” dediğini, onun çekindiğini aktarır.|
+sami|Kâ'b'ın evinin damında sabah namazını kılarken geçen anı aktarır.|
+hamis|Müjdecinin Sel' dağından en yüksek sesle bağırdığını Kâ'b'dan aktarır.|
+@heyet
+ibnabdilber|Sakîf heyetini dokuzuncu yılın Ramazan'ına, Tebük dönüşüne koyar. Urve b. Mes'ûd'un kendi halkınca öldürüldüğünü önceden bildirildiği uyarıyla anlatır.|
+seyyidunnas|Sakîf heyetinin Tebük dönüşü Ramazan'da geldiğini İbn İshak'tan aktarır.|
+zehebi|Arapların Kureyş ile Peygamber'in işinin sonunu beklediğini açıklar. Temîm'den gelenleri adlarıyla sayar.|Zehebî heyetleri onuncu yılın başlığı altında verir, İbn İshak dokuzuncu yılı heyetler yılı sayar.
+@hac9
++taberit|Taberî okunan ayetlerin sayısını otuz ya da kırk verir.
+beyhaki|Ebû Bekir'in haccı yönetmeye gönderildiğini, Tevbe'nin inişinin ardından Ali'nin Adbâ ile ona yetiştiğini aktarır.|
+ibnabdilber|“Benim adıma bunu ancak ev halkımdan biri bildirir” sözünü ve Ebû Bekir'in “Emîr olarak mı geldin, memur olarak mı?” sorusunu aktarır.|
+suheyli|Mina'da duyurulanları sayar: Bu yıldan sonra müşrik haccedemez, çıplak tavaf edilemez, antlaşması olanınki süresine kadar geçerlidir.|
+iktifa|Ali'nin “Memurum” yanıtını, Arapların o yıl eski hac yerlerinde durduğunu yazar.|
+nuveyri|İki kişinin konuşmasını ve birlikte gidişlerini İbn İshak'tan verir.|
+bidaye|Ali'nin gönderilişini ve duyurunun içeriğini İbn İshak'tan aktarır.|
+hamis|Ebû Bekir'in terviyeden bir gün önce konuşup hac kurallarını anlattığını, ardından Ali'nin Berâe'yi okuduğunu yazar.|
+@veda
++ebunuaymm|Ebû Nuaym'daki haber sözleri büyük hac gününe koyar, öteki eserler Arefe'ye.
+ibnabdilber|Nemire'deki çadırı, öğleden sonra Kasvâ üstünde yapılan konuşmayı ve kaldırılan ilk kan davasını anlatır: Hüzeyl'in öldürdüğü, süt emen çocuk.|
+vefa|Câhiliye faizinin kaldırıldığını, ilk kaldırılanın Abbas'ın faizi olduğunu aktarır.|
+usd|“En kutsal gün hangisi?” sorusuna “Büyük hac günü” yanıtını verir. Suçun yalnız işleyene ait olduğunu, babanın oğlu için sorumlu tutulmayacağını ekler.|Bu haber konuşmayı büyük hac gününe koyar, yaygın anlatım Arefe'ye.
+zehebi|“Kadınlar konusunda Allah'tan sakının” bölümünü de aktarır.|
+mevahib|Aynı konuşmayı Câbir haberinden verir.|
+sami|Konuşmayı Câbir haberinden, Nemire'deki çadırdan başlayarak aktarır.|
+@gadir
++sami|Sözün söylenişi haberden habere değişir: “Dostuysam” ve “velisiysem” diyen biçimler vardır.
+irsad|Ali'nin mescitte tanık istediğini, on iki Bedirlinin tanıklık ettiğini aktarır. Zeyd b. Erkam duyduğunu gizlediği için gözlerini yitirdiğini söyler.|
+ebunuaymm|Sözü Zeyd b. Erkam'dan aktaranları uzun bir liste hâlinde verir.|
+istiab|Sözü Büreyde, Ebû Hüreyre, Câbir, Berâ ve Zeyd b. Erkam'ın aktardığını yazar.|Kimi yalnız “Ben kimin dostuysam Ali de dostudur” der, kimi ardındaki duayı da ekler.
+zehebi|Sözü verir, aktaranlardan birinin zayıf olduğunu belirtir.|
+bidaye|Peygamber'in ağaçların altını temizlettiğini, “İki ağır emanet bırakıyorum: Allah'ın kitabı ve ev halkım” dediğini, sonra Ali'nin elini tuttuğunu aktarır.|
+semhudi|Öğle namazının bir ağacın altında kılındığını, sonra Ömer'in Ali'yi kutladığını Berâ'dan aktarır.|
+hamis|Yerin Cuhfe'ye üç mil uzakta, bir pınarın aktığı ağaçlık bir su birikintisi olduğunu tarif eder.|
+@hastalik
++ibnsad|İbn Sa'd izni Peygamber'in kendisinin istediğini de, eşlerden Fâtıma'nın istediğini de aktarır.
++muntazam|İbnü'l-Cevzî başlangıcı Safer'in sonuna ya da Rebîülevvel'in başına koyanları sıralar.
++nuveyri|Nüveyrî başlangıç için 19 Safer'i de Safer'in son gecesini de verir, gün çarşambadır.
++fusul|İbn Kesîr süreyi on iki ya da on dört gün verir.
+belazuri|Âişe'nin “Ölürsem eve dönüp yeni bir eşle olursun” şakasını, sonra iki kişiye dayanarak onun evine geçişini aktarır.|
+taberit|Yanındaki iki kişiden biri Fazl'dır. İbn Abbas adı söylenmeyen ikincinin Ali olduğunu bildirir. Üstüne yedi kuyudan su dökülür.|
+suheyli|Hastalığın başını veda haccının ardından, Âişe haberiyle verir.|
+vefa|Vâkıdî'ye göre Safer'in bitmesine iki gece kala baş ağrısıyla başladığını yazar.|Başlangıç için bir gece kala ve Rebîülevvel başı diyenleri de sıralar.
+iktifa|Âişe'yle konuşmayı ve onun evine geçişini verir, eşlerin izniyle ilgili başka bir haberi ekler.|
+bidaye|Âişe'nin evine geçişini onun ağzından aktarır.|
+hamis|Peygamber'in “Vay başım” diyerek hastalandığını ve Âişe'nin evine ayaklarını sürüyerek gittiğini aktarır.|
+@kirtas
+fakihi|İbn Abbas'ın “Ah o perşembe” diyerek ağladığını aktarır. Peygamber tartışmayı görünce “Beni bırakın” der.|
+iktifa|Üç vasiyeti sayar: müşrikleri Arap yarımadasından çıkarın, heyetleri ağırlayın. Üçüncüsü unutulmuştur.|
+nuveyri|Birinin “Peygamber sayıklıyor” dediğini, sonra “İstediğini getirelim mi?” sorusuna “Bundan sonra mı?” yanıtını aktarır.|
+zehebi|Tartışmayı ve “Beni bırakın” sözünü İbn Abbas'tan aktarır.|
+bidaye|Haberi İbn Abbas'tan verir, sözün ne demek olduğunun sorulduğunu ekler.|
+sami|Ömer'in “Ağrısı arttı, elimizde Kur'an var” dediğini, evdekilerin ikiye ayrıldığını aktarır.|
+@imamet
+taberit|Âişe'nin “Ebû Bekir yufka yüreklidir” diye iki kez itiraz ettiğini, Peygamber'in kızıp “Siz Yûsuf'un kadınlarısınız” dediğini aktarır.|
+beyhaki|İtirazı hem Âişe'den hem Ebû Mûsâ'dan gelen yollarla verir.|
+kivam|Âişe'nin gerçek kaygısını aktarır: Halkın Peygamber'in yerine ilk geçeni uğursuz saymasından korkmuştur.|
+suheyli|Ebû Bekir'in sesinin zayıf olduğu ve Kur'an okurken çok ağladığı itirazını verir.|
+vefa|Peygamber'in üç gün namaza çıkamadığını yazar. Âişe Ömer'i önerir ve bunu Hafsa'ya da söyletir.|
+iktifa|Hafsa'nın araya girişini ve Ebû Bekir namaza durunca Peygamber'in kendini iyi hissedip geldiğini aktarır.|
+nuveyri|Âişe ile Hafsa'nın itirazını ve Ebû Bekir'in namaza duruşunu aktarır.|
+bidaye|Âişe'nin “Ağlamaktan sesini duyuramaz” itirazını Zührî yoluyla verir.|
+mevahib|Hafsa'nın Âişe'ye “Senden bana bir hayır gelmeyecekti” dediğini Buhârî'den aktarır.|
+hamis|İtirazı, Hafsa'nın araya girişini ve Peygamber'in namaza gelişini aktarır.|
+zurkani|Buhârî'deki haberi açıklar.|
+@vefat
++vakidi|Vâkıdî 12 Rebîülevvel der, Ebû Mihnef 2 Rebîülevvel.
++taberit|Taberî 2 ve 12 Rebîülevvel diyen iki sözü verir, seçim yapmaz.
++beyhaki|Beyhakī'de gömülme günü salıdır, Zehebî çarşamba diyeni aktarır.
++zehebi|Zehebî çarşamba gömüldüğü sözünü verir, Beyhakī'de gün salıdır.
+iktifa|12 Rebîülevvel'in o yıl pazartesiye gelemeyeceğini hesaplar. Bu yüzden 2 Rebîülevvel'i daha olası bulur.|Kelâî 2 Rebîülevvel'i takvim hesabına uygun görür, 1 Rebîülevvel diyen Hârizmî'yi de anar. Yaygın tarih 12'dir.
+@sakife
+kamil|Ensarın Sa'd b. Ubâde'ye söz vermek üzere toplandığını, “Bizden bir emîr, sizden bir emîr” dediğini yazar. Ebû Bekir Ömer ile Ebû Ubeyde'yi önerir.|
+zehebi|Ömer'in hazırladığı sözü Ebû Bekir'in ondan iyi söylediğini aktarır. Hubâb karşı çıkar, Ömer “En iyimiz sensin” diyerek Ebû Bekir'e söz verir.|
+@sutanne
++ibnishak|İbn İshak'ın haberi Halîme'ye doğrudan bağlı değildir, arada adı verilmeyen bir kişi vardır.
++maarif|İbn Kuteybe çocuğun beş yıl kaldığını söyler.
+beyhaki|Halîme'nin kurak yılda zayıf eşeğiyle kafilenin gerisinde kaldığını İbn İshak'tan aktarır.|
+bidaye|Gelen kadınların on kişi olduğunu Vâkıdî'den ekler. Halîme'nin kendi çocuğuna yetecek sütü bile yoktur.|
+hasais|Âmine'ye üç gece “Onu Sa'doğulları'nda emzirt” dendiğini aktarır. Dönüşte arkadaşlarının Halîme'yi kıskandığını ekler.|
