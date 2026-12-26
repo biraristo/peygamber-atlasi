@@ -1,0 +1,221 @@
+@adem-melek-itiraz|adem|Meleklerin insanın yaratılışına itirazı ve adları öğretme|hikaye|yuksek|2:30-33
+O: Rabbânî anlatıda Tanrı insanı yaratmadan önce meleklere danışır. Melekler "İnsan nedir ki?" diye itiraz eder. Tanrı hayvanları önlerine getirir, adlarını bilemezler. Âdem hepsine ad verir.
+K: Allah yeryüzünde bir halife yaratacağını söyler. Melekler bozgunculuk ve kan dökmeyi hatırlatır. Âdem'e bütün adlar öğretilir, melekler bilmediklerini kabul eder.
+=: Tanrı kararını meleklere bildirir, melekler itiraz eder, insan adları bilmesiyle üstün çıkar.
+#: Kur'an'da itirazın gerekçesi açıktır: kan dökme. Adları Âdem kendisi bulmaz, Allah öğretir. Talmud'da itiraz eden melekler yakılır, Kur'an'da böyle bir şey yoktur.
+W: c1096 | Melekler itiraz eder; Tufan ve Babil kuşaklarına gelince "öncekiler haklı değil miydi?" derler.
+W: c1095 | Melekler hayvanların adlarını bilemez, Âdem hepsini adlandırır ve bilgisi meleklerinkinden üstün çıkar.
+W: s:Psalms 8.5 | "İnsan nedir ki onu anasın?" sözü; midraş bu ayeti meleklerin itirazı olarak okur.
+W: s:Genesis 2.19-20 | Tevrat'ta Âdem hayvanlara kendisi ad verir; melekler yoktur.
+@adem-topraktan|adem|İnsanın topraktan ve çamurdan yaratılıp ruh üflenmesi|hikaye|yuksek|6:2 7:11 15:26-29 23:12 30:20 32:7-9 37:11 38:71-72 55:14 3:59 11:61 20:55 22:5 40:67
+O: Tevrat'ta Tanrı insanı yerin toprağından biçimlendirir ve burnuna yaşam soluğu üfler. Eyüp kitabı insanın çamur gibi yoğrulduğunu söyler. Mezopotamya anlatılarında da insan kilden yaratılır.
+K: İnsan topraktan, çamurdan, "pişmiş gibi kuru balçıktan" yaratılır; biçim verilir ve Allah ruhundan üfler.
+=: Hammadde topraktır, sonra soluk ya da ruh üflenir.
+#: Kur'an'da bu anlatım dirilişe delildir ve meleklere secde emriyle birleşir. Mezopotamya'da insan tanrıların işini görsün diye, öldürülen bir tanrının kanıyla karıştırılarak yaratılır; bunun Kur'an'da karşılığı yoktur.
+W: c442 | Tanrı insanı topraktan biçimlendirir ve burnuna yaşam soluğu üfler (Tekvin 2:7).
+W: c1187 | Eyüp, Tanrı'ya kendisini çamur gibi yaptığını hatırlatır.
+W: c1235 | Theodoretos çamurun ete dönüşmesinden söz eder, toprakla çamuru bir tutar.
+W: x:atrahasis I. tablet | İnsan, kilin öldürülen bir tanrının etiyle ve kanıyla yoğrulmasıyla yaratılır.
+@adem-bir-nefis|adem|Tek candan yaratılış ve eşi|motif|orta|4:1 7:189 39:6 6:98 30:21 42:11 49:13
+O: Tevrat'ta kadın Âdem'in kaburgasından yapılır. Bir midraş ise ilk insanın iki yüzlü tek beden olarak yaratılıp ikiye ayrıldığını söyler.
+K: İnsanlar tek bir candan, eşi de ondan yaratılmıştır.
+=: Bütün insanların tek kökten geldiği ve eşin aynı kökten olduğu düşüncesi.
+#: Kur'an kaburgadan söz etmez ve kadını ikincil göstermez. Kaburga ayrıntısı hadis ve tefsirlerde vardır.
+W: c1102 | İlk insan çift cinsiyetli ya da iki yüzlü yaratılır, sonra ikiye bölünür.
+W: s:Genesis 2.21-23 | Kadın, uyuyan Âdem'in kaburgasından yapılır.
+@adem-secde|adem|İblis'in Âdem'e secde etmemesi ve kovulması|hikaye|yuksek|2:34 7:11-18 15:28-40 17:61-65 18:50 20:116 38:71-85
+O: "Âdem ile Havva'nın Hayatı"nda melek Mikâil, meleklere Tanrı'nın sureti olan Âdem'e saygı göstermelerini buyurur. Şeytan "Ben ondan önce yaratıldım" diyerek reddeder ve göklerden atılır. Bu yüzden insanları kandırmaya çalıştığını anlatır.
+K: Allah meleklere Âdem'e secde etmelerini buyurur. İblis "Beni ateşten, onu çamurdan yarattın" diyerek büyüklenir, kovulur ve kıyamete kadar süre ister.
+=: Meleklere saygı emri, bir varlığın büyüklenip reddetmesi, kovulması ve insanlara düşman olması.
+#: Emri Mikâil değil Allah verir. Âdem'in "Tanrı'nın sureti" olduğu söylenmez. Gerekçe yaşça büyüklük değil, ateşten yaratılmaktır. Süre isteme sahnesi bu metinde yoktur.
+I: Hikâye Tevrat'ta yoktur. Bazı rabbânî metinlerde melekler Âdem'e tapmaya kalkar ve engellenir; yani Yahudi geleneğinde bu saygıya karşı bir çizgi de vardır.
+W: c445 | Şeytan, kendisinden sonra yaratılan Âdem'e saygı göstermeyi reddettiği için melekleriyle birlikte gökten atıldığını anlatır.
+W: x:defineler-magarasi Âdem'in yaratılışı bölümü | Alt meleklerin başı, ateş ve ruhtan yaratıldığını söyleyip topraktan yaratılana secde etmez ve düşer.
+W: c1097 | Meleklerin her gün "ateş ırmağından" yaratıldığı anlatılır; ateşten yaratılma düşüncesi.
+@adem-agac|adem|Yasak ağaç, kandırılma ve cennetten çıkarılma|hikaye|yuksek|2:35-38 7:19-25 20:117-123
+O: Tevrat'ta Âdem ile Havva cennette bir ağaç dışında her şeyden yiyebilir. Yılan Havva'yı kandırır, ikisi yer, çıplaklıklarını görür, incir yaprağıyla örtünür ve bahçeden çıkarılır.
+K: Âdem ve eşi yasak ağaca şeytanın fısıltısıyla yaklaşır, avret yerleri görünür, cennet yapraklarıyla örtünürler ve yeryüzüne indirilirler.
+=: Bahçe, yasak ağaç, kandırılma, çıplaklığın fark edilmesi, yaprakla örtünme ve çıkarılma.
+#: Kandıran yılan değil şeytandır. Suç Havva'ya yüklenmez, ikisi birlikte yanılır. Ağaç "sonsuzluk ağacı" diye tanıtılır. Kalıtsal günah yoktur, bağışlanma hemen gelir.
+W: c451 | Yılan, Havva'yı kandırır; ikisi yer, incir yaprağıyla örtünür ve Aden'den çıkarılır.
+W: c452 | Bu eserde kandıran doğrudan şeytandır.
+W: c1104 | "Eski yılan" İblis ve Şeytan'la bir tutulur.
+W: c1105 | Augustinus'a göre şeytan yılanı araç olarak kullanır.
+W: c832 | Suruçlu Yakup yılanla şeytanı birleştirir; Âdem ile Havva'nın ışıktan giysilerini yitirmesini anlatır.
+W: c726 | Süryanice şiirde şeytan Havva'ya "fısıldar"; Kur'an'daki "vesvese"ye yakın bir anlatım.
+@adem-ahid|adem|Âdem'le ahid ve unutması|motif|orta|20:115
+O: Tevrat Âdem'le yapılmış bir ahitten açıkça söz etmez. Sonraki Yahudi ve Hristiyan yorumcular ağaç yasağını ahit sayar.
+K: "Daha önce Âdem'den söz almıştık, unuttu; onda kararlılık bulmadık."
+=: Âdem'e verilen buyruğun bir ahit olarak anlaşılması.
+#: Augustinus bunu kalıtsal günaha bağlar. Kur'an unutma der ve ardından bağışlanmayı anlatır.
+W: c1103 | Bazı âyetlerden Âdem'in ahdi bozduğu sonucu çıkarılır.
+W: c450 | Augustinus ağaç yasağını ilk ahit sayar.
+W: c834 | Efrem, Âdem'i "gevşek bekçi" diye anlatır.
+@adem-tovbe|adem|Âdem'in tövbesi ve bağışlanması|hikaye|orta|2:37 7:23 20:122
+O: Tevrat'ta Âdem'in tövbesi anlatılmaz. Sonraki eserlerde Âdem oruç tutar, ırmakta günlerce durup yakarır; ölümünden sonra bağışlanır.
+K: Âdem Rabbinden sözler alır, eşiyle birlikte "Kendimize zulmettik" diye dua eder ve bağışlanır.
+=: Çıkarılmanın ardından pişmanlık ve Tanrı'nın bağışlaması.
+#: Kur'an'da bağışlanma Âdem hayattayken ve hemen gelir. Oruç ve ırmakta bekleme yoktur.
+W: c454 | Âdem kırk gün Ürdün ırmağında, Havva Dicle'de durarak tövbe eder.
+W: c1109 | Âdem ölümün kendisi yüzünden geldiğini görünce 130 yıl oruç tutar.
+W: c1110 | Âdem ilk gece karanlıktan korkup "günahım yüzünden" diye ağlar, sabah olunca kurban sunar.
+W: s:Avodah Zarah 8a | Âdem kışın günlerin kısaldığını görünce sekiz gün oruç tutup dua eder.
+W: c1111 | Âdem öldükten sonra Tanrı'nın onu bağışladığı duyurulur.
+@adem-dirilis-vaadi|adem|Yeryüzüne indirilişe diriliş vaadinin eklenmesi|motif|orta|7:24-25 20:55
+O: Tevrat'ta Âdem'e "Topraksın, toprağa döneceksin" denir. Sonraki metinler buna diriliş müjdesini ekler.
+K: "Orada yaşayacak, orada ölecek ve oradan çıkarılacaksınız."
+=: Toprağa dönüşün son olmadığı, dirilişin geleceği.
+#: Kur'an bunu lanet olarak değil genel bir hüküm olarak söyler.
+W: c1106 | Tanrı, ikinci gelişinde Âdem'i yeniden alacağını söyler.
+W: c1107 | Midraş "döneceksin" sözünü dirilişe işaret sayar.
+W: c1108 | Tanrı, Âdem'e bütün soyuyla birlikte dirileceğini bildirir.
+@adem-zurriyet-misaki|adem|Âdem soyundan alınan söz|motif|dusuk|7:172-173
+O: Talmud ve Tevrat, Sina ahdinin orada olanlarla birlikte olmayanlarla da yapıldığını söyler. Midraşlar gelecek kuşakların canlarının Sina'da hazır bulunduğunu anlatır.
+K: Allah Âdemoğullarının soyunu çıkarıp "Rabbiniz değil miyim?" diye sorar, onlar da "Evet, tanığız" derler.
+=: Daha doğmamış kuşakların bir ahde katılması.
+#: Kur'an'daki söz İsrailoğullarına değil bütün insanlara aittir, yasayla değil Allah'ı Rab tanımakla ilgilidir. Sina geçmez.
+Y: Eşleştirme bu çalışmaya aittir; kesin bir bağ gösterilemedi.
+W: s:Deuteronomy 29.13-14 | Ahit "bugün burada olanlarla ve olmayanlarla" yapılır.
+W: s:Shemot Rabbah 28.6 | Bütün kuşakların canlarının Sina'da payını aldığı söylenir.
+@adem-iki-ogul|adem|Âdem'in iki oğlu|hikaye|yuksek|5:27-31
+O: Tevrat'ta Kabil ile Habil sunu getirir, Habil'inki kabul edilir. Kabil kardeşini kırda öldürür. Tevrat aralarındaki konuşmayı yazmaz. Sonraki metinler konuşma, pişmanlık ve kuşun öğrettiği gömme sahnesini ekler.
+K: İki oğul kurban sunar, birininki kabul edilir. Kardeşi "Sen beni öldürmek için elini uzatsan da ben sana uzatmam" der. Öldüren, toprağı eşen kargadan gömmeyi öğrenir ve pişman olur.
+=: Sunu, kıskançlık, ilk cinayet, kuşun gömmeyi öğretmesi.
+#: Kur'an adlarını vermez. Öldürülenin karşı koymayacağını söylemesi Tevrat'ta yoktur. Kuş ayrıntısı midraşlarda değişir: birinde Kabil iki temiz kuştan, ötekinde Âdem kargadan öğrenir.
+I: Kuşun öğrettiği gömme sahnesini taşıyan iki Yahudi metninin son hâli Kur'an'dan sonradır. Bu ayrıntının hangi yöne geçtiği bilinmiyor.
+W: c295 | Kabil ile Habil'in sunuları, cinayet ve lanet (Tekvin 4:1-16).
+W: c1019 | Habil imanı sayesinde daha iyi bir kurban sunmuş sayılır.
+W: c656 | Tanrı iki temiz kuş gönderir; Kabil gömmeyi onlardan öğrenir.
+W: s:Pirkei DeRabbi Eliezer 21 | Âdem ile eşi, ölü arkadaşını gömen kargadan öğrenip Habil'i gömer.
+W: c658 | Kabil'in tövbe ettiği ve Âdem'in buna şaştığı anlatılır.
+@adem-bir-can|adem|"Bir canı öldüren bütün insanları öldürmüş gibidir"|soz|yuksek|5:32
+O: Mişna, Habil'in öldürülmesini açıklarken "Bir canı yok eden bütün dünyayı yok etmiş, bir canı yaşatan bütün dünyayı yaşatmış sayılır" der.
+K: Âyet, bunun İsrailoğullarına yazıldığını kendisi söyler ve aynı kıssanın hemen ardından gelir.
+=: Söz, sözün yeri ve bağlandığı kıssa aynıdır. Kur'an kaynağı da kendisi bildirir.
+#: Kur'an "bir cana karşılık olmaksızın ya da yeryüzünde bozgunculuk olmaksızın" kaydını koyar. Mişna'nın bazı yazmalarında "İsrail'den bir can" yazar, Kur'an'daki söz bütün insanlar içindir.
+B: Âyetin "İsrailoğullarına yazdık" demesi, sözün Medine'de Yahudi öğretisi olarak bilindiğine işaret eder.
+W: c262 | Mahkemede tanıkları uyarma sözü olarak geçer.
+@adem-seytan-duman|adem|Şeytanın insanlar üzerindeki sınırlı yetkisi|motif|orta|15:39-42 17:62-65 34:20-21 38:82-85 4:117-120 14:22
+O: Eyüp kitabında Şeytan, Eyüp'ü denemek için Tanrı'dan izin alır. Jübileler'de cinlerin başı Mastema, kötülerin onda birinin kendisine bırakılmasını ister ve bu verilir.
+K: İblis insanları saptırmak için süre ister. Allah ona izin verir ama içten bağlı kullar üzerinde gücü yoktur.
+=: Şeytan ancak izin verildiği kadar iş görebilir.
+#: Eyüp kitabında Şeytan göksel meclisin üyesidir, Kur'an'da kovulmuş düşmandır.
+W: c411 | Şeytan Tanrı'nın önüne çıkar ve Eyüp'ü denemek için izin alır.
+W: c1098 | Şeytan "iner ve saptırır, çıkar ve suçlar".
+W: c919 | Mastema, ruhların onda birinin insanları denemek için kalmasını ister.
+W: c917 | Tanrı İsrail'in başına melek ya da ruh koymaz; öteki halkları ruhlar saptırır.
+@idris-yukseltme|idris|İdris'in yüce bir yere yükseltilmesi|hikaye|orta|19:56-57 21:85-86
+O: Tevrat'ta Hanok "Tanrı'yla yürür", sonra "yok olur, çünkü Tanrı onu almıştır." Hanok kitapları onun göğe çıkışını ve gördüklerini uzun uzun anlatır.
+K: İdris doğru sözlü bir peygamberdir ve "Onu yüce bir yere yükselttik" denir.
+=: Doğruluğuyla övülen kişinin yükseltilmesi.
+#: Kur'an onu Hanok diye adlandırmaz, göğe çıkıştan ayrıntı vermez. "Yüce yer" makam olarak da anlaşılmıştır.
+I: İdris'in Hanok olduğu müfessirlerin görüşüdür. Araştırmacılar adı Ezra (Esdras) ya da Andreas ile de açıklamıştır, uzlaşma yoktur.
+Y: Klasik tefsirler; modern araştırmada ad tartışmalıdır.
+W: s:Genesis 5.21-24 | "Hanok Tanrı'yla yürüdü, sonra yok oldu; çünkü Tanrı onu aldı."
+W: s:Ben Sira 49.14 | Hanok gibisi yaratılmamıştır; o da yeryüzünden alınmıştır.
+W: c928 | Hanok, fırtına bulutlarıyla göğün ucuna taşınır.
+W: x:ibraniler 11:5 | Hanok iman sayesinde ölümü görmeden yukarı alınır.
+@nuh-uyarici|nuh|Nûh'un kavmini uyaran bir elçi olması|hikaye|yuksek|7:59-64 10:71-73 11:25-34 23:23-26 26:105-118 71:1-28 14:9 29:14 50:12 51:46 53:52
+O: Tevrat'ta Nûh halkına hiç konuşmaz. Tevrat'tan sonraki Yahudi ve Hristiyan metinleri ise onu halkını tövbeye çağıran biri olarak anlatır.
+K: Nûh kavmini gece gündüz çağırır. Önderler onu yalanlar, yanındakileri küçümser.
+=: Nûh'un tövbeye çağıran bir uyarıcı olması ve dinlenmemesi.
+#: Kur'an'da çağrının konusu yalnız Allah'a kulluktur. Yoksul inananların küçümsenmesi öteki metinlerde yoktur.
+W: c24 | Josephus: Nûh onları daha iyi yaşamaya ikna etmeye çalışır, dinlemezler.
+W: c56 | Nûh kuşağını azarlar, "Tövbe edin, yoksa tufan gelecek" der.
+W: c106 | Nûh kuşağının içinde Tanrı'nın bir habercisi vardı, o da Nûh'tu.
+W: c108 | "Nûh tövbeyi duyurdu, uyanlar kurtuldu."
+W: c25 | Efrem: Tanrı insanlara tövbe için süre tanır.
+W: c560 | Ümeyye b. Ebi's-Salt'a ait gösterilen şiirde Nûh ve gemi anlatılır; şiirin ona aitliği tartışmalıdır.
+@nuh-gemi-alay|nuh|Gemi yapılırken alay edilmesi|hikaye|yuksek|11:37-39 54:9
+O: Talmud'da insanlar Nûh'a "İhtiyar, bu gemi neden?" diye sorar ve onu küçümser.
+K: Nûh gemiyi yaparken yanından geçen önderler onunla alay eder. Nûh "Biz de sizinle alay edeceğiz" der.
+=: Gemi yapımı sırasında halkın alayı. Bu ayrıntı Tevrat'ta yoktur.
+#: Talmud'da konuşma uzundur ve kaba sözler içerir. Kur'an yalnız sonucu bildirir.
+W: c82 | "İhtiyar, bu gemi ne için?" diye sorup onu hor görürler.
+W: c105 | Tevrat'ta Tanrı gemiyi ölçüleriyle tarif eder.
+@nuh-tufan|nuh|Tufan, çiftler ve kurtuluş|hikaye|yuksek|7:64 10:73 11:40-48 21:76-77 23:27-30 25:37 26:119-120 29:14-15 37:75-82 54:11-16 69:11-12 71:25 36:41-42 17:3 17:17 53:52 57:26
+O: Tevrat'ta Tanrı kötülüğü görüp tufan gönderir. Nûh gemi yapar, ailesini ve her hayvandan çiftleri alır, sular çekilince gemi Ararat dağlarına oturur. Mezopotamya'da daha eski anlatılar vardır: Ziusudra, Atrahasis ve Utnapiştim gemiyle kurtulur.
+K: Su gökten ve yerden gelir. Nûh ailesini, inananları ve her türden çiftleri gemiye alır. Gemi Cûdî'ye oturur.
+=: Tanrısal uyarı, gemi, hayvan çiftleri, her yeri kaplayan su, dağa oturma, kurtulan küçük topluluk.
+#: Gemiye aile dışından inananlar da biner. Dağın adı Cûdî'dir. Mezopotamya'da tufanı birbirleriyle çekişen tanrılar gönderir, sebep insanların gürültüsüdür. Kur'an'da sebep yalanlamadır.
+I: Tevrat'taki "Ararat" ülkenin adıdır. Süryanice Peşitta ve Aramice Targum burayı "Kardu dağları" diye çevirir. Cûdî bu bölgededir.
+W: c83 | Nûh'a ailesini ve hayvan çiftlerini alması buyrulur.
+W: c30 | Sular yükselir, gemi yüzer (Tekvin 7).
+W: c87 | Karada yaşayan her şey ölür.
+W: c88 | Sular çekilir, gemi Ararat dağlarına oturur, Nûh çıkar.
+W: s:Onkelos Genesis 8.4 | Aramice çeviride gemi "Kardu dağlarına" oturur.
+W: x:gilgames XI. tablet | Utnapiştim gemi yapar, canlıları alır, gemi Nisir dağına oturur, kuşlar salar.
+W: x:atrahasis III. tablet | Tufan, tanrı Enki'nin uyarısıyla yapılan gemiyle atlatılır.
+@nuh-tandir|nuh|"Tandır kaynadı" sözü|motif|orta|11:40 23:27
+O: Rabbânî metinlerde tufan kuşağının kaynar suyla cezalandırıldığı söylenir.
+K: "Emrimiz gelip tandır kaynayınca" gemiye binilmesi buyrulur.
+=: Tufan suyunun kaynamayla ilişkilendirilmesi.
+#: Talmud'da kaynar su cezanın biçimidir, Kur'an'da tandırın kaynaması başlama işaretidir. Âyetin anlamı tefsirlerde de tartışılır.
+W: c31 | Tanrı, tufan suyunu cehennemde kaynatıp üzerlerine indirir.
+W: s:Sanhedrin 108b | "Kaynar suyla bozdular, kaynar suyla cezalandırıldılar" sözü.
+@nuh-oglu|nuh|Gemiye binmeyen oğul|hikaye|dusuk|11:42-47
+O: Tevrat'ta Nûh'un üç oğlu da gemiye biner ve kurtulur. Tufandan sonra Hâm babasına saygısızlık eder, oğlu Kenan lanetlenir. Sonraki yorumlar Hâm'ı kötü evlat örneği yapar.
+K: Nûh'un bir oğlu gemiye binmez, dağa sığınacağını söyler ve boğulur. Nûh'un duasına "O senin ailenden değil" cevabı verilir.
+=: Yalnız "Nûh'un kötü çıkan bir evladı" düşüncesi ortaktır.
+#: Boğulan oğul Tevrat'ta ve bilinen Yahudi, Hristiyan metinlerinde yoktur. Bu sahne Kur'an'a özgü görünür.
+W: c352 | Hâm babasını çıplak görür, Kenan lanetlenir.
+W: c157 | Talmud Hâm'ı gemide yasağı çiğneyenler arasında sayar.
+W: c161 | Origenes, Hâm ile Kenan'ı dinsiz diye niteler.
+W: c140 | Augustinus Hâm'ı sapkınların simgesi sayar.
+W: s:Ezekiel 14.14-20 | Nûh, Danyal ve Eyüp bile olsa "ne oğullarını ne kızlarını kurtarabilir" denir; düşünce olarak en yakın metindir.
+@nuh-kadin|nuh,lut|Nûh'un ve Lût'un eşleri|motif|orta|66:10 11:81 15:59-60 27:57 29:32-33 7:83 26:171 37:135
+O: Tevrat'ta Lût'un karısı geriye bakar ve tuz direğine döner. Nûh'un karısı Tevrat'ta kusursuzdur, ama 4. yüzyıldan bir kilise babası, onun gemiye karşı çıktığını anlatan Gnostik kitabı aktarır.
+K: İki kadın, iki iyi kulun eşi oldukları hâlde onlara ihanet eder ve cezadan kurtulamaz.
+=: Lût'un karısının geride kalması. Nûh'un karısı hakkında da kuşkulu bir gelenek vardır.
+#: Kur'an tuz direğinden söz etmez.
+W: c464 | Lût'un karısı geriye bakıp tuz direği olur (Tekvin 19:26).
+W: s:Bereshit Rabbah 50.4 | Lût'un karısı konuklara tuz vermek istemez, bu yüzden tuz direği olur.
+W: x:epifanius Panarion 26.1 | Nûh'un karısının gemiyi yaktığını söyleyen Gnostik "Norea" kitabı aktarılır.
+@nuh-putlar|nuh|Ved, Süvâ', Yegûs, Yeûk ve Nesr|tarih|yuksek|71:23-24
+O: Bu adlar Arabistan'da tapılan gerçek tanrılardır. Ved, Güney Arabistan'daki Mâin krallığının baş tanrısıdır ve yazıtlarda sık geçer. Nesr (kartal) da Güney Arabistan'da anılır.
+K: Nûh'un kavmi "Tanrılarınızı bırakmayın" derken bu beş adı sayar.
+=: Adlar Arap kaynaklarında ve kısmen yazıtlarda bilinen tanrılardır.
+#: Nûh kuşağının puta taptığı düşüncesi midraşta vardır, ama bu adlar Arabistan'a aittir.
+B: Ved adını taşıyan yazıt, Mekke'nin güneyindeki ticaret yolunda Karyetü'l-Fâv'da bulundu.
+I: Corpus Coranicum "Yeûk" sinagog yazıtını tanrı adıyla birlikte verir. Yazıttaki ad binanın adıdır; tanrıyla ilgisi kanıtlanmış değildir.
+W: c940 | Mâinli bir tüccarın Ved'e adak yazıtı.
+W: c1430 | Yemen'de "Yeûk" adlı bir Yahudi ibadet yeri kurulur.
+W: c109 | Midraş, tufan kuşağının puta taptığını söyler.
+@ceza-listesi|nuh,lut,hud,salih,musa|Yıkılan kavimlerin art arda sayılması|motif|orta|7:59-93 9:70 11:89 14:9 22:42-45 25:37-40 29:38-40 38:12-14 40:31 50:12-14 51:31-46 53:50-54 54:9-42 69:4-12 89:6-14
+O: Yahudi ve Hristiyan metinlerinde tufan kuşağı, Sodom ve Firavun birlikte sayılarak dinleyenler uyarılır.
+K: Nûh, Âd, Semûd, Lût ve Şuayb kavimleriyle Firavun art arda anılır; Mekkeliler uyarılır.
+=: Geçmiş kavimlerin cezasını liste hâlinde ibret yapmak.
+#: Âd, Semûd ve Medyen halkları Kitab-ı Mukaddes'teki listelerde yoktur, bunlar Arabistan'ın kendi belleğidir.
+W: c91 | Günah işleyen melekler, Nûh'un dünyası ve Sodom birlikte anılır.
+W: c90 | "Nûh'un günlerinde ve Lût'un günlerinde olduğu gibi" denir.
+W: s:Ben Sira 16.6-10 | Devler, Lût'un komşuları ve çölde ölenler sayılır.
+@hud-ad|hud|Âd kavmi ve "sütunlu İrem"|tarih|orta|7:65-72 11:50-60 26:123-140 41:13-16 46:21-26 51:41-42 54:18-21 69:4-8 89:6-8 23:31-41 25:38 29:38 50:13 53:50
+O: Kitab-ı Mukaddes'te Âd yoktur. Ürdün'ün güneyindeki Vâdî Rum'da, Allât tapınağının bulunduğu yerde Nebatî ve Kuzey Arap yazıtlarında "ʾrm" adı ve "ʿd" boyu geçer. İslam öncesi şiirde Âd ve İrem, yok olmuş eski topluluğun simgesidir.
+K: Hûd, güçlü yapılar kuran Âd'ı uyarır. Kavim azgın bir rüzgârla yok edilir. "Sütunlu İrem" anılır.
+=: Âd ve İrem adlarının bir arada bilinmesi.
+#: Hûd adlı bir elçi yazıtlarda ve şiirde geçmez. Rüzgârla yok oluş da yazıtlarda yoktur.
+B: Kur'an "Onların yurtları size belli olmuştur" der (29:38). Şiirdeki anılışlar da adın bilindiğini gösterir.
+I: Yazıtlardaki "ʿd" ile Kur'an'daki Âd'ın aynı topluluk olduğu yaygın ama tartışmalı bir görüştür. "Ubar bulundu" haberleri kanıtlanmış değildir.
+Y: Yazıtlardaki adı Âd ile ilişkilendiren çalışmalar vardır; hangi yazıtın ne dediği bu çalışmada asıl yayından okunmadı.
+W: x:rum-yazitlari Vâdî Rum | Tapınak ve çevresindeki yazıtlarda İrem adı ve ʿd boyu geçer.
+@salih-semud|salih|Semûd kavmi ve oyma evler|tarih|yuksek|7:73-79 11:61-68 15:80-84 26:141-159 27:45-53 41:17-18 51:43-45 54:23-31 69:4-5 85:18 89:9 91:11-15 17:59 29:38 9:70 14:9 25:38 50:12 53:51
+O: Kitab-ı Mukaddes'te Semûd yoktur, ama tarih kayıtları vardır. Asur kralı II. Sargon yazıtında MÖ 715 dolayında "Tamudi"leri yendiğini söyler. Plinius ve Batlamyus onları Kuzeybatı Arabistan'da anar. MS 166-169 tarihli Ruvâfe yazıtını Semûd topluluğu yaptırmıştır.
+K: Sâlih, dağlarda evler yontan Semûd'u uyarır. Deve bir işaret olarak verilir, onu öldürürler ve bir sarsıntı ya da çığlıkla yok olurlar.
+=: Semûd adlı gerçek bir Arap topluluğu ve bulunduğu bölge.
+#: Sâlih, deve ve ani yok oluş bu kayıtlarda yoktur.
+B: Kur'an "Yurtları size belli olmuştur" der. Hicr, Mekke-Suriye yolu üzerindedir.
+I: Hicr'deki (Medâin Sâlih) anıtlar Nebatîlerin 1. yüzyılda yaptırdığı mezarlardır; üzerlerindeki tarihli yazıtlar bunu gösterir. "Semûd'un evleri" sayılması sonraki yerel belleğe dayanır.
+Y: Yazıtlar tarihçilerce bilinir; kıssayla karşılaştıran geniş bir yazın vardır.
+W: x:sargon II. Sargon'un yıllıkları, 7. yıl | "Tamudi" adlı Arap boyunun yenildiği yazılır.
+W: x:ruvafe Ruvâfe tapınağı | Semûd topluluğunun Roma imparatorları adına tapınak yaptırdığı yazılır.
+W: x:hicr-nebati Hicr mezar yazıtları | Mezarların Nebatî sahipleri ve yapım yılları yazılıdır.
+@suayb-medyen|suayb|Medyen halkı ve ölçüde hile|hukum|orta|7:85-93 11:84-95 26:176-191 29:36-37 15:78-79 9:70 22:44
+O: Medyen Tevrat'ta vardır: Mûsâ oraya kaçar ve Medyen kâhininin kızıyla evlenir. Eksik ölçüp tartma yasağı da Tevrat'ta birçok kez geçer.
+K: Şuayb, Medyen halkını Allah'a kulluğa ve ölçüyü tam tutmaya çağırır. Dinlemezler ve bir sarsıntıyla yok olurlar.
+=: Medyen adı ve yeri; ölçü ve tartıda dürüstlük buyruğu.
+#: Tevrat'ta Medyen halkına gönderilmiş bir elçi ve ölçü yüzünden yıkım yoktur.
+I: Şuayb'ın Mûsâ'nın kayınpederi Yetro olduğu bazı müfessirlerin görüşüdür. Kur'an bunu söylemez.
+W: c101 | "Kesende iki türlü tartı taşı bulunmasın."
+W: c102 | "Hileli terazi Rab için iğrençtir."
+W: s:Leviticus 19.35-36 | "Ölçüde, tartıda haksızlık etmeyin."
+W: s:Exodus 2.15-16 | Mûsâ Medyen'e gelir; oranın kâhininin yedi kızı vardır.
