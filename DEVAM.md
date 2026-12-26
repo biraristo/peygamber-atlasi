@@ -3,13 +3,13 @@
 ## Claude ve ChatGPT için güncel devir
 
 <!-- atlas-devir -->
-- Sıra = 1
+- Sıra = 3
 - Durum = açık
-- Yazan = ChatGPT
+- Yazan = Claude
 - İş = MUSA-05
-- Son kayıt = 26 Aralık 2026. Sekiz Derveze eşleştirmesi, iki yayın karşılaştırması, üç aktarım kökü ve dokuz güven düzeltmesi tamamlandı. Kilitli tarihlere dokunulmadı.
+- Son kayıt = ChatGPT'nin 3.2 paketi denetlendi ve ana dala eklendi. MUSA-05 araştırmasına henüz başlanmadı. Derlemeden gelen 30 kaydın söz sahibi ayrıca kontrol edilmeli.
 - Sıradaki adım = Mâide 41–45 için BG-musa-0068 ve BG-musa-0070 dosyalarını aç. T-okuma-1150 ile 1156’yı T-kissa-0107…0113 ile karşılaştır. Zina ve kan davası rivayetlerini ayır. İçerikten çıkarımı bağımsız tarih kanıtı sayma.
-- Dayanak = devam/karsilastirma-01.md
+- Dayanak = devam/devir-3-2-kontrol.md
 <!-- atlas-devir -->
 
 [Devir kuralı](devam/ortak-calisma.md) · [Güncel tarama](devam/arastirma-denetimi.md) · [Güven geçmişi](devam/guven-gecmisi.csv)
