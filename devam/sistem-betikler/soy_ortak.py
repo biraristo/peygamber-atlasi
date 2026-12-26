@@ -44,3 +44,18 @@ def enam(gen,ta):
     return [muh(a,a+"-yusuf",P,ta[0],idd=f"Peygamber'e, {da(gen)} içinde olduğu elçilerin yoluna uyması söyleniyor."),
             muh(a,a+"-yusuf",K,ta[1],idd="Mekkelilere, bu elçiler ortak koşsaydı yaptıklarının boşa gideceği ve Muhammed'in onların yolunda geldiği söyleniyor.")]
 RV25=dict(rivayet_id="R-sistem-0025",ozet="Yahudiler Peygamber'e 'Ya'kûb'un öldüğü gün oğullarına Yahudiliği vasiyet ettiğini bilmiyor musun?' dedi; 2:133 indi",asil_metin="أن اليهود قالوا للنبي ﷺ: يا محمد، ألست تعلم أن يعقوب يوم مات أوصى بنيه بدين اليهودية؟ فأنزل الله",ilk_soyleyen="Mukātil b. Süleyman",tabaka="daha-sonraki",isnad="zincirsiz",sihhat="hukum-bulunamadi",kalip="olay-uzerine-indi",olay_id="O-yahudi-konusmalari",siyak_uyumu="uyumlu",tarih_celiskisi="yok",**{"not":"İbn Âşûr: Vâhidî ile Begavî senetsiz anar"})
+def vahiy(gen,t):
+    """4:163-165, yalnız bu bölümü olan peygamberler için. t: Peygamber'e, Kitap ehline ve olaya ait kendi tanıkları"""
+    c="004-163-165"
+    return [muh(c,c+"-ibrahim",P,t[0],idd=f"Peygamber'e gelen vahyin, {da(gen)} içinde olduğu önceki peygamberlere gelenle aynı türden olduğu bildiriliyor.",ger="Ayet 'Nûh'a ve ondan sonraki peygamberlere vahyettiğimiz gibi sana da vahyettik' der, sonra adları sayar (163)."),
+            muh(c,c+"-ibrahim",E,t[1])],[don(c,c+"-ibrahim",E,"O-yahudi-konusmalari",t[2])]
+def huzun(p,t):
+    """Enbiyâ 78-90: Derveze'nin 'üzüntü yılı' tahmini, İsmâil'deki hükümle aynı"""
+    return don(p,"021-085-086-ismail",P,"O-huzun-yili",t)
+def hristiyan(p,t,n):
+    """Âl-i İmrân 33-41: Îsâ kıssasının girişi. t: Derveze, İbn Kesîr; n: Necran tanıkları"""
+    s="003-042-063-isa"
+    MU=[(p,"-",E,"mufessir","orta","ayakta",t,"","Îsâ'nın tanrı olduğunu söyleyenlerle tartışılırken, onun ailesindeki olağanüstü doğumların da Allah'ın işi olduğu gösteriliyor.","Kıssa kesilmeden Îsâ'ya ve 'Bu konuda seninle tartışana de ki' (61) sözüne varır. Derveze ile Taberî'den aktaran İbn Kesîr bölümün bütününü bu tartışmaya bağlar. Tartışma sözü bu ayetlerin kendisinde değil, birkaç ayet sonradır; güven bu yüzden orta.","33-41. ayetlerin 42-63'ten ayrı indiği gösterilirse.")]
+    DO=[{**don(p,s,E,"KS-hristiyan-tartisma",t),"day":"mufessir","id":"Zekeriyyâ ve Yahyâ kıssası, Medine'de Îsâ'nın konumu üzerine tartışılırken indi.","ger":"Tartışmayı aynı kıssanın sonundaki 61. ayet anar. Karşıdakilerin kim olduğu adıyla yazılmaz. Bağ yıl vermez."},
+        {**don(p,s,E,"O-necran",n),"id":"Zekeriyyâ ve Yahyâ kıssası, Necran'dan gelen Hristiyan heyetiyle tartışma üzerine indi."}]
+    return MU,DO
