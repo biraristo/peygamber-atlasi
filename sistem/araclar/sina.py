@@ -253,12 +253,16 @@ def araliklar(veri, s):
     """Birim -> (en_erken, en_gec, erken_cipasi, gec_cipasi, soylar).
 
     Bütün soylar X'i çıpadan önce koyuyorsa X çıpanın en geç tarihinden sonra inmemiştir; tersi de geçerli.
+    İkisine eşit sıra veren soy çekimser sayılır: yalnız dönem veren listeler aynı dönemdeki sureleri ayırmaz.
+    Yalnız bütün surenin tarihi çıpa olur. Listeler sureyi tek sıraya koyar; içindeki birkaç ayetin
+    tarihi (örneğin Hadîd 16) surenin sırasıyla ötekilere aktarılamaz.
     """
     birimler = veri.sozluk("nuzul_birimleri")
     cipalar = []
     for t in veri["tarihler"]:
         if t["durum"] == "esas" and t["kilit_tarihi"] and t["kissa_icerigi_kullanildi"] == "hayir" and \
-                t["dayanak_turu"] in ("ayette-anilan-olay", "sebep-rivayeti", "tarih-rivayeti", "okunma-rivayeti"):
+                t["dayanak_turu"] in ("ayette-anilan-olay", "sebep-rivayeti", "tarih-rivayeti", "okunma-rivayeti") and \
+                birimler[t["birim_id"]]["bolunme"] == "butun-sure":
             b = birimler[t["birim_id"]]
             cipalar.append((t, s.soy_konumlari(int(b["sure_no"]), int(b["ayet_bas"]), int(b["ayet_son"]))))
     if not cipalar:
@@ -268,7 +272,7 @@ def araliklar(veri, s):
         k = s.soy_konumlari(int(b["sure_no"]), int(b["ayet_bas"]), int(b["ayet_son"]))
         erken, gec = (610.0, "-"), (632.5, "-")
         for t, kc in cipalar:
-            ortak = set(k) & set(kc)
+            ortak = {x for x in set(k) & set(kc) if abs(k[x] - kc[x]) > 1e-9}
             if len(ortak) < 2 or birimler[t["birim_id"]]["sure_no"] == b["sure_no"]:
                 continue
             if all(k[x] < kc[x] for x in ortak) and float(t["en_gec"]) < gec[0]:

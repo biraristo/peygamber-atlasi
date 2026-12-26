@@ -9,6 +9,7 @@ import random
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -235,11 +236,25 @@ class Sinama(unittest.TestCase):
 
     def test_aralik_yayilimi(self):
         veri = self.sirali_veri(lambda n: 0)
-        veri.tablolar["nuzul_birimleri"] = [dict(birim_id=f"B-{n:03}", sure_no=str(n), ayet_bas="1", ayet_son="100", _yer="") for n in (10, 50, 90)]
+        veri.tablolar["nuzul_birimleri"] = [dict(birim_id=f"B-{n:03}", sure_no=str(n), ayet_bas="1", ayet_son="100", bolunme="butun-sure", _yer="") for n in (10, 50, 90)]
         veri.tablolar["tarihler"] = [{**{k: str(v) for k, v in TABAN["tarihler"][0].items()}, "birim_id": "B-050", "en_erken": "615", "en_gec": "616"}]
         cikti = self.calistir(sina.komut_aralik, veri)
         self.assertIn("B-010,610,616,-,B-050", cikti)
         self.assertIn("B-090,610,632.5,-,-", cikti)  # okunma rivayeti alt sınır vermez
+        veri["nuzul_birimleri"][1]["bolunme"] = "kesit"  # birkaç ayetin tarihi bütün surelere yayılmaz
+        with self.assertRaises(SystemExit):
+            self.calistir(sina.komut_aralik, veri)
+
+    def test_aralikta_esit_sira_cekimserdir(self):
+        def ust_sinir(esit_soylar):
+            veri = self.sirali_veri(lambda n: 0)
+            veri.tablolar["nuzul_birimleri"] = [dict(birim_id=f"B-{n:03}", sure_no=str(n), ayet_bas="1", ayet_son="100", bolunme="butun-sure", _yer="") for n in (10, 50)]
+            veri.tablolar["tarihler"] = [{**{k: str(v) for k, v in TABAN["tarihler"][0].items()}, "birim_id": "B-050", "en_erken": "615", "en_gec": "616"}]
+            asil = sina.Sirala.soy_konumlari
+            with mock.patch.object(sina.Sirala, "soy_konumlari", lambda s, *k: {x: 0.5 if x in esit_soylar else y for x, y in asil(s, *k).items()}):
+                return self.calistir(sina.komut_aralik, veri)
+        self.assertIn("B-010,610,616,-,B-050", ust_sinir("c"))      # iki soy ayırıyor, biri çekimser
+        self.assertIn("B-010,610,632.5,-,-", ust_sinir("bc"))       # tek soy yetmez
 
 
 if __name__ == "__main__":

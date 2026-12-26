@@ -38,8 +38,10 @@ for f in sorted(glob.glob('/home/user/work/tanik*.jsonl'),key=no):
         a=min(x[0] for x in yer)+ilk; b=max(x[1] for x in yer)+ilk
         if r.get('pasaj') and r['pasaj'] not in pas: print('PASAJ YOK',r['pasaj'],f,ln); bad+=1; continue
         if r.get('birim') and r['birim'] not in bir: print('BİRİM YOK',r['birim'],f,ln); bad+=1; continue
+        kok=r.get('kok_id') or 'kendi'; nt=r.get('not','')
+        if r.get('kok','kendi')!='kendi': nt='Asıl söz: '+r['kok']+('. '+nt if nt else '')  # kok yalnız kendi / T-... / R-...
         say['x']=say.get('x',0)+1
-        rows.append([f"T-yayin-{say['x']:04d}",r.get('pasaj',''),r.get('birim',''),r['katman'],k,f's. {a}' if a==b else f's. {a}-{b}',r['alinti'],r.get('turkce') or r['alinti'],r.get('kimin','yazarin-kendi-sozu'),r.get('kok','kendi'),r['yon'],r.get('okuma','bolum-okundu'),r.get('not','')])
+        rows.append([f"T-yayin-{say['x']:04d}",r.get('pasaj',''),r.get('birim',''),r['katman'],k,f's. {a}' if a==b else f's. {a}-{b}',r['alinti'],r.get('turkce') or r['alinti'],r.get('kimin','yazarin-kendi-sozu'),kok,r['yon'],r.get('okuma','bolum-okundu'),nt])
 with open(V+'taniklar.yayin.csv','w',newline='',encoding='utf-8') as g:
     c=csv.writer(g); c.writerow('tanik_id,pasaj_id,birim_id,katman,kaynak_id,yer,asil_metin,turkce,soz_kimin,kok,yon,okuma,not'.split(',')); c.writerows(rows)
 print(len(rows),'tanık yazıldı,',bad,'sorun')

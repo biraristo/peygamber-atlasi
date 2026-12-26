@@ -46,7 +46,8 @@ Kur'an'daki bütün peygamber kıssalarının ve göndermelerinin tam dökümün
 Tefsir metinleri büyük ve telifli oldukları için konmadı. Yeniden indirmek için:
 
     cd /home/user/w && mkdir -p tefsir duz cikti
-    bash betik/indir.sh                          # 24 tefsir, GitHub'daki spa5k/tafsir_api'den (kitaplar.txt ile kitaplar_ana.txt birlikte)
+    cp betik/kitaplar_ana.txt betik/kitaplar.txt # indirilecek kitapların listesi
+    bash betik/indir.sh                          # 24 tefsir, GitHub'daki spa5k/tafsir_api'den
     python3 betik/derle.py                       # duz/ klasörünü üretir
     mkdir -p derveze_ham && python3 betik/dz_indir.py 2 4960      # Derveze, yaklaşık 1,5 saat; inen sayfaları atlar
     python3 -I betik/dz_ayikla.py                # sayfaları ayet bölümlerine ayırır
