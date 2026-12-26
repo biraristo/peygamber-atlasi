@@ -1,7 +1,8 @@
 """Bir peygamberin pasajlarında amaç/muhatap bildiren cümleleri bütün tefsirlerden döker; kayıtlı tanık alıntılarını eler. tara.py ibrahim 0 10 [cerceve]"""
+from yol import *
 import json,re,sys,csv,glob,os
-sys.path.insert(0,"/root/is"); from indir_ed import ED
-V="/root/kopya/veri/"; H="/root/ham/tum/"
+from indir_ed import ED
+V=VERI; H=TUM
 R=lambda f:list(csv.DictReader(open(f,encoding="utf-8",newline="")))
 hz=lambda t:re.sub(r"\s+"," ",re.sub("[\u064b-\u065f\u06d6-\u06ed\u0640\u0670]","",re.sub("<[^>]+>"," ",t))).strip()
 pe,a,b=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]); cer=len(sys.argv)>4

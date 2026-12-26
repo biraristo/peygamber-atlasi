@@ -1,7 +1,7 @@
 """pyaz.py <veri klasörü> <peygamber> : o peygamberin bağlarını, tanıklarını, rivayetlerini ve olaylarını yazar. Ötekilere dokunmaz."""
+from yol import *
 import csv,sys,importlib
-sys.dont_write_bytecode=True; sys.path.insert(0,"/root/is")
-V,Q=sys.argv[1:3]; G_="2026-12-26"
+sys.dont_write_bytecode=True; V,Q=sys.argv[1:3]; G_="2026-12-26"
 from pt import tanik,tan
 m=importlib.import_module(Q+"_bag"); L=importlib.import_module(Q+"_tanik").L
 def oku(ad):
@@ -24,3 +24,9 @@ for n,(p,_,a,d) in enumerate(z,1):
     assert b["gerekce"],(p,d["iddia"]); yeni.append(b)
 yaz("baglar.sistem.csv",s,[x for x in r if not x["bag_id"].startswith(f"BG-{Q}-")]+yeni); print(Q,len(yeni),"bağ",len(L),"tanık")
 _,ps=oku("pasajlar.veri.csv"); eks=[x["pasaj_id"] for x in ps if x["peygamber"]==Q and x["pasaj_id"] not in {y["pasaj_id"] for y in yeni}]; print("bağsız pasaj:",eks)
+DR=getattr(m,"DR",[])  # dönem resmi: o sırada neler oluyordu
+if DR:
+    import json,os
+    ad="donem_resmi.sistem.csv"; su=[c["ad"] for t in json.load(open(f"{KOK}/sistem/sema/sema.json",encoding="utf-8"))["tablolar"] if t["tablo"]=="donem_resmi" for c in t["sutunlar"]]
+    eski=oku(ad)[1] if os.path.exists(f"{V}/{ad}") else []
+    yaz(ad,su,sorted([x for x in eski if not x["pasaj_id"].endswith("-"+Q)]+[{**x,"taniklar":tan(x["taniklar"])} for x in DR],key=lambda x:x["pasaj_id"])); print("dönem resmi",len(DR),"satır")

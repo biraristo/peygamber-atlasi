@@ -1,6 +1,7 @@
 """tl.py <peygamber> [baş son] : tanıkların kısa listesi (pasaj sırasıyla)"""
+from yol import *
 import csv,sys,glob
-V="/root/kopya/veri/"; q=sys.argv[1]
+V=VERI; q=sys.argv[1]
 T=[]
 for f in sorted(glob.glob(V+"taniklar.*.csv")): T+=list(csv.DictReader(open(f,encoding="utf-8",newline="")))
 P=[p for p in csv.DictReader(open(V+"pasajlar.veri.csv",encoding="utf-8",newline="")) if p["peygamber"]==q]

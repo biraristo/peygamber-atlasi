@@ -1,9 +1,10 @@
 """komsu.py <peygamber> [genişlik] : pasajların önündeki 2 ve ardındaki 3 ayette iniş rivayeti ('نزول الآية' bölümü) var mı?
 
 Pasaj sınırının dışında kaldığı için taramada kaçan rivayetler böyle bulunur (örnek: 3:11 için 3:12)."""
+from yol import *
 import csv,json,re,sys
-exec(open("/root/is/tam.py",encoding="utf-8").read().split("s,r=sys.argv")[0])
-V="/root/kopya/veri/"; W=int(sys.argv[2]) if len(sys.argv)>2 else 330
+exec(open(f"{IS}/tam.py",encoding="utf-8").read().split("s,r=sys.argv")[0])
+V=VERI; W=int(sys.argv[2]) if len(sys.argv)>2 else 330
 gor=set()
 for p in csv.DictReader(open(V+"pasajlar.veri.csv",encoding="utf-8",newline="")):
     if p["peygamber"]!=sys.argv[1]: continue

@@ -1,6 +1,6 @@
 # Vahiy zaman çizgisi: proje dosyası
 
-Sürüm 2.2, 26 Aralık 2026. Bu sürümde İbrâhim'in 44 bölümünün sonucu eklendi, Mûsâ'nın sayıları düzeltildi (7. bölüm). İlk sürüm `arsiv/vahiy-zaman-cizgisi-proje-ozgun-2026-12-25.md` dosyasında olduğu gibi duruyor. Neyin neden değiştiği 14. bölümde.
+Sürüm 2.3, 26 Aralık 2026. Bu sürümde Nûh'un 34, Yûsuf'un 3 bölümünün sonucu ve ayetler indiğinde neler yaşandığını gösteren ilk tablo eklendi (7. bölüm). İlk sürüm `arsiv/vahiy-zaman-cizgisi-proje-ozgun-2026-12-25.md` dosyasında olduğu gibi duruyor. Neyin neden değiştiği 14. bölümde.
 
 ## 1. Temel fikir
 
@@ -35,7 +35,7 @@ Ayrıntılı kurallar: `sistem/yontem/yontem.md`.
 
 ## 3. Veri
 
-Veriler `sistem/veri/` klasöründe, birbirine bağlı 19 tabloda tutulur. Tabloların açıklaması `sistem/sema/sema.md` dosyasındadır.
+Veriler `sistem/veri/` klasöründe, birbirine bağlı 20 tabloda tutulur. Tabloların açıklaması `sistem/sema/sema.md` dosyasındadır.
 
 | Tablo grubu | Ne tutar? |
 |---|---|
@@ -44,6 +44,7 @@ Veriler `sistem/veri/` klasöründe, birbirine bağlı 19 tabloda tutulur. Tablo
 | Rivayetler, tanıklar, aramalar | Kim ne demiş, kimden almış, nerede bakılıp bulunamamış |
 | Siyer olayları, koşullar | 610-632 arası olaylar ve o günlerin durumu |
 | Tarihler, bağlar | Kilitli tarihler ve sınanmış bağlar |
+| Dönem resmi | Ayetler indiğinde neler yaşanıyordu, hangisi kıssayla ilgili, hangisi değil. Şimdilik yalnız Yûsuf için dolu |
 | Motifler, ayet işaretleri | Hangi ayette ne anlatılıyor |
 | Kaynaklar, kaynak bağları | Eserler, ne kadarının okunduğu, kimin kimden aktardığı |
 
@@ -139,7 +140,7 @@ Dönem ve olay bağının güveni, tarihin güvenini aşamaz.
 - **Dönem bağı:** Gösterilemedi. "Sabret" öğüdü Mekke'nin bütün yıllarına uyar
 - **Yenilik:** Sıralama kesinleşmeden "ilk işaret" denemez
 
-## 7. Katman karşılaştırması: Mûsâ ve İbrâhim
+## 7. Katman karşılaştırması: Mûsâ, İbrâhim, Nûh ve Yûsuf
 
 ### Mûsâ: 93 bölümün sonucu
 
@@ -192,6 +193,49 @@ Yeri tartışmalı üç bölüm (Hac suresi) tabloda yok; oradaki iki iddiadan b
 İki iddia çürüdü: Bakara 135-141'in Necran heyeti geldiğinde ve Tevbe 113'ün Ebû Tâlib ölürken inmesi.
 
 **Rol değişti mi?** Mûsâ'daki gibi, kendi topluluğuyla ilişkisinin payı geç surelerde artıyor. Bu da ona özgü değil, bütün kıssalarda görülen genel bir değişim.
+
+### Nûh: 34 bölümün sonucu
+
+85 bağ yazıldı. 34 bölümün hepsinde kıssanın kime söylendiği bulundu: 18'inde ayetin kendisi gösteriyor, 15'inde güven orta, 1'inde düşük.
+
+| | Mekke sureleri (27 bölüm) | Medine sureleri (6 bölüm) |
+|---|---|---|
+| En çok kime? | Karşı çıkanlara 26, Peygamber'e 20, Kitap ehline 3 | Peygamber'e 2, Kitap ehline 2 |
+| Dönem ya da olay bağı | 16 iddiadan 2'si ayakta | 6 iddiadan 3'ü ayakta |
+
+Hac suresindeki tek bölüm tabloda yok; onun iddiası düşük güvenle ayakta.
+
+**Kıssa o gün ne söylüyordu?** Nûh'un kavminin önderleri "Sana yalnız aşağı tabakamız uydu" der, Nûh "İnananları kovacak değilim" diye cevap verir (Hûd 27-31, Şuarâ 111-115). Mekke'de de Kureyş önderleri Peygamber'den yanındaki yoksul müminleri kovmasını istiyordu. İkisi birbirine karşılık geliyor (orta güven). Hangi yıl olduğu bilinmiyor.
+
+**Rol değişti mi?** Hayır. Öteki kıssalarda kendi topluluğuyla ilişkinin payı geç surelerde artarken Nûh'ta artmıyor. Medine'deki Nûh bölümleri az olduğu için bu ölçülü okunmalı.
+
+### Yûsuf: 3 bölümün sonucu
+
+Yûsuf surenin kendisinde, En'âm 84-90'da ve Mü'min 34'te geçiyor. Üçü de Mekke'de indi, yılları bilinmiyor. 17 bağ yazıldı.
+
+**Kime söylendi?**
+
+- **Peygamber'e:** Kıssayı ona vahyeden Allah'tır, insanların çoğu inanmasa da yardım gelir (ayette açık). Kardeşlerinden kötülük gören Yûsuf'un sonunda yükselmesi, kendi kabilesinden düşmanlık gören Peygamber'e teselli sayılmış (orta).
+- **Mekkelilere:** Peygamber bu kıssayı ancak vahiyle bilebilir, yalanlayanların sonu bellidir (ayette açık).
+- **İnananlara:** Yardım gecikse de umut kesmeyin (orta).
+
+**O sırada neler oluyordu?** Yıl bilinmediği için olaylar 610-622 arasından alındı. Her satır, o olayın Yûsuf suresini açıklayıp açıklamadığını da söylüyor.
+
+| Neler oluyordu? | Sureyle ilgisi | Neden? |
+|---|---|---|
+| Müslümanlar Peygamber'den kıssa anlatmasını istedi | **Var, orta** | Sağlam sayılan rivayet surenin bunun üzerine indiğini söyler |
+| Peygamber'e karşı çıkanların başında kendi akrabası vardı | **Var, düşük** | Yedi müfessir söyler, ama bütün Mekke yıllarına uyar |
+| Nadr b. Hâris Mekkelilere İran öyküleri anlatıyordu | Gösterilemedi | Yalnız İbn Âşûr söyler |
+| Mekkeliler Yahudilerden soru alıyordu | Gösterilemedi | Rivayetler zincirsiz ve çelişkili |
+| Boykot | Gösterilemedi | Yıl, surenin içeriğinden çıkarılmış |
+| Hatice ile Ebû Tâlib'in ölümü | Gösterilemedi | Yıl için bağımsız kanıt yok |
+| Peygamber'i öldürme planı ve hicret | Gösterilemedi | Benzerlik güçlü, ama bağımsız kanıt yok |
+| Yeni bir yurt arayışı | Gösterilemedi | Benzetme hicretten sonra kurulmuş |
+| Mekke'de kıtlık; Peygamber "Yûsuf'un yedi yılı gibi" diye dua etti | Aynı yılların olayı olabilir | Rivayet sahih, ama Duhân 10 için ve yıl vermiyor |
+| Sâsânîler Mısır'ı Bizans'tan aldı (619) | Yalnız aynı yılların olayı | Kıssaya bağlayan kaynak görülmedi |
+| Mekke'nin fethi (630); "Bugün size kınama yok" ayetinin okunması | Sonraki kullanım | Sure yıllar önce inmişti |
+
+**Dikkat:** Boykot, Hüzün Yılı ve öldürme planı aynı sure için önerilen üç ayrı yıl demek. Benzerlik bulmak kolay olduğu için her biri kendi içinde inandırıcı görünüyor.
 
 ### Mûsâ'nın ilk beş durağında deneme sonucu
 
@@ -251,7 +295,7 @@ Bu tablo ilk sürümdeki 15 duraktır, hepsi sınandı. "Durum" sütunu, ilk sü
 
 Mûsâ bölümlerinin hepsi işlendi. İlk seçkide olmayan sureler: Âl-i İmrân, Nisâ, En'âm, Enfâl, Tevbe, Hûd, İbrâhim, Nahl, İsrâ, Meryem, Enbiyâ, Hac, Mü'minûn, Furkān, Neml, Ankebût, Secde, Sâffât, Sâd, Fussılet, Şûrâ, Duhân, Câsiye, Ahkāf, Fetih, Kāf, Zâriyât, Tûr, Hadîd, Saf, Cum'a, Tahrîm, Hâkka, Nâziât, Burûc, Fecr ve Tîn. Bazılarında yalnız Firavun, İsrâiloğulları ya da Tûr dağı anılır.
 
-Mûsâ'dan sonra sıra: İbrâhim, Nûh, Yûsuf, Îsâ, diğerleri.
+İbrâhim, Nûh ve Yûsuf da işlendi. Sıra Îsâ'da, sonra ötekilerde.
 
 ## 8. Kaynaklar
 
@@ -317,9 +361,12 @@ Kaynak listesi artık bu dosyada değil, `kaynaklar` tablosunda tutuluyor: şu a
 | Mûsâ ayetlerinin konulara göre işaretlenmesi | İki tur tamam |
 | Mûsâ'nın 93 bölümünde tanık ve bağ | İlk tur tamam: @@TM@@ tanık, 227 bağ. İkinci tur ve uzman gözü gerekli |
 | İbrâhim'in 44 bölümünde tanık ve bağ | İlk tur tamam: @@TI@@ tanık, 110 bağ. İkinci tur ve uzman gözü gerekli |
+| Nûh'un 34 bölümünde tanık ve bağ | İlk tur tamam: @@TN@@ tanık, 85 bağ. İkinci tur ve uzman gözü gerekli |
+| Yûsuf'un 3 bölümünde tanık ve bağ | İlk tur tamam: @@TY@@ tanık, 17 bağ. İkinci tur ve uzman gözü gerekli |
+| Ayetler indiğinde neler yaşanıyordu? | Yûsuf için yazıldı. Mûsâ, İbrâhim ve Nûh için yazılmadı |
 | Sıralama listeleri | 60 liste sistemde, tarihler ve kayma bunlarla ölçüldü |
 | Kitap ve makale taraması | İlk tur tamam, tam metin okuması sürüyor |
-| Öteki peygamberler | Tanıkların çoğu toplandı, bağlar yazılmadı. Sırada Nûh var |
+| Öteki peygamberler | Tanıkların çoğu toplandı, bağlar yazılmadı. Sırada Îsâ var |
 | 114 surenin tarih aralığı | Tamam. Mekke sureleri için yıl verilemiyor |
 | Uzman kontrolü | Başlamadı, bir tefsir uzmanı gerekli |
 

@@ -1,8 +1,9 @@
 """hukum.py <peygamber> : pasaj ayetlerindeki iniş rivayetleri için Mevsûa'nın dipnotundaki senet hükümlerini dizer."""
+from yol import *
 import csv,json,re,sys
-exec(open("/root/is/tam.py",encoding="utf-8").read().split("s,r=sys.argv")[0])
+exec(open(f"{IS}/tam.py",encoding="utf-8").read().split("s,r=sys.argv")[0])
 gor=set()
-for p in csv.DictReader(open("/root/kopya/veri/pasajlar.veri.csv",encoding="utf-8",newline="")):
+for p in csv.DictReader(open(VERI+"pasajlar.veri.csv",encoding="utf-8",newline="")):
     if p["peygamber"]!=sys.argv[1]: continue
     s,a,b=int(p["sure_no"]),int(p["ayet_bas"]),int(p["ayet_son"])
     for v in range(max(1,a-1),b+2):

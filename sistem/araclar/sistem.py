@@ -454,6 +454,30 @@ def kural_baglar(veri):
             yield "hata", yer, f"bağ güveni en çok '{tavan}' olabilir ({neden}), yazılan '{s['guven']}'"
 
 
+RESIM_SONUCU = {"bagli": "ayakta", "gosterilemedi": "gosterilemedi", "curudu": "curudu"}
+
+
+def kural_donem_resmi(veri):
+    pasajlar, kosullar, olaylar = (veri.sozluk(t) for t in ("pasajlar", "kosullar", "siyer_olaylari"))
+    esas = {t["birim_id"]: t for t in veri["tarihler"] if t["durum"] == "esas"}
+    baglar = {(b["pasaj_id"], b["kosul_id"], b["olay_id"], b["sonuc"]) for b in veri["baglar"]}
+    for s in veri["donem_resmi"]:
+        yer = s["_yer"]
+        if bool(s["kosul_id"]) == bool(s["olay_id"]):
+            yield "hata", yer, "koşul ile olaydan yalnız biri dolu olmalı"
+            continue
+        sonuc = RESIM_SONUCU.get(s["iliski"])
+        if sonuc and (s["pasaj_id"], s["kosul_id"], s["olay_id"], sonuc) not in baglar:
+            yield "hata", yer, f"'{s['iliski']}' yazılmış ama aynı sonuçla bir bağ yok"
+        if s["iliski"] == "sonraki-kullanim" and not s["taniklar"]:
+            yield "hata", yer, "sonraki kullanım için tanık gerekir"
+        p, hedef = pasajlar.get(s["pasaj_id"]), kosullar.get(s["kosul_id"]) or olaylar.get(s["olay_id"])
+        t = esas.get(p["birim_id"]) if p else None
+        if s["iliski"] == "arka-plan" and t and hedef:
+            if max(float(t["en_erken"]), float(hedef["en_erken"])) > min(float(t["en_gec"]), float(hedef["en_gec"])):
+                yield "hata", yer, "arka plandaki yıllar pasajın tarihiyle kesişmiyor"
+
+
 def kural_ayet_motifleri(veri):
     pasajlar = veri.sozluk("pasajlar")
     for s in veri["ayet_motifleri"]:

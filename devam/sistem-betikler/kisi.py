@@ -1,7 +1,8 @@
 """Zayıf pasajlarda, muhatap adı geçen bütün cümleler (amaç sözcüğü aranmadan). kisi.py 11:69-76 asur,bikai [uzunluk]"""
+from yol import *
 import json,re,sys
-sys.path.insert(0,"/root/is"); import io,contextlib
-src=open("/root/is/tam.py",encoding="utf-8").read().split("s,r=sys.argv")[0]; exec(src)
+import io,contextlib
+src=open(f"{IS}/tam.py",encoding="utf-8").read().split("s,r=sys.argv")[0]; exec(src)
 N=r"قريش|مكة|المشرك|مشرك|العرب|العربي|النبيء|النبي ﷺ|لنبيه|رسول الله|محمد|الرسول|المسلمين|المؤمنين أن|المخاطب|السامع|يهود|النصار|أهل الكتاب|المنكر|المكذب|هؤلاء|قومك|تسل|أبيكم|أبو العرب|بني إسرائيل"
 L=int(sys.argv[3]) if len(sys.argv)>3 else 330
 for sr in sys.argv[1].split(";"):

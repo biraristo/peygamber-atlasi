@@ -1,6 +1,7 @@
 """ara.py 3:96 mevsuat,vahidi 'regex' [çevre] : bir ayetin tefsirinde regex çevresini gösterir"""
+from yol import *
 import json,re,sys
-src=open("/root/is/tam.py",encoding="utf-8").read().split("s,r=sys.argv")[0]; exec(src)
+src=open(f"{IS}/tam.py",encoding="utf-8").read().split("s,r=sys.argv")[0]; exec(src)
 W=int(sys.argv[4]) if len(sys.argv)>4 else 350
 for sr in sys.argv[1].split(";"):
     s,r=sr.split(":"); a,b=(r.split("-")+[r])[:2]

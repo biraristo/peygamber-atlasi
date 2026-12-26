@@ -150,7 +150,7 @@ Medine Yahudileriyle ilgili olay rivayetlerinin büyük bölümü tek yoldan gel
 - **Kabul edenler:** İbn Hacer "iyi" der (el-Ucâb 1/351), Süyûtî de öyle (el-İtkān 6/2336).
 - **Zayıf sayanlar:** Elbânî. Muhammed b. Ebû Muhammed'in kim olduğu bilinmiyor.
 
-Projede bu yol `ihtilafli` yazılır. Yalnız ona dayanan olay bağı ayakta kalabilir, ama güveni "düşük"ü aşamaz. Zincirin güvenilmez olduğu gösterilirse bu bağların hepsi birlikte düşer. Şu an sekiz bağ böyledir (Mûsâ'da altı, İbrâhim'de iki).
+Projede bu yol `ihtilafli` yazılır. Yalnız ona dayanan olay bağı ayakta kalabilir, ama güveni "düşük"ü aşamaz. Zincirin güvenilmez olduğu gösterilirse bu bağların hepsi birlikte düşer. Şu an dokuz bağ böyledir (Mûsâ'da altı, İbrâhim'de iki, Nûh'ta bir). Nisâ 163-165 üç peygamberde birden sayılıyor, yani ayrı ayrı dokuz yer yok.
 
 "Hüküm bulunamadı" demeden önce hadis derlemesinin dipnotuna bakılır. İlk taramada bu yapılmadığı için on dört rivayetin hükmü eksik kalmıştı.
 
@@ -207,6 +207,19 @@ Ayrım önemli. Kalem 48 "Rabbinin hükmüne sabret, balık sahibi gibi olma" de
 Benzerliği biz görüyorsak bu "yorum"dur.
 
 Peygamber'e seslenen ayetler onun ruh hâlinin tutanağı gibi okunmaz. Bunlar herkese okunan metinlerdir ve bir peygamber örneği de çizer [sinai-episcopal].
+
+### Ayetler indiğinde neler oluyordu?
+
+Bağ tek bir soruya cevap verir: bu olay kıssayı açıklıyor mu? Oysa bir kıssa indiğinde aynı anda birçok şey yaşanıyordu. `donem_resmi` tablosu bunları bölüm bölüm gösterir. Her satırda o sırada ne olduğu, kıssayla ilgisini destekleyen ve zayıflatan yan birlikte yazılır.
+
+| İlişki | Ne demek? |
+|---|---|
+| bağlı | Sınanmış bir bağ var ve ayakta |
+| gösterilemedi, çürüdü | Bağ sınandı, tutmadı. Satır silinmez |
+| arka plan | Aynı yılların olayı ya da durumu. Kıssanın onun için indiği söylenmez |
+| sonraki kullanım | Ayet yıllar sonra başka bir olayda okundu. İnişi değil, nasıl anlaşıldığını gösterir |
+
+Arka plan satırı kanıt değildir ve tarihi daraltmaz. "Aynı yıllarda oluyordu" sözünden "bu yüzden indi" sonucu çıkmaz. Denetim aracı, bağlar tablosunda karşılığı olmayan bir "bağlı" satırını ve bölümün yıllarıyla hiç kesişmeyen bir arka planı kabul etmez. Tablo şimdilik yalnız Yûsuf için dolu.
 
 ### Güven notu
 
@@ -275,6 +288,8 @@ Sonuç notları:
 Nöldeke soyu çıkarılınca birinci ve üçüncü sıra değişmiyor. İkinci sıra ise listelere bağlı: dört soyla "ayakta" görünüyordu, beşinci soy eklenince "tartışmalı"ya, Nöldeke çıkınca "gösterilemedi"ye düşüyor. Bu yüzden bulgu sayılmıyor.
 
 **Aynı ölçüm İbrâhim'de:** Kendi topluluğunun payı onda da artıyor (+0,56 ile +0,68, beş soyun beşinde) ve bu da ona özgü değil. Hasımlarının payında ve Allah ile elçisi arasındaki ilişkide değişim gösterilemedi. Yani son satırdaki azalma İbrâhim'de yok; Mûsâ'ya özgü görünmesini bu da destekliyor.
+
+**Nûh'ta:** Üç konunun hiçbirinde kayma gösterilemedi (beş soyun hiçbirinde). Kendi topluluğunun payı öteki kıssalarda artarken (+0,56 ile +0,71) Nûh'ta neredeyse aynı kalıyor (+0,02 ile +0,14) ve farkın aralığı beş soyda da sıfırın altında. Yani genel artış Nûh'ta yok. Medine'de yalnız altı Nûh bölümü var ve çoğu kısa bir anılma, bu yüzden sonuç ölçülü okunmalı. **Yûsuf'ta** kıssa tek surede anlatıldığı için bu ölçüm yapılamaz.
 
 - **Birinci sıra**, ilk varsayımın yarısını doğruluyor: kendi topluluğuyla uğraşan elçi Medine'de öne çıkıyor. Ama öteki peygamberlere toplu bakınca da aynısı görülüyor.
 - **Üçüncü sıra** beklenmedik bir bulgu. Allah'ın Mûsâ'yı çağırdığı, yatıştırdığı, ona mucize ve kitap verdiği sahneler Medine'de azalıyor, öteki peygamberlerde azalmıyor. Örneğin çağrı ve görevlendirme Mekke'de 39 ayette, Medine'de hiç yok; korku ve yalvarış 26 ayete karşı 1. Karşılaştırmadan Hz. Îsâ çıkarılınca da sonuç aynı kalıyor. Yine de Medine'deki Mûsâ ayetleri az (107) ve bu soru önceden sorulmamıştı, birkaç konu birden denenirken çıktı. O yüzden **keşif** sayılır, kesin bulgu değil; ayrı bir sınamayla doğrulanmalı.
@@ -392,6 +407,51 @@ Mekke'de 21 bölüm karşı çıkanlara, 17 bölüm Peygamber'e, 4 bölüm Kitap
 
 Ayakta kalan olay bağları: kıblenin değişmesi ve Ömer'in Makām-ı İbrâhim'i namaz yeri yapma isteği (Bakara 124-134), Yahudi önderlerin Kureyş'e "siz daha doğru yoldasınız" demesi (Nisâ 54-55), müşrik ana baba için bağışlanma sorusu (Tevbe 113-114), Hâtıb'ın mektubu (Mümtehine 4-6). İki bağ da yalnız tartışmalı zincire dayanıyor (Bakara 135-141, Nisâ 163-165). Çürüyenler: Bakara 135-141'in Necran heyetiyle birlikte inmesi ve Tevbe 113'ün Ebû Tâlib ölürken inmesi.
 
+### Nûh'un 34 bölümünde sonuç
+
+85 bağ yazıldı. 34 bölümün hepsinde en az bir muhatap bağı ayakta.
+
+| Bölümün en güçlü muhatap bağı | Mekke sureleri | Medine sureleri | Hac | Toplam |
+|---|---|---|---|---|
+| Ayette açık, yüksek | 13 | 4 | 1 | 18 |
+| Orta | 14 | 1 | 0 | 15 |
+| Düşük | 0 | 1 | 0 | 1 |
+
+Mekke'de 26 bölüm karşı çıkanlara, 20 bölüm Peygamber'e, 3 bölüm Kitap ehline dönük. Medine'de ikişer bölüm Peygamber'e ve Kitap ehline, birer bölüm karşı çıkanlara ve münafıklara dönük. Peygamber'e dönük 23 bağın 8'i ayette açık, 15'i müfessirlerin yorumu.
+
+| | Sınanan | Ayakta | Gösterilemedi | Çürüdü |
+|---|---|---|---|---|
+| Mekke sureleri | 16 | 2 | 14 | 0 |
+| Medine sureleri | 6 | 3 | 3 | 0 |
+| Hac (yeri tartışmalı) | 1 | 1 | 0 | 0 |
+
+**Öne çıkan bulgu:** Nûh'un "İnananları kovacak değilim" sözü (Hûd 27-31, Şuarâ 111-115), Kureyş önderlerinin Peygamber'den yanındaki yoksul müminleri kovmasını istemesine karşılık geliyor (iki dönem bağı, orta). Hûd 29-31 ile En'âm 50-52 beş ortak öge taşır. Bu, Mekke'de ayakta kalan en açık dönem bağıdır, ama yıl vermez. Ayetlerin tam o istek üzerine indiği gösterilemedi.
+
+Ayakta kalan öteki bağlar: Medine'deki iç gerilim (Tevbe 70, orta), Peygamber'in eşleriyle yaşadığı kırgınlık (Tahrîm 10, orta), Yahudilerle konuşmalar (Nisâ 163-165, düşük, tartışmalı zincir), savaş yılları (Hac 42-44, düşük).
+
+### Yûsuf'un 3 bölümünde sonuç
+
+Yûsuf yalnız üç yerde geçer: surenin kendisi (12:3-111), En'âm 84-90 ve Mü'min 34. Üçü de Mekke'dir, yılları bilinmez. 17 bağ yazıldı.
+
+**Kime söylendiği:** Üç bölümde de bulundu; ikisinde yüksek, birinde orta güvenle. Dokuz muhatap bağının sekizi ayakta. Yûsuf suresi önce Peygamber'e, sonra Mekkelilere, sonunda inananlara seslenir. Yahudilere cevap olduğu gösterilemedi.
+
+**Hangi dönem, hangi olay?** Aynı sure için sekiz ayrı açıklama bulundu. İkisi ayakta kaldı:
+
+| Açıklama | Sonuç | Neden? |
+|---|---|---|
+| Müslümanlar Peygamber'den kıssa anlatmasını istedi | Ayakta, orta | Hasen ya da sahih sayılan bir rivayet "bunun üzerine indi" der, 3. ayet buna uyar. Derveze karşı çıkar. Yıl vermez, neden Yûsuf'un seçildiğini söylemez |
+| Peygamber kendi kabilesinden kıskançlık ve düşmanlık görüyordu | Ayakta, düşük | Yedi müfessir söyler. Ama Mekke'nin bütün açık çağrı yıllarına uyar |
+| Yahudiler sordurdu | Gösterilemedi | Rivayetler zincirsiz ve birbirini tutmuyor |
+| Nadr b. Hâris'in İran öykülerine karşılık | Gösterilemedi | Yalnız İbn Âşûr söyler |
+| Boykot | Gösterilemedi | Tarih kıssadan çıkarılıyor |
+| Hüzün Yılı | Gösterilemedi | Yıl için bağımsız kanıt verilmiyor. On tefsirin bu sure için yazdıklarında taramada görülmedi |
+| Hicretten önceki öldürme planı | Gösterilemedi | Benzerlik güçlü, ama tarih yine kıssadan. Bir rivayete göre sure Akabe'den önce biliniyordu; doğruysa bu açıklama düşer |
+| Yeni bir yurt arayışı | Gösterilemedi | Hicret bilindikten sonra kurulmuş bir benzetme |
+
+**Ders:** Boykot, Hüzün Yılı ve öldürme planı aynı kıssaya benzerlikle bağlanıyor. Hiçbirinde surenin o yıl indiğini gösteren bağımsız kanıt yok. Üçü birden doğru olamaz. Bu, benzerliğin tarih vermediğini gösteren iyi bir örnektir.
+
+**Kıssanın sonraki hayatı:** Peygamber'in Mekke'nin fethinde "Bugün size kınama yok" (92) ayetini okuduğu aktarılır (sağlamlığına bakılmadı). Kıtlık için "Yûsuf'un yedi yılı gibi" diye dua ettiği ise sahih rivayettir. İkisi de surenin o gün indiğini söylemez. Peygamber'in kendi hayatını bu kıssayla birlikte okuduğunu gösterir.
+
 ### Açık kalan üç soru
 
 1. **Mâide ne zaman?** Buhârî'ye göre Mikdâd, Bedir günü (624) "Mûsâ'nın kavmi gibi, sen ve Rabbin gidin savaşın demeyiz" dedi. Bu söz Kur'an'da yalnız Mâide 24'te var, Mâide ise geç sayılıyor. Ya bu bölüm surenin geri kalanından eski, ya kıssa başka yoldan biliniyordu, ya da rivayetin sözü sonradan ayete göre biçimlendi.
@@ -427,8 +487,8 @@ Bunlar doğadan gelmez, karar vermek için seçilmiştir. Değiştirilirse sonu�
 ## 12. Bilinen zayıflıklar
 
 - **Kodlayan ve sınayan Claude'dur.** İki ayrı tur bile aynı modelin alışkanlıklarını paylaşır. Yukarıdaki 0,94 gibi oranlar bu yüzden iki ayrı insanın uyuşması gibi okunmamalıdır. Uzman örneklemi bunun için gereklidir.
-- **Bağların çoğunda ikinci göz yok.** Mûsâ'nın 227, İbrâhim'in 110 bağı bir kez yazıldı ve bir kez denetlendi. Ayet işaretlerinde olduğu gibi ikinci bir tur yapılmalı.
-- **"Bulunamadı" çoğu yerde "taramada görülmedi" demektir.** Arama tablosundaki 4175 "bulunamadı" kaydının 3943'inde bölümün tamamı okunmadı. Bağlardaki "yalnız şu müfessir söyler" sözü de bu sınır içinde okunmalı. Ahzâb 69'da olduğu gibi, özgün metne bakınca yeni tanık çıkabilir. Bir bağın hükmü böyle bir kayda dayanacaksa önce metin baştan sona okunur.
+- **Bağların çoğunda ikinci göz yok.** Mûsâ'nın 227, İbrâhim'in 110, Nûh'un 85, Yûsuf'un 17 bağı bir kez yazıldı ve bir kez denetlendi. Ayet işaretlerinde olduğu gibi ikinci bir tur yapılmalı.
+- **"Bulunamadı" çoğu yerde "taramada görülmedi" demektir.** Arama tablosundaki 4145 "bulunamadı" kaydının 3900'den çoğunda bölümün tamamı okunmadı. Bağlardaki "yalnız şu müfessir söyler" sözü de bu sınır içinde okunmalı. Ahzâb 69'da olduğu gibi, özgün metne bakınca yeni tanık çıkabilir. Bir bağın hükmü böyle bir kayda dayanacaksa önce metin baştan sona okunur.
 - **Yeni bulunan tanıkların yalnız cümlesi okundu.** Sure başı ve sonu taraması, amaç bildiren sözcüklerle yapıldı. Başka sözle kurulan bağlar gözden kaçmış olabilir.
 - **Tam körlük yok.** Kodlayan surelerin yaygın tarihini zaten bilir.
 - **Ayet uzunluğu konudan bütünüyle bağımsız değildir.** Hüküm bildiren ayetler uzun, sahne anlatan ayetler kısadır.

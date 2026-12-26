@@ -1,6 +1,7 @@
 """Bir ya da daha çok peygamberin pasajları ile önü/ardı ve sure başı/sonu ayetlerini 22 tefsirden indirir. indir.py ibrahim nuh ... """
+from yol import *
 import csv,sys,os,concurrent.futures as F,urllib.request,json,time
-V="/root/kopya/veri/"; H="/root/ham/tum/"
+V=VERI; H=TUM
 ED="ar-tafseer-tahrir-al-tanwir nazam-al-durar-al-biqa-i tafsir-al-razi al-bahr-al-muhit al-muharrar-al-wajiz-ibn-atiyyah ar-tafsir-al-tabari tafsir-al-samarqandi al-basit fath-al-qadir-al-shawkani mahasin-al-ta-wil-al-qasimi al-kashshaf-al-zamakhshari tafsir-al-alusi tafsir-abi-al-su-ood ar-tafseer-al-qurtubi mawsoo-at-al-tafsir-al-ma-thoor al-durr-al-manthur ar-tafsir-ibn-kathir tafsir-al-mawardi tafsir-ibn-al-jawzi ar-tafsir-al-baghawi adwa-al-bayan".split()
 R=lambda f:list(csv.DictReader(open(V+f,encoding="utf-8",newline="")))
 n={int(r["sure_no"]):int(r["ayet_sayisi"]) for r in R("sureler.sistem.csv")}

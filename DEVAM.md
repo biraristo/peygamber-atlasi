@@ -8,7 +8,7 @@
 |---|---|---|
 | Sıralamalar | Bitti. 60 liste, sekiz soy | `devam/siralamalar.md`, `siralama/rapor.md` |
 | Kıssa verisi | 439 bölümün hepsi listede, 3.009 tanık. Derveze'nin tefsiri işlendi. 206 komşu rivayet okunmadı | `devam/kissalar.md` |
-| Yöntem ve bağlar | Mûsâ (93 bölüm, 227 bağ), İbrâhim (44 bölüm, 110 bağ) ve Nûh (34 bölüm, 85 bağ) yazıldı. **Nûh'un sonucu belgelere işlenmedi. Sonra Yûsuf var** | `devam/sistem.md` |
+| Yöntem ve bağlar | Mûsâ (93 bölüm, 227 bağ), İbrâhim (44 bölüm, 110 bağ), Nûh (34 bölüm, 85 bağ) ve Yûsuf (3 bölüm, 17 bağ) yazıldı ve belgelere işlendi. **Sırada Îsâ var** | `devam/sistem.md` |
 | Yayın taraması | 113 eser, 46 site ve 253 iddia kayıtlı. Berlin'deki Corpus Coranicum'un iniş sırasına göre yorumu okunuyor, 15 sure kaldı | `devam/yayinlar.md`, `kaynak-taramasi/acik-tezler.md` |
 | Uzman kontrolü | Başlamadı. Bir tefsir uzmanı gerekli | |
 | Site | Başlamadı. Proje sahibi istemeden başlanmaz | |
@@ -16,8 +16,8 @@
 ## Sıradaki adımlar
 
 1. `python3 sistem/araclar/sistem.py denetle` çalıştır. Bu not yazılırken 0 hata vardı.
-2. **Nûh'un sonucunu yöntem kitabına (9. bölüm) ve proje dosyasına (7. ve 13. bölüm) yaz.** Yazılacak sayılar ve bulgular `devam/sistem.md` içinde, "Sıradaki adımlar" 1. maddede.
-3. **Yûsuf'un bağlarını yaz,** sonra Îsâ ve ötekiler, birer birer. Yol `devam/sistem.md` içinde, "Bir peygamber için sıra" başlığında.
+2. **Ayetler indiğinde neler yaşandığını** (`donem_resmi` tablosu) Mûsâ, İbrâhim ve Nûh için de yaz. Yûsuf örnektir.
+3. **Îsâ'nın bağlarını yaz,** sonra ötekiler, birer birer. Yol `devam/sistem.md` içinde, "Bir peygamber için sıra" başlığında.
 4. Corpus Coranicum'un kalan surelerini oku, sonra `kaynak-taramasi/acik-tezler.md` içindeki tezlere geç. Tam sıra `devam/yayinlar.md` içinde.
 5. 206 komşu rivayeti oku (`devam/kissalar.md`).
 6. Derveze'nin, yayınların ve Corpus Coranicum'un yeni açıklamalarını Mûsâ, İbrâhim ve Nûh bağlarına kat.
@@ -38,6 +38,7 @@ Makale bir tefsiri aktarıyorsa önce `taniklar.veri.csv` içinde aynı ayet ve 
 - **Hangi olay üzerine söylendiği Mekke'de çoğunlukla bulunamıyor.** Mûsâ'da Mekke için 27 iddiadan 2'si, Medine için 47 iddiadan 32'si ayakta kaldı. İbrâhim'de Mekke için 6 iddianın hiçbiri, Medine için 24 iddiadan 13'ü ayakta kaldı. Nûh'ta toplam 23 iddiadan 6'sı ayakta kaldı. Mekke surelerine tek bir yıl verilemiyor.
 - **Mûsâ Medine'de kendi topluluğuyla daha çok anlatılıyor,** ama öteki peygamberlerde de aynı kayma var.
 - **Nûh'ta dikkat çeken bulgu:** "İnananları kovacak değilim" sözü (Hûd 27-31, Şuarâ 111-115), Kureyş önderlerinin yoksul müminleri kovma isteğine karşılık geliyor. Güven orta, yıl vermiyor.
+- **Yûsuf suresi için sekiz ayrı açıklama sınandı, ikisi ayakta kaldı.** Müslümanların kıssa istemesi üzerine inmesi (orta) ve Peygamber'in kendi akrabasından düşmanlık görmesi (düşük). Boykot, Hüzün Yılı ve hicret planı gösterilemedi, çünkü üçünde de yıl için bağımsız kanıt yok.
 - **"İlk işaret edilen peygamber Yûnus'tur" sonucunu** yalnız rivayet listeleri veriyor.
 
 ## Kitap arayışı

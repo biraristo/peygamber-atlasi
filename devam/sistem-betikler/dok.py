@@ -1,6 +1,7 @@
 """Bir peygamberin pasajlarını, tanıklarını, tarihlerini döker. kullanım: dok.py ibrahim [baş son]"""
+from yol import *
 import csv,sys,glob,re,collections as C
-V="/root/kopya/veri/"
+V=VERI
 R=lambda f:list(csv.DictReader(open(f,encoding="utf-8",newline="")))
 pe=sys.argv[1]; a=int(sys.argv[2]) if len(sys.argv)>2 else 0; b=int(sys.argv[3]) if len(sys.argv)>3 else 999
 P=[p for p in R(V+"pasajlar.veri.csv") if p["peygamber"]==pe]

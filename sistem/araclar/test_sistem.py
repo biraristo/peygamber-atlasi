@@ -109,6 +109,15 @@ class Denetim(unittest.TestCase):
         veri = veri_kur(**degistir("baglar", sonuc="curudu", guven="dusuk", kosul_id="", ayirt_edici_oge="yok"))
         self.assertEqual(self.hatalar(veri), [])
 
+    def test_donem_resmi(self):
+        satir = dict(pasaj_id="020-009-098-musa", kosul_id="KS-boykot", iliski="bagli", ne_oluyordu="n", aleyhte="a")
+        self.assertEqual(self.hatalar(veri_kur(donem_resmi=[satir])), [])
+        self.beklenir("yalnız biri dolu", donem_resmi=[{**satir, "olay_id": "O-hicret"}])
+        self.beklenir("aynı sonuçla bir bağ yok", donem_resmi=[{**satir, "iliski": "curudu"}])
+        hicret = {**satir, "kosul_id": "", "olay_id": "O-hicret"}
+        self.beklenir("kesişmiyor", donem_resmi=[{**hicret, "iliski": "arka-plan"}])
+        self.beklenir("tanık gerekir", donem_resmi=[{**hicret, "iliski": "sonraki-kullanim"}])
+
     def test_bag_araligi_pasaj_icinde(self):
         self.beklenir("pasajın dışında", **degistir("baglar", ayet_bas=5, ayet_son=20))
 
