@@ -1,0 +1,21 @@
+# Siyer ve tarih eserleriyle olay karşılaştırması
+
+Atlastaki 412 olayın 403'ü için erken siyer, meğâzî, tarih, delâil, tabakat ve şehir tarihi eserlerinde ne yazdığı burada. 61 eserden 1.423 söz okunup kaydedildi.
+
+| Dosya | İçinde ne var |
+|---|---|
+| `olaylar.json` | Olay olay kayıtlar: eser, cilt ve sayfa, ne dediği, ötekilerden nerede ayrıldığı, haberin dayandığı kişi |
+| `ayrisan-yerler.md` | 276 olayda eserlerin tarih, sayı, kişi ya da neden bakımından ayrıldığı yerler |
+| `baglar-siyer.json` | Atlastaki 522 olay-ayet bağından hangilerinin bu eserlerde olayın anlatıldığı yerde geçtiği |
+| `siyerde-gorulmeyenler.md` | Taramada görülmeyen dokuz olay |
+| `okuma/` | Elle yazılan kayıtlar (`y*.txt`) ve arama sözleri (`s*.txt`) |
+| `araclar/` | Arama, karşılaştırma ve birleştirme betikleri |
+
+## Nasıl okunmalı
+
+- `okuma` alanı `kismi` ise eserdeki ilgili parça okundu, eserin ya da bölümün tamamı okunmadı.
+- `okuma` alanı `eslesme` ise sayfa okunmadı. Bilgisayar, okunan eserle ortak cümleler buldu. Bu kayıtlar eser sayısına katılmaz ve ayrı tanık değildir.
+- Eserlerin çoğu İbn İshak ile Vâkıdî'den aktarır. On eserin aynı haberi vermesi on tanık demek değildir. `kok` alanı bunun için var, yalnız metinde bir aktarma sözüne bağlı adlar yazılır.
+- `baglar-siyer.json` bir metin taramasıdır. 255 bağın ayeti olayın anlatıldığı yerde görüldü, 213'ünde ayetten hemen önce bir iniş sözü var. Rastgele 14 yer gözle bakıldı, hepsi tuttu. Listede olmayan bağ "yok" değil, "taramada görülmedi" demektir.
+
+Metinler OpenITI arşivinden indirildi ve depoya konmadı. Cilt ve sayfa numaraları o arşivdeki baskınındır. Betikler `ham-metin/siyer/` klasöründe çalışır ve olay listesini proje klasöründeki `tasarim/zaman-tuneli/v2/veri.json` dosyasından alır.

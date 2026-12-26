@@ -1,0 +1,432 @@
+@bedir
+ibnsad|İbn Abbas|İbn Sîrîn yoluyla 313 ya da 314 kişi, bunların 270'i ensar. İbn Abbas yoluyla 313 kişi, 76'sı muhacir.|Sayı: 313-314.
+ibnebuseybe||İbn Abbas'tan 313 kişi ve 17 Ramazan cuma gecesini, Berâ'dan “üç yüz on küsur” sayısını aktarır.|Muhacir sayısı 75 ya da 76.
+beyhaki|Zührî, Urve|Müşriklerin başında Utbe b. Rebîa'nın olduğunu, iki tarafın 17 Ramazan cuma günü karşılaştığını yazar.|Gün: 17 Ramazan.
+fusul||Çıkışı 8 Ramazan'a koyar. Orduda iki at (Zübeyr ile Mikdâd'ın) ve yetmiş deve olduğunu yazar.|At sayısı: 2.
+mevahib||305 kişi savaşa katıldı, katılmadığı hâlde pay alan sekiz kişi daha vardı. Mersed'inkiyle birlikte üç at sayar.|Sayı: 305 ve 8. At sayısı: 3.
+semhudi||12, 17 ve 24 Ramazan diyenleri sıralar, 17'yi üstün tutar. Müşrikler için bin ya da dokuz yüz elli kişi ve yüz at der.|Gün: 12, 17 ya da 24 Ramazan.
+bidaye||Buhârî'den Berâ'nın sayısını verir: muhacirler altmış küsur, ensar iki yüz kırk küsur.|Muhacir sayısı: altmış küsur.
+muntazam|İbn Abbas|Aynı yolun bir başka rivayetinde muhacirlerin yetmiş yedi kişi olduğunu ekler.|Muhacir sayısı: 76 ya da 77.
+@bedirmucadele
+ibnhisam|İbn İshak|Ubeyde'yi Utbe ile, Hamza'yı Şeybe ile, Ali'yi Velîd ile karşılaştırır.|Eşleşme: Ubeyde–Utbe, Hamza–Şeybe.
+isabe||Hamza'yı Utbe ile, Ubeyde'yi Şeybe ile karşılaştırır.|Eşleşme: Hamza–Utbe, Ubeyde–Şeybe.
+ibnebuseybe||Müşriklerin karşısına önce ensardan altı gencin çıktığını, sonra Peygamber'in yakınlarını çağırdığını yazar.|Önce çıkan ensar altı kişidir.
+abdurrezzak||Ubeyde ile rakibinin birbirine karşılıklı birer darbe indirdiğini anlatır.|
+@esir
+vefa||Ebû Bekir “amca oğullarımız, fidye alalım, güç olur” der. Ömer her Müslümanın kendi yakınını öldürmesini ister. Peygamber fidyeyi seçer.|Danışılanlar iki kişidir.
+bidaye|İbn Mes'ûd|Ahmed b. Hanbel yoluyla İbn Mes'ûd'dan aktarır. Üçüncü görüş sahibi olarak Abdullah b. Revâha da konuşur.|İbn Revâha da konuşur.
+hamis||İbn Revâha'nın esirleri ateşe atmayı önerdiğini, Abbas'ın ona “Akrabalığı kestin” dediğini, Peygamber'in önce susup içeri girdiğini yazar.|İbn Revâha'nın önerisi ateştir.
+halebi||Peygamber'in “Onlar dün kardeşlerinizdi” dediğini, ertesi gün Ömer'in onu Ebû Bekir'le birlikte ağlarken bulduğunu aktarır.|Ömer'in sözü üç kez geri çevrilir.
+@umeyr
+ibnsad||Umeyr'in Bedir'de yaralanıp ölülerin arasından kalktığını ekler.|Yaralandığını bu eser söyler.
+vakidi|Vâkıdî|Esir oğlunu bahane ederek Medine'ye geldiğini, asıl amacının Safvân'la gizlice kararlaştırdığı suikast olduğunu anlatır.|
+menakib||Olayı Ra'd 10. ayete bağlar.|Ayet bağını bu eser kurar.
+@asma
+ibnhisam|İbn İshak|Beş oğlu olduğunu, öldürülmesinden sonra Hatme boyunda İslam'ın açıkça yaşandığını yazar.|
+belazuri||Şiirini verir ve onu “Yahudi kızı” diye anar.|Kimliği tartışmalı.
+bed||Umeyr'i Peygamber'in gönderdiğini yazar.|Gönderen Peygamber'dir. Başka anlatımda Umeyr'in kendi adağıdır.
+isabe|Vâkıdî|“Bunun için iki keçi bile tos vuruşmaz” sözünü Vâkıdî'den aktarır.|
+mevahib||25 Ramazan'ı, hicretin on dokuzuncu ayını verir. Umeyr'in kör olduğunu yazar.|Tarih: 25 Ramazan, 19. ay.
+@ebuafek
+ibnsad||Olayı Şevval'e, hicretin yirminci ayına koyar. Yüz yirmi yaşında bir ihtiyardı, Sâlim b. Umeyr onu öldürmeyi adadı.|Sâlim'in adağıdır.
+bed||Peygamber'in “Bu habise karşı kim var?” dediğini yazar.|Peygamber'in çağrısıdır.
+zehebi|Vâkıdî|Haberi Vâkıdî'ye bağlar.|
+@kaynuka
+ibnhisam|İbn Hişâm|Bir kuyumcunun Arap bir kadının örtüsünü bağlayıp onu açıkta bıraktığını, kavganın buradan çıktığını anlatır.|Neden: çarşıdaki kadın.
+taberit|Vâkıdî|Kuşatmayı on beş gece sayar ve Enfâl 58. ayete bağlar.|Ayet: Enfâl 58.
+menakib||Çarşıdaki konuşmayı Âl-i İmrân 12-13. ayetlere bağlar.|Ayet: Âl-i İmrân 12-13.
+nuveyri||Kuyumculukla geçindiklerini ve Abdullah b. Übeyy'in müttefiki olduklarını yazar.|
+@sevik
+bed||Ebû Süfyân'ın iki yüz atlıyla geldiğini, Sellâm b. Mişkem'in onu ağırladığını, iki ensarlının öldürüldüğünü yazar.|Ölenler: iki ensarlı.
+ibnhazm||Öldürülenleri bir ensarlı ve müttefiki diye verir.|Ölenler: bir ensarlı ve müttefiki.
+nuveyri||5 Zilhicce'yi, hicretin yirmi ikinci ayını verir.|Tarih: 5 Zilhicce.
+mevahib|İbn İshak|5 Zilhicce'yi verir, İbn İshak'a göre Safer olduğunu ekler.|Tarih: Zilhicce ya da Safer.
+@kudr
+ibnsad||Çıkışı 15 Muharrem'e, hicretin yirmi üçüncü ayına koyar.|Tarih: Muharrem, 23. ay.
+belazuri||Muharrem 3 der, beş yüz deve ele geçtiğini yazar.|
+muntazam||Sürünün başındaki Yesâr adlı kölenin ele geçirildiğini yazar.|
+halebi||Bu sefer ile Bahrân'ın ayrı mı aynı mı olduğunu tartışır.|Bir mi iki sefer mi, tartışmalı.
+@kab
+ibnhisam|İbn İshak|Gidenleri adlarıyla sayar. Ebû Nâile Kâ'b'ın sütkardeşidir.|
+ibnsebbe||Gecenin mehtaplı olduğunu yazar.|
+muntazam||14 Rebîülevvel gecesini verir. Nedeni, Kâ'b'ın Peygamber'i yermesi ve kadınlar üstüne şiir söylemesidir.|Tarih: 14 Rebîülevvel.
+zad||Peygamber'in gidenleri Bakî'e kadar uğurladığını yazar.|
+@muhayyisa
+ibnishak|İbn İshak|Muhayyisa'nın Yahudi bir tüccarı öldürdüğünü, ağabeyi Huvayyisa'nın ona vurup sonra bu bağlılığa şaşarak Müslüman olduğunu anlatır.|
+vakidi|Vâkıdî|Aynı konuşmayı verir, öldürülen İbn Süneyne'nin Huvayyisa'nın müttefiki olduğunu ekler.|
+@gatafan
+ibnsad||Rebîülevvel'i, hicretin yirmi beşinci ayını verir. Toplananlar Sa'lebe ile Muhârib'dir, başlarında Du'sûr vardır.|Saldıran: Du'sûr.
+ibnhibbans||Yağmurda ıslanan giysisini ağaca asıp dinlenirken saldırganın geldiğini anlatır.|
+mevahib||12 Rebîülevvel'i verir. Hâkim'in sefere “Enmâr” dediğini, Hatîb'in saldıranın adını Gavres yazdığını ekler.|Ad: Du'sûr ya da Gavres.
+@bahran
+ibnishak|İbn İshak|Peygamber'in orada Rebîülâhir ile Cemâziyelevvel'i geçirdiğini yazar.|Süre: iki ay.
+vakidi|Vâkıdî|6 Cemâziyelevvel'i, hicretin yirmi yedinci ayını verir. Üç yüz kişiyle çıkılmış, on gün sürmüştür.|Süre: on gün.
+halife||Rebîülevvel'e koyar.|Tarih: Rebîülevvel.
+@karde
+ibnsad||1 Cemâziyelâhir'i, hicretin yirmi sekizinci ayını verir. Zeyd'in komuta ettiği ilk birliktir.|Tarih: Cemâziyelâhir.
+belazuri||Beşte bir payın yirmi bin dirhem tuttuğunu, kervanın kılavuzunun Furât b. Hayyân olduğunu yazar.|
+ibnhibbans||Cemâziyelevvel'e koyar.|Tarih: Cemâziyelevvel.
+@uhudayril
+ibnishak|İbn İshak|Şavt'ta ordunun üçte biriyle döndüğünü, “Onları dinledi, beni dinlemedi” dediğini yazar.|Ayrılan: üçte bir.
+abdurrezzak||Ayrılanları ordunun üçte biri ya da ona yakın diye verir.|
+@uhud
+ibnsad||Ayneyn tepesine elli okçu koyduğunu, “Yensek de katılmayın, öldürülsek de yardıma gelmeyin” dediğini yazar. Yedi yüz kişiyle iki at vardı.|Okçu: 50. Müslüman atı: 2.
+taberit||Yedi yüz kişiye karşı üç bin Kureyşli ve iki yüz at verir. Hâlid sağ kanatta, İkrime sol kanattadır.|
+mevahib||Dönenlerin üç yüz kişi olduğunu, bir rivayette onları Peygamber'in geri çevirdiğini yazar.|Dönenleri Peygamber'in geri çevirdiği de söylenir.
+@okculat
+vakidi|Vâkıdî|Yaralayanları ayırır: alnını İbn Şihâb, dişini ve dudağını Utbe, yanağını İbn Kamie yaralamıştır.|
+ibnhisam||Kırılanın sağ alt dişi olduğunu yazar, Âl-i İmrân 128. ayeti bu ana bağlar.|Ayet: Âl-i İmrân 128.
+halebi||Omzundaki darbenin ağrısının bir ay sürdüğünü ekler.|
+vefa||Sa'd'ın, Peygamber'in iki yanında beyaz giysili iki kişinin savaştığını gördüğünü aktarır.|
+@olduhaberi
+vakidi|Vâkıdî|Peygamber'in sağ olduğunu ilk tanıyanın Kâ'b b. Mâlik olduğunu yazar.|
+abdurrezzak||İlk tanıyan Kâ'b b. Mâlik'tir.|
+ibnsad||Âl-i İmrân 144. ayeti bu habere bağlar.|Ayet: Âl-i İmrân 144.
+nuveyri||İbn Kamie'nin Mus'ab'ı öldürüp onu Peygamber sandığını yazar.|
+@hamzaolum
+ibnishak|İbn İshak|Hind'in kesilen kulaklardan gerdanlık yaptığını, Hamza'nın ciğerini çiğnediğini anlatır.|Bu ayrıntının dayanağı İbn İshak'tır.
+yakubi||Peygamber'in onun için yetmiş beş tekbir aldığını yazar.|Tekbir: 75.
+irsad||Olayı Vahşî'nin ağzından verir.|
+usd||Hanzala dışında bütün şehitlerin organlarının kesildiğini yazar.|
+hamis||Vahşî'ye, Tuayme'nin karşılığında Hamza'yı öldürürse azat sözü verildiğini aktarır.|
+@sehitler
+ibnsad||Hamza için yetmiş kez namaz kılındığı sözünü de, şehitlere hiç namaz kılınmadığı sözünü de verir.|Namaz kılındı mı, tartışmalı.
+usd|Câbir|Câbir'den şehitlerin yıkanmadan gömüldüğünü aktarır.|
+semhudi||Namaz konusunda rivayetlerin ayrıldığını yazar.|Namaz tartışmalı.
+mevahib||Hamza için yetmiş tekbir sözünü verir.|Tekbir: 70. Ya'kūbî 75 der.
+@hamraulesed
+ibnhisam|İbn İshak|Ebû Süfyân'ı dönmekten vazgeçiren Ma'bed'in o gün müşrik olduğunu yazar.|Ma'bed müşriktir.
+sami||İbnü'l-Cevzî'nin Ma'bed'i Müslüman saydığını aktarır.|Ma'bed'in Müslüman olduğu da söylenir.
+bed||Altmış atlıyla çıkıldığını yazar.|
+ibnhazm||Medine'ye sekiz mil uzaktadır. Pazartesi, salı ve çarşamba orada kalınmıştır.|
+@katan
+ibnsad||Muharrem başını, hicretin otuz beşinci ayını verir. Esed'den Tuleyha ile Seleme adam topluyordu.|
+belazuri||Çatışma oldu diyenler de olmadı diyenler de bulunduğunu yazar.|Çatışma tartışmalı.
+bidaye|Vâkıdî|Ebû Seleme'nin Uhud'da kolundan yaralanıp bir ay tedavi gördükten sonra, Muharrem başında yüz elli kişiyle gönderildiğini aktarır.|
+hamis||Birliğin yüz elli kişi olduğunu yazar.|
+@sufyanhalid
+vakidi|Vâkıdî|5 Muharrem pazartesi çıkışını hicretin elli dördüncü ayına koyar.|Tarih: 54. ay.
+ibnsad||Hicretin otuz beşinci ayına koyar.|Tarih: 35. ay.
+ibnhisam|İbn İshak|Adını Hâlid b. Süfyân diye verir, yer Nahle ya da Urane'dir. Tanıma işareti, onu görünce duyulan ürpertidir.|Ad: Hâlid b. Süfyân. Başkalarında Süfyân b. Hâlid.
+@reci
+ibnhisam|İbn İshak|Gidenleri altı kişi sayar, başlarında Mersed b. Ebû Mersed vardır.|Sayı: 6, başkan Mersed.
+vakidi|Vâkıdî|Yedi ad verir, “on kişiydiler” sözünü ekler. Başkan için Mersed de Âsım da denir.|Sayı: 7 ya da 10.
+ibnsad||On kişi der, yedisinin adını sayar. Başkan Âsım'dır, Mersed diyen de vardır.|Sayı: 10, başkan Âsım.
+mevahib||İbn İshak'taki Mersed'e karşı Sahîh'teki Âsım'ın daha doğru olduğunu yazar.|Başkan için Âsım'ı seçer.
+ibnhazm||Safer'e, üçüncü yılın sonuna koyar, altı kişi sayar.|Sayı: 6.
+nuveyri||Safer'i, hicretin otuz altıncı ayını verir, başkan Âsım'dır.|
+@maune
+ibnsad||Yerini tarif eder, mektubu götüren Harâm b. Milhân'ın öldürüldüğünü yazar.|
+ibnhibbans||Ensardan yetmiş kişi der.|Sayı: 70.
+mevahib||Yetmiş, kırk ve otuz diyenleri sıralar.|Sayı: 70, 40 ya da 30.
+@nadir
+ibnsad||Silah dışında ancak develerinin taşıyabildiğini alıp çıktıklarını yazar.|
+belazuri||Kalan malların yalnız Peygamber'e ait sayıldığını yazar.|
+ibnhazm||Kuşatmayı altı gece sayar, içki yasağının o sırada geldiğini yazar.|Süre: altı gece. İçki yasağının tarihi başka eserlerde farklıdır.
+@bedir2
+muntazam||Zilkade başına koyar. Nuaym b. Mes'ûd Müslümanları korkutmak için gönderilmiştir.|Tarih: Zilkade.
+zehebi|Vâkıdî|Şaban 4 der, Vâkıdî'nin Zilkade dediğini ekler.|Tarih: Şaban ya da Zilkade.
+vefa||Müslümanların bin beş yüz kişi olduğunu yazar.|
+imta||Ebû Süfyân'ın iki bin kişi ve elli atla çıktığını, pazarın sekiz gün sürdüğünü yazar.|
+@rafi
+vakidi|Vâkıdî|4 Zilhicce pazartesi gecesini, hicretin kırk altıncı ayını verir. Beş kişi gider, İbn Atîk'in Yahudi sütannesi Hayber'dedir.|Tarih: Zilhicce, 46. ay.
+ibnsad||Hicretin altıncı yılı Ramazan'ına koyar. Neden, Ebû Râfi'in Gatafân'ı ve çevresini savaşa çağırmasıdır.|Tarih: Ramazan 6.
+ibnhisam|İbn İshak|Hazrec, Kâ'b'ı öldüren Evs'ten geri kalmak istemediği için izin istemiştir. Beş kişi sayar, Peygamber çocuk ve kadın öldürmeyi yasaklar.|Neden: iki kabilenin yarışı.
+abdurrezzak||Çocuk ve kadın öldürme yasağını aktarır.|
+taberit||Abdullah b. Üneys'in kızından gelen anlatımda gidenlerden ikisinin adı verilmez.|
+ebunuaymm||Altı ad sayar.|Sayı: 6.
+@rika
+ibnsad||Muharrem'e koyar, dört yüz ya da yedi yüz kişi der. Adı, dağdaki renkli lekelerden gelir.|Ad: dağın renkleri.
+zehebi|Vâkıdî, Câbir|Vâkıdî'den çıkışı 10 Muharrem'e, hicretin kırk yedinci ayına koyar, adı kırmızı, siyah ve beyaz lekeli dağa bağlar.|Tarih: 10 Muharrem, 47. ay.
+zad|İbn İshak|Cemâziyelevvel 4'ü ve Muharrem sözünü verir. Korku namazını burada kılındı diyen yaygın anlatımı ele alır.|Tarih: Cemâziyelevvel 4 ya da Muharrem.
+bidaye||Seferin Hendek'ten sonra olması gerektiğini savunur, çünkü İbn Ömer'e savaş izni ilk kez Hendek'te verilmiştir.|Tarih: Hendek'ten sonra.
+ibnhazm||Adı, yaralı ayaklara sarılan bezlerden gelir der. Medine'de Ebû Zer ya da Osman vekil bırakılmıştır.|Ad: ayaklara sarılan bezler.
+menakib||Buhârî'nin seferi Hayber'den sonraya koyduğunu yazar.|Tarih: Hayber'den sonra.
+@gavres
+vakidi|Vâkıdî|Saldıran Du'sûr'dur, Cebrâil göğsünden iter, adam Müslüman olur.|Ad: Du'sûr. Müslüman olur.
+isabe||Du'sûr anlatımını verir.|
+ibnhazm||Saldıran Gavres'tir, Mâide 11. ayeti bu olaya bağlar.|Ad: Gavres. Ayet: Mâide 11.
+semhudi||Adamın dönüp “Muhammed benden hayırlı” dediğini yazar.|
+mevahib||İki adı da anar.|Aynı olay mı iki olay mı, tartışmalı.
+@dume
+ibnsad||Hicretin kırk dokuzuncu ayına koyar. Yer Şam'a beş gece, Medine'ye on beş on altı gecedir.|
+zad||Rebîülevvel 5'te bin kişiyle çıkıldığını yazar.|
+imta||25 Rebîülevvel'i verir. Amaç Şam'a yaklaşıp Kayser'e gözdağı vermektir.|
+@mureysi
+belazuri||Şaban 5 der. Savaştan önce Ömer onlara İslam'ı önermiştir.|Tarih: Şaban 5. Önceden çağrı yapılmıştır.
+beyhaki|İbn İshak|İbn İshak'a göre Şaban 6'dır.|Tarih: Şaban 6.
+ibnhazm||Şaban 6 der, baskının habersiz yapıldığını yazar. Vekil Ebû Zer ya da Nümeyle'dir.|Baskın habersizdir.
+ebunuaymm||Cüveyriye'nin evlenmesiyle salıverilenleri kırk ya da yüz hane sayar.|Salıverilen: 40 ya da 100 hane.
+@hendek
+ibnhibbans||Şevval'e koyar, saldıranları on bin sayar.|Tarih: Şevval.
+muktefa||Zilkade'ye koyar, hendeği Selmân'ın önerdiğini yazar.|Tarih: Zilkade.
+@safiyyehala
+vakidi|Vâkıdî|Safiyye'nin ağzından, Uhud günü Fâri' kalesinde yanındaki kılıçla adamı öldürüp başını aşağı attığını anlatır.|Zaman: Uhud. Silah: kılıç.
+ibnhisam|İbn İshak|Kurayza kuşatması günlerine, Hendek'e koyar.|Zaman: Hendek.
+ibnsad|Urve|Uhud gününe koyar, Safiyye adama bir direkle vurmuştur.|Zaman: Uhud. Silah: direk.
+@kurayza
+taberit||Kuşatmayı yirmi beş gece sayar.|
+ibnhibbans||Müslümanların otuz altı atı olduğunu, Reyhâne'nin Peygamber'in payına düştüğünü yazar.|
+sami||Öldürülenler için 400, 600, 700 ve 800-900 diyenleri sıralar.|Sayı: 400 ile 900 arasında.
+menakib||Kâ'b b. Esed'in halkına üç yol önerdiğini anlatır.|
+@saad
+ibnhisam||Sarıklı Cebrâil'in gelip göğün kapılarının kimin için açıldığını sorduğunu yazar.|
+ibnsad||Arşın Sa'd için titrediği rivayetini verir.|
+beyhaki||Yetmiş bin meleğin geldiğini ve kabrin onu bile sıktığını aktarır.|
+mevahib||Arşın titremesinin nasıl anlaşıldığını, ayrı görüşleriyle verir.|Anlamı tartışmalı.
+@lihyan
+ibnhisam|İbn İshak|İki yüz atlıyla Usfân'a kadar gidildiğini yazar.|
+muntazam||Rebîülevvel 6'ya koyar.|Tarih: Rebîülevvel 6.
+kamil||Cemâziyelevvel 6'ya koyar.|Tarih: Cemâziyelevvel 6.
+zad||Orada iki gün kalındığını yazar.|
+@gamr
+ibnsad||Rebîülevvel 6'ya koyar, kırk kişi gittiğini, iki yüz deve getirildiğini yazar.|
+@zulkassa
+ibnsad||Rebîülâhir 6'da on kişi gider, yüz kişi çevrelerini sarar. Yer Medine'ye yirmi dört mildir.|Tarih: Rebîülâhir.
+kamil||Rebîülevvel'e koyar.|Tarih: Rebîülevvel.
+ibnhibbans||Önce Ebû Ubeyde'nin gittiğini yazar.|Sıra: önce Ebû Ubeyde.
+@zeydseri
+vakidi|Vâkıdî|Seferleri sıralar: Cemûm Rebîülâhir'de, Îs Cemâziyelevvel'de, Taraf ile Hismâ Cemâziyelâhir 6'dadır.|
+isabe||Seleme b. Ekva'ın “Zeyd'le yedi sefere çıktım” dediğini aktarır.|
+@ebulas
+vakidi|Vâkıdî|Ebü'l-Âs'ı Îs'te alınan esirler arasında sayar.|Esir alınmıştır.
+istiab||Kaçıp gece Zeyneb'in yanına geldiğini yazar.|Kaçıp kendisi gelmiştir.
+muntazam||Zeyneb'in, sabah namazında onu koruması altına aldığını duyurduğunu yazar.|
+@ummukirfe
+vakidi|Vâkıdî|Kays b. Muhassir'in onu iki devenin arasına bağlatıp öldürttüğünü yazar.|
+ibnhisam|İbn İshak|Öldürme emrini Zeyd'in verdiğini yazar. Kızı sonra Hazn b. Ebû Vehb'e verilmiştir.|
+kamil||Neden olarak Zeyd'in daha önce orada yaralanmasını verir.|
+@useyr
+vakidi|Vâkıdî|Otuz kişinin gönderildiğini yazar.|
+ibnsad||Şevval 6'ya koyar.|
+ibnhisam|İbn İshak|Adını Yüseyr diye verir.|Ad: Yüseyr ya da Üseyr.
+beyhaki||Ona “Peygamber seni Hayber'e yönetici yapacak” denerek yola çıkarıldığını yazar.|
+@sumame
+beyhaki||Mescidin direğine bağlı olarak üç gün aynı soruya aynı yanıtı verdiğini, sonra salıverilip Müslüman olduğunu anlatır.|
+zad||Aynı üç günlük konuşmayı verir.|
+@ureyne
+vakidi|Vâkıdî|Çoban Yesâr'ın nasıl öldürüldüğünü ayrıntılı anlatır.|
+ibnhisam||Olayı Zû Kared seferinin dönüşüne koyar.|Zaman: Zû Kared dönüşü.
+belazuri||Şevval'e koyar, kabile için Ureyne de Ukl de dendiğini yazar.|Kabile: Ureyne ya da Ukl.
+muktefa||Sekiz kişi olduklarını, peşlerinden yirmi atlı gönderildiğini yazar.|
+@hudeybiye
+vakidi|Vâkıdî|On yıl savaş yapılmayacağını yazar. Süheyl “Rahmân” adını kabul etmeyince İsrâ 110. ayetin indiğini söyler.|Ayet: İsrâ 110. Süre: 10 yıl.
+ibnhisam|İbn İshak|Süheyl'in “Peygamber olduğunu kabul etsem seninle savaşmazdım” sözünü ve anlaşmanın tam metnini verir. Süre on yıldır.|Süre: 10 yıl.
+beyhaki|Zührî, Urve|Kureyş'in Süheyl'i, “bu yıl geri dönsün” koşuluyla gönderdiğini anlatır.|
+zad||Koşulları tek tek sayar: ertesi yıl üç gün, yalnız kınında kılıç, gelenin geri verilmesi.|
+@ebucendel
+abdurrezzak||Ebû Cendel geldiğinde belgenin henüz bitmediğini yazar.|Belge bitmemişti.
+ibnsad||Belge yazıldıktan sonra ortaya çıktığını yazar.|Belge yazılmıştı.
+@ebubasir
+vakidi|Vâkıdî|Öldürdüğü adamın eşyasını ganimet gibi beşe bölünsün diye getirdiğini, Peygamber'in almadığını yazar.|
+ibnhisam|İbn İshak|Îs sahiline yerleşip Kureyş kervanlarını kestiğini anlatır.|
+@mektup
+belazuri||Yedinci yılı daha sağlam bulur, altı diyenleri de anar.|Tarih: 7 ya da 6.
+nuveyri||Dimyâtî'den on bir elçi sayar.|Elçi sayısı: 11.
+kamil||Elçilere Alâ b. Hadramî'yi de ekler.|
+muntazam||Mektuplar için mühür yaptırıldığını yazar.|
+@hayber
+ibnsad||Kaleler paylaşılırken Natât ile Şık'ın beşe bölündüğünü, Ketîbe'nin beşte bir pay olarak ayrıldığını Amre'den aktarır.|
+ibnsebbe||1580 pay verir: Hudeybiye'ye katılan 1540, Habeşistan'dan dönen 40 kişi. Atlar iki yüz kadardı.|Pay sayısı: 1580.
+muntazam||Kaleleri adlarıyla sayar, Yahudilerden doksan üç kişinin öldüğünü yazar.|Ölü: 93.
+kamil||Payın Hudeybiye'ye katılanlara dağıtıldığını, ata iki, kişiye bir pay verildiğini, halkın toprakta bırakıldığını yazar.|
+buldan|İbn İshak|Son iki kalenin (Vatîh ile Sülâlim) canları bağışlanmak üzere anlaşmayla teslim olduğunu aktarır.|Son iki kale anlaşmayla alınmıştır.
+@merhab
+irsad||Sancağı önce Ebû Bekir'in, sonra Ömer'in aldığını, sonuç alınamayınca Ali'ye verildiğini yazar.|
+ibnsad||Ali'nin çarpışmadan önce söylediği dizeyi verir.|Öldüren: Ali.
+@zehir
+suheyli||Peygamber'in kadını bağışladığı rivayeti ile öldürttüğü rivayetini yan yana verir.|Bağışlandı ya da öldürüldü.
+fusul||Bişr ölünce kadının ona karşılık öldürüldüğünü yazar.|Bişr'e karşılık öldürüldü.
+@safiyye
+bed||Safiyye'nin ayın kucağına düştüğü rüyasını ve Kinâne'nin ona vurduğunu anlatır.|
+ibnhazm||Dihye'nin payından dokuz baş karşılığında alındığını yazar.|
+zad||Safiyye'yi ölülerin yanından geçiren Bilâl'in kınandığını yazar.|
+@fedek
+ibnhisam|İbn İshak|Hayber'in başına geleni duyunca yarı ürün üzerine anlaştıklarını, Fedek'in savaşsız alındığı için Peygamber'e ait olduğunu yazar.|Anlaşma: yarı yarıya.
+halife|İbn İshak|Canları bağışlanmak ve malları bırakmak üzere anlaştıklarını yazar. At ve deve sürülmediği için yalnız Peygamber'e aittir.|Anlaşma: malları bırakıp gitmek.
+buldan||Hayber dönüşünde Muhayyısa b. Mes'ûd'un İslam'a çağrı için gönderildiğini, başlarında Yûşa' b. Nûn adlı birinin olduğunu, toprağın yarısı üzerine anlaşıldığını yazar.|Anlaşma: toprağın yarısı.
+ibnhibbans||Hayber'le aynı koşulları aldıklarını yazar.|
+maarif||Hayber'i altıncı yıla koyar, Fedek'i ürünün yarısı üzerine anlaşma sayar.|Tarih: altıncı yıl.
+@haccac
+belazuri||Abbas'ın haberi üç gün gizlediğini, sonra süslenip Kâbe'ye çıkarak doğruyu söylediğini yazar.|
+usd||Aynı üç günlük gizlemeyi anlatır.|
+@serriye7
+vakidi|Vâkıdî|Tarihleri verir: Ebû Bekir ve Beşîr'in Fedek seferi Şaban'da, Gālib'in Meyfaa seferi Ramazan'da, Beşîr'in Cinâb seferi Şevval'dedir.|
+imta||Gālib'in birliğini yüz otuz kişi sayar.|
+@umre
+ibnabdilber||Tavafta hızlı yürümenin, “Medine sıtması onları bitirdi” diyen Mekkelilere güç göstermek için olduğunu yazar.|
+zehebi||İbn Revâha'nın deve yularını tutarken söylediği dizeleri verir.|
+bidaye|İbn Abbas|İbn Abbas'tan hızlı yürüyüşün üç turda yapıldığını aktarır.|
+@meymune
+belazuri|İkrime|İkrime'nin “ihramlıyken evlendi” sözünü Saîd b. Müseyyeb'in yalanladığını aktarır.|İhramdan çıkınca evlendi.
+mevahib||İhramlıyken evlendiği rivayetini verir.|İhramlıyken evlendi.
+sami||Meymûne'nin kendi sözüne göre ihramsızken evlenildiğini, ayrıca kendini Peygamber'e hibe ettiği rivayetini yazar.|Üç ayrı anlatım.
+istiab||Onu Peygamber'le Abbas'ın evlendirdiğini yazar.|
+@halid
+ibnsad||Hâlid'in kendi ağzından, Hedde'de Amr b. Âs'la karşılaşıp birlikte Medine'ye geldiklerini aktarır.|
+taberit||Safer 8 der. Amr daha önce Necâşî'nin yanında Müslüman olmuştu.|Tarih: Safer 8.
+kamil||Amr'ın Hendek'ten sonra Necâşî'ye sığınma planını anlatır.|
+@serriye8
+vakidi|Vâkıdî|Gālib'in Kedîd seferini Safer 8'e, Şücâ'ın seferini Rebîülevvel 8'e koyar.|
+bed||Kovalayanların önüne sel geldiğini anlatır.|
+@mute
+ibnhibbans||Üç bin Müslümana karşı yüz bin kişi verir.|
+muntazam||Neden olarak elçi Hâris b. Umeyr'in öldürülmesini gösterir.|Neden: elçinin öldürülmesi.
+@selasil
+vakidi|Vâkıdî|Peygamber'in, Ebû Ubeyde'yi iki yüz kişiyle desteğe gönderip “ikiniz ayrılmayın” dediğini, Amr'ın “Sen bana desteksin, komutan benim” dediğini yazar.|Destek: 200 kişi.
+abdurrezzak|Zührî|Zührî'ye göre iki ayrı birlik gönderilmiş, Kelb, Belkayn ve Gassân hedeflenmiştir. Birinin başında Ebû Ubeyde, ötekinin başında Amr vardır.|Destek değil, iki eş birlik.
+ibnhisam|İbn İshak|Amr'ın, babaannesi Belî'den olduğu için Arapları Şam seferine çağırmak üzere gönderildiğini yazar. Ad, Selsel suyundan gelir.|Neden: gönül kazanmak ve çağırmak.
+ibnsad||Cemâziyelâhir 8'e koyar. Neden, Kudâa'nın Medine çevresine yaklaşmak için toplanmasıdır.|Neden: toplanan düşman.
+ibnhibbans||Muhacirlerin Ebû Ubeyde'yi, Amr'ın kendini komutan saydığı tartışmayı anlatır.|
+@habat
+vakidi|Vâkıdî|Yiyeceğin kişi başına üçte bir hurmaya düştüğünü yazar.|
+abdurrezzak||Kıyıya vuran balıktan yarım ay yenildiğini yazar.|Süre: yarım ay.
+ibnsad||Üç yüz küsur kişi sayar.|
+zehebi||Üç yüz atlının Kureyş kervanını beklemek için gönderildiğini aktarır.|Amaç: Kureyş kervanı.
+@hadira
+vakidi|Vâkıdî|İdam vadisine gönderilen birliğin amacının Mekke seferini gizlemek olduğunu yazar.|
+ibnhisam|İbn İshak|Muhallim'in selam veren Âmir'i öldürmesine Nisâ 94. ayeti bağlar.|Ayet: Nisâ 94.
+muhabber||İkisi arasında İslam'dan önceye giden bir kin olduğunu yazar.|
+muntazam||Ramazan'a koyar, sekiz kişi sayar.|
+@bozma
+ibnsad||Safvân, Huveytıb ve Mikrez'in yüzlerini örtüp saldırıya katıldığını, Huzâa'dan yirmi kişinin öldüğünü yazar.|
+ibnhazm||Nevfel'in Harem'e sığınanları orada da öldürttüğünü anlatır.|
+@fetih
+ibnhisam|İbn İshak|On bin kişiyle Merrüzzahrân'a inildiğini, muhacir ve ensardan kimsenin geride kalmadığını yazar.|Sayı: 10.000.
+zehebi|Urve, Mûsâ b. Ukbe|Urve ile Mûsâ b. Ukbe'nin on iki bin dediğini ekler.|Sayı: 12.000.
+ibnebuseybe||On bin ya da on iki bin der. Sancağın Sa'd b. Ubâde'den oğlu Kays'a verildiğini yazar.|Sayı: 10.000 ya da 12.000.
+ibnsad||On bin ateş yakıldığını, Kureyş'in seferden habersiz olduğunu, o gece nöbetin başında Ömer'in bulunduğunu yazar.|
+belazuri||Ebû Süfyân'ın “Kureyş bugün bitti” dediğini, Peygamber'in evine, kapısına ve silahını bırakana güvence verdiğini aktarır.|
+@putlar
+ibnsad||Peygamber'in değneğiyle putlara dokunduğunu, en büyüğünün Hübel olduğunu yazar.|
+ezraki||Putların kurşunla tutturulduğunu, Peygamber'in tavafı deve üstünde yaptığını yazar.|
+mevahib||Putların 360 olmasını yılın günleriyle açıklar.|
+@anahtar
+ibnsad||Anahtarın Osman b. Talha'ya, su dağıtma işinin Abbas'a verildiğini yazar.|
+ezraki||Nisâ 58. ayeti anahtarın geri verilmesine bağlar.|Ayet: Nisâ 58.
+belazuri||Anahtarın önce Abbas'a verilip sonra geri alındığını yazar.|Önce Abbas'a verildi.
+sami||Anahtarı isteyenin Ali olduğunu yazar.|İsteyen: Ali.
+hamis||İsteyenin Abbas olduğunu, anahtarı Ali'nin geri götürdüğünü yazar.|İsteyen: Abbas.
+@oldurulecek
+belazuri||Altı erkek ile dört kadını adlarıyla sayar.|Sayı: 6 erkek, 4 kadın.
+ibnhazm||İbn Hatal'ın suçunu anlatır: görevliyken yanındaki Müslümanı öldürüp dinden dönmüştür.|
+mevahib||Şarkıcı Fertenâ'nın Müslüman olduğunu, Sâre için iki ayrı söz bulunduğunu yazar.|Sâre'nin sonu tartışmalı.
+@safvan
+ibnhisam|İbn İshak|İkrime ile Safvân'ın eşlerinin, Ümmü Hakîm ile Fâhite'nin onlardan önce Müslüman olduğunu yazar.|
+seyyidunnas||Peygamber'in güvence işareti olarak sarığını gönderdiğini ve dört ay süre tanıdığını yazar.|
+fusul||İkisinin de Yemen'e kaçtığını yazar.|
+@uzza
+vakidi|Vâkıdî|Uzzâ'yı Hâlid'in 25 Ramazan'da, Süvâ'ı Amr'ın, Menât'ı Sa'd'ın yıktığını yazar.|
+imta||Hâlid'in otuz atlıyla gittiğini, Tufeyl'in Zülkeffeyn putunu yaktığını yazar.|
+@cezime
+ibnsad||Ali'nin gönderilip öldürülenlerin diyetini ödediğini yazar.|
+beyhaki||Arada İslam öncesinden kalma bir kan davası olduğunu aktarır.|
+suheyli||Hâlid'in Abdullah b. Huzâfe'nin sözüne dayandığı özrünü ele alır.|
+vefa|İbn Ömer|İbn Ömer'in elindeki esiri öldürmeyi reddettiğini aktarır.|
+mevahib||Şevval'de üç yüz elli kişiyle gidildiğini, kabilenin “Müslümanız” dediğini yazar.|
+@huneyn
+vakidi|Vâkıdî|On iki bin kişi sayar. “Bugün azlıktan yenilmeyiz” sözüne Tevbe 25. ayeti bağlar, sözü bir yerde adsız birine, bir yerde Ebû Bekir'e verir.|Sözün sahibi: adsız kişi ya da Ebû Bekir.
+zehebi|Vâkıdî|6 Şevval'de Mekke'den çıkıldığını, 10 Şevval'de Huneyn'e varıldığını aktarır.|
+yakubi||Düşmanın başında Mâlik b. Avf'ın, yanında yaşlı Düreyd'in olduğunu, Safvân'dan yüz zırh ödünç alındığını yazar.|Zırh: 100.
+taberit|İbn İshak|Mekke'ye Attâb b. Esîd'i vekil bıraktığını, sabah karanlığında dar vadide pusuya düşüldüğünü Câbir'den aktarır.|
+sami||Düşmanı dört bin sayanlara karşı, Müslümanların iki katı, yani yirmi dört bin diyenleri verir.|Düşman: 4.000 ya da 24.000.
+@taifkus
+ibnsad||Mancınık kurulduğunu, bağların kesildiğini, kaleden inen kölelerin azat edildiğini yazar.|
+ibnhibbans||Kuşatmayı on küsur gece sayar.|Süre: on küsur gece.
+vefa||On sekiz gün der.|Süre: 18 gün.
+beyhaki||Kaleden yalnız Ebû Bekre'nin çıktığı rivayetini verir.|Çıkan: bir kişi. İbn Sa'd'da birçok köle.
+@ensarkirgin
+sami||Peygamber'in ensara yaptığı konuşmanın metnini ve onların ağladığını yazar.|
+@attab
+vakidi|Vâkıdî|Ona Mekke'ye giderken verilen dört öğüdü sıralar.|
+ibnhisam||Sekizinci yılın haccını insanlara Attâb'ın yaptırdığını yazar.|
+ibnhazm||Yirmi yaşından küçük olduğunu yazar.|
+@fuls
+vakidi|Vâkıdî|Ali'nin ensardan yüz elli kişi, yüz deve ve elli atla gönderildiğini yazar.|Sayı: 150.
+kamil||Bulunan iki kılıcın Hâris'in putu armağan ettiği kılıçlar olduğunu yazar.|
+mevahib||Rebîülâhir 9'a koyar, İbn Sa'd'dan iki yüz kişi sayısını aktarır.|Sayı: 200. İbn Sa'd'ın elimizdeki metninde 150.
+@adih
+vakidi|Vâkıdî|Adî'nin Ali'nin geleceğini haber alıp Şam'a kaçtığını, kız kardeşinin Peygamber'den bağışlanmasını istediğini anlatır.|
+ibnsad||Kız kardeşinin giysi ve yol parası verilerek gönderildiğini, Adî'yi onun ikna ettiğini, Peygamber'in onu evine götürdüğünü yazar.|
+ilam|İbn İshak|Kız kardeşini tutsak edenin Peygamber'in atlıları olduğunu, Adî'yi kendi minderine oturttuğunu yazar.|
+@dimam
+ibnsebbe||Dımâm'ın Peygamber'i yemine çağırarak namaz, oruç ve zekâtı tek tek sorduğunu aktarır.|
+beyhaki||Aynı soruları verir, dönünce bütün obasının Müslüman olduğunu ekler.|
+@abdulkays
+ibnsad||Yirmi kişinin fetih yılında geldiğini, başlarında Eşec'in olduğunu yazar.|Tarih: fetih yılı.
+ibnhibbans||İçki yapılan kapların yasaklandığını aktarır.|
+@tay
+ibnhisam|İbn İshak|Peygamber'in Zeyd için “Bana övülüp de gördüğümde eksik çıkmayan tek kişi” dediğini aktarır.|
+ibnsad||Adını Zeyd el-Hayr yaptığını, Feyd'i ona verdiğini, dönüşte Ferde'de öldüğünü, eşinin belgeleri yırttığını yazar.|
+zehebi||Medine sıtmasından öldüğü rivayetini verir.|
+@temim
+ibnhisam|İbn İshak|Gelenleri adlarıyla sayar.|
+istiab||Karşılıklı övünme yarışını, konuşmacı ve şairlerin karşılıklarını anlatır.|
+zad||Konuşmadan sonra esirlerinin geri verildiğini yazar.|
+muktefa||Dokuzuncu yıla koyar.|
+@tebuk
+ibnsad||Recep 9'da otuz bin kişi ve on bin atla çıkıldığını, yirmi gece kalındığını, Hirakl'in Humus'ta olduğunu yazar.|
+@hicr
+taberit||Salih'in devesinin hangi yoldan geldiğini Peygamber'in gösterdiğini yazar.|
+ibnhazm||Uyarıya karşın iki kişinin yalnız çıktığını, birinin tutulduğunu, ötekini rüzgârın savurduğunu yazar.|
+bidaye||Oradaki kuyunun suyuyla yapılan hamurun ve yemeğin döküldüğünü yazar.|
+@dirar
+ibnhisam|İbn İshak|Haberin Zû Evân'da geldiğini yazar.|
+semhudi||Yıkmaya Mâlik b. Duhşum ile Ma'n b. Adî'nin ya da kardeşinin gittiğini yazar.|İkinci kişi: Ma'n ya da kardeşi.
+@ucler
+ibnabdilber||Elli gece sonra bağışlandıklarını yazar.|
+muntazam||Müjdecinin Sel' tepesinden seslendiğini yazar.|
+kamil||Üçünün adını verir: Kâ'b b. Mâlik, Mürâre b. Rebî', Hilâl b. Ümeyye.|
+@hac9
+ibnhisam|İbn İshak|Ali'nin Peygamber'in Adbâ adlı devesiyle Ebû Bekir'e yetiştiğini yazar.|
+taberit||Otuz ya da kırk ayetin arefe günü okunduğunu, dört aylık sürenin nasıl hesaplandığını yazar.|Ayet sayısı: 30 ya da 40.
+belazuri|Ebû Hüreyre|Ebû Hüreyre'nin Ali'nin yanında tellallık yaptığını aktarır.|
+ilam||Cebrâil'in “Bunu ancak sen ya da Ali bildirir” dediğini yazar.|
+@muaz
+abdurrezzak||Peygamber'in “Kolaylaştırın, zorlaştırmayın” öğüdünü ve Yemen içkileri sorusunu aktarır.|
+sami||Muâz'ın yukarı, Ebû Mûsâ'nın aşağı Yemen'e gönderildiğini yazar.|
+@aliyemen
+ibnsad||Ramazan 10'a koyar, Ali'nin iki kez gittiğinin söylendiğini yazar.|Bir mi iki kez mi, tartışmalı.
+taberit|Berâ|Berâ'dan Hâlid'in altı ay sonuç alamadığını, yerine Ali'nin gönderildiğini aktarır.|
+kamil||Hemdân'ın bir günde Müslüman olduğunu yazar.|
+@hanife
+zehebi||Müseylime'nin eşyaların yanında bırakıldığını söyleyen anlatımı verir.|
+@veda
+ibnsad||Arefe konuşmasındaki “Kanlarınız ve mallarınız dokunulmazdır” sözünü ve Peygamber'i üzengide ayakta gören Addâ b. Hâlid'in tanıklığını verir.|
+beyhaki||Nemire'de çadır kurulduğunu, öğleden sonra Kasvâ üstünde konuştuğunu, ilk kaldırdığı kan davasının amcasının torununa ait olduğunu yazar.|
+ebunuaymm||Benzer sözleri hac gününe bağlayan bir rivayet verir. Kan davasını Hâris b. Abdülmuttalib'in kanı diye anar.|Gün: arefe ya da büyük hac günü.
+bidaye||Arefe'de minberde konuştuğu rivayetini, içinde adı bilinmeyen kişi olduğu için zayıf sayar.|
+@usame
+yakubi||Üsâme'nin on yedi yaşında olduğunu, hastalığın on dört gün sürdüğünü yazar.|
+muktefa||26 Safer'i verir, sancağı Büreyde'nin taşıdığını yazar.|
+muntazam||Emrin ardından çarşamba günü hastalığın başladığını yazar.|
+@hastalik
+bed||Hastalığın Meymûne'nin evinde başladığını, üstüne yedi kırba su döküldüğünü yazar.|
+fusul||Süreyi on iki ya da on dört gün verir.|Süre: 12 ya da 14 gün.
+@imamet
+ibnsad||Âişe'nin, itirazını Hafsa'ya da söylettiğini aktarır.|
+kamil||Peygamber'in gelip oturarak namaz kıldığını yazar.|
+@vefat
+vakidi|Vâkıdî|12 Rebîülevvel pazartesi öğle vaktini verir.|Tarih: 12 Rebîülevvel.
+taberit|Vâkıdî|Günün pazartesi olduğunda ayrılık bulunmadığını söyler. Tarih için Ebû Mihnef'ten 2, Vâkıdî'den 12 Rebîülevvel'i aktarır, kendisi seçmez.|Tarih: 2 ya da 12 Rebîülevvel.
+beyhaki||Kuşluk vaktinde vefat ettiğini, salı günü gömüldüğünü yazar.|Gömülme: salı.
+zehebi||Çarşamba gömüldüğü sözünü verir.|Gömülme: çarşamba.
+@defin
+ibnhazm||Yıkayanları adlarıyla sayar, kabre bir kadife serildiğini yazar.|
+imta||Kendi sözü çarşamba gecesi, seher vaktidir. Pazartesi, salı ve salı gecesi diyenleri de sıralar, İbn Abdülber'in “haberlerin çoğu salıyı söyler” sözünü ekler.|Gün: çarşamba gecesi. İbn Abdülber'e göre çoğunluk salı der.
+sami||Çarşamba gecesinin ortasını verir, ensardan Evs b. Havlî'nin de kabre indiğini yazar.|Gün: çarşamba gecesi.
+@sakife
+ibnsad||“Biz emîr, siz vezir” sözünü ve Hubâb'ın karşı çıkışını aktarır.|
+belazuri||Hubâb'ın, ilerde öldürülenlerin yakınlarının yönetime gelmesinden korktuğunu yazar.|
+yakubi||Toplantının, Peygamber yıkanırken yapıldığını yazar.|
+taberit||Ebû Bekir'in, Ömer'i ya da Ebû Ubeyde'yi önerdiğini yazar.|
+@acoruc
+halife|Katâde|Hilallerin ibadet ve borç vakitlerini bildirdiğini Katâde yoluyla aktarır.|
+ebunuaymm||Soranların Muâz ile Sa'lebe b. Ganeme olduğunu yazar.|
+@tarti
+ibnsad||Ebû Hüreyre Medine'ye geldiğinde, Hayber seferi sırasında Sibâ'ın namazda Mutaffifîn'i okuduğunu, kendisinin iki ölçekli bir adamı hatırladığını aktarır.|Surenin 7. yılda okunduğunu gösterir, iniş nedenini değil.
+@yemin
+ibnebuseybe||Eş'as'ın bir Yahudiyle arazi davasını ve yemin sorusunu aktarır.|Dava: arazi.
+ebunuaymm||Davanın bir kuyu üzerine olduğunu yazar.|Dava: kuyu.
+@bosama
+abdurrezzak|Katâde|İslam'dan önce erkeğin eşini sınırsız boşayıp geri alabildiğini Katâde'den aktarır, Eşca'dan bir adamı da anar.|

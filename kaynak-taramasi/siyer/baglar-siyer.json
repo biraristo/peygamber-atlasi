@@ -1,0 +1,7736 @@
+{
+"aciklama": "Olayın atlasta bağlandığı ayet, siyer ve tarih eserlerinde olayın anlatıldığı yerde geçiyor mu? Bilgisayar taramasıdır, okuma değildir. \"indi\": ayetten hemen önce bir iniş sözü (nezele, enzele) var. Listede olmayan bağ yok demek değildir, taranan yerde görülmedi demektir. Birbirinden aktaran eserler ayrı tanık sayılmaz.",
+"eserler": {
+"beyhaki": "Delâilü'n-nübüvve",
+"hasais": "el-Hasâisü'l-kübrâ",
+"sami": "Sübülü'l-hüdâ",
+"bidaye": "el-Bidâye ve'n-nihâye",
+"ibnishak": "es-Sîre (Yûnus b. Bükeyr aktarımı)",
+"mevahib": "el-Mevâhibü'l-ledünniyye",
+"zurkani": "Şerhu'l-Mevâhib",
+"abdurrezzak": "el-Musannef (Ma'mer'in megāzîsi içinde)",
+"ibnhisam": "es-Sîretü'n-nebeviyye",
+"ezraki": "Ahbâru Mekke",
+"fakihi": "Ahbâru Mekke",
+"taberit": "Târîhu'r-rusül ve'l-mülûk",
+"mesudi": "Mürûcü'z-zeheb",
+"ibnhibbans": "es-Sîretü'n-nebeviyye",
+"bed": "el-Bed' ve't-târîh",
+"ebunuaym": "Delâilü'n-nübüvve",
+"ibnhazm": "Cevâmiu's-sîre",
+"ibnabdilber": "ed-Dürer",
+"kivam": "el-Meb'as ve'l-megāzî",
+"suheyli": "er-Ravzü'l-ünüf",
+"muntazam": "el-Muntazam",
+"vefa": "el-Vefâ",
+"usd": "Üsdü'l-gābe",
+"iktifa": "el-İktifâ",
+"nuveyri": "Nihâyetü'l-ereb",
+"seyyidunnas": "Uyûnü'l-eser",
+"zad": "Zâdü'l-meâd",
+"fusul": "el-Fusûl",
+"muktefa": "el-Muktefâ",
+"imta": "İmtâu'l-esmâ'",
+"hamis": "Târîhu'l-hamîs",
+"halebi": "İnsânü'l-uyûn",
+"kamil": "el-Kâmil",
+"zehebi": "Târîhu'l-İslâm",
+"ibnebuseybe": "el-Musannef",
+"ibnsad": "et-Tabakātü'l-kübrâ",
+"menakib": "Menâkıbü âli Ebî Tâlib",
+"ilam": "İ'lâmü'l-verâ",
+"belazuri": "Ensâbü'l-eşrâf",
+"vakidi": "el-Megāzî",
+"maarif": "el-Maârif",
+"ebunuaymm": "Ma'rifetü's-sahâbe",
+"istiab": "el-İstîâb",
+"isabe": "el-İsâbe",
+"cunainfi": "eş-Şifâ",
+"sifa": "Şifâü'l-garâm",
+"fesevi": "el-Ma'rife ve't-târîh",
+"futuhmisr": "Fütûhu Mısr",
+"irsad": "el-İrşâd",
+"semhudi": "Vefâü'l-vefâ",
+"ibnkani": "Mu'cemü's-sahâbe",
+"ibnsebbe": "Târîhu'l-Medîne",
+"halife": "et-Târîh",
+"buldan": "Fütûhu'l-büldân",
+"neseb": "Nesebü Kureyş",
+"tabhalife": "et-Tabakāt",
+"muhabber": "el-Muhabber",
+"yakubi": "et-Târîh"
+},
+"baglar": {
+"gogus": {
+"94:1": [
+{
+"eser": "beyhaki",
+"yer": "2/5",
+"indi": false
+},
+{
+"eser": "hasais",
+"yer": "1/109",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "2/59",
+"indi": false
+}
+]
+},
+"zeydogul": {
+"33:5": [
+{
+"eser": "bidaye",
+"yer": "6/448",
+"indi": true
+}
+]
+},
+"hums": {
+"2:199": [
+{
+"eser": "ibnishak",
+"yer": "1/97",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "2/36",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "3/483",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "2/149",
+"indi": true
+},
+{
+"eser": "zurkani",
+"yer": "11/395",
+"indi": false
+}
+]
+},
+"vahiy": {
+"96:1-5": [
+{
+"eser": "ibnishak",
+"yer": "1/121",
+"indi": false
+},
+{
+"eser": "abdurrezzak",
+"yer": "no 9719",
+"indi": false
+},
+{
+"eser": "ibnhisam",
+"yer": "1/237",
+"indi": false
+},
+{
+"eser": "ezraki",
+"yer": "2/204",
+"indi": false
+},
+{
+"eser": "fakihi",
+"yer": "4/87",
+"indi": false
+},
+{
+"eser": "taberit",
+"yer": "2/301",
+"indi": false
+},
+{
+"eser": "mesudi",
+"yer": "1/280",
+"indi": true
+},
+{
+"eser": "ibnhibbans",
+"yer": "1/67",
+"indi": true
+},
+{
+"eser": "bed",
+"yer": "4/141",
+"indi": true
+},
+{
+"eser": "ebunuaym",
+"yer": "s. 214",
+"indi": false
+},
+{
+"eser": "ibnhazm",
+"yer": "1/36",
+"indi": false
+},
+{
+"eser": "ibnabdilber",
+"yer": "1/32",
+"indi": false
+},
+{
+"eser": "kivam",
+"yer": "1/182",
+"indi": false
+},
+{
+"eser": "suheyli",
+"yer": "2/411",
+"indi": false
+},
+{
+"eser": "muntazam",
+"yer": "2/348",
+"indi": true
+},
+{
+"eser": "vefa",
+"yer": "1/112",
+"indi": false
+},
+{
+"eser": "usd",
+"yer": "1/25",
+"indi": false
+},
+{
+"eser": "iktifa",
+"yer": "1/164",
+"indi": false
+},
+{
+"eser": "nuveyri",
+"yer": "16/173",
+"indi": false
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/102",
+"indi": false
+},
+{
+"eser": "zad",
+"yer": "1/83",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/6",
+"indi": false
+},
+{
+"eser": "fusul",
+"yer": "1/84",
+"indi": false
+},
+{
+"eser": "muktefa",
+"yer": "1/52",
+"indi": false
+},
+{
+"eser": "imta",
+"yer": "1/30",
+"indi": false
+},
+{
+"eser": "hasais",
+"yer": "1/159",
+"indi": false
+},
+{
+"eser": "mevahib",
+"yer": "1/119",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "1/3",
+"indi": false
+},
+{
+"eser": "hamis",
+"yer": "1/281",
+"indi": false
+},
+{
+"eser": "halebi",
+"yer": "1/385",
+"indi": false
+},
+{
+"eser": "zurkani",
+"yer": "1/394",
+"indi": false
+}
+],
+"2:185": [
+{
+"eser": "bed",
+"yer": "4/141",
+"indi": false
+},
+{
+"eser": "usd",
+"yer": "1/25",
+"indi": false
+},
+{
+"eser": "mevahib",
+"yer": "1/118",
+"indi": true
+},
+{
+"eser": "zurkani",
+"yer": "1/387",
+"indi": true
+}
+]
+},
+"varaka": {
+"96:1-5": [
+{
+"eser": "ibnishak",
+"yer": "1/123",
+"indi": true
+},
+{
+"eser": "abdurrezzak",
+"yer": "no 9719",
+"indi": false
+},
+{
+"eser": "ibnhisam",
+"yer": "1/237",
+"indi": false
+},
+{
+"eser": "fakihi",
+"yer": "4/95",
+"indi": false
+},
+{
+"eser": "ibnhibbans",
+"yer": "1/64",
+"indi": false
+},
+{
+"eser": "bed",
+"yer": "4/141",
+"indi": true
+},
+{
+"eser": "ebunuaym",
+"yer": "s. 214",
+"indi": false
+},
+{
+"eser": "beyhaki",
+"yer": "2/135",
+"indi": false
+},
+{
+"eser": "ibnabdilber",
+"yer": "1/32",
+"indi": false
+},
+{
+"eser": "kivam",
+"yer": "1/182",
+"indi": false
+},
+{
+"eser": "suheyli",
+"yer": "2/411",
+"indi": false
+},
+{
+"eser": "muntazam",
+"yer": "2/350",
+"indi": false
+},
+{
+"eser": "vefa",
+"yer": "1/108",
+"indi": false
+},
+{
+"eser": "kamil",
+"yer": "1/648",
+"indi": false
+},
+{
+"eser": "usd",
+"yer": "6/82",
+"indi": false
+},
+{
+"eser": "iktifa",
+"yer": "1/164",
+"indi": false
+},
+{
+"eser": "nuveyri",
+"yer": "16/173",
+"indi": false
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/102",
+"indi": false
+},
+{
+"eser": "zehebi",
+"yer": "1/533",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "4/6",
+"indi": false
+},
+{
+"eser": "hasais",
+"yer": "1/156",
+"indi": false
+},
+{
+"eser": "mevahib",
+"yer": "1/119",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "1/3",
+"indi": false
+},
+{
+"eser": "hamis",
+"yer": "1/282",
+"indi": false
+},
+{
+"eser": "zurkani",
+"yer": "1/394",
+"indi": false
+}
+]
+},
+"duha": {
+"93:1-3": [
+{
+"eser": "ibnishak",
+"yer": "1/135",
+"indi": false
+},
+{
+"eser": "ibnhisam",
+"yer": "1/241",
+"indi": false
+},
+{
+"eser": "ibnebuseybe",
+"yer": "no 31765",
+"indi": true
+},
+{
+"eser": "taberit",
+"yer": "2/300",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "7/58",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "2/417",
+"indi": false
+},
+{
+"eser": "iktifa",
+"yer": "1/168",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "4/41",
+"indi": true
+}
+]
+},
+"sihab": {
+"72:8-9": [
+{
+"eser": "ibnhisam",
+"yer": "1/205",
+"indi": false
+},
+{
+"eser": "beyhaki",
+"yer": "2/234",
+"indi": false
+},
+{
+"eser": "zehebi",
+"yer": "1/535",
+"indi": false
+},
+{
+"eser": "halebi",
+"yer": "1/335",
+"indi": false
+}
+]
+},
+"gece": {
+"73:20": [
+{
+"eser": "vefa",
+"yer": "1/113",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "3/140",
+"indi": false
+},
+{
+"eser": "halebi",
+"yer": "1/47",
+"indi": true
+}
+]
+},
+"ezber": {
+"75:16-19": [
+{
+"eser": "ibnsad",
+"yer": "1/155",
+"indi": true
+},
+{
+"eser": "menakib",
+"yer": "1/319",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/57",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "2/259",
+"indi": true
+}
+],
+"20:114": [
+{
+"eser": "bidaye",
+"yer": "4/57",
+"indi": false
+}
+]
+},
+"velid": {
+"74:11-26": [
+{
+"eser": "ibnishak",
+"yer": "1/151",
+"indi": true
+},
+{
+"eser": "ibnhisam",
+"yer": "1/271",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "2/199",
+"indi": true
+},
+{
+"eser": "ilam",
+"yer": "1/112",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "3/62",
+"indi": true
+},
+{
+"eser": "menakib",
+"yer": "1/48",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/213",
+"indi": true
+},
+{
+"eser": "zehebi",
+"yer": "1/558",
+"indi": true
+},
+{
+"eser": "hasais",
+"yer": "1/188",
+"indi": true
+}
+]
+},
+"leheb": {
+"111:1-5": [
+{
+"eser": "ibnsad",
+"yer": "1/157",
+"indi": true
+},
+{
+"eser": "fakihi",
+"yer": "2/213",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "1/120",
+"indi": true
+},
+{
+"eser": "taberit",
+"yer": "2/319",
+"indi": true
+},
+{
+"eser": "ibnhibbans",
+"yer": "1/70",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "2/181",
+"indi": true
+},
+{
+"eser": "kivam",
+"yer": "1/189",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "3/296",
+"indi": true
+},
+{
+"eser": "menakib",
+"yer": "1/43",
+"indi": true
+},
+{
+"eser": "vefa",
+"yer": "1/127",
+"indi": true
+},
+{
+"eser": "muntazam",
+"yer": "2/366",
+"indi": true
+},
+{
+"eser": "kamil",
+"yer": "1/659",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/197",
+"indi": true
+},
+{
+"eser": "zehebi",
+"yer": "1/552",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/98",
+"indi": true
+},
+{
+"eser": "hasais",
+"yer": "1/150",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "2/464",
+"indi": true
+},
+{
+"eser": "hamis",
+"yer": "1/288",
+"indi": true
+}
+],
+"12:3-111": [
+{
+"eser": "ibnhibbans",
+"yer": "1/70",
+"indi": false
+},
+{
+"eser": "kivam",
+"yer": "1/189",
+"indi": false
+},
+{
+"eser": "vefa",
+"yer": "1/127",
+"indi": true
+}
+]
+},
+"acikdavet": {
+"15:94-95": [
+{
+"eser": "taberit",
+"yer": "2/318",
+"indi": false
+},
+{
+"eser": "bed",
+"yer": "4/146",
+"indi": false
+},
+{
+"eser": "muntazam",
+"yer": "2/364",
+"indi": true
+},
+{
+"eser": "vefa",
+"yer": "1/125",
+"indi": true
+},
+{
+"eser": "zad",
+"yer": "1/84",
+"indi": true
+},
+{
+"eser": "imta",
+"yer": "1/32",
+"indi": true
+}
+]
+},
+"alay": {
+"69:41-42": [
+{
+"eser": "menakib",
+"yer": "1/45",
+"indi": true
+}
+],
+"21:5": [
+{
+"eser": "bidaye",
+"yer": "4/155",
+"indi": false
+}
+]
+},
+"azap": {
+"8:32-33": [
+{
+"eser": "vakidi",
+"yer": "1/133",
+"indi": false
+},
+{
+"eser": "belazuri",
+"yer": "1/140",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "3/74",
+"indi": false
+}
+],
+"70:1-2": [
+{
+"eser": "belazuri",
+"yer": "1/140",
+"indi": true
+}
+]
+},
+"humeze": {
+"104:1-3": [
+{
+"eser": "ibnhisam",
+"yer": "1/356",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "3/287",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/212",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/269",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/217",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "2/464",
+"indi": true
+}
+]
+},
+"duhan": {
+"44:49": [
+{
+"eser": "halebi",
+"yer": "1/465",
+"indi": true
+}
+]
+},
+"gizlisoz": {
+"41:22-23": [
+{
+"eser": "fakihi",
+"yer": "2/278",
+"indi": true
+}
+]
+},
+"ebter": {
+"108:1-3": [
+{
+"eser": "ibnishak",
+"yer": "1/245",
+"indi": true
+},
+{
+"eser": "ibnsad",
+"yer": "1/106",
+"indi": true
+},
+{
+"eser": "maarif",
+"yer": "1/285",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "10/277",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "2/70",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "3/402",
+"indi": true
+},
+{
+"eser": "muntazam",
+"yer": "2/317",
+"indi": true
+},
+{
+"eser": "vefa",
+"yer": "1/421",
+"indi": true
+},
+{
+"eser": "kamil",
+"yer": "1/670",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/233",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/270",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "2/357",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "8/237",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "1/485",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "10/476",
+"indi": false
+},
+{
+"eser": "halebi",
+"yer": "3/392",
+"indi": true
+},
+{
+"eser": "zurkani",
+"yer": "4/344",
+"indi": true
+}
+]
+},
+"namaz": {
+"96:9-19": [
+{
+"eser": "ibnishak",
+"yer": "1/230",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "1/126",
+"indi": true
+}
+]
+},
+"kemik": {
+"36:77-79": [
+{
+"eser": "ibnhisam",
+"yer": "1/362",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "1/143",
+"indi": true
+},
+{
+"eser": "ebunuaym",
+"yer": "s. 590",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "3/293",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/215",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/274",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/221",
+"indi": true
+},
+{
+"eser": "hasais",
+"yer": "2/307",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "10/267",
+"indi": true
+}
+]
+},
+"boguldu": {
+"40:28": [
+{
+"eser": "ibnishak",
+"yer": "1/230",
+"indi": false
+},
+{
+"eser": "ibnhisam",
+"yer": "1/290",
+"indi": false
+},
+{
+"eser": "ibnebuseybe",
+"yer": "no 36561",
+"indi": false
+},
+{
+"eser": "taberit",
+"yer": "2/333",
+"indi": false
+},
+{
+"eser": "ibnhibbans",
+"yer": "1/84",
+"indi": false
+},
+{
+"eser": "ebunuaym",
+"yer": "s. 209",
+"indi": false
+},
+{
+"eser": "beyhaki",
+"yer": "2/274",
+"indi": false
+},
+{
+"eser": "ibnabdilber",
+"yer": "1/43",
+"indi": false
+},
+{
+"eser": "kivam",
+"yer": "1/239",
+"indi": false
+},
+{
+"eser": "suheyli",
+"yer": "3/118",
+"indi": false
+},
+{
+"eser": "vefa",
+"yer": "1/133",
+"indi": false
+},
+{
+"eser": "muntazam",
+"yer": "2/380",
+"indi": false
+},
+{
+"eser": "kamil",
+"yer": "1/676",
+"indi": false
+},
+{
+"eser": "usd",
+"yer": "3/215",
+"indi": false
+},
+{
+"eser": "iktifa",
+"yer": "1/185",
+"indi": false
+},
+{
+"eser": "nuveyri",
+"yer": "16/206",
+"indi": false
+},
+{
+"eser": "zehebi",
+"yer": "1/599",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "4/117",
+"indi": false
+},
+{
+"eser": "mevahib",
+"yer": "1/136",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "2/436",
+"indi": false
+},
+{
+"eser": "hamis",
+"yer": "1/292",
+"indi": false
+},
+{
+"eser": "halebi",
+"yer": "1/472",
+"indi": false
+},
+{
+"eser": "zurkani",
+"yer": "1/469",
+"indi": false
+}
+]
+},
+"ukbe": {
+"25:27-29": [
+{
+"eser": "ibnhisam",
+"yer": "1/361",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "1/138",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "3/293",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/215",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/274",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/220",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "1/509",
+"indi": true
+}
+]
+},
+"ammar": {
+"16:106": [
+{
+"eser": "belazuri",
+"yer": "1/160",
+"indi": false
+},
+{
+"eser": "bed",
+"yer": "5/100",
+"indi": true
+},
+{
+"eser": "kamil",
+"yer": "1/664",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/148",
+"indi": true
+}
+]
+},
+"bilal": {
+"92:5-7": [
+{
+"eser": "ibnishak",
+"yer": "1/192",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "3/201",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/195",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/230",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/146",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "2/362",
+"indi": true
+}
+],
+"92:17-21": [
+{
+"eser": "ibnhazm",
+"yer": "1/44",
+"indi": true
+},
+{
+"eser": "ibnabdilber",
+"yer": "1/46",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/131",
+"indi": true
+},
+{
+"eser": "fusul",
+"yer": "1/88",
+"indi": true
+},
+{
+"eser": "imta",
+"yer": "1/36",
+"indi": true
+},
+{
+"eser": "hamis",
+"yer": "2/245",
+"indi": true
+}
+]
+},
+"habbab": {
+"19:77-80": [
+{
+"eser": "ibnhisam",
+"yer": "1/357",
+"indi": true
+},
+{
+"eser": "ibnsad",
+"yer": "3/122",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "1/177",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "2/281",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "3/288",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/212",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/270",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/149",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "1/511",
+"indi": true
+}
+]
+},
+"eziyetgoc": {
+"28:57": [
+{
+"eser": "belazuri",
+"yer": "9/401",
+"indi": true
+}
+]
+},
+"sadanne": {
+"29:8": [
+{
+"eser": "belazuri",
+"yer": "10/28",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "11/316",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "1/447",
+"indi": true
+}
+],
+"31:14-15": [
+{
+"eser": "ibnsad",
+"yer": "4/92",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "10/28",
+"indi": false
+},
+{
+"eser": "usd",
+"yer": "2/216",
+"indi": true
+}
+]
+},
+"ummi": {
+"80:1-10": [
+{
+"eser": "ibnishak",
+"yer": "1/231",
+"indi": true
+},
+{
+"eser": "ibnsad",
+"yer": "4/157",
+"indi": true
+},
+{
+"eser": "muntazam",
+"yer": "4/348",
+"indi": true
+}
+]
+},
+"yoksul": {
+"6:52-53": [
+{
+"eser": "ibnebuseybe",
+"yer": "no 32518",
+"indi": false
+},
+{
+"eser": "belazuri",
+"yer": "1/156",
+"indi": false
+},
+{
+"eser": "ebunuaymm",
+"yer": "5/2613",
+"indi": true
+},
+{
+"eser": "usd",
+"yer": "4/504",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/232",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "8/517",
+"indi": false
+}
+]
+},
+"utbe": {
+"41:1-5": [
+{
+"eser": "ibnishak",
+"yer": "1/207",
+"indi": false
+},
+{
+"eser": "beyhaki",
+"yer": "2/203",
+"indi": false
+},
+{
+"eser": "vefa",
+"yer": "1/193",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/212",
+"indi": false
+},
+{
+"eser": "zehebi",
+"yer": "1/559",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "4/157",
+"indi": false
+},
+{
+"eser": "hasais",
+"yer": "1/190",
+"indi": false
+},
+{
+"eser": "mevahib",
+"yer": "2/242",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "2/336",
+"indi": false
+},
+{
+"eser": "zurkani",
+"yer": "6/429",
+"indi": false
+}
+]
+},
+"kafirun": {
+"109:1-6": [
+{
+"eser": "ibnhisam",
+"yer": "1/362",
+"indi": true
+},
+{
+"eser": "taberit",
+"yer": "2/337",
+"indi": false
+},
+{
+"eser": "suheyli",
+"yer": "3/294",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/216",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/275",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/125",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "4/221",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "1/489",
+"indi": false
+}
+],
+"39:64": [
+{
+"eser": "taberit",
+"yer": "2/337",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/126",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "1/489",
+"indi": true
+}
+]
+},
+"mucize": {
+"17:90-93": [
+{
+"eser": "ibnhisam",
+"yer": "1/309",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "1/145",
+"indi": false
+},
+{
+"eser": "istiab",
+"yer": "3/868",
+"indi": false
+},
+{
+"eser": "suheyli",
+"yer": "3/138",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/226",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/126",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "2/342",
+"indi": true
+}
+],
+"25:7-8": [
+{
+"eser": "ibnhisam",
+"yer": "1/309",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "3/137",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/225",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "2/341",
+"indi": true
+}
+]
+},
+"melekelci": {
+"17:94": [
+{
+"eser": "mevahib",
+"yer": "2/592",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "1/250",
+"indi": false
+},
+{
+"eser": "zurkani",
+"yer": "8/535",
+"indi": false
+}
+]
+},
+"baskakuran": {
+"10:15": [
+{
+"eser": "menakib",
+"yer": "2/239",
+"indi": false
+},
+{
+"eser": "halebi",
+"yer": "1/489",
+"indi": true
+}
+]
+},
+"velidelci": {
+"43:31-32": [
+{
+"eser": "ibnhisam",
+"yer": "1/361",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "3/292",
+"indi": true
+},
+{
+"eser": "usd",
+"yer": "3/529",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/215",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/274",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/220",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "4/492",
+"indi": false
+},
+{
+"eser": "halebi",
+"yer": "1/499",
+"indi": true
+}
+]
+},
+"safa": {
+"17:59": [
+{
+"eser": "bidaye",
+"yer": "4/131",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "2/343",
+"indi": true
+}
+]
+},
+"dag": {
+"13:31": [
+{
+"eser": "ibnebuseybe",
+"yer": "no 36569",
+"indi": true
+},
+{
+"eser": "fakihi",
+"yer": "4/49",
+"indi": false
+},
+{
+"eser": "belazuri",
+"yer": "1/142",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "3/137",
+"indi": true
+}
+]
+},
+"ay": {
+"54:1-2": [
+{
+"eser": "fakihi",
+"yer": "4/46",
+"indi": true
+},
+{
+"eser": "ebunuaym",
+"yer": "s. 280",
+"indi": false
+},
+{
+"eser": "beyhaki",
+"yer": "2/268",
+"indi": false
+},
+{
+"eser": "cunainfi",
+"yer": "1/543",
+"indi": false
+},
+{
+"eser": "menakib",
+"yer": "1/106",
+"indi": false
+},
+{
+"eser": "vefa",
+"yer": "1/199",
+"indi": false
+},
+{
+"eser": "nuveyri",
+"yer": "18/308",
+"indi": false
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/134",
+"indi": false
+},
+{
+"eser": "zehebi",
+"yer": "1/595",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/294",
+"indi": false
+},
+{
+"eser": "sifa",
+"yer": "1/366",
+"indi": true
+},
+{
+"eser": "hasais",
+"yer": "1/209",
+"indi": false
+},
+{
+"eser": "mevahib",
+"yer": "2/255",
+"indi": false
+},
+{
+"eser": "hamis",
+"yer": "1/299",
+"indi": false
+},
+{
+"eser": "zurkani",
+"yer": "6/474",
+"indi": false
+}
+]
+},
+"nadr": {
+"31:6": [
+{
+"eser": "halebi",
+"yer": "1/517",
+"indi": true
+}
+],
+"25:5": [
+{
+"eser": "iktifa",
+"yer": "1/213",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/217",
+"indi": true
+}
+]
+},
+"kole": {
+"16:103": [
+{
+"eser": "ibnhisam",
+"yer": "1/393",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "3/375",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/232",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/258",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "1/452",
+"indi": true
+}
+]
+},
+"vahsiumut": {
+"39:53": [
+{
+"eser": "ibnhisam",
+"yer": "1/475",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "1/220",
+"indi": true
+},
+{
+"eser": "ebunuaymm",
+"yer": "5/2741",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "2/462",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "4/171",
+"indi": true
+},
+{
+"eser": "usd",
+"yer": "4/626",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/324",
+"indi": true
+},
+{
+"eser": "zehebi",
+"yer": "1/667",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/430",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "3/226",
+"indi": true
+}
+]
+},
+"zakkum": {
+"44:43-46": [
+{
+"eser": "ibnhisam",
+"yer": "1/362",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/216",
+"indi": true
+}
+],
+"37:62-65": [
+{
+"eser": "halebi",
+"yer": "1/516",
+"indi": true
+}
+]
+},
+"ondokuz": {
+"74:30-31": [
+{
+"eser": "ibnhisam",
+"yer": "1/313",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "1/133",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "3/142",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/191",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/227",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/129",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "2/350",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "1/515",
+"indi": true
+}
+]
+},
+"zibara": {
+"21:98-101": [
+{
+"eser": "ibnhisam",
+"yer": "1/359",
+"indi": false
+},
+{
+"eser": "ibnebuseybe",
+"yer": "no 31882",
+"indi": false
+},
+{
+"eser": "fakihi",
+"yer": "2/192",
+"indi": false
+},
+{
+"eser": "suheyli",
+"yer": "3/290",
+"indi": false
+},
+{
+"eser": "menakib",
+"yer": "1/49",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/213",
+"indi": false
+},
+{
+"eser": "nuveyri",
+"yer": "16/272",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "4/218",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "2/465",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "1/518",
+"indi": true
+}
+],
+"43:57-59": [
+{
+"eser": "suheyli",
+"yer": "3/291",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/214",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/273",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/219",
+"indi": true
+}
+],
+"43:57-65": [
+{
+"eser": "suheyli",
+"yer": "3/291",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/214",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/273",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/219",
+"indi": true
+}
+],
+"21:98-103": [
+{
+"eser": "ibnhisam",
+"yer": "1/359",
+"indi": false
+},
+{
+"eser": "ibnebuseybe",
+"yer": "no 31882",
+"indi": false
+},
+{
+"eser": "fakihi",
+"yer": "2/192",
+"indi": false
+},
+{
+"eser": "suheyli",
+"yer": "3/290",
+"indi": false
+},
+{
+"eser": "menakib",
+"yer": "1/49",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/213",
+"indi": false
+},
+{
+"eser": "nuveyri",
+"yer": "16/272",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "4/218",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "2/465",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "1/518",
+"indi": true
+}
+]
+},
+"sova": {
+"6:108": [
+{
+"eser": "ibnhisam",
+"yer": "1/357",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "1/133",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "3/288",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/213",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/271",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/217",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "2/470",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "2/45",
+"indi": true
+}
+]
+},
+"ihlas": {
+"112:1-4": [
+{
+"eser": "halebi",
+"yer": "2/327",
+"indi": true
+}
+]
+},
+"kader": {
+"54:47-49": [
+{
+"eser": "fesevi",
+"yer": "3/236",
+"indi": true
+}
+]
+},
+"saat": {
+"7:187": [
+{
+"eser": "ibnhisam",
+"yer": "1/569",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "4/376",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/389",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/251",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "2/322",
+"indi": true
+}
+]
+},
+"sesli": {
+"17:110": [
+{
+"eser": "ibnebuseybe",
+"yer": "no 8090",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/163",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "2/351",
+"indi": true
+}
+]
+},
+"rum": {
+"30:1-6": [
+{
+"eser": "futuhmisr",
+"yer": "1/54",
+"indi": true
+},
+{
+"eser": "taberit",
+"yer": "2/184",
+"indi": false
+},
+{
+"eser": "bed",
+"yer": "4/158",
+"indi": false
+},
+{
+"eser": "irsad",
+"yer": "1/313",
+"indi": false
+},
+{
+"eser": "ebunuaym",
+"yer": "s. 352",
+"indi": false
+},
+{
+"eser": "beyhaki",
+"yer": "2/332",
+"indi": true
+},
+{
+"eser": "cunainfi",
+"yer": "1/518",
+"indi": false
+},
+{
+"eser": "muntazam",
+"yer": "2/386",
+"indi": true
+},
+{
+"eser": "kamil",
+"yer": "1/433",
+"indi": true
+},
+{
+"eser": "zehebi",
+"yer": "1/608",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "4/267",
+"indi": true
+},
+{
+"eser": "hasais",
+"yer": "1/237",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "3/127",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "2/426",
+"indi": false
+},
+{
+"eser": "zurkani",
+"yer": "10/116",
+"indi": false
+}
+]
+},
+"kitlik": {
+"44:10-16": [
+{
+"eser": "bed",
+"yer": "5/42",
+"indi": true
+},
+{
+"eser": "ebunuaym",
+"yer": "s. 590",
+"indi": false
+},
+{
+"eser": "halebi",
+"yer": "1/471",
+"indi": false
+}
+]
+},
+"yesrib": {
+"18:9-26": [
+{
+"eser": "mevahib",
+"yer": "1/140",
+"indi": true
+},
+{
+"eser": "zurkani",
+"yer": "1/483",
+"indi": true
+}
+],
+"17:85": [
+{
+"eser": "ibnishak",
+"yer": "1/202",
+"indi": false
+},
+{
+"eser": "beyhaki",
+"yer": "2/269",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/128",
+"indi": false
+},
+{
+"eser": "zehebi",
+"yer": "1/597",
+"indi": true
+},
+{
+"eser": "hasais",
+"yer": "1/239",
+"indi": false
+},
+{
+"eser": "mevahib",
+"yer": "1/140",
+"indi": true
+},
+{
+"eser": "zurkani",
+"yer": "1/486",
+"indi": false
+}
+],
+"18:1": [
+{
+"eser": "beyhaki",
+"yer": "2/271",
+"indi": false
+}
+]
+},
+"insallah": {
+"18:23-24": [
+{
+"eser": "vefa",
+"yer": "1/23",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "4/134",
+"indi": false
+},
+{
+"eser": "mevahib",
+"yer": "1/140",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "1/502",
+"indi": false
+},
+{
+"eser": "zurkani",
+"yer": "1/483",
+"indi": true
+}
+],
+"19:64": [
+{
+"eser": "ibnhisam",
+"yer": "1/302",
+"indi": false
+},
+{
+"eser": "suheyli",
+"yer": "3/129",
+"indi": false
+},
+{
+"eser": "iktifa",
+"yer": "1/191",
+"indi": false
+},
+{
+"eser": "nuveyri",
+"yer": "16/222",
+"indi": false
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/128",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "2/346",
+"indi": false
+}
+]
+},
+"tavaf": {
+"7:31-32": [
+{
+"eser": "ibnhisam",
+"yer": "1/203",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "2/287",
+"indi": true
+},
+{
+"eser": "kamil",
+"yer": "1/411",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/135",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "3/494",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "3/233",
+"indi": true
+}
+]
+},
+"yol": {
+"15:90-91": [
+{
+"eser": "ibnhisam",
+"yer": "1/272",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "3/62",
+"indi": false
+}
+]
+},
+"garanik": {
+"22:52": [
+{
+"eser": "beyhaki",
+"yer": "2/287",
+"indi": false
+},
+{
+"eser": "cunainfi",
+"yer": "2/289",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "3/344",
+"indi": true
+},
+{
+"eser": "kamil",
+"yer": "1/674",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/217",
+"indi": false
+},
+{
+"eser": "zehebi",
+"yer": "1/579",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/223",
+"indi": false
+},
+{
+"eser": "mevahib",
+"yer": "1/147",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "2/364",
+"indi": true
+},
+{
+"eser": "hamis",
+"yer": "1/289",
+"indi": true
+},
+{
+"eser": "zurkani",
+"yer": "2/15",
+"indi": false
+}
+]
+},
+"omer": {
+"20:1-8": [
+{
+"eser": "ibnishak",
+"yer": "1/182",
+"indi": true
+}
+]
+},
+"habesheyet": {
+"28:52-55": [
+{
+"eser": "ibnishak",
+"yer": "1/218",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "18/16",
+"indi": true
+}
+]
+},
+"sikayet": {
+"38:1-8": [
+{
+"eser": "taberit",
+"yer": "2/325",
+"indi": false
+},
+{
+"eser": "vefa",
+"yer": "1/136",
+"indi": true
+}
+]
+},
+"ebutalibolum": {
+"28:56": [
+{
+"eser": "ibnishak",
+"yer": "1/237",
+"indi": true
+},
+{
+"eser": "taberit",
+"yer": "2/325",
+"indi": true
+},
+{
+"eser": "ebunuaymm",
+"yer": "5/2599",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "2/343",
+"indi": true
+},
+{
+"eser": "istiab",
+"yer": "1/39",
+"indi": true
+},
+{
+"eser": "vefa",
+"yer": "1/152",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/244",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/153",
+"indi": true
+},
+{
+"eser": "zehebi",
+"yer": "1/610",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/309",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "7/238",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "1/156",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "2/430",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "2/46",
+"indi": true
+},
+{
+"eser": "zurkani",
+"yer": "2/43",
+"indi": true
+}
+],
+"9:113": [
+{
+"eser": "ibnishak",
+"yer": "1/238",
+"indi": true
+},
+{
+"eser": "ibnsad",
+"yer": "1/98",
+"indi": true
+},
+{
+"eser": "ebunuaymm",
+"yer": "5/2598",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "2/343",
+"indi": true
+},
+{
+"eser": "istiab",
+"yer": "1/39",
+"indi": true
+},
+{
+"eser": "muntazam",
+"yer": "3/8",
+"indi": true
+},
+{
+"eser": "vefa",
+"yer": "1/152",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/244",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/153",
+"indi": true
+},
+{
+"eser": "zehebi",
+"yer": "1/610",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/309",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "7/238",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "1/155",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "2/429",
+"indi": false
+},
+{
+"eser": "zurkani",
+"yer": "2/42",
+"indi": true
+}
+],
+"6:26": [
+{
+"eser": "zehebi",
+"yer": "1/610",
+"indi": false
+}
+]
+},
+"nahle": {
+"46:29-32": [
+{
+"eser": "ibnhisam",
+"yer": "1/422",
+"indi": false
+},
+{
+"eser": "ibnsad",
+"yer": "1/165",
+"indi": true
+},
+{
+"eser": "fakihi",
+"yer": "5/98",
+"indi": false
+},
+{
+"eser": "taberit",
+"yer": "2/347",
+"indi": false
+},
+{
+"eser": "ibnhibbans",
+"yer": "1/92",
+"indi": false
+},
+{
+"eser": "bed",
+"yer": "4/156",
+"indi": false
+},
+{
+"eser": "ebunuaym",
+"yer": "s. 364",
+"indi": false
+},
+{
+"eser": "beyhaki",
+"yer": "2/242",
+"indi": false
+},
+{
+"eser": "ibnabdilber",
+"yer": "1/60",
+"indi": false
+},
+{
+"eser": "suheyli",
+"yer": "4/36",
+"indi": false
+},
+{
+"eser": "menakib",
+"yer": "1/44",
+"indi": false
+},
+{
+"eser": "kamil",
+"yer": "1/686",
+"indi": false
+},
+{
+"eser": "iktifa",
+"yer": "1/248",
+"indi": false
+},
+{
+"eser": "nuveyri",
+"yer": "18/139",
+"indi": true
+},
+{
+"eser": "zehebi",
+"yer": "1/587",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "4/45",
+"indi": false
+},
+{
+"eser": "hasais",
+"yer": "1/228",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "2/443",
+"indi": false
+},
+{
+"eser": "hamis",
+"yer": "1/303",
+"indi": false
+},
+{
+"eser": "halebi",
+"yer": "2/60",
+"indi": true
+}
+],
+"72:1-2": [
+{
+"eser": "ibnhisam",
+"yer": "1/422",
+"indi": false
+},
+{
+"eser": "taberit",
+"yer": "2/347",
+"indi": false
+},
+{
+"eser": "ebunuaym",
+"yer": "s. 364",
+"indi": false
+},
+{
+"eser": "ibnabdilber",
+"yer": "1/60",
+"indi": false
+},
+{
+"eser": "suheyli",
+"yer": "4/36",
+"indi": false
+},
+{
+"eser": "nuveyri",
+"yer": "18/139",
+"indi": false
+},
+{
+"eser": "zehebi",
+"yer": "1/587",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "4/44",
+"indi": false
+},
+{
+"eser": "hasais",
+"yer": "1/228",
+"indi": false
+},
+{
+"eser": "hamis",
+"yer": "1/303",
+"indi": false
+}
+]
+},
+"isra": {
+"17:1": [
+{
+"eser": "belazuri",
+"yer": "1/255",
+"indi": false
+},
+{
+"eser": "imta",
+"yer": "1/47",
+"indi": false
+}
+],
+"53:1-18": [
+{
+"eser": "muktefa",
+"yer": "1/69",
+"indi": false
+}
+]
+},
+"akabe1": {
+"60:12": [
+{
+"eser": "semhudi",
+"yer": "1/176",
+"indi": true
+}
+]
+},
+"damre": {
+"4:100": [
+{
+"eser": "vakidi",
+"yer": "1/73",
+"indi": true
+},
+{
+"eser": "ezraki",
+"yer": "2/212",
+"indi": true
+},
+{
+"eser": "fakihi",
+"yer": "4/63",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "1/265",
+"indi": true
+},
+{
+"eser": "ibnkani",
+"yer": "2/31",
+"indi": true
+},
+{
+"eser": "ebunuaymm",
+"yer": "3/1547",
+"indi": true
+},
+{
+"eser": "istiab",
+"yer": "2/750",
+"indi": false
+},
+{
+"eser": "muntazam",
+"yer": "3/176",
+"indi": true
+},
+{
+"eser": "usd",
+"yer": "2/443",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "3/491",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "2/214",
+"indi": true
+}
+]
+},
+"suheyb": {
+"2:207": [
+{
+"eser": "ibnsad",
+"yer": "3/172",
+"indi": true
+},
+{
+"eser": "ibnsebbe",
+"yer": "2/479",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "1/182",
+"indi": true
+},
+{
+"eser": "istiab",
+"yer": "2/732",
+"indi": true
+},
+{
+"eser": "ibnabdilber",
+"yer": "1/78",
+"indi": true
+},
+{
+"eser": "usd",
+"yer": "2/419",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "3/450",
+"indi": true
+}
+]
+},
+"ayyas": {
+"39:53": [
+{
+"eser": "nuveyri",
+"yer": "16/324",
+"indi": true
+},
+{
+"eser": "zehebi",
+"yer": "1/667",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/430",
+"indi": true
+}
+],
+"29:10": [
+{
+"eser": "bed",
+"yer": "4/168",
+"indi": true
+}
+]
+},
+"cikis": {
+"47:13": [
+{
+"eser": "halebi",
+"yer": "2/196",
+"indi": true
+}
+],
+"17:80": [
+{
+"eser": "beyhaki",
+"yer": "2/517",
+"indi": false
+}
+]
+},
+"magara": {
+"9:40": [
+{
+"eser": "fakihi",
+"yer": "4/83",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "2/482",
+"indi": false
+},
+{
+"eser": "cunainfi",
+"yer": "1/687",
+"indi": false
+},
+{
+"eser": "suheyli",
+"yer": "4/213",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "4/454",
+"indi": false
+},
+{
+"eser": "fusul",
+"yer": "1/101",
+"indi": false
+},
+{
+"eser": "imta",
+"yer": "1/58",
+"indi": false
+},
+{
+"eser": "hasais",
+"yer": "1/305",
+"indi": false
+},
+{
+"eser": "hamis",
+"yer": "1/328",
+"indi": false
+}
+]
+},
+"kuba": {
+"9:108": [
+{
+"eser": "ibnsad",
+"yer": "1/188",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "4/517",
+"indi": false
+}
+]
+},
+"selam": {
+"46:10": [
+{
+"eser": "usd",
+"yer": "3/160",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "2/325",
+"indi": true
+}
+]
+},
+"kardeslik": {
+"8:72": [
+{
+"eser": "sami",
+"yer": "3/364",
+"indi": true
+}
+],
+"8:75": [
+{
+"eser": "belazuri",
+"yer": "1/270",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "3/364",
+"indi": true
+}
+]
+},
+"suffe": {
+"2:273": [
+{
+"eser": "ibnsad",
+"yer": "1/196",
+"indi": false
+},
+{
+"eser": "muktefa",
+"yer": "1/85",
+"indi": false
+}
+]
+},
+"tarti": {
+"83:1-3": [
+{
+"eser": "sami",
+"yer": "5/136",
+"indi": false
+}
+]
+},
+"yahudi": {
+"3:23": [
+{
+"eser": "ibnhisam",
+"yer": "1/553",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "4/354",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/377",
+"indi": true
+}
+],
+"3:65-68": [
+{
+"eser": "ibnhisam",
+"yer": "1/553",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "5/384",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "4/355",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/377",
+"indi": true
+},
+{
+"eser": "zehebi",
+"yer": "1/466",
+"indi": true
+},
+{
+"eser": "zad",
+"yer": "3/551",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "6/421",
+"indi": true
+}
+]
+},
+"gizletme": {
+"2:159": [
+{
+"eser": "ibnhisam",
+"yer": "1/551",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "4/353",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/376",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/245",
+"indi": true
+}
+],
+"2:174": [
+{
+"eser": "halebi",
+"yer": "2/337",
+"indi": true
+}
+]
+},
+"recm": {
+"3:72": [
+{
+"eser": "ibnhisam",
+"yer": "1/553",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/378",
+"indi": true
+}
+]
+},
+"tevrathaber": {
+"2:102": [
+{
+"eser": "ibnhisam",
+"yer": "1/544",
+"indi": false
+},
+{
+"eser": "bed",
+"yer": "3/106",
+"indi": false
+},
+{
+"eser": "cunainfi",
+"yer": "2/401",
+"indi": false
+},
+{
+"eser": "suheyli",
+"yer": "4/342",
+"indi": false
+},
+{
+"eser": "nuveyri",
+"yer": "16/371",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "11/494",
+"indi": true
+}
+]
+},
+"safamerve": {
+"2:158": [
+{
+"eser": "fakihi",
+"yer": "5/164",
+"indi": true
+},
+{
+"eser": "sifa",
+"yer": "2/52",
+"indi": false
+},
+{
+"eser": "halebi",
+"yer": "3/317",
+"indi": true
+}
+]
+},
+"yemin": {
+"3:77": [
+{
+"eser": "ibnebuseybe",
+"yer": "no 20830",
+"indi": true
+},
+{
+"eser": "ebunuaymm",
+"yer": "1/286",
+"indi": true
+}
+]
+},
+"muslumandonme": {
+"2:109": [
+{
+"eser": "ibnsebbe",
+"yer": "2/459",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "3/197",
+"indi": true
+},
+{
+"eser": "zehebi",
+"yer": "1/100",
+"indi": false
+},
+{
+"eser": "semhudi",
+"yer": "1/209",
+"indi": true
+}
+]
+},
+"hukumfitne": {
+"5:49": [
+{
+"eser": "ibnhisam",
+"yer": "1/567",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "2/536",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "4/373",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/387",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/250",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "2/337",
+"indi": true
+}
+]
+},
+"cimrilik": {
+"4:37": [
+{
+"eser": "ibnhisam",
+"yer": "1/560",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "4/364",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/382",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/248",
+"indi": true
+}
+]
+},
+"nebtel": {
+"9:61": [
+{
+"eser": "ibnhisam",
+"yer": "1/521",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "4/314",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/307",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/353",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "3/417",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "2/338",
+"indi": true
+}
+]
+},
+"dostluk": {
+"3:118": [
+{
+"eser": "ibnhisam",
+"yer": "1/558",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "4/361",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/381",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/247",
+"indi": true
+}
+]
+},
+"fitne": {
+"3:100-103": [
+{
+"eser": "nuveyri",
+"yer": "16/380",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/247",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "1/159",
+"indi": true
+}
+]
+},
+"finhas": {
+"3:181": [
+{
+"eser": "ibnhisam",
+"yer": "1/559",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "4/362",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/306",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/382",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/248",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "3/400",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "2/315",
+"indi": true
+}
+]
+},
+"izin": {
+"22:39-40": [
+{
+"eser": "abdurrezzak",
+"yer": "5/397",
+"indi": true
+},
+{
+"eser": "ibnhisam",
+"yer": "1/467",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "1/286",
+"indi": true
+},
+{
+"eser": "ibnhibbans",
+"yer": "1/127",
+"indi": true
+},
+{
+"eser": "bed",
+"yer": "4/180",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "2/579",
+"indi": false
+},
+{
+"eser": "kivam",
+"yer": "1/270",
+"indi": true
+},
+{
+"eser": "ilam",
+"yer": "1/162",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "4/147",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/272",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/321",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/256",
+"indi": true
+},
+{
+"eser": "zad",
+"yer": "3/63",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "5/20",
+"indi": true
+},
+{
+"eser": "fusul",
+"yer": "1/107",
+"indi": false
+},
+{
+"eser": "imta",
+"yer": "1/71",
+"indi": false
+},
+{
+"eser": "mevahib",
+"yer": "1/199",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "4/5",
+"indi": false
+},
+{
+"eser": "halebi",
+"yer": "2/344",
+"indi": false
+},
+{
+"eser": "zurkani",
+"yer": "2/218",
+"indi": true
+}
+]
+},
+"nahlebatn": {
+"2:217-218": [
+{
+"eser": "taberit",
+"yer": "2/413",
+"indi": true
+},
+{
+"eser": "ebunuaymm",
+"yer": "5/2729",
+"indi": false
+},
+{
+"eser": "istiab",
+"yer": "4/1550",
+"indi": true
+},
+{
+"eser": "ilam",
+"yer": "1/167",
+"indi": true
+},
+{
+"eser": "zad",
+"yer": "5/58",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "5/41",
+"indi": true
+}
+]
+},
+"kible": {
+"2:142-150": [
+{
+"eser": "halife",
+"yer": "1/64",
+"indi": false
+},
+{
+"eser": "taberit",
+"yer": "2/416",
+"indi": true
+},
+{
+"eser": "ibnhibbans",
+"yer": "1/157",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "2/574",
+"indi": true
+},
+{
+"eser": "kivam",
+"yer": "1/278",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/268",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "5/47",
+"indi": true
+},
+{
+"eser": "semhudi",
+"yer": "1/275",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "12/56",
+"indi": true
+},
+{
+"eser": "hamis",
+"yer": "1/367",
+"indi": false
+}
+]
+},
+"oruc": {
+"2:183-185": [
+{
+"eser": "bidaye",
+"yer": "5/52",
+"indi": false
+}
+]
+},
+"bedir": {
+"3:123-127": [
+{
+"eser": "beyhaki",
+"yer": "3/127",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "1/208",
+"indi": false
+},
+{
+"eser": "zurkani",
+"yer": "2/257",
+"indi": false
+}
+],
+"8:41-48": [
+{
+"eser": "bidaye",
+"yer": "5/85",
+"indi": false
+},
+{
+"eser": "mevahib",
+"yer": "1/209",
+"indi": false
+},
+{
+"eser": "zurkani",
+"yer": "2/262",
+"indi": false
+}
+]
+},
+"bedirmucadele": {
+"22:19": [
+{
+"eser": "vakidi",
+"yer": "1/70",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "17/24",
+"indi": true
+},
+{
+"eser": "zad",
+"yer": "3/161",
+"indi": true
+},
+{
+"eser": "fusul",
+"yer": "1/118",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "4/36",
+"indi": false
+},
+{
+"eser": "hamis",
+"yer": "1/378",
+"indi": false
+}
+]
+},
+"ganimet": {
+"8:1": [
+{
+"eser": "vakidi",
+"yer": "1/98",
+"indi": true
+},
+{
+"eser": "ibnhisam",
+"yer": "1/666",
+"indi": true
+},
+{
+"eser": "ibnabdilber",
+"yer": "1/108",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "5/209",
+"indi": true
+},
+{
+"eser": "zad",
+"yer": "5/63",
+"indi": true
+},
+{
+"eser": "imta",
+"yer": "1/111",
+"indi": true
+}
+],
+"8:41": [
+{
+"eser": "vakidi",
+"yer": "1/98",
+"indi": true
+},
+{
+"eser": "ibnabdilber",
+"yer": "1/108",
+"indi": true
+},
+{
+"eser": "zad",
+"yer": "5/63",
+"indi": true
+},
+{
+"eser": "imta",
+"yer": "1/111",
+"indi": true
+}
+]
+},
+"esir": {
+"8:67-71": [
+{
+"eser": "bidaye",
+"yer": "5/163",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "2/449",
+"indi": true
+}
+]
+},
+"kaynuka": {
+"3:12-13": [
+{
+"eser": "ibnhisam",
+"yer": "2/47",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "3/174",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "5/392",
+"indi": true
+},
+{
+"eser": "menakib",
+"yer": "1/165",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/365",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "17/68",
+"indi": true
+},
+{
+"eser": "zehebi",
+"yer": "1/90",
+"indi": true
+},
+{
+"eser": "hamis",
+"yer": "1/409",
+"indi": true
+}
+],
+"5:51-52": [
+{
+"eser": "zurkani",
+"yer": "2/352",
+"indi": true
+}
+]
+},
+"onder": {
+"4:51-54": [
+{
+"eser": "ibnhisam",
+"yer": "1/562",
+"indi": true
+},
+{
+"eser": "ibnsebbe",
+"yer": "2/452",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "3/194",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "4/366",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/369",
+"indi": true
+},
+{
+"eser": "zehebi",
+"yer": "1/99",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "5/329",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "1/237",
+"indi": false
+},
+{
+"eser": "zurkani",
+"yer": "2/370",
+"indi": false
+}
+],
+"4:54-55": [
+{
+"eser": "ibnhisam",
+"yer": "1/562",
+"indi": false
+},
+{
+"eser": "suheyli",
+"yer": "4/366",
+"indi": false
+}
+]
+},
+"gatafan": {
+"5:11": [
+{
+"eser": "imta",
+"yer": "1/128",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "1/238",
+"indi": true
+}
+]
+},
+"uhudayril": {
+"3:166-167": [
+{
+"eser": "zad",
+"yer": "3/173",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "5/350",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "4/188",
+"indi": false
+}
+],
+"3:122": [
+{
+"eser": "taberit",
+"yer": "2/504",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "4/188",
+"indi": false
+},
+{
+"eser": "hamis",
+"yer": "1/423",
+"indi": false
+}
+]
+},
+"okculat": {
+"3:128": [
+{
+"eser": "vakidi",
+"yer": "1/245",
+"indi": true
+},
+{
+"eser": "ibnhisam",
+"yer": "2/80",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "5/442",
+"indi": true
+},
+{
+"eser": "vefa",
+"yer": "1/440",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/378",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "17/93",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "2/20",
+"indi": true
+},
+{
+"eser": "zehebi",
+"yer": "1/121",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "5/375",
+"indi": true
+},
+{
+"eser": "zurkani",
+"yer": "2/427",
+"indi": true
+}
+]
+},
+"olduhaberi": {
+"3:144": [
+{
+"eser": "ibnsad",
+"yer": "2/35",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "17/114",
+"indi": false
+},
+{
+"eser": "zad",
+"yer": "3/201",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "5/399",
+"indi": true
+}
+]
+},
+"hamzaolum": {
+"16:126-128": [
+{
+"eser": "usd",
+"yer": "1/530",
+"indi": true
+}
+]
+},
+"enes": {
+"33:23": [
+{
+"eser": "ebunuaymm",
+"yer": "1/230",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "3/245",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/380",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "2/34",
+"indi": true
+},
+{
+"eser": "zehebi",
+"yer": "1/117",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "5/401",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "4/216",
+"indi": true
+}
+]
+},
+"hamraulesed": {
+"3:172-174": [
+{
+"eser": "bed",
+"yer": "4/206",
+"indi": false
+},
+{
+"eser": "kamil",
+"yer": "2/53",
+"indi": false
+}
+]
+},
+"miras": {
+"4:11": [
+{
+"eser": "isabe",
+"yer": "8/284",
+"indi": true
+}
+],
+"4:7": [
+{
+"eser": "isabe",
+"yer": "8/284",
+"indi": true
+}
+]
+},
+"yetimmal": {
+"4:10": [
+{
+"eser": "beyhaki",
+"yer": "2/392",
+"indi": false
+},
+{
+"eser": "kivam",
+"yer": "1/267",
+"indi": false
+},
+{
+"eser": "isabe",
+"yer": "6/67",
+"indi": true
+},
+{
+"eser": "hasais",
+"yer": "1/278",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "3/87",
+"indi": false
+}
+],
+"4:127": [
+{
+"eser": "ibnebuseybe",
+"yer": "no 17401",
+"indi": false
+}
+]
+},
+"nadirplan": {
+"5:11": [
+{
+"eser": "ibnhisam",
+"yer": "1/563",
+"indi": true
+},
+{
+"eser": "cunainfi",
+"yer": "1/689",
+"indi": false
+},
+{
+"eser": "suheyli",
+"yer": "4/368",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/415",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "2/71",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "1/269",
+"indi": true
+},
+{
+"eser": "zurkani",
+"yer": "2/510",
+"indi": true
+}
+]
+},
+"nadir": {
+"59:2-7": [
+{
+"eser": "belazuri",
+"yer": "1/339",
+"indi": true
+},
+{
+"eser": "buldan",
+"yer": "1/28",
+"indi": true
+},
+{
+"eser": "ibnabdilber",
+"yer": "1/166",
+"indi": true
+}
+],
+"59:11-12": [
+{
+"eser": "ibnabdilber",
+"yer": "1/166",
+"indi": true
+}
+]
+},
+"hurma": {
+"59:5": [
+{
+"eser": "vakidi",
+"yer": "1/372",
+"indi": true
+},
+{
+"eser": "ibnsad",
+"yer": "2/45",
+"indi": true
+},
+{
+"eser": "ibnebuseybe",
+"yer": "no 33156",
+"indi": false
+},
+{
+"eser": "buldan",
+"yer": "1/28",
+"indi": true
+},
+{
+"eser": "ibnhibbans",
+"yer": "1/236",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "3/357",
+"indi": true
+},
+{
+"eser": "kivam",
+"yer": "1/455",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "6/232",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "17/142",
+"indi": false
+},
+{
+"eser": "zehebi",
+"yer": "1/96",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "5/538",
+"indi": false
+},
+{
+"eser": "mevahib",
+"yer": "1/269",
+"indi": true
+},
+{
+"eser": "hamis",
+"yer": "1/461",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "2/564",
+"indi": true
+},
+{
+"eser": "zurkani",
+"yer": "2/512",
+"indi": true
+}
+]
+},
+"bedir2": {
+"3:173-174": [
+{
+"eser": "vefa",
+"yer": "1/444",
+"indi": true
+},
+{
+"eser": "zehebi",
+"yer": "1/163",
+"indi": false
+},
+{
+"eser": "muktefa",
+"yer": "1/153",
+"indi": false
+},
+{
+"eser": "hamis",
+"yer": "1/465",
+"indi": false
+}
+]
+},
+"icki": {
+"2:219": [
+{
+"eser": "halebi",
+"yer": "2/725",
+"indi": true
+}
+],
+"5:93": [
+{
+"eser": "istiab",
+"yer": "3/1054",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "1/332",
+"indi": true
+},
+{
+"eser": "zurkani",
+"yer": "3/235",
+"indi": true
+}
+]
+},
+"tume": {
+"4:105-113": [
+{
+"eser": "belazuri",
+"yer": "1/277",
+"indi": true
+},
+{
+"eser": "ebunuaymm",
+"yer": "5/2422",
+"indi": true
+},
+{
+"eser": "istiab",
+"yer": "3/1339",
+"indi": false
+},
+{
+"eser": "suheyli",
+"yer": "4/411",
+"indi": true
+},
+{
+"eser": "muntazam",
+"yer": "3/206",
+"indi": true
+},
+{
+"eser": "usd",
+"yer": "3/735",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "2/490",
+"indi": true
+},
+{
+"eser": "hasais",
+"yer": "2/132",
+"indi": true
+},
+{
+"eser": "hamis",
+"yer": "1/449",
+"indi": true
+}
+]
+},
+"gavres": {
+"5:11": [
+{
+"eser": "vakidi",
+"yer": "1/196",
+"indi": true
+},
+{
+"eser": "ibnsad",
+"yer": "2/27",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "1/311",
+"indi": true
+},
+{
+"eser": "ibnhazm",
+"yer": "1/146",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "3/169",
+"indi": true
+},
+{
+"eser": "ibnabdilber",
+"yer": "1/167",
+"indi": true
+},
+{
+"eser": "ilam",
+"yer": "1/174",
+"indi": true
+},
+{
+"eser": "muntazam",
+"yer": "3/158",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "17/79",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/356",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "5/315",
+"indi": true
+},
+{
+"eser": "imta",
+"yer": "1/128",
+"indi": true
+},
+{
+"eser": "hasais",
+"yer": "1/347",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "4/176",
+"indi": true
+},
+{
+"eser": "hamis",
+"yer": "1/415",
+"indi": false
+},
+{
+"eser": "halebi",
+"yer": "2/482",
+"indi": true
+}
+]
+},
+"ubeysoz": {
+"63:5-8": [
+{
+"eser": "ibnhisam",
+"yer": "2/291",
+"indi": false
+},
+{
+"eser": "ibnsad",
+"yer": "2/50",
+"indi": false
+},
+{
+"eser": "ibnsebbe",
+"yer": "1/361",
+"indi": false
+},
+{
+"eser": "fesevi",
+"yer": "2/639",
+"indi": false
+},
+{
+"eser": "taberit",
+"yer": "2/605",
+"indi": false
+},
+{
+"eser": "ibnhazm",
+"yer": "1/161",
+"indi": false
+},
+{
+"eser": "beyhaki",
+"yer": "4/52",
+"indi": false
+},
+{
+"eser": "ibnabdilber",
+"yer": "1/189",
+"indi": false
+},
+{
+"eser": "istiab",
+"yer": "2/656",
+"indi": false
+},
+{
+"eser": "suheyli",
+"yer": "6/401",
+"indi": false
+},
+{
+"eser": "menakib",
+"yer": "1/353",
+"indi": false
+},
+{
+"eser": "kamil",
+"yer": "2/77",
+"indi": false
+},
+{
+"eser": "usd",
+"yer": "2/307",
+"indi": false
+},
+{
+"eser": "iktifa",
+"yer": "1/455",
+"indi": false
+},
+{
+"eser": "nuveyri",
+"yer": "16/403",
+"indi": false
+},
+{
+"eser": "seyyidunnas",
+"yer": "2/130",
+"indi": false
+},
+{
+"eser": "zehebi",
+"yer": "1/173",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "6/185",
+"indi": false
+},
+{
+"eser": "imta",
+"yer": "1/207",
+"indi": false
+},
+{
+"eser": "isabe",
+"yer": "2/589",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "3/417",
+"indi": true
+},
+{
+"eser": "hamis",
+"yer": "1/471",
+"indi": false
+},
+{
+"eser": "halebi",
+"yer": "2/596",
+"indi": false
+}
+]
+},
+"ifk": {
+"24:11-20": [
+{
+"eser": "hamis",
+"yer": "1/476",
+"indi": false
+}
+]
+},
+"zeyneb": {
+"33:37-40": [
+{
+"eser": "ibnhisam",
+"yer": "2/644",
+"indi": true
+},
+{
+"eser": "ibnsad",
+"yer": "8/81",
+"indi": true
+},
+{
+"eser": "neseb",
+"yer": "1/19",
+"indi": true
+},
+{
+"eser": "taberit",
+"yer": "2/563",
+"indi": false
+},
+{
+"eser": "istiab",
+"yer": "4/1849",
+"indi": false
+},
+{
+"eser": "suheyli",
+"yer": "4/162",
+"indi": true
+},
+{
+"eser": "kamil",
+"yer": "2/64",
+"indi": false
+},
+{
+"eser": "usd",
+"yer": "6/125",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "18/180",
+"indi": false
+},
+{
+"eser": "seyyidunnas",
+"yer": "2/371",
+"indi": true
+},
+{
+"eser": "zehebi",
+"yer": "2/117",
+"indi": false
+},
+{
+"eser": "zad",
+"yer": "1/105",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "6/152",
+"indi": false
+},
+{
+"eser": "fusul",
+"yer": "1/220",
+"indi": false
+},
+{
+"eser": "isabe",
+"yer": "7/667",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "1/501",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "11/201",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "3/411",
+"indi": true
+},
+{
+"eser": "zurkani",
+"yer": "4/410",
+"indi": true
+}
+],
+"33:4-5": [
+{
+"eser": "nuveyri",
+"yer": "18/181",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "2/372",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "7/667",
+"indi": true
+}
+]
+},
+"hicab": {
+"33:53": [
+{
+"eser": "ibnsad",
+"yer": "8/139",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "3/467",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/401",
+"indi": true
+}
+]
+},
+"izinev": {
+"24:58": [
+{
+"eser": "ibnsebbe",
+"yer": "3/864",
+"indi": true
+}
+]
+},
+"duldahhak": {
+"2:232": [
+{
+"eser": "belazuri",
+"yer": "11/332",
+"indi": true
+},
+{
+"eser": "ibnkani",
+"yer": "3/79",
+"indi": true
+},
+{
+"eser": "usd",
+"yer": "6/413",
+"indi": true
+}
+]
+},
+"ortu": {
+"33:59": [
+{
+"eser": "ibnsad",
+"yer": "8/141",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "11/52",
+"indi": false
+}
+],
+"33:58": [
+{
+"eser": "ibnsad",
+"yer": "8/142",
+"indi": false
+}
+]
+},
+"hendek": {
+"33:9-25": [
+{
+"eser": "bed",
+"yer": "4/217",
+"indi": false
+},
+{
+"eser": "fusul",
+"yer": "1/147",
+"indi": true
+}
+],
+"24:62": [
+{
+"eser": "nuveyri",
+"yer": "17/168",
+"indi": true
+}
+]
+},
+"kurayza": {
+"8:27": [
+{
+"eser": "istiab",
+"yer": "4/1742",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "2/104",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "2/663",
+"indi": true
+}
+]
+},
+"ebululabe": {
+"8:27": [
+{
+"eser": "imta",
+"yer": "1/248",
+"indi": true
+},
+{
+"eser": "semhudi",
+"yer": "2/41",
+"indi": true
+},
+{
+"eser": "hamis",
+"yer": "1/495",
+"indi": true
+}
+],
+"9:102": [
+{
+"eser": "usd",
+"yer": "5/266",
+"indi": false
+},
+{
+"eser": "imta",
+"yer": "1/247",
+"indi": true
+}
+]
+},
+"zihar": {
+"58:1-4": [
+{
+"eser": "ibnsad",
+"yer": "3/413",
+"indi": true
+},
+{
+"eser": "tabhalife",
+"yer": "0/636",
+"indi": true
+},
+{
+"eser": "ibnsebbe",
+"yer": "2/398",
+"indi": false
+},
+{
+"eser": "ibnkani",
+"yer": "1/30",
+"indi": true
+},
+{
+"eser": "istiab",
+"yer": "4/1830",
+"indi": true
+},
+{
+"eser": "zad",
+"yer": "5/292",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "9/190",
+"indi": true
+},
+{
+"eser": "hamis",
+"yer": "2/26",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "2/722",
+"indi": true
+}
+]
+},
+"secme": {
+"33:28-29": [
+{
+"eser": "ibnsad",
+"yer": "8/149",
+"indi": false
+},
+{
+"eser": "ibnhibbans",
+"yer": "1/363",
+"indi": false
+},
+{
+"eser": "ebunuaymm",
+"yer": "6/3244",
+"indi": false
+},
+{
+"eser": "beyhaki",
+"yer": "1/336",
+"indi": false
+},
+{
+"eser": "kivam",
+"yer": "2/676",
+"indi": false
+},
+{
+"eser": "zad",
+"yer": "5/261",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "8/496",
+"indi": true
+},
+{
+"eser": "fusul",
+"yer": "1/293",
+"indi": false
+},
+{
+"eser": "isabe",
+"yer": "8/209",
+"indi": false
+},
+{
+"eser": "hasais",
+"yer": "2/401",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "11/175",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "3/376",
+"indi": false
+}
+]
+},
+"siraesler": {
+"33:51": [
+{
+"eser": "ibnebuseybe",
+"yer": "no 16477",
+"indi": false
+},
+{
+"eser": "muhabber",
+"yer": "1/92",
+"indi": true
+},
+{
+"eser": "hamis",
+"yer": "1/270",
+"indi": false
+}
+],
+"4:128": [
+{
+"eser": "ibnebuseybe",
+"yer": "no 16473",
+"indi": false
+}
+]
+},
+"evhalki": {
+"33:33": [
+{
+"eser": "ibnebuseybe",
+"yer": "no 32102",
+"indi": false
+},
+{
+"eser": "cunainfi",
+"yer": "2/104",
+"indi": false
+},
+{
+"eser": "ilam",
+"yer": "1/293",
+"indi": true
+},
+{
+"eser": "menakib",
+"yer": "1/264",
+"indi": false
+},
+{
+"eser": "usd",
+"yer": "1/498",
+"indi": false
+},
+{
+"eser": "zehebi",
+"yer": "2/627",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "2/678",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "11/160",
+"indi": false
+}
+]
+},
+"ureyne": {
+"5:33": [
+{
+"eser": "ibnsad",
+"yer": "2/71",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "1/378",
+"indi": true
+},
+{
+"eser": "bed",
+"yer": "4/223",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "17/213",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "2/125",
+"indi": false
+},
+{
+"eser": "imta",
+"yer": "1/273",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "1/315",
+"indi": false
+},
+{
+"eser": "zurkani",
+"yer": "3/164",
+"indi": false
+}
+]
+},
+"kabucre": {
+"2:196": [
+{
+"eser": "vakidi",
+"yer": "2/578",
+"indi": true
+},
+{
+"eser": "ibnebuseybe",
+"yer": "no 13768",
+"indi": false
+},
+{
+"eser": "beyhaki",
+"yer": "4/149",
+"indi": false
+},
+{
+"eser": "usd",
+"yer": "4/182",
+"indi": true
+},
+{
+"eser": "imta",
+"yer": "1/278",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "5/35",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "2/721",
+"indi": true
+}
+]
+},
+"ridvan": {
+"48:10": [
+{
+"eser": "mevahib",
+"yer": "1/330",
+"indi": true
+},
+{
+"eser": "zurkani",
+"yer": "3/226",
+"indi": false
+}
+],
+"48:18-19": [
+{
+"eser": "taberit",
+"yer": "2/632",
+"indi": true
+},
+{
+"eser": "istiab",
+"yer": "1/4",
+"indi": false
+},
+{
+"eser": "zurkani",
+"yer": "3/226",
+"indi": false
+}
+]
+},
+"hicretkadin": {
+"60:10-11": [
+{
+"eser": "vakidi",
+"yer": "2/631",
+"indi": false
+},
+{
+"eser": "ibnhisam",
+"yer": "2/326",
+"indi": false
+},
+{
+"eser": "ibnsad",
+"yer": "8/183",
+"indi": true
+},
+{
+"eser": "neseb",
+"yer": "5/145",
+"indi": true
+},
+{
+"eser": "muhabber",
+"yer": "1/407",
+"indi": true
+},
+{
+"eser": "ibnsebbe",
+"yer": "2/492",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "9/343",
+"indi": true
+},
+{
+"eser": "taberit",
+"yer": "2/640",
+"indi": true
+},
+{
+"eser": "istiab",
+"yer": "4/1953",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "6/472",
+"indi": false
+},
+{
+"eser": "muntazam",
+"yer": "3/271",
+"indi": true
+},
+{
+"eser": "usd",
+"yer": "6/386",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/476",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/419",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "2/163",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "4/585",
+"indi": true
+},
+{
+"eser": "hamis",
+"yer": "2/23",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "2/718",
+"indi": true
+}
+]
+},
+"ummuhabibe": {
+"60:7": [
+{
+"eser": "muhabber",
+"yer": "1/88",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "3/459",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "6/144",
+"indi": false
+},
+{
+"eser": "isabe",
+"yer": "7/653",
+"indi": true
+}
+]
+},
+"hayber": {
+"48:18-21": [
+{
+"eser": "buldan",
+"yer": "1/34",
+"indi": false
+}
+]
+},
+"bedevi": {
+"4:94": [
+{
+"eser": "vakidi",
+"yer": "2/797",
+"indi": true
+},
+{
+"eser": "ibnhisam",
+"yer": "2/626",
+"indi": true
+},
+{
+"eser": "ibnsad",
+"yer": "4/212",
+"indi": true
+},
+{
+"eser": "ibnebuseybe",
+"yer": "no 37013",
+"indi": true
+},
+{
+"eser": "muhabber",
+"yer": "1/123",
+"indi": true
+},
+{
+"eser": "ibnsebbe",
+"yer": "2/445",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "1/385",
+"indi": true
+},
+{
+"eser": "taberit",
+"yer": "3/36",
+"indi": true
+},
+{
+"eser": "bed",
+"yer": "4/228",
+"indi": true
+},
+{
+"eser": "ebunuaymm",
+"yer": "5/2567",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "4/305",
+"indi": true
+},
+{
+"eser": "istiab",
+"yer": "3/1386",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "7/488",
+"indi": true
+},
+{
+"eser": "muntazam",
+"yer": "4/265",
+"indi": true
+},
+{
+"eser": "usd",
+"yer": "4/301",
+"indi": true
+},
+{
+"eser": "kamil",
+"yer": "2/111",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/578",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "17/286",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "2/207",
+"indi": true
+},
+{
+"eser": "zehebi",
+"yer": "1/305",
+"indi": true
+},
+{
+"eser": "zad",
+"yer": "3/323",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "6/367",
+"indi": true
+},
+{
+"eser": "imta",
+"yer": "1/347",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "6/74",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "6/190",
+"indi": true
+}
+]
+},
+"meymune": {
+"33:50": [
+{
+"eser": "istiab",
+"yer": "4/1917",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "18/190",
+"indi": true
+}
+]
+},
+"hatib": {
+"60:1-3": [
+{
+"eser": "belazuri",
+"yer": "9/437",
+"indi": true
+},
+{
+"eser": "taberit",
+"yer": "3/49",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "5/18",
+"indi": true
+},
+{
+"eser": "usd",
+"yer": "1/432",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "6/522",
+"indi": true
+},
+{
+"eser": "hasais",
+"yer": "1/436",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "1/371",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "10/65",
+"indi": true
+},
+{
+"eser": "zurkani",
+"yer": "3/391",
+"indi": true
+}
+]
+},
+"putlar": {
+"17:81": [
+{
+"eser": "vakidi",
+"yer": "2/832",
+"indi": false
+},
+{
+"eser": "ibnsad",
+"yer": "2/104",
+"indi": false
+},
+{
+"eser": "ibnebuseybe",
+"yer": "no 36905",
+"indi": false
+},
+{
+"eser": "ezraki",
+"yer": "1/120",
+"indi": false
+},
+{
+"eser": "ebunuaym",
+"yer": "s. 519",
+"indi": false
+},
+{
+"eser": "beyhaki",
+"yer": "5/71",
+"indi": false
+},
+{
+"eser": "menakib",
+"yer": "1/398",
+"indi": true
+},
+{
+"eser": "muntazam",
+"yer": "3/327",
+"indi": false
+},
+{
+"eser": "vefa",
+"yer": "1/451",
+"indi": false
+},
+{
+"eser": "kamil",
+"yer": "2/125",
+"indi": false
+},
+{
+"eser": "nuveyri",
+"yer": "17/314",
+"indi": false
+},
+{
+"eser": "seyyidunnas",
+"yer": "2/220",
+"indi": false
+},
+{
+"eser": "zehebi",
+"yer": "1/371",
+"indi": false
+},
+{
+"eser": "zad",
+"yer": "3/358",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "6/570",
+"indi": false
+},
+{
+"eser": "sifa",
+"yer": "2/338",
+"indi": false
+},
+{
+"eser": "imta",
+"yer": "1/390",
+"indi": false
+},
+{
+"eser": "hasais",
+"yer": "1/437",
+"indi": false
+},
+{
+"eser": "mevahib",
+"yer": "1/388",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "5/234",
+"indi": false
+},
+{
+"eser": "hamis",
+"yer": "2/86",
+"indi": false
+},
+{
+"eser": "halebi",
+"yer": "3/28",
+"indi": false
+},
+{
+"eser": "zurkani",
+"yer": "3/461",
+"indi": false
+}
+],
+"34:49": [
+{
+"eser": "ibnebuseybe",
+"yer": "no 36906",
+"indi": false
+},
+{
+"eser": "ezraki",
+"yer": "1/121",
+"indi": false
+},
+{
+"eser": "ebunuaym",
+"yer": "s. 520",
+"indi": false
+},
+{
+"eser": "beyhaki",
+"yer": "5/71",
+"indi": false
+},
+{
+"eser": "zehebi",
+"yer": "1/371",
+"indi": false
+},
+{
+"eser": "zad",
+"yer": "3/358",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "6/570",
+"indi": false
+},
+{
+"eser": "hamis",
+"yer": "2/86",
+"indi": false
+}
+]
+},
+"anahtar": {
+"4:58": [
+{
+"eser": "ezraki",
+"yer": "1/109",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "9/403",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/425",
+"indi": true
+},
+{
+"eser": "sifa",
+"yer": "2/105",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "1/390",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "5/244",
+"indi": true
+},
+{
+"eser": "hamis",
+"yer": "2/88",
+"indi": false
+},
+{
+"eser": "halebi",
+"yer": "3/49",
+"indi": true
+},
+{
+"eser": "zurkani",
+"yer": "3/471",
+"indi": false
+}
+]
+},
+"ezanfetih": {
+"49:13": [
+{
+"eser": "ezraki",
+"yer": "1/274",
+"indi": true
+}
+]
+},
+"kadinbiat": {
+"60:12": [
+{
+"eser": "ibnsad",
+"yer": "8/6",
+"indi": false
+},
+{
+"eser": "suheyli",
+"yer": "7/139",
+"indi": false
+},
+{
+"eser": "usd",
+"yer": "6/293",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "6/618",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "5/248",
+"indi": false
+},
+{
+"eser": "hamis",
+"yer": "2/89",
+"indi": false
+}
+]
+},
+"huneyn": {
+"9:25-27": [
+{
+"eser": "vakidi",
+"yer": "3/889",
+"indi": true
+},
+{
+"eser": "ibnebuseybe",
+"yer": "7/410",
+"indi": false
+},
+{
+"eser": "fakihi",
+"yer": "5/91",
+"indi": false
+},
+{
+"eser": "belazuri",
+"yer": "1/365",
+"indi": false
+},
+{
+"eser": "yakubi",
+"yer": "2/62",
+"indi": false
+},
+{
+"eser": "beyhaki",
+"yer": "5/124",
+"indi": true
+},
+{
+"eser": "ilam",
+"yer": "1/228",
+"indi": true
+},
+{
+"eser": "menakib",
+"yer": "1/180",
+"indi": true
+},
+{
+"eser": "kamil",
+"yer": "2/134",
+"indi": false
+},
+{
+"eser": "zehebi",
+"yer": "1/387",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "7/5",
+"indi": false
+},
+{
+"eser": "fusul",
+"yer": "1/183",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "5/341",
+"indi": true
+}
+]
+},
+"ila": {
+"66:1-5": [
+{
+"eser": "ibnsad",
+"yer": "8/150",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "10/407",
+"indi": true
+},
+{
+"eser": "hamis",
+"yer": "2/122",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "3/405",
+"indi": false
+}
+]
+},
+"heyet": {
+"49:14-17": [
+{
+"eser": "taberit",
+"yer": "3/96",
+"indi": true
+}
+],
+"110:2": [
+{
+"eser": "beyhaki",
+"yer": "5/309",
+"indi": false
+},
+{
+"eser": "ilam",
+"yer": "1/250",
+"indi": false
+}
+]
+},
+"amirerbed": {
+"13:13": [
+{
+"eser": "ibnhisam",
+"yer": "2/569",
+"indi": false
+},
+{
+"eser": "suheyli",
+"yer": "7/393",
+"indi": false
+},
+{
+"eser": "iktifa",
+"yer": "1/594",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "7/281",
+"indi": false
+},
+{
+"eser": "halebi",
+"yer": "3/248",
+"indi": true
+}
+]
+},
+"temim": {
+"49:1-5": [
+{
+"eser": "istiab",
+"yer": "1/103",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/590",
+"indi": false
+},
+{
+"eser": "zad",
+"yer": "3/446",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "7/235",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "1/411",
+"indi": true
+},
+{
+"eser": "hamis",
+"yer": "2/193",
+"indi": false
+},
+{
+"eser": "zurkani",
+"yer": "4/34",
+"indi": true
+}
+]
+},
+"velidukbe": {
+"49:6": [
+{
+"eser": "vakidi",
+"yer": "3/981",
+"indi": true
+},
+{
+"eser": "ibnsad",
+"yer": "2/122",
+"indi": true
+},
+{
+"eser": "maarif",
+"yer": "1/319",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "9/343",
+"indi": true
+},
+{
+"eser": "ebunuaymm",
+"yer": "4/2175",
+"indi": true
+},
+{
+"eser": "ibnhazm",
+"yer": "1/163",
+"indi": true
+},
+{
+"eser": "ibnabdilber",
+"yer": "1/191",
+"indi": true
+},
+{
+"eser": "istiab",
+"yer": "4/1553",
+"indi": false
+},
+{
+"eser": "muntazam",
+"yer": "3/357",
+"indi": true
+},
+{
+"eser": "usd",
+"yer": "4/675",
+"indi": false
+},
+{
+"eser": "iktifa",
+"yer": "1/458",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "17/350",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "2/133",
+"indi": true
+},
+{
+"eser": "zehebi",
+"yer": "2/379",
+"indi": true
+},
+{
+"eser": "imta",
+"yer": "2/42",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "6/615",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "1/412",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "2/592",
+"indi": true
+},
+{
+"eser": "zurkani",
+"yer": "4/39",
+"indi": true
+}
+]
+},
+"kavga": {
+"49:9": [
+{
+"eser": "ibnsebbe",
+"yer": "1/358",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "3/419",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "2/250",
+"indi": true
+}
+]
+},
+"necasi": {
+"3:199": [
+{
+"eser": "suheyli",
+"yer": "3/262",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "1/206",
+"indi": true
+}
+]
+},
+"aglayanlar": {
+"9:92": [
+{
+"eser": "ibnsad",
+"yer": "2/125",
+"indi": false
+},
+{
+"eser": "ebunuaymm",
+"yer": "3/1366",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "5/218",
+"indi": false
+},
+{
+"eser": "ibnabdilber",
+"yer": "1/239",
+"indi": false
+},
+{
+"eser": "suheyli",
+"yer": "7/308",
+"indi": false
+},
+{
+"eser": "usd",
+"yer": "2/393",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/549",
+"indi": false
+},
+{
+"eser": "nuveyri",
+"yer": "17/353",
+"indi": false
+},
+{
+"eser": "seyyidunnas",
+"yer": "2/267",
+"indi": false
+},
+{
+"eser": "zehebi",
+"yer": "1/422",
+"indi": false
+},
+{
+"eser": "zad",
+"yer": "3/462",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "7/150",
+"indi": false
+},
+{
+"eser": "imta",
+"yer": "2/49",
+"indi": false
+},
+{
+"eser": "hamis",
+"yer": "2/124",
+"indi": false
+},
+{
+"eser": "zurkani",
+"yer": "4/72",
+"indi": false
+}
+]
+},
+"ced": {
+"9:49": [
+{
+"eser": "vakidi",
+"yer": "3/1023",
+"indi": false
+},
+{
+"eser": "ibnhisam",
+"yer": "2/516",
+"indi": true
+},
+{
+"eser": "ibnsad",
+"yer": "3/430",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "1/274",
+"indi": false
+},
+{
+"eser": "taberit",
+"yer": "3/101",
+"indi": true
+},
+{
+"eser": "ebunuaymm",
+"yer": "2/643",
+"indi": true
+},
+{
+"eser": "ibnhazm",
+"yer": "1/199",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "5/225",
+"indi": false
+},
+{
+"eser": "ibnabdilber",
+"yer": "1/238",
+"indi": true
+},
+{
+"eser": "istiab",
+"yer": "1/266",
+"indi": true
+},
+{
+"eser": "kivam",
+"yer": "2/698",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "7/305",
+"indi": true
+},
+{
+"eser": "usd",
+"yer": "1/327",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/548",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/356",
+"indi": false
+},
+{
+"eser": "seyyidunnas",
+"yer": "2/267",
+"indi": true
+},
+{
+"eser": "zehebi",
+"yer": "1/420",
+"indi": true
+},
+{
+"eser": "zad",
+"yer": "3/152",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "7/146",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "1/468",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "5/437",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "3/103",
+"indi": true
+}
+]
+},
+"sadaka": {
+"9:79": [
+{
+"eser": "ibnhisam",
+"yer": "2/551",
+"indi": false
+},
+{
+"eser": "ebunuaymm",
+"yer": "2/875",
+"indi": true
+},
+{
+"eser": "istiab",
+"yer": "4/1717",
+"indi": false
+},
+{
+"eser": "kivam",
+"yer": "2/700",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "7/348",
+"indi": false
+},
+{
+"eser": "usd",
+"yer": "1/438",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "7/280",
+"indi": false
+}
+]
+},
+"yolalay": {
+"9:65-66": [
+{
+"eser": "vakidi",
+"yer": "3/1067",
+"indi": false
+},
+{
+"eser": "taberit",
+"yer": "3/108",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "7/316",
+"indi": false
+},
+{
+"eser": "zad",
+"yer": "3/469",
+"indi": true
+},
+{
+"eser": "imta",
+"yer": "2/54",
+"indi": false
+}
+],
+"9:74": [
+{
+"eser": "imta",
+"yer": "2/54",
+"indi": true
+}
+]
+},
+"dirar": {
+"9:107-110": [
+{
+"eser": "ibnhisam",
+"yer": "2/530",
+"indi": true
+},
+{
+"eser": "zad",
+"yer": "3/481",
+"indi": true
+},
+{
+"eser": "semhudi",
+"yer": "3/28",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "1/425",
+"indi": true
+},
+{
+"eser": "zurkani",
+"yer": "4/98",
+"indi": true
+}
+]
+},
+"ucler": {
+"9:118": [
+{
+"eser": "ibnabdilber",
+"yer": "1/246",
+"indi": false
+},
+{
+"eser": "kamil",
+"yer": "2/149",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/560",
+"indi": false
+}
+]
+},
+"salebe": {
+"9:75-77": [
+{
+"eser": "ibnhisam",
+"yer": "2/551",
+"indi": true
+},
+{
+"eser": "ibnhazm",
+"yer": "1/98",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "5/291",
+"indi": true
+},
+{
+"eser": "ibnabdilber",
+"yer": "1/119",
+"indi": true
+},
+{
+"eser": "istiab",
+"yer": "1/210",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "7/348",
+"indi": true
+},
+{
+"eser": "usd",
+"yer": "1/284",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "7/220",
+"indi": false
+},
+{
+"eser": "isabe",
+"yer": "1/400",
+"indi": true
+},
+{
+"eser": "hasais",
+"yer": "2/295",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "10/212",
+"indi": true
+}
+]
+},
+"ubeyolum": {
+"9:84": [
+{
+"eser": "ibnsebbe",
+"yer": "1/371",
+"indi": true
+},
+{
+"eser": "ibnhibbans",
+"yer": "1/383",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "5/287",
+"indi": true
+},
+{
+"eser": "istiab",
+"yer": "3/941",
+"indi": true
+},
+{
+"eser": "kivam",
+"yer": "2/727",
+"indi": true
+},
+{
+"eser": "usd",
+"yer": "3/193",
+"indi": true
+},
+{
+"eser": "kamil",
+"yer": "2/157",
+"indi": true
+},
+{
+"eser": "zehebi",
+"yer": "1/442",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "7/219",
+"indi": true
+},
+{
+"eser": "imta",
+"yer": "2/231",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "1/431",
+"indi": true
+},
+{
+"eser": "hamis",
+"yer": "2/140",
+"indi": true
+},
+{
+"eser": "zurkani",
+"yer": "4/127",
+"indi": true
+}
+],
+"9:80": [
+{
+"eser": "ibnsebbe",
+"yer": "1/370",
+"indi": false
+},
+{
+"eser": "beyhaki",
+"yer": "5/287",
+"indi": false
+},
+{
+"eser": "istiab",
+"yer": "3/941",
+"indi": false
+},
+{
+"eser": "usd",
+"yer": "3/193",
+"indi": false
+},
+{
+"eser": "kamil",
+"yer": "2/156",
+"indi": false
+},
+{
+"eser": "zehebi",
+"yer": "1/442",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "7/219",
+"indi": false
+},
+{
+"eser": "imta",
+"yer": "2/231",
+"indi": false
+},
+{
+"eser": "mevahib",
+"yer": "1/431",
+"indi": false
+},
+{
+"eser": "zurkani",
+"yer": "4/126",
+"indi": false
+}
+]
+},
+"hac9": {
+"9:1-5": [
+{
+"eser": "belazuri",
+"yer": "1/383",
+"indi": false
+},
+{
+"eser": "ilam",
+"yer": "1/248",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "7/223",
+"indi": true
+}
+]
+},
+"necran": {
+"3:59-64": [
+{
+"eser": "ibnsebbe",
+"yer": "2/583",
+"indi": true
+},
+{
+"eser": "yakubi",
+"yer": "2/82",
+"indi": true
+},
+{
+"eser": "ebunuaym",
+"yer": "s. 353",
+"indi": false
+},
+{
+"eser": "menakib",
+"yer": "3/143",
+"indi": true
+},
+{
+"eser": "vefa",
+"yer": "1/24",
+"indi": true
+}
+],
+"3:42-63": [
+{
+"eser": "ibnsebbe",
+"yer": "2/583",
+"indi": true
+},
+{
+"eser": "buldan",
+"yer": "1/71",
+"indi": true
+},
+{
+"eser": "yakubi",
+"yer": "2/82",
+"indi": true
+},
+{
+"eser": "ebunuaym",
+"yer": "s. 353",
+"indi": false
+},
+{
+"eser": "menakib",
+"yer": "3/143",
+"indi": true
+},
+{
+"eser": "vefa",
+"yer": "1/24",
+"indi": true
+}
+]
+},
+"veda": {
+"2:199": [
+{
+"eser": "mevahib",
+"yer": "3/483",
+"indi": false
+}
+]
+},
+"sonayet": {
+"2:281": [
+{
+"eser": "ibnebuseybe",
+"yer": "no 30214",
+"indi": true
+},
+{
+"eser": "yakubi",
+"yer": "2/43",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "7/137",
+"indi": false
+},
+{
+"eser": "zehebi",
+"yer": "1/729",
+"indi": true
+}
+],
+"4:176": [
+{
+"eser": "ibnebuseybe",
+"yer": "no 30213",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "7/136",
+"indi": true
+}
+],
+"9:128": [
+{
+"eser": "yakubi",
+"yer": "2/43",
+"indi": true
+}
+]
+},
+"vefat": {
+"3:144": [
+{
+"eser": "vefa",
+"yer": "1/507",
+"indi": false
+}
+]
+},
+"dava": {
+"5:41-45": [
+{
+"eser": "abdurrezzak",
+"yer": "no 13330",
+"indi": true
+},
+{
+"eser": "ibnhisam",
+"yer": "1/565",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "6/270",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "4/371",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/385",
+"indi": false
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/249",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "4/133",
+"indi": false
+}
+]
+},
+"istigfar": {
+"9:113-114": [
+{
+"eser": "ibnishak",
+"yer": "1/238",
+"indi": true
+},
+{
+"eser": "vakidi",
+"yer": "3/1074",
+"indi": false
+},
+{
+"eser": "ibnsad",
+"yer": "1/99",
+"indi": true
+},
+{
+"eser": "ezraki",
+"yer": "2/210",
+"indi": true
+},
+{
+"eser": "ibnsebbe",
+"yer": "1/118",
+"indi": true
+},
+{
+"eser": "fakihi",
+"yer": "4/52",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "2/25",
+"indi": true
+},
+{
+"eser": "beyhaki",
+"yer": "1/190",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "4/27",
+"indi": true
+},
+{
+"eser": "muntazam",
+"yer": "3/8",
+"indi": true
+},
+{
+"eser": "vefa",
+"yer": "1/152",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/244",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/153",
+"indi": true
+},
+{
+"eser": "zehebi",
+"yer": "1/610",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "4/309",
+"indi": true
+},
+{
+"eser": "hasais",
+"yer": "1/148",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "1/155",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "2/125",
+"indi": true
+},
+{
+"eser": "hamis",
+"yer": "1/300",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "1/173",
+"indi": true
+},
+{
+"eser": "zurkani",
+"yer": "2/42",
+"indi": true
+}
+]
+},
+"minber": {
+"5:101": [
+{
+"eser": "fesevi",
+"yer": "2/249",
+"indi": false
+}
+]
+},
+"zubeyr": {
+"4:65": [
+{
+"eser": "vefa",
+"yer": "1/286",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "9/171",
+"indi": true
+}
+]
+},
+"sevban": {
+"4:69": [
+{
+"eser": "cunainfi",
+"yer": "2/48",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "3/685",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "11/430",
+"indi": true
+},
+{
+"eser": "zurkani",
+"yer": "9/82",
+"indi": true
+}
+]
+},
+"buyruk": {
+"4:59": [
+{
+"eser": "beyhaki",
+"yer": "4/311",
+"indi": false
+},
+{
+"eser": "zad",
+"yer": "3/325",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "4/58",
+"indi": true
+}
+]
+},
+"rahip": {
+"5:87": [
+{
+"eser": "belazuri",
+"yer": "10/255",
+"indi": true
+}
+]
+},
+"agirayet": {
+"2:284-286": [
+{
+"eser": "fesevi",
+"yer": "1/404",
+"indi": false
+}
+]
+},
+"savasistek": {
+"4:77": [
+{
+"eser": "halebi",
+"yer": "2/343",
+"indi": true
+}
+]
+},
+"koradam": {
+"4:95": [
+{
+"eser": "ibnsad",
+"yer": "4/159",
+"indi": true
+},
+{
+"eser": "ibnebuseybe",
+"yer": "no 19518",
+"indi": true
+},
+{
+"eser": "belazuri",
+"yer": "11/24",
+"indi": true
+},
+{
+"eser": "ibnkani",
+"yer": "1/228",
+"indi": true
+},
+{
+"eser": "ibnhibbans",
+"yer": "1/391",
+"indi": true
+},
+{
+"eser": "ebunuaym",
+"yer": "s. 225",
+"indi": false
+},
+{
+"eser": "kivam",
+"yer": "2/739",
+"indi": true
+},
+{
+"eser": "muntazam",
+"yer": "4/348",
+"indi": true
+},
+{
+"eser": "bidaye",
+"yer": "8/338",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "3/491",
+"indi": true
+}
+]
+},
+"dehnamaz": {
+"11:114": [
+{
+"eser": "isabe",
+"yer": "4/668",
+"indi": false
+}
+]
+},
+"evkapi": {
+"2:189": [
+{
+"eser": "suheyli",
+"yer": "2/293",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "2/488",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "2/600",
+"indi": true
+}
+]
+},
+"acoruc": {
+"2:189": [
+{
+"eser": "halife",
+"yer": "1/49",
+"indi": false
+},
+{
+"eser": "ebunuaymm",
+"yer": "1/494",
+"indi": true
+}
+]
+},
+"avkopek": {
+"5:4": [
+{
+"eser": "abdurrezzak",
+"yer": "no 8497",
+"indi": false
+},
+{
+"eser": "ibnebuseybe",
+"yer": "no 19648",
+"indi": true
+}
+]
+},
+"temimdari": {
+"5:106-108": [
+{
+"eser": "ebunuaymm",
+"yer": "4/2197",
+"indi": false
+},
+{
+"eser": "zehebi",
+"yer": "2/344",
+"indi": false
+},
+{
+"eser": "isabe",
+"yer": "1/274",
+"indi": false
+}
+]
+},
+"hutam": {
+"5:2": [
+{
+"eser": "fakihi",
+"yer": "2/259",
+"indi": true
+}
+]
+},
+"esmaanne": {
+"60:8": [
+{
+"eser": "ibnsad",
+"yer": "8/198",
+"indi": true
+},
+{
+"eser": "ibnsebbe",
+"yer": "2/496",
+"indi": true
+},
+{
+"eser": "ebunuaymm",
+"yer": "6/3254",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "17/295",
+"indi": false
+},
+{
+"eser": "zehebi",
+"yer": "2/785",
+"indi": true
+}
+]
+},
+"cocukgoc": {
+"64:14": [
+{
+"eser": "ibnsebbe",
+"yer": "2/490",
+"indi": false
+}
+]
+},
+"bedevisart": {
+"22:11": [
+{
+"eser": "irsad",
+"yer": "2/98",
+"indi": false
+},
+{
+"eser": "ilam",
+"yer": "1/459",
+"indi": false
+},
+{
+"eser": "menakib",
+"yer": "1/51",
+"indi": true
+},
+{
+"eser": "zad",
+"yer": "3/198",
+"indi": false
+}
+]
+},
+"irtidat": {
+"3:86-89": [
+{
+"eser": "ibnhisam",
+"yer": "2/89",
+"indi": true
+},
+{
+"eser": "ibnebuseybe",
+"yer": "no 36778",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "6/13",
+"indi": true
+},
+{
+"eser": "iktifa",
+"yer": "1/307",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/353",
+"indi": true
+},
+{
+"eser": "seyyidunnas",
+"yer": "1/241",
+"indi": true
+}
+]
+},
+"gaybbes": {
+"31:34": [
+{
+"eser": "ibnebuseybe",
+"yer": "no 37557",
+"indi": false
+},
+{
+"eser": "belazuri",
+"yer": "2/369",
+"indi": false
+},
+{
+"eser": "ebunuaymm",
+"yer": "6/3130",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "10/319",
+"indi": false
+}
+]
+},
+"unlem": {
+"33:56": [
+{
+"eser": "vefa",
+"yer": "1/520",
+"indi": true
+},
+{
+"eser": "mevahib",
+"yer": "2/654",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "12/434",
+"indi": true
+}
+]
+},
+"onaylama": {
+"5:55": [
+{
+"eser": "ibnhisam",
+"yer": "2/49",
+"indi": false
+},
+{
+"eser": "beyhaki",
+"yer": "3/175",
+"indi": false
+},
+{
+"eser": "suheyli",
+"yer": "5/395",
+"indi": false
+},
+{
+"eser": "iktifa",
+"yer": "1/366",
+"indi": false
+},
+{
+"eser": "nuveyri",
+"yer": "17/70",
+"indi": false
+},
+{
+"eser": "zehebi",
+"yer": "1/91",
+"indi": false
+}
+]
+},
+"kervan": {
+"62:11": [
+{
+"eser": "ibnebuseybe",
+"yer": "no 5182",
+"indi": false
+},
+{
+"eser": "halebi",
+"yer": "2/244",
+"indi": true
+}
+]
+},
+"hanimlar": {
+"33:35": [
+{
+"eser": "ibnsad",
+"yer": "8/161",
+"indi": true
+},
+{
+"eser": "ebunuaymm",
+"yer": "6/3535",
+"indi": true
+},
+{
+"eser": "usd",
+"yer": "6/371",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "8/267",
+"indi": true
+}
+]
+},
+"lian": {
+"24:6-9": [
+{
+"eser": "ibnsebbe",
+"yer": "2/383",
+"indi": true
+},
+{
+"eser": "kivam",
+"yer": "2/707",
+"indi": false
+},
+{
+"eser": "zad",
+"yer": "5/318",
+"indi": false
+}
+]
+},
+"mersed": {
+"24:3": [
+{
+"eser": "istiab",
+"yer": "3/1385",
+"indi": true
+},
+{
+"eser": "usd",
+"yer": "4/362",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "6/70",
+"indi": true
+}
+]
+},
+"ubeycariye": {
+"24:33": [
+{
+"eser": "ibnsebbe",
+"yer": "1/367",
+"indi": true
+},
+{
+"eser": "ebunuaymm",
+"yer": "6/3452",
+"indi": true
+},
+{
+"eser": "istiab",
+"yer": "4/1913",
+"indi": true
+},
+{
+"eser": "usd",
+"yer": "6/265",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "8/119",
+"indi": true
+}
+]
+},
+"hayiz": {
+"2:222": [
+{
+"eser": "ebunuaymm",
+"yer": "4/1928",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "2/331",
+"indi": true
+}
+],
+"2:223": [
+{
+"eser": "hasais",
+"yer": "2/366",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "10/362",
+"indi": true
+}
+]
+},
+"bosama": {
+"2:229": [
+{
+"eser": "abdurrezzak",
+"yer": "no 11093",
+"indi": false
+},
+{
+"eser": "ibnebuseybe",
+"yer": "no 19215",
+"indi": false
+}
+]
+},
+"ibnomer": {
+"65:1": [
+{
+"eser": "abdurrezzak",
+"yer": "no 10960",
+"indi": false
+},
+{
+"eser": "ibnebuseybe",
+"yer": "no 17727",
+"indi": false
+},
+{
+"eser": "zad",
+"yer": "5/199",
+"indi": false
+}
+]
+},
+"avfmalik": {
+"65:2-3": [
+{
+"eser": "beyhaki",
+"yer": "6/106",
+"indi": false
+},
+{
+"eser": "usd",
+"yer": "4/265",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "3/11",
+"indi": true
+}
+]
+},
+"sadrebi": {
+"4:34": [
+{
+"eser": "isabe",
+"yer": "8/39",
+"indi": true
+}
+]
+},
+"zorlamiras": {
+"4:19": [
+{
+"eser": "muhabber",
+"yer": "1/327",
+"indi": true
+},
+{
+"eser": "usd",
+"yer": "5/257",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "7/335",
+"indi": true
+}
+],
+"4:22": [
+{
+"eser": "muhabber",
+"yer": "1/327",
+"indi": true
+},
+{
+"eser": "istiab",
+"yer": "4/1735",
+"indi": false
+},
+{
+"eser": "usd",
+"yer": "5/257",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "4/390",
+"indi": true
+},
+{
+"eser": "isabe",
+"yer": "7/335",
+"indi": true
+}
+]
+},
+"misafir": {
+"59:9": [
+{
+"eser": "ibnebuseybe",
+"yer": "no 34705",
+"indi": true
+},
+{
+"eser": "menakib",
+"yer": "1/347",
+"indi": false
+},
+{
+"eser": "isabe",
+"yer": "7/402",
+"indi": false
+}
+]
+},
+"infak": {
+"3:92": [
+{
+"eser": "isabe",
+"yer": "2/608",
+"indi": true
+},
+{
+"eser": "semhudi",
+"yer": "3/132",
+"indi": true
+},
+{
+"eser": "sami",
+"yer": "7/226",
+"indi": true
+},
+{
+"eser": "halebi",
+"yer": "2/621",
+"indi": true
+}
+]
+},
+"kotuhurma": {
+"2:267": [
+{
+"eser": "ibnebuseybe",
+"yer": "no 10784",
+"indi": true
+},
+{
+"eser": "fesevi",
+"yer": "1/376",
+"indi": true
+}
+]
+},
+"insandan": {
+"76:8-9": [
+{
+"eser": "ibnebuseybe",
+"yer": "no 10401",
+"indi": false
+},
+{
+"eser": "belazuri",
+"yer": "7/381",
+"indi": false
+},
+{
+"eser": "irsad",
+"yer": "1/178",
+"indi": true
+},
+{
+"eser": "menakib",
+"yer": "3/149",
+"indi": false
+},
+{
+"eser": "usd",
+"yer": "6/236",
+"indi": false
+},
+{
+"eser": "zad",
+"yer": "5/445",
+"indi": false
+},
+{
+"eser": "bidaye",
+"yer": "8/294",
+"indi": false
+}
+]
+},
+"necva": {
+"58:12-13": [
+{
+"eser": "ibnebuseybe",
+"yer": "no 32125",
+"indi": false
+},
+{
+"eser": "menakib",
+"yer": "1/346",
+"indi": true
+},
+{
+"eser": "hasais",
+"yer": "2/341",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "10/312",
+"indi": false
+}
+]
+},
+"meclis": {
+"58:11": [
+{
+"eser": "halebi",
+"yer": "2/470",
+"indi": true
+}
+]
+},
+"selamlama": {
+"2:104": [
+{
+"eser": "ebunuaym",
+"yer": "s. 44",
+"indi": false
+},
+{
+"eser": "cunainfi",
+"yer": "2/467",
+"indi": false
+},
+{
+"eser": "sami",
+"yer": "12/21",
+"indi": false
+},
+{
+"eser": "halebi",
+"yer": "2/337",
+"indi": true
+}
+],
+"4:46": [
+{
+"eser": "ibnhisam",
+"yer": "1/560",
+"indi": true
+},
+{
+"eser": "suheyli",
+"yer": "4/364",
+"indi": true
+},
+{
+"eser": "nuveyri",
+"yer": "16/383",
+"indi": true
+}
+]
+},
+"kitaplilar": {
+"4:123-125": [
+{
+"eser": "belazuri",
+"yer": "8/406",
+"indi": false
+},
+{
+"eser": "usd",
+"yer": "5/444",
+"indi": true
+}
+]
+},
+"buyu": {
+"113:1-5": [
+{
+"eser": "hasais",
+"yer": "2/169",
+"indi": true
+}
+],
+"114:1-6": [
+{
+"eser": "hasais",
+"yer": "2/169",
+"indi": true
+}
+]
+}
+}
+}
