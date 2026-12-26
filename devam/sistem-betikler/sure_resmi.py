@@ -64,6 +64,7 @@ NE={
 "O-hac-sorusu":"Hac buyruğu gelince bir kişi üç kez 'Her yıl mı?' diye sordu. Yılı verilmez.",
 "O-sad-annesi":"Sa'd b. Ebû Vakkās'ın annesi, oğlu İslam'dan dönsün diye yemeyi içmeyi bıraktı. Yılı verilmez.",
 "O-nadr-oykuleri":"Nadr b. Hâris, Kur'an'a karşı Kureyş'e İran öyküleri anlatıyordu. Yılı verilmez.",
+"O-bizans-zaferi":"Bizans, Sâsânîlere karşı saldırıya geçti ve savaşı kazandı (622-629).",
 "O-ali-duasi":"Peygamber'in, Mûsâ'nın sözleriyle Ali'nin yardımcısı olması için dua ettiği anlatılır; yılı verilmez, bilinen yolları zayıftır.",
 "O-utbe":"Kureyş, Utbe b. Rebîa'yı Peygamber'le konuşmaya gönderdi; Utbe ona mal ve önderlik önerdi, Peygamber Kur'an okudu.",
 "O-isra":"Peygamber gece yolculuğunu ve göğe yükselişini anlattı, Mekkeliler alay etti.",
