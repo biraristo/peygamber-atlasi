@@ -1,6 +1,6 @@
 # Devam notu: kıssa verisi (veri kolu)
 
-Son güncelleme: 26 Aralık 2026, 08.33 (UTC), hesap değişmeden önceki son kayıt. Bu notu okuyan yeni oturum işe buradan devam edebilir.
+Son güncelleme: 26 Aralık 2026, komşu rivayetler eklendi. Bu notu okuyan yeni oturum işe buradan devam edebilir.
 
 ## Bu kol ne yapar?
 
@@ -8,15 +8,28 @@ Kur'an'daki bütün peygamber kıssalarının ve göndermelerinin tam dökümün
 
 ## Bitenler
 
-- 439 parça, 3.081 tanık, 139 rivayet, 7.030 "arandı" kaydı. Dosyalar: `sistem/veri/*.veri.csv`, ek listeler `veri/*.csv`.
+- 439 parça, 3.225 tanık, 201 rivayet, 7.135 "arandı" kaydı. Dosyalar: `sistem/veri/*.veri.csv`, ek listeler `veri/*.csv`.
 - **Derveze'nin tefsiri** (*et-Tefsîrü'l-hadîs*, kaynak `derveze-hadis`, kısa kod `DZ`): kıssa geçen bölümler okundu ve işlendi. 439 parçanın hepsinde Derveze'den ya tanık ya da "bulunamadı" satırı var. Mukaddimenin kıssa ve sıralama bulguları da kayda geçti. Baştan sona okunmayan iki bölüm aşağıda.
-- 23 rivayetin sahihlik hükmü Mevsûa'nın dipnotlarından tamamlandı. Rivayet hükümleri: 30 sahih, 8 hasen, 16 zayıf, 19 ihtilaflı, 66 hüküm bulunamadı.
+- 23 rivayetin sahihlik hükmü Mevsûa'nın dipnotlarından tamamlandı. Rivayet hükümleri: 37 sahih, 10 hasen, 25 zayıf, 30 ihtilaflı, 99 hüküm bulunamadı.
+- **206 komşu rivayet okundu** (kıssaların 2 ayet öncesi, 3 ayet sonrası). 62 yeni rivayet (`R-komsu-0001…0062`) ve 144 tanık (`T-komsu-0001…0144`) yazıldı. 206 yerin hepsinin sonucu: `veri/komsu-rivayet-okumasi.csv` (69 kaydedildi, 17 zaten kayıtlıydı, 70 yeni bilgi vermiyor, 50 kıssayla ilgisiz). Kısa rivayetler tam okundu. Çok uzunların önce başı ve sonu okundu; bunlardan kayda girenlerin metni tam okundu, girmeyenlerin ortası okunmadı.
 
 ## Yarım kalan
 
 1. **Baştan sona okunmayan iki Derveze bölümü:** 7:138-162 (s. 464-517, Tevrat ile İncil üzerine uzun ara yazı) ve 9:29-35 (s. 403-415, cizye hükümleri). Kıssayla ilgili kısımları okundu, ama bu yüzden "bölüm okundu" işareti taşımazlar.
-2. **206 komşu rivayet okunmadı:** kıssaların 2 ayet öncesi ile 3 ayet sonrasında Mevsûa'nın iniş rivayeti verdiği yerler. Liste: `veri/calisma/veri/komsu_nuzul_206.txt`. Bir ayet için okuma: `python3 betik/mvnuz.py "2 76 Arapça-anahtar"`.
+2. **Komşu rivayetlerin kaynağı tek kitap:** hepsi Mevsûa'dan okundu. 33 rivayetin sahihlik hükmü orada görülmedi, öteki kaynaklarda aranmadı.
 3. **İsteğe bağlı:** Süyûtî, *el-İtkān* 6/2336'da İbn İshak ile Muhammed b. Ebû Muhammed yolunu bütünüyle "iyi yol, isnadı hasen" sayar (Mevsûa dipnotları: 2:99, 2:100, 5:18, 5:19, 9:74). Bu yoldan gelen yaklaşık dokuz rivayetin `hukmu_veren` alanına eklenebilir. Bu bilgi yöntem kolundan geldi, burada doğrulanmadı.
+
+## Komşu rivayetlerden öne çıkanlar
+
+Komşu ayetin rivayeti kıssanın iniş sebebi değildir. Bu yüzden çoğu `kosul` tanığıdır. Bağ tablosu değiştirilmedi, aşağıdakiler yöntem koluna bildirilir.
+
+- **Mâide 11-13 (Mûsâ):** İkrime, Nadîroğulları'nın öldürme planı üzerine 5:11'den 5:13'e kadar indiğini söyler. Önceki kayıt bu ilişkiyi yalnız tefsir yorumu olarak biliyordu. Rivayet mürseldir.
+- **Kasas 51-54 (Mûsâ):** Rifâa el-Kurazî "On kişiden biriyim" der (hasen). Bölümün son ayetini kapsar, ama Medine'yi düşündürür.
+- **Bakara 142 (İbrâhim):** Yahudi önderler "İbrâhim'in milletinden olduğunu söylüyorsun, seni kıblenden ne çevirdi?" der (ihtilaflı zincir). 135-141'in ardındaki ayettir.
+- **Âl-i İmrân 187 (Mûsâ, Îsâ):** İbn Abbas 187 ile 188'i birlikte Kitap ehline bağlar (Buhârî, Müslim). Ebû Saîd 188'i ikiyüzlülere bağlar (Buhârî, Müslim).
+- **Tevbe 28-29 (Üzeyr, Îsâ):** Ebû Hüreyre ile Mücâhid hemen önündeki ayetleri 9. yıla koyar.
+- **İsrâ 73 (Nûh):** Kureyş'in "Ayak takımını kov" isteği için yeni bir kök (Cübeyr b. Nüfeyr). Aynı ayet için rakip anlatılar var, hükmü bulunamadı.
+- **Nahl 126 (İbrâhim, Mûsâ):** Surenin son üç ayeti Medine'ye konur, 120-124 Mekke'de kalır.
 
 ## Derveze'den öne çıkanlar
 
@@ -37,16 +50,17 @@ Hepsi `taniklar.veri.csv` içinde, alıntısıyla. "Döngüsel" sözü, tarihi y
 
 ## Sıradaki adım
 
-Son denetim 26 Aralık 08.33, 0 hata: yöntem kolu yeni Nûh tanıkları ekledikçe `kayit.py` yeniden çalıştırılmalı, yoksa "bulunamadı" satırları hata verir.
+Son denetim 26 Aralık, 0 hata: yöntem kolu yeni Nûh tanıkları ekledikçe `kayit.py` yeniden çalıştırılmalı, yoksa "bulunamadı" satırları hata verir.
 
-1. 206 komşu rivayeti oku, ilgili olanları kaydet (hiç başlanmadı).
-2. İstenirse 7:138-162 ile 9:29-35'in kalan sayfalarını bitir. Kalan sayfalar kıssayla doğrudan ilgili görünmüyor.
-3. `kayit.py`, `yaz_pasaj.py`, `durum.py` ve denetimi çalıştır, bu notu güncelle.
-4. Yöntem koluna Derveze'nin bittiğini ve "Derveze'den öne çıkanlar" listesini bildir (henüz bildirilmedi).
+**`kayit.py` şu an yeniden çalışmıyor.** `02-kissa.txt` cümle numaralarıyla kayıt tutar. Bu numaralar `cikti/ozet/` dosyalarına bağlıdır, o dosyalar da depoda yok. Varsayılan sınırla yeniden üretilince numaralar tutmuyor (`KeyError: 12`, satır 117); ilk üretimde kullanılan sınırlar kayıtlı değil. Hiçbir şey yazmadan durur, veri bozulmaz. Yeni kayıt için uzun biçimli bir dosya aç ve yalnız onu ekle: `python3 betik/csv_ekle.py veri/kayit/05-komsu.txt`. Eski satırlara ve numaralara dokunmaz. Yalnız kendi tanıklarının "arandı" satırlarını düzeltir, başka kolun eklediklerini düzeltmez.
+
+1. İstenirse 7:138-162 ile 9:29-35'in kalan sayfalarını bitir. Kalan sayfalar kıssayla doğrudan ilgili görünmüyor.
+2. Yeni kayıtları `csv_ekle.py` ile ekle, denetimi çalıştır, bu notu güncelle.
+3. Yöntem koluna Derveze'nin bittiğini ve "Derveze'den öne çıkanlar" listesini bildir (henüz bildirilmedi).
 
 ## Yeniden kurma
 
-Çalışma dosyaları `veri/calisma/` içindedir (aynısı `peygamber-verisi-calisma.tgz`). Betikler `/home/user/w` yolunu bekler: içeriği oraya aç, ya da betiklerdeki `/home/user/w` yolunu değiştir. Betikler `/mnt/project-files` altına yazar; depoda çalışırken bu yolu da depo klasörüne çevir.
+Çalışma dosyaları `veri/calisma/` içindedir (`peygamber-verisi-calisma.tgz` bunun 26 Aralık 08.36 kopyasıdır; `05-komsu.txt` ile `csv_ekle.py` onda yok). Betikler `/home/user/w` yolunu bekler: içeriği oraya aç, ya da betiklerdeki `/home/user/w` yolunu değiştir. Betikler `/mnt/project-files` altına yazar; depoda çalışırken bu yolu da depo klasörüne çevir.
 
 Tefsir metinleri büyük ve telifli oldukları için konmadı. Yeniden indirmek için:
 
