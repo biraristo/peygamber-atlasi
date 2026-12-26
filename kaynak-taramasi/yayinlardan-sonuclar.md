@@ -8,7 +8,7 @@ Bu soru yeni değil. Klasik müfessirler ve modern araştırmacılar yüzyıllar
 2. **Hangi olay üzerine indiğinde ayrılıyorlar.** Belli bir yıl ya da olay verenlerin çoğu bunu kıssanın içeriğinden çıkarıyor.
 3. **En güçlü kanıt olay benzerliği değil, sözdür.** Kıssadaki kişinin sözü Mekkelilere cevap gibi duruyorsa ya da aynı surede Peygamber'e söylenen söze uyuyorsa bağ sağlamdır.
 4. **Alanın temel eserleri de aynı hataya düşüyor.** Snouck Hurgronje ile Nöldeke-Schwally, Mekke surelerindeki bazı İbrâhim ayetlerini içeriğine bakarak Medine'ye taşır. Speyer bunlardan birine itiraz eder.
-5. **Kıssalar aynı güçte değil.** Âdem, Sâlih ve Hûd'da bağ metinden okunuyor. Şuayb ile Lût'ta tehdit sözleri bütün elçiler için ortak bir kalıp. Süleymân'da klasik müfessirler bile bire bir benzerliğe itiraz ediyor.
+5. **Kıssalar aynı güçte değil.** Âdem, Sâlih ve Hûd'da bağ metinden okunuyor. Şuayb ile Lût'ta tehdit sözleri bütün elçiler için ortak bir kalıp. Süleymân'da klasik müfessirler bile bire bir benzerliğe itiraz ediyor. Yûnus ile Eyyûb'da bağ güçlü, çünkü sabır buyruğu aynı surede. İdrîs'te bağ kuracak bir kıssa yok, Lokmân'da ise olay değil öğüt var.
 
 ## Kıssa kıssa
 
@@ -140,6 +140,73 @@ Bu soru yeni değil. Klasik müfessirler ve modern araştırmacılar yüzyıllar
 
 **Sonuç:** En sağlam yer Bakara 102, çünkü rivayet ile ayet aynı tartışmayı gösteriyor. Mekke surelerinde kıssa Peygamber'e benzetme değil, güç sahibinin nasıl davranması gerektiğine örnektir. Bizans-Sâsânî eşlemesi tek kökten gelen modern bir yorumdur.
 
+### Yûnus
+
+| | Ne diyorlar? | Neye dayanıyorlar? |
+|---|---|---|
+| **Klasik** | Kalem'de Peygamber'e "sabret, balık sahibi gibi olma" denir (İbn Kesîr, İbn Âşûr, 68:48-50). Sâffât'ta avutma ve uyarı (Râzî, İbn Âşûr). Yûnus 98 Mekkelileri vakit geçmeden inanmaya özendirir (İbn Âşûr, Derveze) | Buyruk ayetin içinde |
+| **Modern** | Halkı "mecnun" derken Peygamber'e cesaret verir (Speyer 1931, s. 413-414). Kaçınılacak örnektir, ama Allah'ın elçisini bırakmadığını da gösterir (Corpus Coranicum, sure 68) | Suçlama surenin başında da sonunda da geçer |
+| **Olay arayanlar** | Zemahşerî, Uhud'da kaçanlara ya da Sakîf'e beddua isteğini anan sözleri aktarır (68:48). "Rabbinin hükmü" hicret emri de olabilir (Doğan, s. 134) | Söz ve olasılık. İki olay da Mekke dönemi tarihiyle bağdaşmaz ya da belirsizdir |
+| **Tarih** | Sıralamaların çoğu Kalem'i en erken surelere koyar. İbn Abbas ve Katâde'ye bağlanan bir görüş 68:48-50'yi Medine'ye verir (Doğan, s. 122). Derveze bundan kuşkuludur | Sıralama ve rivayet; Derveze ayetlerin sureyle uyumuna bakar |
+
+**Sonuç:** Bütün kıssalar içinde en güçlü bağlardan biri, çünkü Peygamber'e doğrudan "onun gibi olma" deniyor. Anlatım zamanla değişiyor: Kalem'de sakındırma, Sâffât'ta büyük bir şehre gönderilen elçi, Enbiyâ'da duası kabul edilen kul, Yûnus suresinde kurtulan kavim. Belli bir olay kanıtlanamıyor.
+
+### Eyyûb
+
+| | Ne diyorlar? | Neye dayanıyorlar? |
+|---|---|---|
+| **Klasik** | Kavminin akılsızlığına sabret, ondan çok sınanan olmadı (Râzî, 38:41). Dâvûd'dan sonra eziyete sabrın ikinci örneği (İbn Âşûr, 38:41). Enbiyâ'da müminlere de sabır örneği (Kāsımî, 21:83) | 38:17'deki "söylediklerine sabret" buyruğu |
+| **Modern** | Hak etmediği acıya katlanmasıyla Muhammed'e örnektir. Eyyûb'un sabrı izlenir, Yûnus'un acelesinden kaçınılır (Cuciniello 2025, s. 30-33). Sâd'da ayrıca tövbeyle dönen kuldur (Speyer, s. 414) | Sabır buyrukları ve surede yinelenen söz |
+| **Sınır** | Doğrudan bu bağı inceleyen Cuciniello bile hüzün yılı, Tâif ya da boykot gibi bir olay göstermez | Makalenin ilgili bölümü |
+| **Tarih** | Sâd'ın yılı tartışmalı (Dâvûd bölümüne bakın). Enbiyâ, Sâd'dan sonradır ve onun anlatımını kısaltır (Corpus Coranicum, sure 21) | Göreli sıra |
+
+**Sonuç:** Sabır bağında klasik ile modern görüş birleşiyor, kayıtlarda karşı çıkan görülmedi. Eyyûb'un hastalığını ya da aile kaybını Peygamber'in hayatındaki belli bir kayba eşlemek için rivayet görülmedi.
+
+### Zekeriyyâ ile Yahyâ
+
+| | Ne diyorlar? | Neye dayanıyorlar? |
+|---|---|---|
+| **Klasik, Mekke** | Meryem suresinde Îsâ'nın doğumuna hazırlıktır (Derveze, 19:1-15). Sure, Yahudilerin Meryem hakkındaki sözüne cevaptır (İbn Âşûr, sure girişi). Enbiyâ'da kurtuluş müjdesi (Derveze) ve dirilişe kanıt (Bikāî, 21:89) | Kıssaların sırası ve surenin konusu |
+| **Klasik, Medine** | Âl-i İmrân'ın bu bölümü çoğunluğa göre Necran heyetiyle ilgilidir (İbn Kesîr, Derveze, 3:33-64) | Sebep rivayeti |
+| **Modern** | Mekke'de tek tek anılan kişiler Medine'de tek aile, İmrân ailesi olur (Grimme 1895, s. 92). Enbiyâ'da bütün kıssalar "dua etti, duası kabul edildi" düzenine girer (Corpus Coranicum, sure 21) | Surelerin sırası ve yinelenen sözler |
+| **Tarih** | Meryem suresi için Habeşistan, Âl-i İmrân için Necran heyeti rivayeti. Derveze Enbiyâ'yı Hatice'nin öldüğü yıllara koyar; kurtuluş müjdesini o baskıya bağlar (21:91) | İlk ikisi rivayet. Derveze'ninki kendi tahminidir; Enbiyâ'daki Eyyûb ve Yûnus için de geçerlidir |
+
+**Sonuç:** Bu kıssanın kendi başına bir olaya bağlandığı görülmedi. Dönemini Îsâ ve Meryem kıssasından alıyor. Mekke'de umut ve dua, Medine'de Hristiyanlarla konuşma öne çıkıyor.
+
+### İlyâs
+
+| | Ne diyorlar? | Neye dayanıyorlar? |
+|---|---|---|
+| **Klasik** | Elçiye teselli, Kureyş'e öğüt. Kavminin dünyadaki cezası anlatılmaz; bu, "bu zafer ne zaman?" diyenlere karşılıktır (İbn Âşûr, 37:123-132) | Kıssanın anlatmadığı şey |
+| **Modern** | Çoğu onu yalancı sayar, birkaçı inanır; Muhammed'in Mekke'deki durumu da budur (Grimme, s. 92). Puta karşı "Rabbiniz ve atalarınızın Rabbi" sözü, tebliğ edenin o günkü durumuna uyar (Corpus Coranicum, sure 37) | Benzerlik; 37:124-126'nın sözü |
+| **Karşı çıkan** | 37:130'daki sözü "Muhammed ailesi" diye okumak tutmaz (Âlûsî) | Dizinin bağlamı |
+| **Tarih** | Sâffât, Mekke'nin orta yılları | Sıralama |
+
+**Sonuç:** Bağ orta güçte. Atalardan kalma puta karşı çıkma ortak, ama bu bütün elçilerde var. İlyâs'a özgü bir olay ya da rivayet görülmedi. Elyesa' yalnız listelerde anılır.
+
+### İdrîs
+
+| | Ne diyorlar? | Neye dayanıyorlar? |
+|---|---|---|
+| **Klasik** | Peygamber'i destekler (Bikāî, 19:56). Îsâ'yı öteki peygamberlerin sırasına koyan listenin parçasıdır (Derveze, 19:41-58) | Surenin düzeni |
+| **Modern** | Kim olduğu çözülmemiştir (Corpus Coranicum, sure 19). Peygamber adını Hristiyanlardan duymuş olmalı (Speyer, s. 417). "Yüce yer" göğe çıkmak değil, yüksek derece de olabilir (Grimme, s. 92) | Adın kökeni; benzer ayetler |
+| **Tarih** | İki yerde de Mekke; Mekke'nin sonundaki listede (6:83-86) yoktur (Horovitz, s. 37) | Sıralama |
+
+**Sonuç:** Kıssa yok, iki kısa anma var. Onu Peygamber'in hayatındaki bir olaya bağlayan çalışma taramada görülmedi. "Yüce yer" sözünü miraca bağlamak için de tarih dayanağı bulunmadı. Zülkifl için durum aynıdır: kim olduğu tartışmalı, yalnız sabredenler arasında anılır.
+
+### Lokmân
+
+| | Ne diyorlar? | Neye dayanıyorlar? |
+|---|---|---|
+| **Klasik** | Kureyş, Lokmân'ın oğluyla kıssasını sordu (Ebû Hayyân, 31:1-11). Nadr b. Hâris'in boş sözlerine karşı bilge örneği (İbn Âşûr, 31:12). Büyüklenen inkârcıların huylarını kötüler (Derveze, 31:12-19) | Sebep rivayeti; surenin 6. ayeti; öğütlerin içeriği |
+| **Ana baba ayetleri** | 31:14-15, Sa'd b. Ebû Vakkās'ın annesi yüzünden indi (Taberî). İbn Âşûr karşı çıkar: o olay Ankebût'taki ayete uyar | Rivayet ve ayetlerin karşılaştırılması |
+| **Modern** | Lokmân kıssa kahramanı değil, öğüt veren kişidir. Güncel duruma yönelen yer 31:14-15'tir (Horovitz 1926, s. 45). Bilge Lokmân'ı İslam öncesi şairler de tanır (s. 134) | Konuşanın değişmesi; eski şiir |
+| **Mekke'de bilinmesi** | Peygamber Mekke'de Süveyd b. Sâmit'i İslam'a çağırınca o, "Lokmân'ın yazıları bende" dedi (İbn Âşûr, 31:12; Derveze, 31:12-19) | Siyer rivayeti |
+| **Karşı çıkan** | Siretle doğrudan bir bağ bulunamadı (Demirci 2023, s. 98) | Rivayet taraması |
+| **Tarih** | Nöldeke-Schwally (s. 157): 31:14-15 olasılıkla Medine'den, bölümün tamamı da sonradan konmuş olabilir | Yalnız içerik, rivayet yok |
+
+**Sonuç:** İlk dinleyenler bu adı tanıyordu: hem eski şiir hem Süveyd rivayeti bunu gösteriyor. Kureyş'in sorduğu rivayeti bununla uyumlu, ama bu onu kanıtlamaz. Karşılaştırılacak bir olay olmadığı için benzerlik kurulamaz. Genç Müslümanların müşrik ana babalarıyla yaşadığı gerilim bağı akla yakın, ama rivayetin hangi ayete ait olduğu tartışmalı.
+
 ## Projeye önerilen
 
 - Bağ notu verirken önce söz eşleşmesine bakılmalı, olay benzerliği ikinci sırada kalmalı.
@@ -151,11 +218,14 @@ Bu soru yeni değil. Klasik müfessirler ve modern araştırmacılar yüzyıllar
 - Kovma ve taşlama tehditleri bütün elçilerde ortak. Bunlar tek başına bir olaya kanıt sayılmamalı.
 - Süleymân için "Peygamber'in benzeri" denmemeli, İbn Atıyye ile İbn Âşûr'un itirazı yazılmalı.
 - Hirschfeld'in açıklaması (kıssayı bilmek mucizedir) teselli ve uyarının yanında üçüncü amaç olarak gösterilebilir.
+- Yûnus'ta Uhud ve Sakîf sözleri, Kalem'in Mekke tarihiyle çeliştiği için ayrı ve düşük güvenle yazılmalı.
+- İdrîs ve Zülkifl için olay bağı aranmamalı, "kısa anma" denmeli.
+- Lokmân'da 31:14-15 ile öteki öğütler ayrı tarihlenmeli. Sa'd b. Ebû Vakkās rivayetinin Ankebût 8 için de anlatıldığı yazılmalı.
 
 ## Ne kadar okundu?
 
 - **Asıl metinden, ilgili sayfalar:** Nöldeke-Schwally I, Horovitz, Speyer, Snouck Hurgronje, Grimme II, Hirschfeld 1902, Bell 1926, Neuwirth 2014, Campanini, Zellentin, Rizk, Cuciniello; Topal ile Demirci'nin sonuç bölümleri. Hiçbirinin tamamı okunmadı.
-- **Araç özetiyle:** Akbar, Abdel Haleem, Geagea (sonu okunmadı), Mevdûdî'nin yedi sure girişi, Neuwirth - Hartwig (Bakara bölümü görülemedi), *Qur'an Seminar*'ın beş bölümü, Ali ve ötekiler. Bunlardan birebir alıntı alınmadı.
+- **Araç özetiyle:** Akbar, Abdel Haleem, Geagea (sonu okunmadı), Mevdûdî'nin on sure girişi, Cuciniello'nun Eyyûb makalesi, Vorpahl, Rad ve arkadaşları, Neuwirth - Hartwig (Bakara bölümü görülemedi), *Qur'an Seminar*'ın beş bölümü, Ali ve ötekiler. Bunlardan birebir alıntı alınmadı.
 - **Klasik tefsirler:** Projede kayıtlı tanıklardan alındı (`sistem/veri/taniklar.veri.csv` ve `taniklar.sistem.csv`).
 - Eski Almanca eserlerde ayet numaraları birkaç sayı kayabilir. Yukarıda bugünkü numaralar yazıldı.
 - Eski eserler peygamberliğe dışarıdan bakar ve Kur'an'ı Muhammed'in sözü sayar. Alıntılarda bu dil değiştirilmedi.
@@ -177,6 +247,9 @@ Bu soru yeni değil. Klasik müfessirler ve modern araştırmacılar yüzyıllar
 | Angelika Neuwirth, "Negotiating Justice" (2000) | Âdem kıssalarının sırası | Okunmadı; yazarın 2021 makalesi okundu |
 | Jillian Stinchcomb, "The Queen of Sheba in the Qur'ān and Late Antique Midrash" (2021) | Süleymân ve Sebe' | Ücretli |
 | "You Pass by Them in the Morning and in the Night: Lot, Laykah, and the Levantine Qur'an" | Lût ve Şuayb | Yalnız adı görüldü |
+| Hannelies Koloska'nın Yûnus incelemesi (2015) | Yûnus ve Hristiyan geleneği | Okunmadı; Corpus Coranicum ile Rad ve arkadaşlarının aktarımıyla biliniyor |
+| A. H. Johns'un Eyyûb makaleleri (1999, 2003) | Eyyûb için temel çalışma | Okunmadı; Cuciniello'nun aktarımıyla biliniyor |
+| "Transformations in Early Muslim Prophetology… Jonah and the Ninevites" (JQS 22/2, 2020) | Yûnus anlatımının değişimi | Yalnız künyesi görüldü |
 | Mahmut Ay, *Kur'an Kıssalarını Siret Bağlamında Okumak* (2019) | Türkçedeki en kapsamlı kitap | Ücretli |
 | Küçükvar (Nûh), Soylu ve Kocaer (İbrâhim), Faydalı (Meryem) tezleri | Doğrudan bu konu | YÖK sitesi buradan dosyayı vermedi; yalnız özetleri biliniyor |
 
@@ -203,3 +276,6 @@ Bu soru yeni değil. Klasik müfessirler ve modern araştırmacılar yüzyıllar
 - *Qur'an Seminar Commentary*: https://www.degruyterbrill.com/document/doi/10.1515/9783110445909/html
 - Ali ve ötekiler (Lût): https://jurnalsuhuf.kemenag.go.id/suhuf/article/download/1026/311
 - Corpus Coranicum: https://corpuscoranicum.de
+- Cuciniello, Eyyûb: https://static.fscire.it/d0/1a/paop_3-1_2025_1cuciniello.pdf
+- Vorpahl, Yûnus: https://publishup.uni-potsdam.de/opus4-ubp/files/9960/pardes22_31-48.pdf
+- Rad ve arkadaşları, Yûnus: https://jcis.ut.ac.ir/article_104621_31f7b583673a697ab5b7bb649ce306e1.pdf
