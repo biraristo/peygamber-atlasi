@@ -7,7 +7,7 @@ def y(*a): return ["T-yayin-%04d"%n for n in a]
 def k(*a): return ["T-komsu-%04d"%n for n in a]
 # bölüm | muhatap | koşul ya da olay | destek | karşı
 EK=[
-("068-048-050-yunus",P,"",y(119),[]),("073-015-016-musa",K,"",y(122),[]),("079-015-026-musa",P,"",y(123),[]),
+("068-048-050-yunus",P,"",y(119,204,208),[]),("037-123-132-ilyas",P,"",y(214,217),[]),("031-012-019-lokman",I,"O-sad-annesi",[],y(213)),("073-015-016-musa",K,"",y(122),[]),("079-015-026-musa",P,"",y(123),[]),
 ("087-018-019-ibrahim",K,"",y(126),[]),("087-018-019-musa",K,"",y(126),[]),("089-010-014-musa",K,"",y(128),[]),("089-006-008-hud",K,"",y(128),[]),
 ("091-011-015-salih",K,"",y(187),[]),("017-101-104-musa",P,"",y(134),[]),
 ("019-016-040-isa",K,"",y(142),[]),("019-016-040-isa",P,"",[],y(141)),("019-016-040-isa",I,"KS-habes",[],y(162,183)),
@@ -47,6 +47,7 @@ GEREKCE=[("BG-isa-0054",*TB),("BG-uzeyr-0006",*TB),
 ("BG-davud-0024",""," Nöldeke ile Schwally rivayetin ayetin sözlerinden çıkarıldığını düşünür."),
 ("BG-ibrahim-0059",""," Süyûtî'nin aktardığı bir başka anlatı sözü yollara dikilen Kureyşlilere verir."),
 ("BG-ibrahim-0034",""," Süyûtî'de İbn Abbas'a ulaşan ayrı bir yol daha vardır, o da zayıftır."),
+("BG-lokman-0003",""," Nöldeke ile Schwally 14-15. ayetleri içeriğine bakıp Medine'ye verir; bu da Mekke'deki olayla bağı zayıflatır, ama rivayet göstermezler."),
 ("BG-musa-0180",""," Bir başka anlatı sözü Mekke'de geçirir."),
 ]
 def oku(a):
