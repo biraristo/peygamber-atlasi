@@ -400,8 +400,8 @@ R|R-kissa-0037|Sahabeden bir grup "Allah'a en sevgili işi bilsek yapardık" ded
 R|R-kissa-0038|Medine Yahudileri Peygamber için Hayberlilere yazdı; "Biz İbrâhim'in soyundanız, peygamberlik ne zaman Araplarda oldu?" cevabı geldi, 62:6 indi|IA@62:5@أن يهود المدينة لما ظهر رسول الله ﷺ خاطبوا يهود خيبر في أمره|Belirsiz (İbn Atıyye "rivayet edildi" diyor)|belirsiz|senetsiz|hukum-bulunamadi||olay-uzerine-indi||İbn Âşûr sureyi Hayber yılına koyar|uyumlu|yok
 =66:11-11
 Ç|Önünde Peygamber'in iki eşine "Tövbe ederseniz…" uyarısı (1-5), inkârcılara ve ikiyüzlülere karşı savaşma buyruğu (9) ve hainlik eden iki kadın, Nûh ile Lût'un karıları vardır (10). Ardında İmrân kızı Meryem örneği gelir ve sure biter (12).
-1#zm66@adsiz:وفي طي هذين التمثيلين تعريض بأمي المؤمنين المذكورتين في أول السورة|b+|Bu iki örneğin içinde, surenin başında anılan iki mümin annesine (Âişe ve Hafsa) dokundurma var|Zemahşerî'nin sözü; Ebû Hayyân aktarıyor
-T|066-011-011-musa|bag|AS|66:10|adiyla|kendi|karsi-cikar|وفي هذا بعد لأن النص أنه للكفار يبعد هذا|İbn Atıyye: Bu uzak bir yorumdur; metin örneğin inkârcılar için olduğunu söylüyor, bu da onu uzaklaştırır|10. ayet; İbn Âşûr karşı çıkıyor: dokundurma açık sözle çelişmez
+1#zm66<T-sistem-0132@adsiz:وفي طي هذين التمثيلين تعريض بأمي المؤمنين المذكورتين في أول السورة|b+|Bu iki örneğin içinde, surenin başında anılan iki mümin annesine (Âişe ve Hafsa) dokundurma var|Zemahşerî'nin sözü; Ebû Hayyân aktarıyor
+T|066-011-011-musa|bag|AS|66:10|adiyla|T-okuma-0065|karsi-cikar|وفي هذا بعد لأن النص أنه للكفار يبعد هذا|İbn Atıyye: Bu uzak bir yorumdur; metin örneğin inkârcılar için olduğunu söylüyor, bu da onu uzaklaştırır|10. ayet; İbn Âşûr karşı çıkıyor: dokundurma açık sözle çelişmez
 2@kendi:تسلية للأرامل وتطييبا لقلوبهن|b~|Kocası olanla olmayanı birlikte anması, dullara teselli ve gönül almadır|
 4:فكذلك كفار مكة، وإن كانوا أقرباء النبي ﷺ، لا ينفعهم صلاح النبي ﷺ|b~|Mekkeli inkârcılar da Peygamber'in akrabası olsalar bile onun iyiliği onlara yaramaz|10 için; Semerkandî
 =69:9-10

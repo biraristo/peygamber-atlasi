@@ -156,6 +156,8 @@ Projede bu yol `ihtilafli` yazılır. Yalnız ona dayanan olay bağı ayakta kal
 
 ## 6. Tefsirler nasıl sayılır?
 
+3.2 güncellemesinde, asıl söze veya rivayete ulaşmayan aktarımlar bağımsız küme hesabından çıkarıldı. [İşleyiş ve örnekler](inceleme.md). Dokuzuncu bölümdeki ilk tur notlarını tarihsel kayıt olarak okuyun. Güncel sonuçlar için [araştırma denetimi](../../devam/arastirma-denetimi.md).
+
 On tefsirin aynı şeyi demesi on kanıt değildir, ama sıfır da değildir. Üç durum ayrılır:
 
 - **Aynı rivayeti aktarıyorlar:** Tek kök sayılır. Kökün gücü neyse hepsi o kadardır.
