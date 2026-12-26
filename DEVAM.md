@@ -69,7 +69,7 @@ Makale bir tefsiri aktarıyorsa önce `taniklar.veri.csv` içinde aynı ayet ve 
 
 ## Siyer ve tarih eserleri
 
-`kaynak-taramasi/siyer/` klasöründe 403 olay için 59 eserden kısmen okunmuş 1.423 söz var. Eserlerin ayrıldığı yerler ve ayet bağlarının bu eserlerdeki karşılığı da orada. Nasıl okunacağı `OKU.md` içinde. Kayıtlar `sistem/veri/` tablolarına aktarılmadı.
+`kaynak-taramasi/siyer/` klasöründe 403 olay için 61 eserden kısmen okunmuş 2.738 söz var. Eserlerin ayrıldığı yerler ve ayet bağlarının bu eserlerdeki karşılığı da orada. Nasıl okunacağı `OKU.md` içinde. Kayıtlar `sistem/veri/` tablolarına aktarılmadı.
 
 ## Kitap arayışı
 
