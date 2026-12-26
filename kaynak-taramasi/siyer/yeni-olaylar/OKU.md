@@ -1,6 +1,6 @@
 # Atlasta bulunmayan siyer olayları
 
-İlk parça: putların Mekke'ye gelişinden Mekke döneminin ortalarına kadar 45 olay.
+Hicret öncesi 45, hicret ve Bedir çevresi 40 olay. Kalanlar parça parça ekleniyor.
 
 | Dosya | İçinde ne var |
 |---|---|
