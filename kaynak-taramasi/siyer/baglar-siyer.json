@@ -1,5 +1,5 @@
 {
-"aciklama": "Olayın atlasta bağlandığı ayet, siyer ve tarih eserlerinde olayın anlatıldığı yerde geçiyor mu? Bilgisayar taramasıdır, okuma değildir. \"indi\": ayetten hemen önce bir iniş sözü (nezele, enzele) var. Listede olmayan bağ yok demek değildir, taranan yerde görülmedi demektir. Birbirinden aktaran eserler ayrı tanık sayılmaz.",
+"aciklama": "Olayın atlasta bağlandığı ayet, siyer ve tarih eserlerinde olayın anlatıldığı yerde geçiyor mu? Bilgisayar taramasıdır, okuma değildir. \"indi\": ayetten hemen önce bir iniş sözü (nezele, enzele) var. \"indi\": false olan yer iniş kanıtı değildir, ayet orada yalnız anılıyor. Listede olmayan bağ yok demek değildir, taranan yerde görülmedi demektir. Birbirinden aktaran eserler ayrı tanık sayılmaz.",
 "eserler": {
 "beyhaki": "Delâilü'n-nübüvve",
 "hasais": "el-Hasâisü'l-kübrâ",
@@ -198,7 +198,7 @@
 {
 "eser": "vefa",
 "yer": "1/112",
-"indi": false
+"indi": true
 },
 {
 "eser": "usd",
@@ -1319,7 +1319,7 @@
 {
 "eser": "belazuri",
 "yer": "10/28",
-"indi": false
+"indi": true
 },
 {
 "eser": "usd",
@@ -1357,7 +1357,7 @@
 {
 "eser": "belazuri",
 "yer": "1/156",
-"indi": false
+"indi": true
 },
 {
 "eser": "ebunuaymm",
@@ -1372,7 +1372,7 @@
 {
 "eser": "iktifa",
 "yer": "1/232",
-"indi": false
+"indi": true
 },
 {
 "eser": "bidaye",
@@ -2841,7 +2841,7 @@
 {
 "eser": "zehebi",
 "yer": "1/587",
-"indi": false
+"indi": true
 },
 {
 "eser": "bidaye",
@@ -2856,7 +2856,7 @@
 {
 "eser": "hamis",
 "yer": "1/303",
-"indi": false
+"indi": true
 }
 ]
 },
@@ -3026,7 +3026,7 @@
 {
 "eser": "beyhaki",
 "yer": "2/517",
-"indi": false
+"indi": true
 }
 ]
 },
@@ -4011,7 +4011,7 @@
 {
 "eser": "sami",
 "yer": "4/188",
-"indi": false
+"indi": true
 },
 {
 "eser": "hamis",
@@ -6224,7 +6224,7 @@
 {
 "eser": "beyhaki",
 "yer": "5/225",
-"indi": false
+"indi": true
 },
 {
 "eser": "ibnabdilber",
@@ -6259,7 +6259,7 @@
 {
 "eser": "nuveyri",
 "yer": "16/356",
-"indi": false
+"indi": true
 },
 {
 "eser": "seyyidunnas",
@@ -6313,7 +6313,7 @@
 {
 "eser": "istiab",
 "yer": "4/1717",
-"indi": false
+"indi": true
 },
 {
 "eser": "kivam",
@@ -6352,7 +6352,7 @@
 {
 "eser": "suheyli",
 "yer": "7/316",
-"indi": false
+"indi": true
 },
 {
 "eser": "zad",
@@ -6362,7 +6362,7 @@
 {
 "eser": "imta",
 "yer": "2/54",
-"indi": false
+"indi": true
 }
 ],
 "9:74": [
@@ -7342,7 +7342,7 @@
 {
 "eser": "kivam",
 "yer": "2/707",
-"indi": false
+"indi": true
 },
 {
 "eser": "zad",
