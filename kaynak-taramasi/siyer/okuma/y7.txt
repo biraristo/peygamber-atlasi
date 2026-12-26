@@ -1,0 +1,164 @@
+@uhud
+zehebi|İbn İshak|Okçu sayısını elli, Kureyş'i üç bin kişi ve iki yüz at diye verir. Peygamber iki zırh giymiş, sancağı Mus'ab b. Umeyr'e vermiştir.|
+@hendek
+ibnsad||Kabileleri tek tek sayıp toplamı on bin bulur, komutanın Ebû Süfyân olduğunu yazar. Hendek önerisi Selmân'dandır.|Saldıran: 10.000.
+yakubi||Hicretin altıncı yılına, elli beşinci ayına koyar. Her kabileye kazacağı bir bölüm verildiğini, hendeğe kapılar yapıldığını yazar.|Tarih: altıncı yıl.
+bed||Peygamber'in üç bin kişiyle çıktığını, kuşatmanın yirmi dokuz gece sürdüğünü yazar.|Süre: 29 gece.
+irsad||Yirmi küsur gece boyunca savaş çıkmadığını, yalnız ok ve taş atıldığını yazar.|Süre: yirmi küsur gece.
+menakib||Saldıranları on sekiz bin sayar. Medine ürününün üçte biri karşılığında barış fikrini iki Sa'd'ın reddettiğini anlatır.|Saldıran: 18.000. Başkalarında 10.000.
+mevahib|Mûsâ b. Ukbe, Vâkıdî|Kazının ne kadar sürdüğünü sıralar: Mûsâ b. Ukbe yirmiye yakın gece, Vâkıdî yirmi dört gün, Nevevî on beş gün, İbn Kayyim bir ay der.|Kazı süresi: 15 gün ile bir ay arasında.
+@mute
+ibnhisam|İbn İshak, Urve|Cemâziyelevvel 8'de gönderildiğini, komutanların sırasıyla Zeyd, Ca'fer ve Abdullah b. Revâha olduğunu yazar.|Tarih: Cemâziyelevvel 8.
+ibnsad||İki gece durup yardım istemeyi konuştuklarını, İbn Revâha'nın onları yürümeye özendirdiğini, komutanların yaya savaştığını yazar.|
+abdurrezzak|Enes|Peygamber'in ölenleri sırayla haber verdiğini, sancağı sonra “Allah'ın kılıçlarından biri” olan Hâlid'in aldığını aktarır.|
+bed||Elçi Hâris b. Umeyr'i Şürahbîl'in öldürdüğünü, bunun öldürülen tek elçi olduğunu yazar. Hirakl yüz bin kişiyle gelmiş, Arap kabileleri ona katılmıştır.|Neden: elçinin öldürülmesi.
+ibnebuseybe|Âişe|Haber gelince Peygamber'in üzüntüsünün yüzünden okunduğunu Âişe'den aktarır.|
+@tebuk
+harkusi||Otuz binden fazla kişiyle çıkıldığını, Hâlid'in üç yüz kişiyle Dûmetülcendel'e gönderildiğini yazar.|Hâlid'in birliği: 300. İbn Sa'd 420 atlı der.
+@kurayza
+ibnsad||Yirmi beş gece kuşatıldıklarını, Ebû Lübâbe'nin işaretinden sonra Sa'd b. Muâz'ın kararına razı olduklarını yazar.|Süre: 25 gece.
+buldan||Zilkade sonu ile Zilhicce başına koyar, on beş gece der. Kadınlar ile çocukların esir alındığını, malların bölüşüldüğünü yazar.|Süre: 15 gece.
+bed||Kuşatmayı yirmi beş gece sayar.|Süre: 25 gece.
+vakidi|Vâkıdî|Ebû Lübâbe'nin kendini direğe bağlı tuttuğu süreyi on beş gece verir, bu sırada gördüğü düşü anlatır.|
+istiab|İbn Abbas|Ebû Lübâbe'nin suçu için iki söz verir: Kurayza'ya işaret etmesi ya da Tebük'e gitmemesi.|Tevbe 102'nin nedeni: Kurayza ya da Tebük.
+mevahib|Mücâhid|Mücâhid ile İbn İshak'ın Kurayza'yı, İbn Abbas ile İbn Müseyyeb'in Tebük'ü neden gösterdiğini yazar.|Aynı ayrılık: Kurayza ya da Tebük.
+@taifkus
+vakidi|Vâkıdî|Süre için on beş, on sekiz ve on dokuz gün diyenleri sıralar.|Süre: 15, 18 ya da 19 gün.
+bed||Yirmi küsur gece der. Tâiflilerin kale araçlarıyla hazırlandığını yazar.|Süre: yirmi küsur gece.
+ibnhazm||“On küsur gece” sözünü kuşkusuz doğru sayar. Kaleye yaklaşanların üstüne kızgın demir döküldüğünü yazar.|Süre: on küsur gece.
+ibnabdilber||Yirmi küsur ve on küsur gece diyenleri yazar. Urve b. Mes'ûd'un kuşatmada olmadığını, mancınık yapımını öğrenmeye gittiğini ekler.|Süre tartışmalı.
+zad|İbn İshak|On sekiz günü verir, İbn İshak'ın yirmi küsur gecesini ve Mekhûl'ün kırk günlük mancınık sözünü ekler. İslam'da ilk mancınık burada kullanılmıştır.|Süre: 18 gün, yirmi küsur gece ya da 40 gün.
+@serriye7
+belazuri||Ömer'in Türebe, Ebû Bekir'in Necid seferini Şaban 7'ye koyar. Ömer çatışmadan dönmüştür.|
+taberit|Vâkıdî|Ömer'in otuz kişiyle gece yürüyüp gündüz gizlendiğini, Hevâzin'in haber alıp kaçtığını aktarır.|
+nuveyri||Ebû Bekir'in Kilâb üzerine gittiğini yazar.|Ebû Bekir'in hedefi: Kilâb.
+mevahib||Ebû Bekir'in hedefi için Kilâb ve Fezâre diyenleri verir, Müslim'e dayanarak Fezâre'yi doğru sayar.|Ebû Bekir'in hedefi: Fezâre.
+@uzza
+ibnhisam||Uzzâ'nın Nahle'de Kureyş, Kinâne ve Mudar'ın saydığı bir tapınak olduğunu, bekçisinin kılıcını putun üstüne asıp dağa çıktığını yazar.|
+ibnsad||Hâlid'in ilk yıkımdan sonra geri gönderildiğini, bu kez çıkan siyah bir kadını öldürdüğünü anlatır.|İki kez gidilmiştir.
+ezraki|Kelbî|Uzzâ'nın Nahle'de üç ağaç olduğunu, tapınmayı Amr ile Hâris b. Kâ'b'ın başlattığını aktarır.|Uzzâ: üç ağaç.
+ebunuaym||Ebü't-Tufeyl'den, Hâlid'in üç ağacı kesip üstlerindeki yapıyı yıktığını aktarır.|
+ibnhibbans||Süvâ'ı Amr'ın, Menât'ı Sa'd b. Zeyd'in kırdığını, Süvâ'ın bekçisinin Müslüman olduğunu yazar.|
+hamis||Uzzâ'nın, Safâ ile Merve'den alınan taşlar ve üç taş üstüne kurulduğu öyküsünü verir. Süvâ' Mekke'ye üç mildedir.|Uzzâ: üç taş.
+@ensarkirgin
+ibnhisam|İbn İshak|Konuşmayı verir: “Onlar koyunla deveyle dönsün, siz Peygamber'le dönün istemez misiniz?”|On üç eser aynı metni taşır.
+kivam||“Kovulmuştun, seni barındırdık” demekte haklı olacaklarını Peygamber'in kendisinin söylediğini aktarır.|
+@tufeyl
+bidaye|İbn İshak|Kureyş onu uyarmış, o da söz duymamak için kulağına pamuk tıkamıştı. Anlatımı İbn İshak'tan zincirsiz aktarır.|
+ibnhazm||Yüzündeki ışığın, isteği üzerine kırbacına geçtiğini, Hendek'ten sonra yetmiş seksen haneyle göç ettiğini yazar.|
+ibnabdilber||Gelişini Tâif dönüşünden sonraya koyar.|Zaman: Tâif dönüşü.
+istiab||Obası karşı çıkınca ilenmesi istenmiş, Peygamber “Allah'ım, Devs'e doğru yolu göster” demiştir.|
+beyhaki|Ebû Hüreyre|Devs için edilen duayı Ebû Hüreyre'den aktarır.|
+@kinde
+ibnhisam|İbn İshak, Zührî|Eş'as seksen atlıyla geldi. Peygamber giysilerindeki ipeği sorunca onu söküp attılar. Eş'as “İkimiz de Âkilü'l-mürâr soyundanız” dedi.|Sayı: 80.
+ibnsad|Zührî|Aynı haberi Ma'mer yoluyla verir. Peygamber soy sözüne “Biz Nadr b. Kinâne oğullarıyız” diye karşılık verir.|
+@hanife
+ibnhisam|İbn İshak|İki anlatım verir. Birinde Müseylime örtülerle sarılı getirilir ve Peygamber “Şu dalı istesen vermem” der. Hanîfeli bir yaşlıya göreyse eşyaların yanında bırakılmıştır.|Müseylime Peygamber'le görüştü mü, iki anlatım.
+nuveyri||On küsur kişi olduklarını, başlarında Selmâ b. Hanzala'nın bulunduğunu, Müseylime'nin eşyaların yanında kaldığını yazar.|Görüşmedi.
+mevahib||İki anlatımı, iki kez geldi ya da kibrinden geri kaldı diyerek bağdaştırır.|İki geliş olabilir.
+halebi||Müseylime'nin peygamberlikte ortaklık istediğini yazar, ikinci anlatımı da ekler.|
+@imamet
+abdurrezzak|Âişe, Zührî|Âişe'nin asıl kaygısının, insanların ilk vekili uğursuz sayması olduğunu kendi ağzından aktarır.|
+ibnhisam|Zührî, Âişe|Aynı kaygıyı verir, Ebû Bekir için “sesi zayıf, çok ağlar” dediğini yazar.|
+belazuri||Hafsa'nın Âişe'ye “Senden bir hayır görmeyecektim” dediğini aktarır.|
+zehebi|Mûsâ b. Ukbe|Ebû Bekir'in pazartesi gecesine kadar kıldırdığını, o sabah Peygamber'in iki kişiye dayanarak geldiğini yazar.|
+@hastalik
+ibnhisam||Ağrı eşlerini dolaşırken artmış, Meymûne'nin evindeyken Âişe'nin evinde bakılmak için izin istemiştir.|
+ibnsad|Zührî|İzni eşlerden Fâtıma'nın istediği sözünü de verir.|İzni isteyen: Peygamber ya da Fâtıma.
+ibnabdilber||İlk belirti baş ağrısıdır. Peygamber “Hayber'de yediğim yemeğin acısını hâlâ duyuyorum” der.|
+muntazam||Başlangıç için Safer'in son günlerini ve Rebîülevvel başını diyenleri sıralar.|Başlangıç: Safer sonu ya da Rebîülevvel başı.
+nuveyri||Çarşamba günü başladığını, Safer'in bitmesine on bir gün ya da bir gece kaldığını yazar.|Başlangıç: 19 Safer ya da Safer sonu. Gün: çarşamba.
+@isra
+muktefa||On ikinci peygamberlik yılına, hicretten on iki ay önceye koyar.|Tarih: hicretten bir yıl önce.
+imta|Zührî|Zührî'nin hicretten üç yıl önce dediğini yazar, bir yıl diyenleri de ekler.|Tarih: hicretten üç yıl önce ya da bir yıl önce.
+hasais|Vâkıdî|İbn Sa'd'dan aktararak Vâkıdî'nin tarihini verir: hicretten on sekiz ay önce, 17 Ramazan cumartesi gecesi.|Tarih: 17 Ramazan, hicretten 18 ay önce.
+@akabe2
+belazuri||Sözü Peygamber adına Abbas'ın aldığını, söz verenlerin yetmiş kişi olduğunu yazar.|Sayı: 70.
+bed|Vâkıdî|İlk el verenin kim olduğunda dört ad sayar: Berâ b. Ma'rûr, Es'ad b. Zürâre, Üseyd b. Hudayr, Ebü'l-Heysem.|İlk söz veren: dört ayrı ad.
+fakihi|İbn İshak|Kâ'b b. Mâlik yolundan ilk söz verenin Berâ olduğunu aktarır. On iki temsilcinin dokuzu Hazrec'den, üçü Evs'tendir.|İlk söz veren: Berâ.
+ibnabdilber||Yetmiş erkek ile iki kadın sayar.|Sayı: 70 erkek, 2 kadın.
+beyhaki||Sözden sonra Akabe'de bir şeytanın Mekkelilere bağırdığını anlatır.|
+ebunuaymm|Mûsâ b. Ukbe, Zührî|Berâ'nın malının üçte birini vasiyet eden ve Kâbe'ye yönelen ilk kişi olduğunu yazar.|
+@magara
+ibnsad||Ağaç, örümcek ağı ve iki yaban güvercini anlatımını verir. Kureyş gençleri kırk arşın kadar yaklaşmıştır.|
+belazuri||İki izciden Kürz b. Alkame'nin ağı görüp “İz burada kesildi” dediğini, Ümeyye b. Halef'in “Bu ağ Muhammed doğmadan önceden” dediğini yazar.|
+bed|İbn İshak, Vâkıdî|Örümcek anlatımını Vâkıdî'ye bağlar. İbn İshak'tan yalnız ikisinin gizlendiğini ve arandıklarını aktarır.|Örümcek ağının dayanağı Vâkıdî'dir.
+ibnhazm||Abdullah'ın haber, Esmâ'nın yemek getirdiğini, Âmir b. Füheyre'nin koyunlarla izleri sildiğini yazar.|
+suheyli||Güvercin ve örümcek haberini Bezzâr'ın hadis kitabına dayandırır. Harem güvercinlerinin bu ikiliden türediği sözünü ekler.|
+fusul||Örümceği anmadan, arayanların mağara ağzına kadar geldiğini, Allah'ın onları göremez kıldığını yazar.|Örümcek anılmaz.
+@plan
+ibnhisam|İbn İshak|Her kabileden bir gencin aynı anda vurmasıyla kanın bölüneceğini söyleyen öneriyi, “Necidli yaşlı”nın desteklediğini anlatır.|
+ibnsad|Vâkıdî, Zührî|Yaşlı adamın kılığına girenin İblis olduğunu, öneriyi Ebû Cehil'in yaptığını yazar.|Öneren: Ebû Cehil.
+vefa|İbn İshak, Mücâhid|Anlatımın yolunu verir: İbn İshak, İbn Ebû Necîh, Mücâhid, İbn Abbas. İbn Abbas o sırada küçük bir çocuktu.|Olayı gören bir tanığın adı yoktur.
+taberit|Mücâhid, İbn Abbas|O güne “Zahme” dendiğini yazar.|
+@mescit
+abdurrezzak||Yetimlerin Es'ad b. Zürâre'nin bakımında olduğunu, o sırada Müslümanların zaten orada namaz kıldığını aktarır.|Bakan: Es'ad b. Zürâre.
+suheyli|Mûsâ b. Ukbe|İbn İshak'ın yetimlerin bakımını Muâz b. Afrâ'ya, Mûsâ b. Ukbe'nin Es'ad'a verdiğini yazar.|Bakan: Muâz b. Afrâ ya da Es'ad b. Zürâre.
+zehebi|İbn İshak, Mûsâ b. Ukbe|Aynı ayrılığı verir, iki yetimi Beyzâ'nın oğulları sayan İbn Mende'nin yanıldığını yazar.|
+imta||Arsanın on dinara alındığını, bir rivayetteyse Neccâroğullarının onu bağışladığını yazar.|Satın alındı ya da bağışlandı.
+sami|Enes|Neccâroğullarının “Bedelini ancak Allah'tan isteriz” dediğini aktarır.|Bağışlandı.
+@selman
+ibnhisam|İbn İshak|Ammûriye'deki rahip ona üç işaret verir: armağan yer, sadaka yemez, sırtında mühür vardır. Kelb'den tüccarlar onu Vâdilkurâ'ya getirip satar.|
+ilam||Selmân'ın işaretleri Farsça sayarak tek tek sınadığını anlatır.|
+bidaye||Ayrı bir anlatım verir: Kudüs'e birlikte gittiği bir din adamı gelecek peygamberi Tihâme'den bekler.|Yol ve kişiler değişir.
+@kitlik
+fakihi|İbn Mes'ûd|İbn Mes'ûd'dan “Duman geçti, Yûsuf'unki gibi yıllardı” sözünü aktarır.|Duman: geçmişte kalan kıtlık.
+bed||Köpek, leş, deri ve kanla karılmış yün yediklerini yazar, Duhân 10'u bu kıtlığa bağlar.|Ayet: Duhân 10.
+beyhaki|Ebû Hüreyre|Duayı, Mekke'de ezilen Müslümanlar için edilen duanın devamı olarak Ebû Hüreyre'den verir.|
+@hamzaebucehil
+ibnhisam|İbn İshak|Hamza'nın avdan dönüp yayıyla Ebû Cehil'in başını yardığını, “Ona sövüyorsun, ben de onun dinindeyim” dediğini yazar.|
+ibnsad|Vâkıdî|Sövenlerin üç kişi olduğunu yazar: Ebû Cehil, Adî b. Hamrâ ve İbnü'l-Asdâ.|Söven: üç kişi.
+bed|Vâkıdî|Olayı Hacûn'da geçirir, Ebû Cehil'in Peygamber'in başına toprak attığını, haberi Hamza'ya eşinin verdiğini yazar.|Yer: Hacûn. Haber veren: eşi.
+belazuri||Haberi verenin İbn Cüd'ân'ın azatlısı ya da Safiyye'nin azatlısı Selmâ olduğunu yazar.|Haber veren: iki ayrı azatlı.
+@cirane
+vakidi|Vâkıdî|Dört bin okka gümüş toplandığını, ilk payın gönlü kazanılacaklara verildiğini, Ebû Süfyân'ın kırk okka gümüş aldığını yazar.|
+ibnsad||Altı bin esir, yirmi dört bin deve, kırk binden çok koyun ve dört bin okka gümüş sayar. Esirleri dağıtmak için Hevâzin heyeti beklenmiştir.|
+halife|İbn İshak|Yüzer deve alanları adlarıyla sayar.|
+yakubi||Yüz deve alanları on iki kişi sayar, Muâviye'yi de içine katar.|Sayı: 12.
+ebunuaymm|İbn İshak|Nadr b. Hâris b. Kelede'ye yüz deve verildiğini aktarır.|Bedir'den sonra öldürülen Nadr'dan başka biri olmalıdır.
+@sakif
+vakidi|Vâkıdî|Dönen heyetin önce üzgün göründüğünü, Lât'ın yanına indiğini, haberi alıştırarak verdiğini anlatır.|
+ibnsebbe||Heyet halkına “Lât'ı yıkmamızı, faizi, içkiyi ve zinayı bırakmamızı istedi, kabul etmedik” diyerek onları denemiştir.|
+ibnsad||Heyetin başının Abdüyâlîl b. Amr olduğunu yazar.|Başkan: Abdüyâlîl. Beyhakī oğlu Kinâne der.
+taberit|İbn İshak|Ramazan'da geldikleri sözünü verir. Urve'nin öldürülmesinden birkaç ay sonra savaşamayacaklarını anlamışlardır.|Tarih: Ramazan.
+ibnabdilber||Lât'ı Mugîre'nin yıktığını, Sakîf kadınlarının başları açık ağladığını yazar.|
+bidaye|Medâinî|Medâinî'nin Kinâne b. Abdüyâlîl'in Müslüman olmadığını söylediğini, çoğunluğun onu heyette saydığını yazar.|Kinâne Müslüman oldu mu, tartışmalı.
+@vahsiumut
+ibnhisam|İbn İshak|Ömer, Zümer 53-55'i eliyle yazıp Mekke'de alıkonan Hişâm b. Âs'a göndermiştir. Ayet, dininden döndürülenler için “tövbeleri kabul olmaz” denmesi üzerine inmiştir.|Kişi: Hişâm b. Âs. Yaygın anlatımdaysa Vahşî.
+belazuri||Ayeti Ayyâş ve arkadaşlarına bağlar, bunun onlara kaçma gücü verdiğini yazar.|Kişi: Ayyâş ve arkadaşları.
+beyhaki|İbn İshak|Ömer'in ağzından yolculuğu verir: Ayyâş'la birlikte çıkmış, Hişâm buluşma yerine gelememiştir.|Kişi: Hişâm b. Âs.
+@melekelci
+ibnhisam|İbn İshak|“Yanında bir melek olsa” diyenleri sayar: Zem'a b. Esved, Nadr b. Hâris, Esved b. Abdüyegūs, Übey b. Halef, Âs b. Vâil. Ayet En'âm 8'dir.|Ayet: En'âm 8.
+ibnishak|İbn İshak|Aynı sözü yalnız Zem'a'ya verir.|Kişi: Zem'a.
+belazuri||İsrâ 90-95. ayetlerin Abdullah b. Ebû Ümeyye üzerine indiğini, onun sonradan Müslüman olup Tâif'te öldüğünü yazar.|Kişi: Abdullah b. Ebû Ümeyye. Ayet: İsrâ 90-95.
+@muslumandonme
+ibnhisam|İbn İshak|Şâs b. Kays'ın eski savaş şiirlerini okutup Evs ile Hazrec'i birbirine düşürdüğünü anlatır. Âl-i İmrân 98-100. ayetleri buna bağlar.|Kişi: Şâs b. Kays. Ayet: Âl-i İmrân 98-100.
+ibnsebbe||Bakara 109'u Kâ'b b. Eşref ile çevresine bağlar.|Kişi: Kâ'b b. Eşref. Ayet: Bakara 109.
+beyhaki||Aynı ayeti Kâ'b b. Eşref'e bağlar, ardından öldürülmesini anlatır.|Kişi: Kâ'b b. Eşref.
+@yetimmal
+ibnebuseybe|İkrime|İkrime'ye göre Nisâ 3, kendi malı bitince bakımındaki yetimlerin malına uzanan çok eşli Kureyşliler üzerine inmiştir.|Âişe'den gelen açıklama yetim kızla evlenmeyle ilgilidir.
+@cocukgoc
+ibnsebbe||Zeyd b. Eslem'in oğlu Abdurrahman'a göre Tegābün 14 geneli değil, eşleri ve çocukları arkalarından ağlayan ilk muhacirleri anlatır.|
+@darlik
+ibnebuseybe||Sahabe arasında şaka ve gülme çoğalınca Hadîd 16'nın indiğini aktarır.|Aktaran Abdülazîz b. Ebû Revvâd sonraki kuşaktandır, olayı görmüş olamaz.
+@kitaplilar
+usd||Müslim b. Subeyh yolundan adı verilmeyen bir sahabeden aktarır: Müslümanlarla kitap ehli “Biz üstünüz” diye tartışmış, Nisâ 123 inmiştir.|
+@eziyetgoc
+belazuri||Bu sözü Hâris b. Âmir b. Nevfel'in çevresine bağlar, onun Bedir'de öldürüldüğünü yazar.|
+@agirayet
+fesevi|İbn Abbas|İbn Ömer ayeti okuyup ağlayınca İbn Abbas, Müslümanların indiği gün aynı ağırlığı duyduğunu, ardından Bakara 286'nın indiğini söyler.|
+@nesih
+halebi||Bakara 106'nın nedeni olarak, “Arkadaşlarına bir gün bir şey, ertesi gün tersini buyuruyor” diyen Yahudileri gösterir.|Konuşan: Yahudiler. Nahl 101 için anlatılan sözün sahibi ise Mekkelilerdir.
+@tartisma
+halebi@1/17||“Allah'ın öldürdüğünü yemiyor, kendi öldürdüğünüzü yiyorsunuz” sözünü çok daha eskiye, Amr b. Luhayy'a dayandırır.|Sözün sahibi: Amr b. Luhayy.
+@osmanb
+ibnsad@1/137|İbn Abbas|Osman b. Maz'ûn, Peygamber'le otururken onun konuşmayı kesip gözünü göğe, sonra yere çevirdiğini görür. Anlatımı Şehr b. Havşeb, İbn Abbas'tan aktarır.|
+muntazam@2/355|İbn Abbas|Aynı haberi aynı yoldan, Ahmed b. Hanbel aracılığıyla verir.|
+@selime
+ibnebuseybe@no_6007|Enes|Selimeoğulları mescide yakın bir yere taşınmak ister, Peygamber Medine'nin çevresinin boş kalmasını istemez ve “Adımlarınızın sevabını düşünmez misiniz?” der. Bu metinde ayet geçmez.|Ayet anılmaz.
+@adi
+halebi@2/422||Adî b. Rebîa kıyameti sorar, yanıtı duyunca “O günü gözümle görsem de inanmam” der. Kıyâme 3 buna bağlanır.|
+@yahudikabza
+ibnhisam@1/572|İbn İshak, Saîd b. Cübeyr|Yahudiler önce “Allah'ı kim yarattı?” diye sorar, İhlâs suresi okunur. Sonra “Kolu nasıl, pazısı nasıl?” derler, buna Zümer 67 ile karşılık verilir. Anlatımı Saîd b. Cübeyr'e bağlar.|Neden farklıdır: parmak sözü değil, Allah'ın yapısı üzerine sorular.
+@nazar
+menakib@2/238||Kalem 51'i Gadîr günü Peygamber'in gözleri için “deli gözü gibi dönüyor” diyenlere bağlar.|Şiî anlatımıdır, göz değdirmeyle ilgisi yoktur. Sure ise Mekke'de inmiştir.

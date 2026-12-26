@@ -64,6 +64,10 @@ Makale bir tefsiri aktarıyorsa önce `taniklar.veri.csv` içinde aynı ayet ve 
 - **Yoksul inananların küçümsenmesi** Mekke'nin en çok yinelenen koşulu: Nûh, Âdem ve Sâlih'te dört ayrı yer.
 - **"İlk işaret edilen peygamber Yûnus'tur" sonucunu** yalnız rivayet listeleri veriyor.
 
+## Siyer ve tarih eserleri
+
+`kaynak-taramasi/siyer/` klasöründe 403 olay için 61 eserden okunmuş 1.423 söz var. Eserlerin ayrıldığı yerler ve ayet bağlarının bu eserlerdeki karşılığı da orada. Nasıl okunacağı `OKU.md` içinde. Kayıtlar `sistem/veri/` tablolarına aktarılmadı.
+
 ## Kitap arayışı
 
 Proje sahibi Derveze'nin *Kur'an'a Göre Hz. Muhammed'in Hayatı* kitabını özellikle sordu. İnternetteki taramalar kişisel yüklemeler olduğu için okunmadı. Kitaplar onda yok, satın da alamıyor; yasal açık kopyalarını Claude arayacak. Tam liste: `kaynak-taramasi/temin-listesi.md`.
