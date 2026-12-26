@@ -1,7 +1,8 @@
 """Bir ayet aralığının tefsirini baştan sona yazar. tam.py 2:258-258 asur,bikai [enfazla]  — boyut için: tam.py 2:258-258 boyut"""
+from yol import *
 import json,re,sys,os
-sys.path.insert(0,"/root/is"); from indir_ed import ED
-H="/root/ham/tum/"
+from indir_ed import ED
+H=TUM
 hz=lambda t:re.sub(r"\s+"," ",re.sub("[\u064b-\u065f\u06d6-\u06ed\u0640\u0670]","",re.sub("<[^>]+>"," ",t))).strip()
 KS=dict(asur=ED[0],bikai=ED[1],razi=ED[2],hayyan=ED[3],atiyye=ED[4],taberi=ED[5],semer=ED[6],vahidi=ED[7],sevkani=ED[8],kasimi=ED[9],zemah=ED[10],alusi=ED[11],ebus=ED[12],kurtubi=ED[13],mevsuat=ED[14],durr=ED[15],kesir=ED[16],maverdi=ED[17],cevzi=ED[18],begavi=ED[19],sinkiti=ED[20])
 s,r=sys.argv[1].split(":"); a,b=(r.split("-")+[r])[:2]; mx=int(sys.argv[3]) if len(sys.argv)>3 else 10**9

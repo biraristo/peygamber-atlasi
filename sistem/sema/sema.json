@@ -1,13 +1,13 @@
 {
  "ad": "Vahiy zaman çizgisi kayıt şeması",
- "surum": "1.5",
+ "surum": "1.6",
  "tarih": "2026-12-26",
  "yazim": {
   "bicim": "CSV, UTF-8, virgül ayraçlı, ilk satır sütun adları",
   "dosya_adi": "<tablo>.<kol>.csv (örnek: pasajlar.veri.csv, kaynaklar.yayin.csv)",
   "liste_ayraci": ";",
   "bos": "Bilinmeyen değer boş bırakılır, tahmin yazılmaz",
-  "klasor": "/mnt/project-files/sistem/veri/"
+  "klasor": "sistem/veri/"
  },
  "tipler": {
   "kisa_ad": "küçük harf, Türkçe karaktersiz, tireli: ibn-asur",
@@ -1496,6 +1496,84 @@
     "dayanak mufessir ise orta güven için en az iki bağımsız tanık kümesi gerekir.",
     "Tutmayan dönem ve olay bağları silinmez: 'gosterilemedi' ya da 'curudu' yazılır, güven 'dusuk' olur, gerekçede neden söylenir.",
     "Uzun kıssada muhatap bölümden bölüme değişebilir; o zaman her bölüm için ayrı bağ yazılır, ayet_bas ve ayet_son doldurulur."
+   ]
+  },
+  {
+   "tablo": "donem_resmi",
+   "dalga": 2,
+   "sorumlu": "sistem",
+   "ozet": "Kıssa indiğinde çevrede neler oluyordu. Bir satır = bir bölüm için bakılan tek bir koşul ya da olay. Bağ kurulamayanlar da yazılır.",
+   "anahtar": [
+    "pasaj_id",
+    "kosul_id",
+    "olay_id"
+   ],
+   "sutunlar": [
+    {
+     "ad": "pasaj_id",
+     "tip": "pasaj_id",
+     "zorunlu": true,
+     "aciklama": "Pasaj",
+     "baglanti": "pasajlar.pasaj_id"
+    },
+    {
+     "ad": "kosul_id",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Bakılan koşul. Koşul ile olaydan yalnız biri dolu olur",
+     "baglanti": "kosullar.kosul_id"
+    },
+    {
+     "ad": "olay_id",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Bakılan olay",
+     "baglanti": "siyer_olaylari.olay_id"
+    },
+    {
+     "ad": "iliski",
+     "tip": "secim",
+     "zorunlu": true,
+     "aciklama": "bagli: ayakta bir bağı var. gosterilemedi: bağ öne sürülmüş, kanıtı yetmemiş. curudu: aksi gösterilmiş. arka-plan: o yıllarda yaşanıyordu, kıssayla bağı kurulmadı. sonraki-kullanim: kıssa daha sonra bu olayda anılmış",
+     "secenekler": [
+      "bagli",
+      "gosterilemedi",
+      "curudu",
+      "arka-plan",
+      "sonraki-kullanim"
+     ]
+    },
+    {
+     "ad": "ne_oluyordu",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "O sırada yaşanan, bir iki cümle; kıssa katılmaz"
+    },
+    {
+     "ad": "lehte",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Kıssayla ilişkisini düşündüren ne"
+    },
+    {
+     "ad": "aleyhte",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "İlişkiyi zayıflatan ya da tarihi belirsiz bırakan ne"
+    },
+    {
+     "ad": "taniklar",
+     "tip": "id_listesi",
+     "zorunlu": false,
+     "aciklama": "Dayandığı tanıklar",
+     "baglanti": "taniklar.tanik_id"
+    }
+   ],
+   "kurallar": [
+    "Bu tablo kanıt değildir; bir bağın güvenini yükseltmez.",
+    "bagli, gosterilemedi ve curudu için baglar tablosunda aynı pasaj, aynı koşul ya da olay ve aynı sonuçla bir bağ bulunur.",
+    "arka-plan satırının yılları pasajın tarih aralığıyla kesişir.",
+    "sonraki-kullanim iniş zamanını göstermez; tanığı zorunludur."
    ]
   },
   {

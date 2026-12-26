@@ -1,0 +1,24 @@
+# no | pasaj | kaynak | ayet | baş | son | Türkçe | katman | yön | kök | söz | not
+B="bag"; S="sebep"; DS="destekler"; K="kendi"; Y="yazarin-kendi-sozu"; R="rivayet"
+i=lambda x:x+"-isa"
+L=[
+(165,i("002-087-087"),"asur","2:87","وإن قوما هذا دأبهم","مكابرة وحسد","Bunu huy edinip birbirine bırakan bir topluluk daha çok azarlanmayı hak eder; bu onlara karşı kanıt olur: Muhammed'in çağrısını yalanlamaları inat ve kıskançlıktır",B,DS,K,Y,""),
+(166,i("002-087-087"),"razi","2:87","زاد في تبكيتهم","في هذه الآية","Bu ayette anlattığıyla Yahudileri daha da çok susturur",B,DS,K,Y,""),
+(167,i("003-003-004"),"asur","3:3","ردا على المشركين","وعلى النصارى خاصة","Müşriklere, özellikle de Hristiyanlara cevap olarak",B,DS,K,Y,"Önündeki 'O'ndan başka tanrı yoktur' (2) sözü için"),
+(168,i("003-084-084"),"razi","3:84","إصرارهم على تكذيب","في الحكم والتكليف","Bazı peygamberleri yalanlamakta direnmeleri Allah'ın dininden yüz çevirmektir; burada bütün peygamberlere inanıldığı açıklanır ki Kitap ehline yakıştırılan bu durum Peygamber'e ve ümmetine bulaşmasın",B,DS,K,Y,"Ayetin öncesiyle bağını açıklarken"),
+(169,i("004-156-159"),"kesir","4:159","المقصود من سياق الآي","الجهلة ذلك","Ayetlerin akışındaki amaç, Yahudilerin Îsâ'yı öldürüp çarmıha gerdikleri iddiasının ve bilmeden bunu kabul eden Hristiyanların yanlışlığını göstermektir",B,DS,K,Y,""),
+(170,i("005-110-120"),"asur","5:110","والمقصود من ذكر ما يقال","وإفراط حب","O gün Îsâ'ya söyleneceklerin anılmasındaki amaç, onun hakkında aşırı nefretle aşırı sevgi arasında sapan Yahudileri ve Hristiyanları azarlamaktır",B,DS,K,Y,""),
+(171,i("005-110-120"),"asur","5:116","وتقريع النصارى هو المقصود","من هذه الآيات","Bu ayetlerde amaç Hristiyanları azarlamaktır",B,DS,K,Y,"116. ayet için"),
+(172,i("005-046-047"),"razi","5:46","ولما كان أشد وجوه المنازعة","على نبوة محمد","Müslümanlarla Yahudi ve Hristiyanlar arasındaki en sert çekişme bu olduğundan, İncil'in Muhammed'in peygamberliğini gösterdiğine dikkat çekmek için yinelendi",B,DS,K,Y,"'Yol gösterici' sözünün iki kez geçmesi için"),
+(173,i("019-016-040"),"asur","19:34","تعريضا بالرد على اليهود","مخطئ مبطل","Yahudilere ve Hristiyanlara birlikte dokundurarak cevap verir: Yahudiler onu suçluların yerine indirdi, Hristiyanlar tanrılığa çıkardı; ikisi de yanılıyor",B,DS,K,Y,"34. ayet için"),
+(174,i("019-016-040"),"ebus","19:34","لا ما يصفه النصارى","والمنهاج البرهاني","'İşte bu Meryem oğlu Îsâ'dır', Hristiyanların anlattığı değil. Bu, onların ileri sürdüğünü kesin bir kanıtla yalanlamaktır",B,DS,K,Y,"34. ayet için; Kāsımî sözü yineler"),
+(175,i("019-016-040"),"asur","19:40","وأفاد هذا التذييل","الرب الواحد","Bu kapanış müşriklere gözdağı verir: tek Rab'bin elinden kaçacak yerleri yoktur",B,DS,K,Y,"40. ayet için"),
+(176,i("021-098-103"),"kesir","21:98","مخاطبا لأهل مكة","الأصنام والأوثان","Mekkelilere, Kureyş müşriklerine ve onların dininden olan puta tapanlara seslenerek",B,DS,K,Y,""),
+(177,i("021-098-103"),"mevsuat","21:101","قد عبدت الشمس والقمر","قوم خصمون","İbnü'z-Zibârâ 'Güneşe, aya, meleklere, Üzeyr'e ve Îsâ'ya da tapıldı; hepsi tanrılarımızla birlikte ateşte mi?' dedi; 43:57-58 indi",S,DS,"R-sistem-0022",R,"İkrime'nin İbn Abbas'tan aktardığı yol; ardından 21:101'in indiğini söyler"),
+(178,i("043-057-065"),"mevsuat","43:57","إنه ليس أحد يعبد من دون الله","منه يصدون","İbn Abbas: Peygamber Kureyş'e 'Allah'tan başka tapılanların hiçbirinde hayır yoktur' dedi. 'Îsâ'yı iyi bir kul saymıyor musun? Hristiyanlar ona da taptı; o da tanrılarımız gibi' dediler; ayet indi",S,DS,"R-sistem-0021",R,""),
+(179,i("043-057-065"),"kesir","43:57","وهم إنما كانوا يعبدون الأصنام","يعتقدون صحتها","Kureyş putlara tapıyordu, Îsâ'ya tapmıyordu ki onu öne sürsün; demek ki bu söz yalnız tartışma içindi, doğruluğuna kendileri de inanmıyordu",B,DS,K,Y,"58. ayetteki 'tartışma olsun diye' sözü için"),
+(180,i("061-006-006"),"atiyye","61:6","وهذا مثال آخر ضربه","لكفار قريش","Bu, Allah'ın Kureyş inkârcılarına verdiği ikinci örnektir",B,DS,K,Y,""),
+(181,i("061-014-014"),"asur","61:14","والمقصود من هذا الخبر","على عدوهم","Bu haberin amacı, Allah'ın yardımcıları olmaları buyrulan Müslümanlara, düşmanlarına karşı destek sözü vermektir",B,DS,K,Y,"'İnananları düşmanlarına karşı destekledik' sözü için"),
+(182,i("009-030-031"),"asur","9:30","والمقصود من الإشارة تشهير القول","عند المسلمين","Amaç bu sözü açığa vurmak ve Müslümanların gözünde çirkinliğini artırmaktır",B,DS,K,Y,"'Bu onların ağızlarındaki söz' için"),
+(183,i("019-016-040"),"kesir","19:28","بعثني رسول الله ﷺ إلى نجران","والصالحين قبلهم","Mugīre b. Şu'be: Peygamber beni Necran'a gönderdi. 'Ey Hârûn'un kız kardeşi diye okuyorsunuz, oysa Mûsâ Îsâ'dan çok önceydi' dediler. Peygamber 'Önceki peygamberlerin ve iyi kişilerin adlarını koyarlardı deseydin ya' dedi","kosul","bilgi-verir","R-sistem-0023",R,"Ayetin sonradan Hristiyanlarla konuşulduğunu gösterir, inişini değil"),
+]

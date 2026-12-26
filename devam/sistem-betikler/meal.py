@@ -1,5 +1,7 @@
-import json,sys,os
-q=json.load(open(os.path.expanduser("~/ham/npm/x/package/dist/quran_tr.json")))
+"""meal.py <harf sınırı> 2:142 17:73-76 ... : Diyanet meali. Metin: ham-metin/meal içinde `npm pack quran-json`, sonra tar xzf."""
+from yol import *
+import json,sys
+q=json.load(open(HAM+"/meal/package/dist/quran_tr.json"))
 T={(s['id'],v['id']):v['translation'] for s in q for v in s['verses']}
 n=int(sys.argv[1])
 for a in sys.argv[2:]:

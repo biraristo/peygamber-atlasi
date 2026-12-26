@@ -1,12 +1,12 @@
 # Vahiy zaman çizgisi kayıt şeması
 
-Sürüm 1.5. Bu belge `sema.json` dosyasından üretilir; elle değiştirilmez.
+Sürüm 1.6. Bu belge `sema.json` dosyasından üretilir; elle değiştirilmez.
 
 ## Yazım kuralları
 
 - **Biçim:** CSV, UTF-8, virgül ayraçlı, ilk satır sütun adları.
 - **Dosya adı:** `<tablo>.<kol>.csv (örnek: pasajlar.veri.csv, kaynaklar.yayin.csv)`. Her kol yalnız kendi dosyasına yazar, böylece kimse kimsenin verisini ezmez.
-- **Klasör:** `/mnt/project-files/sistem/veri/`
+- **Klasör:** `sistem/veri/`
 - **Birden çok değer:** `;` ile ayrılır.
 - **Bilinmeyen:** Bilinmeyen değer boş bırakılır, tahmin yazılmaz.
 
@@ -30,6 +30,7 @@ Sürüm 1.5. Bu belge `sema.json` dosyasından üretilir; elle değiştirilmez.
 | `kosullar` | 2 | sistem | Belirli bir aralıkta yaşanan durum: boykot, alay, himayesizlik. |
 | `tarihler` | 2 | sistem | Bir nüzul birimi için önerilen tarih. Rakip tarihler ayrı satırdır. |
 | `baglar` | 2 | sistem ve veri | Kıssa ile o günkü durum arasındaki ilişki iddiası. |
+| `donem_resmi` | 2 | sistem | Kıssa indiğinde çevrede neler oluyordu. Bir satır = bir bölüm için bakılan tek bir koşul ya da olay. Bağ kurulamayanlar da yazılır. |
 | `motifler` | 2 | sistem | Kıssaların içindeki konuların ortak listesi. |
 | `ayet_motifleri` | 2 | sistem ve veri | Hangi ayette hangi motif var. Ağırlık kayması bundan hesaplanır. |
 | `uzman_kontrolu` | 3 | uzman | Bir uzmanın kayıtlar hakkındaki hükmü. Kayıt değişse de hüküm silinmez. |
@@ -389,6 +390,30 @@ Kurallar:
 - dayanak mufessir ise orta güven için en az iki bağımsız tanık kümesi gerekir.
 - Tutmayan dönem ve olay bağları silinmez: 'gosterilemedi' ya da 'curudu' yazılır, güven 'dusuk' olur, gerekçede neden söylenir.
 - Uzun kıssada muhatap bölümden bölüme değişebilir; o zaman her bölüm için ayrı bağ yazılır, ayet_bas ve ayet_son doldurulur.
+
+## donem_resmi
+
+Kıssa indiğinde çevrede neler oluyordu. Bir satır = bir bölüm için bakılan tek bir koşul ya da olay. Bağ kurulamayanlar da yazılır.
+
+Anahtar: `pasaj_id`, `kosul_id`, `olay_id`
+
+| Sütun | Tür | Zorunlu | Açıklama |
+|---|---|---|---|
+| `pasaj_id` | SSS-BBB-SSS-peygamber: 068-048-050-yunus | evet | Pasaj (bağlantı: `pasajlar.pasaj_id`) |
+| `kosul_id` | serbest metin |  | Bakılan koşul. Koşul ile olaydan yalnız biri dolu olur (bağlantı: `kosullar.kosul_id`) |
+| `olay_id` | serbest metin |  | Bakılan olay (bağlantı: `siyer_olaylari.olay_id`) |
+| `iliski` | seçim: `bagli`, `gosterilemedi`, `curudu`, `arka-plan`, `sonraki-kullanim` | evet | bagli: ayakta bir bağı var. gosterilemedi: bağ öne sürülmüş, kanıtı yetmemiş. curudu: aksi gösterilmiş. arka-plan: o yıllarda yaşanıyordu, kıssayla bağı kurulmadı. sonraki-kullanim: kıssa daha sonra bu olayda anılmış |
+| `ne_oluyordu` | serbest metin | evet | O sırada yaşanan, bir iki cümle; kıssa katılmaz |
+| `lehte` | serbest metin |  | Kıssayla ilişkisini düşündüren ne |
+| `aleyhte` | serbest metin | evet | İlişkiyi zayıflatan ya da tarihi belirsiz bırakan ne |
+| `taniklar` | ; ile ayrılmış kimlikler |  | Dayandığı tanıklar (bağlantı: `taniklar.tanik_id`) |
+
+Kurallar:
+
+- Bu tablo kanıt değildir; bir bağın güvenini yükseltmez.
+- bagli, gosterilemedi ve curudu için baglar tablosunda aynı pasaj, aynı koşul ya da olay ve aynı sonuçla bir bağ bulunur.
+- arka-plan satırının yılları pasajın tarih aralığıyla kesişir.
+- sonraki-kullanim iniş zamanını göstermez; tanığı zorunludur.
 
 ## motifler
 

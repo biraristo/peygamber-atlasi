@@ -1,7 +1,8 @@
+from yol import *
 import csv,collections
 C=collections.Counter
-import sys; b=[r for r in csv.DictReader(open("/root/kopya/veri/baglar.sistem.csv",encoding="utf-8",newline="")) if len(sys.argv)<2 or r["pasaj_id"].endswith("-"+sys.argv[1])]
-sn={r["sure_no"] if "sure_no" in r else r["sure"]:r for r in csv.DictReader(open("/root/kopya/veri/sureler.sistem.csv",encoding="utf-8",newline=""))}
+import sys; b=[r for r in csv.DictReader(open(VERI+"baglar.sistem.csv",encoding="utf-8",newline="")) if len(sys.argv)<2 or r["pasaj_id"].endswith("-"+sys.argv[1])]
+sn={r["sure_no"] if "sure_no" in r else r["sure"]:r for r in csv.DictReader(open(VERI+"sureler.sistem.csv",encoding="utf-8",newline=""))}
 print(list(next(iter(sn.values())).items())[:8])
 yer={int(k):(v.get("donem") or v.get("yer") or v.get("nuzul_yeri")) for k,v in sn.items()}
 f=lambda r:yer[int(r["pasaj_id"][:3])]

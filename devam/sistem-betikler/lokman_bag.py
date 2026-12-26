@@ -1,0 +1,14 @@
+"""Lokmân bağları."""
+from soy_ortak import *
+z="031-012-019"; G="gosterilemedi"
+MU=[
+(z,"-",K,"mufessir","orta","ayakta","766 o1461","","Ayet okununca büyüklenen Mekkelilere, tanıdıkları bilge Lokmân'ın ağzından ortak koşmanın ve büyüklenmenin kötülüğü anlatılıyor.","İbn Âşûr ile Derveze ayrı ayrı söyler. Önündeki ayetler büyüklenip yüz çeviren kişiyi anlatır (6-7); Lokmân da oğluna 'Allah'a ortak koşma' (13), 'Büyüklenme' (18) der.","Kıssanın 6-7. ayetlerle bağı olmadığı gösterilirse."),
+(z,"19-19",K,"mufessir","dusuk","ayakta","s251","","Yüksek sesle övünen Araplara, seslerin en çirkininin eşek sesi olduğu söyleniyor.","Yalnız Hasan-ı Basrî'nin sözüdür, bir olay anlatmaz. Ebû Hayyân ayeti Lokmân'ın kendi öğüdü saymayı daha doğru bulur.","Böyle bir övünmenin o dönemde bulunmadığı gösterilirse."),
+]
+DO=[
+dict(p=z,r="14-15",d="olay",m=I,day="rivayet",s="ayakta",g="dusuk",t="768",k="769",tr="TR-031-9",h="O-sad-annesi",id="'Seni ortak koşmaya zorlarlarsa onlara uyma' sözü, annesi yemeden içmeden kesilen Sa'd b. Ebû Vakkās hakkında indi.",ger="Sa'd'ın kendi anlatımıdır, Müslim'dedir. Ama 29:8 için de söylenir. İbn Âşûr olayın Ankebût'taki ayete daha iyi uyduğunu, burada sözün akışını bozduğunu yazar. Hangi ayet olduğu kesin değil; güven bu yüzden düşük.",bd="Yıl verilmez; Sa'd'ın Müslüman oluşundan hicrete kadar her zaman olabilir.",ae="'Seni ortak koşmaya zorlarlarsa … onlarla dünyada iyi geçin' (15); ana babaya iyi davranma sözü annesi direnen birine uyar",yo="Olayın yalnız 29:8 ile ilgili olduğu gösterilirse.",ra="Söz Lokmân'ın öğüdüne eklenmiş genel bir buyruk olabilir."),
+dict(p=z,r="-",d="olay",m=K,day="mufessir",s=G,g="dusuk",t="766",k="",tr="TR-031-9",h="O-nadr-oykuleri",id="Lokmân kıssası, Nadr b. Hâris'in Kureyş'e İran öyküleri anlatmasına karşı indi.",ger="Yalnız İbn Âşûr söyler. 6. ayet boş söz satın alan birini anar ama adını vermez; kıssanın onun üzerine indiğini söyleyen bir rivayet görülmedi.",bd="",ae="'Boş söz satın alan' (6); bölümün içinde değil önündedir",yo="Kıssayı Nadr'a bağlayan sağlam bir rivayet bulunursa.",ra="Kıssa bütün büyüklenen inkârcılara dönüktür."),
+dict(p=z,r="-",d="olay",m=K,day="rivayet",s=G,g="dusuk",t="767",k="",tr="TR-031-9",h="",id="Kıssa, Kureyş'in Lokmân'ın oğluyla kıssasını ve ana babaya iyiliği sorması üzerine indi.",ger="Ebû Hayyân zincirsiz verir. Lokmân'ın o çevrede bilindiğini başka anlatılar da gösterir, ama böyle bir soru ayette geçmez.",bd="",ae="yok; ayette soru geçmez",yo="Zinciri sağlam bir yol bulunursa.",ra="Rivayet surenin iki konusunu birleştiren bir özet olabilir."),
+]
+OL=[dict(olay_id="O-sad-annesi",ad="Sa'd b. Ebû Vakkās'ın annesinin açlık yemini",en_erken="610",en_gec="622",anlatim="Sa'd kendisi anlatır (Müslim): Müslüman olunca annesi dininden dönene kadar yememeye yemin etti. Yıl verilmez; aralık Mekke yıllarıdır.",tarih_dayanagi="kuran-disi",kaynaklar="taberi-tefsir;mevsuat-mesur",guven="dusuk")]
+RV=[]
