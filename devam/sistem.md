@@ -20,6 +20,7 @@ Yöntemi ve veri altyapısını kurar, kıssaların kime söylendiğini (bağlar
 1. **Îsâ'nın bağlarını ve dönem resmini yaz** (38 bölüm). Sonra ötekiler, birer birer.
    - Dönem resmini Mûsâ, İbrâhim ve Nûh için de yaz.
    - Corpus Coranicum'un Nûh yorumu bağlara henüz katılmadı. Metinler `kaynak-taramasi/corpus-coranicum/sNNN.txt`, tanıklar `taniklar.yayin.csv` içinde (`corpus-coranicum-yorum`), açıklamalar `kaynak-taramasi/iddialar.csv` içinde. Yorum bağı olaya değil koşula kurar; sure sırası kısmen kıssalara dayandığı için bağımsız tarih kanıtı sayılmaz.
+   - Yayın kolunun yeni notları (1 numaralı PR, `taniklar.yayin.csv` T-yayin-0119 ve sonrası) bağlara katılacak. Nûh: 17:3, 21:76-77, 25:37 ve 19:58. Yûsuf: 12:44'teki "karışık düşler" sözü, 21:5'te vahye yöneltilen aynı suçlamaya bakıyor olabilir (yorum "belki" der). Bizans ile Sâsânî savaşı okumaları (17:2-8, 18:83-98, 27:15-44) tek kaynak sayılır.
    - Yûsuf'ta bakılmayanlar: fetihte 12:92'nin okunduğu rivayetin sıhhat hükmü (R-sistem-0019) ve Ali Akbar'ın 2022 tarihli Yûsuf makalesinin bağlara katılması.
 2. Mûsâ'da tek müfessire dayanan bağların tefsir metnini baştan sona oku (gerekçesinde "yalnız" geçenler).
 3. Derveze'nin ve yayın kolunun yeni tanıklarını bağlara kat. Mûsâ'nın 93 bölümünün hepsinde Derveze artık kayıtlı; ilk 64'ü işlendi.
