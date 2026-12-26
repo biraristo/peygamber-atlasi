@@ -65,3 +65,14 @@ Bir dizinin bütünü için söylenen sözler (Enbiyâ 72-90, Sâd 45-48) iki ba
 - Tek kullanımlık betikler (`yama*`, `sema1*`, `yontem2-5`, `proje_yama`, `proje_yama2`, `deneme`, `kayma*`, `olcek*`, `tarihyaz`) yeniden çalıştırılmaz.
 - Her kol yalnız kendi uzantılı dosyasını değiştirir: `.sistem`, `.veri`, `.yayin`, `.siralama`.
 - Denetim: `python3 sistem/araclar/sistem.py denetle`. Belge: `vahiy-zaman-cizgisi-proje.md` elle değiştirilmez, `proje_sablon.md` düzenlenip `proje.py` çalıştırılır.
+
+## 114 surenin yaklaşık iniş dönemi
+
+`devam/sure-donemleri/sureler.json` her sure için yaklaşık sırayı, evreyi, mümkün yıl aralığını, güveni, listelerin ayrıldığı yeri ve ayrı zamanda indiği söylenen ayetleri verir. Atlas sayfası bu dosyayı kullanır.
+
+- Yeniden üretmek için: `python3 devam/sistem-betikler/sure_donemleri.py [quran.json]`. `quran.json` (npm `quran-json`) verilirse elle yazılan ayet numaraları Arapça ilk sözlerle denetlenir.
+- Sıra ve uyum `sina.py`'nin soy oylarından gelir. Yıllar `tarihler` tablosundandır; Mekke surelerinin yılı yoktur.
+- `bolumler.txt`: 107 ayet öbeği. Ana kaynak Süyûtî'nin el-İtkân'ındaki istisna, yolculukta inenler, ilk ve son inenler bölümleridir; bu bölümler baştan sona okundu. Ağırlığı düşük olanlar itirazıyla birlikte durur.
+- `olaylar.csv`: siyer atlasından alınan, yılı dar olaylara bağlı ayetler (`olay_aktar.py`).
+- Güven kuralı: Mekke mi Medine mi olduğu tartışılan sure hep düşüktür. Yüksek, ya bütün soyların aynı evrede birleşmesi ya da surenin yılı bilinen bir olayı anlatmasıdır.
+- Eksik: İtkân'ın istisnaları tefsirlerin tek tek sure girişleriyle karşılaştırılmadı.

@@ -1,0 +1,51 @@
+# tür|sure|not    y: Mekke mi Medine mi tartışması (İtkân ve rapor.md)   t: yılı daraltan dış tutamak (en erken-en geç varsa başta)
+y|1|Çoğunluk Mekke der. Mücâhid Medine der. İki kez indiğini söyleyenler de var.
+y|4|Nehhâs Mekke der. Süyûtî Hz. Âişe'nin sözüyle reddeder: Bu sure indiğinde Peygamber'in yanındaydı.
+y|10|İbn Abbas'tan iki ayrı söz gelir. Yaygın olan Mekke'dir.
+y|13|İbn Abbas, Câbir ve Mısır listesi Medine der. Kelbî, Nöldeke, Muir, Derveze ve Câbirî Mekke der.
+y|22|İbn Abbas, Câbir, Mısır listesi ve Nöldeke Medine der. Grimme, Muir, Derveze ve Câbirî Mekke der. Çoğunluğa göre sure karışıktır.
+y|25|Çoğunluk Mekke der. Yalnız Dahhâk Medine der.
+y|36|Medine diyen zayıf bir söz vardır.
+y|38|Medine diyen tek bir söz vardır, ötekiler Mekke'de birleşir.
+y|47|Mekke diyen tek bir söz vardır, Süyûtî garip bulur.
+y|49|Mekke diyen aykırı bir söz vardır.
+y|55|İbn Abbas, Câbir ve Mısır listesi Medine der. Çoğunluk Mekke der, cinlerin dinlediğini anlatan rivayet de buna uyar.
+y|57|Çoğunluk Medine der. Başının Mekke'de indiğini söyleyenler vardır.
+y|61|Süyûtî Medine'yi seçer. Mekke diyen de vardır.
+y|62|Süyûtî Medine'yi doğru bulur, çünkü olayı anlatan Ebû Hüreyre hicretten sonra Müslüman oldu.
+y|64|Medine de denir, sonu dışında Mekke de.
+y|67|Medine diyen garip bir söz vardır. İbn Abbas'tan “üç ayet dışında Mekke” sözü de gelir, hangi üç ayet olduğu yazılmaz.
+y|76|İbn Abbas, Câbir ve Mısır listesi Medine der. Nöldeke, Muir, Derveze ve Câbirî Mekke der.
+y|83|Rivayet listelerinin çoğu Mekke'nin sonuna koyar. İbn Abbas'tan sahih bir söz Medine'ye ilk gelişe koyar.
+y|87|Çoğunluk Mekke der. Bayram namazına yoranlar Medine der.
+y|89|Çoğunluk Mekke der. Medine diyen de vardır.
+y|90|Medine diyen vardır. Süyûtî surenin “bu şehir” sözünün buna uymadığını söyler.
+y|92|Çoğunluk Mekke der. Hurma ağacı olayına bağlayanlar Medine der.
+y|97|Çoğunluk Mekke der. Vâkıdî onu Medine'de inen ilk sure sayar.
+y|98|İbn Abbas, Câbir, Mısır listesi, Nöldeke ve Muir Medine der. Grimme ve Bâzergân Mekke der.
+y|99|İbn Abbas, Câbir ve Mısır listesi Medine der. Nöldeke, Muir, Derveze ve Câbirî Mekke der.
+y|100|İki görüş vardır. Medine diyenler bir akın rivayetine dayanır.
+y|102|Yaygın görüş Mekke'dir. Süyûtî Medine'yi seçer.
+y|107|İki görüş vardır.
+y|108|Listeler Mekke'ye koyar. Süyûtî Medine'yi seçer, çünkü Müslim'de Enes indiği ana tanık olduğunu anlatır.
+y|112|İki görüş vardır, iki iniş sebebi çatışır. Süyûtî Medine'yi seçer.
+y|113|Listelerin çoğu Mekke'ye koyar. Süyûtî Lebîd'in büyüsüne bağlayıp Medine'yi seçer.
+y|114|Listelerin çoğu Mekke'ye koyar. Süyûtî Lebîd'in büyüsüne bağlayıp Medine'yi seçer.
+t|1||Mekke'de namaz kılındığı ve Hicr suresi onu andığı için erken sayılır.
+t|19||Ca'fer bu sureyi Habeşistan'da Necâşî'ye okudu (Ahmed). Surenin en azından başı Habeşistan yıllarında biliniyordu.
+t|53||İbn Mes'ûd, sure okunurken secde etmeyen Mekkelinin sonradan Bedir'de öldürüldüğünü anlatır (Buhârî ve Müslim). Demek ki hicretten öncedir.
+t|54||Hz. Âişe 46. ayet indiğinde Mekke'de oyun çağında bir kız olduğunu söyler (Buhârî).
+t|87||Berâ b. Âzib bu sureyi Peygamber Medine'ye gelmeden öğrendiğini söyler (Buhârî).
+t|30||İlk ayetler Rumların yakın bir yerde yenildiğini söyler. Şam bölgesi 613-614'te düştü.
+t|8||Sure Bedir savaşını anlatır. Savaş Mart 624'tedir.
+t|9||Huneyn'i adıyla anar (630), Tebük seferini anlatır (630), başı 631 haccında okundu.
+t|48||Ağaç altındaki söz verme ve Mekke'den alıkonma Hudeybiye'dir (Mart 628).
+t|59||Sürülen Kitap ehli Nadîr kabilesidir (Ağustos 625).
+t|33||Hendek kuşatmasını (627) ve Zeyneb'le evliliği anlatır.
+t|24||Âişe'ye atılan iftirayı anlatır (627).
+t|63||Abdullah b. Übey'in Müreysî' seferindeki sözünü aktarır (627).
+t|60||Hudeybiye'den sonra göç eden kadınları (628) ve fetih öncesindeki mektubu (630) anlatır.
+t|111||Ebû Leheb'in Safâ tepesindeki sözüne cevap sayılır. Açık davetin başıdır.
+t|77||İbn Mes'ûd surenin Minâ'da bir mağarada, yanlarındayken indiğini anlatır (Buhârî ve Müslim).
+t|110||Yeri yıla göre değişir: fetih (630) ya da İbn Ömer'e göre Vedâ haccı (632). Müslim'de İbn Abbas onu inen son sure sayar.
+t|105||Fil olayını anlatır, ama olay surenin inişinden yaklaşık kırk yıl öncedir. İniş yılını göstermez.
