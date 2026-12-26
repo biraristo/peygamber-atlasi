@@ -1,0 +1,241 @@
+# Henüz yazılmamış olay adayları
+
+Atlasta ayrı kaydı görülmeyen 220 aday. Kaynakları denetlenmedi, sayı kesin değil. Yazarken atlasta başka bir olayın içinde geçip geçmediğine bakılmalı. Bazıları birleşebilir ya da düşebilir. Heyetler ile seferler var olan üst kayıtların altına girmeli.
+
+## Hicret ve Medine'nin ilk yılları (27)
+
+- Velîd b. Mugīre'nin vasiyeti ve Ebû Üzeyhir'in öldürülmesi
+- Ümmü Gaylân'ın Dırâr'ı kurtarması
+- Es'ad b. Zürâre'nin kıldırdığı ilk cuma
+- Berâ b. Ma'rûr'un Kâbe'ye dönerek namaz kılması
+- Câbir'in babasının Akabe gecesi Müslüman olması
+- Ömer'in Hişâm b. Âs'a mektubu ve Ayyâş ile Hişâm'ın kurtarılması
+- Ebû Kuhâfe ve Esmâ'nın taşları
+- Ebû Cehil'in Esmâ'ya vurması
+- Hicret yolunda çobanın sütü
+- Yolda verilen beyaz giysiler
+- Mes'ûd b. Hüneyde'nin kılavuzluğu
+- Büreyde'nin yolda Müslüman olması
+- Sehl b. Huneyf'in putları kırması
+- Külsûm b. Hidm'in ölümü
+- Ebû Eyyûb'un evindeki günler
+- Medine'deki ilk hutbe
+- Enes'in hizmete verilmesi
+- Ailenin Mekke'den getirilmesi
+- Namazın dört rekâta çıkması
+- Berâ b. Ma'rûr'un kabrinde namaz
+- Safiyye'nin babasıyla amcasını dinlemesi
+- Ebû Âmir'in Mekke'ye gitmesi
+- Ebû Kays Sırma'nın Müslüman olması
+- Rûme kuyusu
+- Osman b. Maz'ûn'un ölümü
+- Zeyd b. Sâbit'in Yahudi yazısını öğrenmesi
+- Kürz'ün baskını
+
+## Bedir ve çevresi (19)
+
+- Huzeyfe ile babasının verdiği söz
+- Bedir öncesi danışma
+- Âtike'nin rüyası
+- Damdam'ın Mekke'ye haber getirmesi
+- Zühre oğullarının geri dönmesi
+- Sevâd b. Gaziyye
+- Umeyr b. Humâm
+- Ebû Cehil'in ölümü
+- Ümeyye b. Halef'in ölümü
+- Zafer haberinin Medine'ye ulaşması
+- Mekke'de yas yasağı
+- Süheyl'in esareti
+- Sa'd b. Nu'mân'ın alıkonması
+- Zekâtın yerleşmesi
+- İlk kurban bayramı
+- Hamza'nın Ali'nin develerini kesmesi
+- Sîfülbahr seferi
+- Râbiğ seferi
+- Harrâr seferi
+
+## Uhud'dan Hudeybiye'ye (34)
+
+- Uhud'da çocukların geri çevrilmesi
+- Ebû Dücâne'nin kılıcı
+- Hanzale
+- Mus'ab'ın şehit olması
+- Amr b. Cemûh
+- Nesîbe'nin savunması
+- Yemân'ın yanlışlıkla öldürülmesi
+- Usayrim
+- Kuzmân
+- Muhayrîk
+- Sa'd b. Rebî'nin son sözü
+- Katâde'nin gözü
+- Mücezzer ile Hâris b. Süveyd
+- Ebû Azze
+- Câbir'in babasının borcu
+- Ebû Seleme'nin ölümü
+- Fâtıma bint Esed'in ölümü
+- Torunu Abdullah'ın ölümü
+- Kuratâ seriyyesi
+- Zülkassa seferleri
+- Hismâ seferi ve Dihye
+- At yarışları
+- Müzeyne heyeti
+- Bilâl b. Hâris'e verilen arazi
+- Ümmü Sa'd'ın ölümü
+- Yoldaki rüzgâr ve Rifâa'nın ölümü
+- Reyhâne
+- Amr b. Su'dâ
+- Zebîr b. Bâtâ
+- Nevfel'in cesedi
+- Gatafân'a hurma teklifi
+- Huzeyfe'nin gecesi
+- Yağmur duası
+- Hudeybiye'de su
+
+## Hayber'den vefata (61)
+
+- Herakleios ile Ebû Süfyân
+- Gassân'a elçi
+- Hevze'ye elçi
+- Münzir b. Sâvâ
+- Uman kardeşleri
+- Ebû Hüreyre'nin gelişi
+- Âmir b. Ekva'
+- Siyah çoban
+- Kinâne
+- Sabah namazına uyanamama
+- Mid'am
+- Abdullah b. Sehl'in öldürülmesi
+- Ensara hurmalıklarının iadesi
+- Türebe seferi
+- Necid seferi
+- Fedek seferi (Beşîr)
+- Meyfaa seferi
+- Cinâb seferi
+- İbn Ebü'l-Avcâ seferi
+- Kedîd seferi
+- Fedek seferi (Gālib)
+- Sî seferi
+- Zâtüatlâh seferi
+- Rifâa b. Kays seferi
+- Ebû Süfyân b. Hâris'in gelişi
+- Ebû Kuhâfe'nin Müslüman olması
+- Ümmü Hânî'nin koruması
+- Huzâa'nın öcü ve hutbe
+- Mahzûmlu kadın
+- Süvâ'ın yıkılması
+- Menât'ın yıkılması
+- Ebû Mahzûre
+- Zâtü envât
+- Safvân'ın zırhları
+- Şeybe'nin Huneyn'deki niyeti
+- Ebû Katâde'nin ganimeti
+- Evtâs ve Ebû Âmir
+- Zülkeffeyn'in yıkılması
+- Mâlik b. Avf'ın gelişi
+- Ci'râne umresi
+- Zekât memurlarının gönderilmesi
+- Has'am seferi
+- Kilâb seferi
+- Ukkâşe'nin seferi
+- Ebû Hayseme
+- Ebû Zer'in Tebük yolunda yalnız gelmesi
+- Kaybolan deve
+- Zülbicâdeyn
+- Eyle ile anlaşma
+- Dönüşte suikast girişimi
+- Abdurrahman b. Avf'ın imamlığı
+- Tebük dönüşü karşılama
+- Lât'ın yıkılması
+- Muhammed b. Ebû Bekir'in doğumu
+- Sa'd'ın hastalığı
+- Âişe'nin umresi
+- Hastayken ilaç içirilmesi
+- Kalan dinarların dağıtılması
+- Misvak
+- Kabilesine son sözleri
+- Mirası
+
+## Heyetler (59)
+
+- Abs
+- Fezâre
+- Mürre
+- Sa'lebe
+- Muhârib
+- Kilâb
+- Ruâs
+- Ukayl
+- Ca'de
+- Kuşeyr
+- Bekkâ
+- Kinâne
+- Eşca'
+- Bâhile
+- Süleym
+- Hilâl
+- Âmir
+- Bekir b. Vâil
+- Tağlib
+- Şeybân
+- Tücîb
+- Havlân
+- Cu'fî
+- Sudâ
+- Murâd
+- Zübeyd
+- Sadif
+- Huşeyn
+- Sa'd Hüzeym
+- Belî
+- Behrâ
+- Uzre
+- Selâmân
+- Cüheyne
+- Kelb
+- Cerm
+- Ezd ve Cüreş
+- Gassân
+- Hâris b. Kâ'b
+- Hemdân
+- Sa'dü'l-aşîre
+- Ans
+- Dârîler
+- Rehâ
+- Gāmid
+- Neha'
+- Becîle
+- Has'am
+- Eş'arîler
+- Hadramut
+- Uman
+- Gāfik
+- Bârik
+- Devs
+- Sümâle
+- Eslem
+- Cüzâm
+- Mehre
+- Ceyşân
+
+## Yılı bilinmeyenler (20)
+
+- Mescide işeyen bedevî
+- Cibrîl hadisi
+- İbn Sayyâd
+- Medine'de gece korkusu
+- Mescidi süpüren kadın
+- Hasta Yahudi genci
+- Habeşlilerin mızrak oyunu
+- Mâiz
+- Gāmidli kadın
+- Hurma aşılama
+- Zülyedeyn
+- Berîre
+- Cüleybîb
+- Selmân ile Ebü'd-Derdâ
+- Zeyd b. Sa'ne
+- Ebû Hüreyre ve zekât hırsızı
+- Ümmü Süleym'in yemeği
+- Hanzale'nin “münafık oldum” demesi
+- Cessâse
+- Tufeyl b. Sahbere'nin rüyası

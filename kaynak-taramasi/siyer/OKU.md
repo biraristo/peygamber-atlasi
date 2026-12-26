@@ -9,6 +9,7 @@ Atlastaki 412 olayın 403'ü için erken siyer, meğâzî, tarih, delâil, tabak
 | `baglar-siyer.json` | Atlastaki 522 olay-ayet bağından hangilerinin bu eserlerde olayın anlatıldığı yerde geçtiği |
 | `siyerde-gorulmeyenler.md` | Taramada görülmeyen dokuz olay |
 | `okuma/` | Elle yazılan kayıtlar (`y*.txt`, ikinci tur `z*.txt`) ve arama sözleri (`s*.txt`) |
+| `yeni-olaylar/` | Atlasta bulunmayan 45 yeni olay ve henüz yazılmamış adaylar |
 | `araclar/` | Arama, karşılaştırma ve birleştirme betikleri |
 
 ## Nasıl okunmalı
