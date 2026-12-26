@@ -71,6 +71,7 @@ K: "Sanki onlar saklı yumurtalardır."
 =: Aynı benzetme.
 #: Şiir aşkı, Kur'an cenneti anlatır.
 B: Şiir Kur'an'dan önceki Arap edebiyatındandır; benzetme dinleyenlerce biliniyordu.
+I: Câhiliye şiirleri İslam döneminde yazıya geçti; tek tek dizelerin özgünlüğü tartışılır.
 W: c1015 | "Devekuşunun ilk yumurtası gibi."
 @ayni-yas||Aynı yaşta dirilmek|motif|orta|38:52 56:35-37 78:33
 O: Yuhanna'ya verilen bir metinde herkes otuz yaşında dirilir. Efrem kimsenin ötekinden büyük ya da küçük olmayacağını, yaşlıların gençleşeceğini söyler.
@@ -165,6 +166,7 @@ O: Zerdüşt metinlerinde kötülere zehirli ve kokuşmuş yiyecek sunulur. Pehl
 K: Zakkum ağacı, kuru diken, irin ve kaynar su.
 =: Kötülüğe karşılık iğrenç yiyecek.
 #: Zakkum ağacı ve kaynar su Kur'an'a özgüdür.
+I: Zerdüşt metinlerinin sözlü aslı eskidir, ama eldeki yazılı biçimleri Kur'an'la çağdaş ya da ondan sonradır.
 W: c1267 | Yalancılara "kötü yiyecek" (Yasna 31).
 W: c1269 | Yalancıların canı kötü yiyecekle karşılanır.
 W: c1318 | Yılan ve akrep zehri yedirilir.

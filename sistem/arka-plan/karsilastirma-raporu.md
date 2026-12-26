@@ -102,7 +102,6 @@ Bunlar yalnız yayındaki çeviriden okundu. Atlasta "ikincil" diye işaretlidir
 | 2. Hanok (Slavca Hanok) | 4 | 1106, 1123, 1134, 1139 |
 | Avesta, Hadoht Nask | 4 | 1324, 1330, 1346, 1407 |
 | 1. Clemens Mektubu | 3 | 108, 669, 1133 |
-| Mabbuglu Philoksenos | 3 | 221, 698, 829 |
 | Yakup'un Ön-İncili | 3 | 422, 497, 498 |
 | Âdem ile Havva'nın Hayatı | 3 | 445, 452, 454 |
 | Urve b. el-Verd'in şiiri | 3 | 617, 635, 677 |
@@ -111,6 +110,7 @@ Bunlar yalnız yayındaki çeviriden okundu. Atlasta "ikincil" diye işaretlidir
 | İskender Romanı (Sahte Kallisthenes) | 3 | 1469, 1470, 1471 |
 | Origenes | 2 | 161, 1442 |
 | 2. Clemens Mektubu | 2 | 234, 246 |
+| Mabbuglu Philoksenos | 2 | 698, 829 |
 | On Sekiz Dua (Amida) | 2 | 1031, 1052 |
 | Mûsâ'nın Apokalipsi (Âdem ile Havva'nın Yunanca hayatı) | 2 | 1108, 1111 |
 | On İki Atanın Vasiyetleri | 2 | 1124, 1126 |
@@ -130,6 +130,7 @@ Bunlar yalnız yayındaki çeviriden okundu. Atlasta "ikincil" diye işaretlidir
 | A'şâ Meymûn'un şiiri | 1 | 180 |
 | Yuhanna Apokalipsi (apokrif) | 1 | 183 |
 | Tertullianus, Ruh Üzerine | 1 | 190 |
+| Philoksenos'a ait gösterilen Ebû Ya'fur mektubu | 1 | 221 |
 | I. İşoyahb kanunları | 1 | 245 |
 | Mişna | 1 | 262 |
 | Tours'lu Gregorius | 1 | 415 |
@@ -229,7 +230,7 @@ Bunlar yalnız yayındaki çeviriden okundu. Atlasta "ikincil" diye işaretlidir
 
 ## 4. Kur'an'dan sonra yazılan ya da tarihi tartışmalı metinler
 
-Yayında bunlar da karşılaştırma için kullanılıyor. 98 metin, 31 eser. Atlasta her biri işaretlidir ve tek başına "önceden biliniyordu" kanıtı sayılmaz.
+Yayında bunlar da karşılaştırma için kullanılıyor. 100 metin, 33 eser. Atlasta her biri işaretlidir ve tek başına "önceden biliniyordu" kanıtı sayılmaz.
 
 | Eser | Durum | Tarih |
 |---|---|---|
@@ -240,8 +241,10 @@ Yayında bunlar da karşılaştırma için kullanılıyor. 98 metin, 31 eser. At
 | Bamidbar Rabba | sonra | son derleme 11.-12. yüzyıl |
 | Devarim Rabba | tartışmalı | 450-800 arası |
 | Ester Rabba | tartışmalı | giriş bölümü 6. yüzyıl, son hâli 11. yüzyıl |
+| Philoksenos'a ait gösterilen Ebû Ya'fur mektubu | tartışmalı | 5.-6. yüzyıl, sahipliği tartışmalı |
 | Avesta, Hadoht Nask | tartışmalı | sözlü biçimi eski; yazıya geçişi MS 500'den sonra |
 | 2. Hanok (Slavca Hanok) | tartışmalı | aslının 1. yüzyıldan olduğu düşünülür; yazmaları 14. yüzyıldan |
+| Herakleios gümüş parası | tartışmalı | 615-638 |
 | İmruülkays'ın Muallakası | tartışmalı | 6. yüzyıl; 8. yüzyılda yazıya geçti |
 | Süryanice İskender Efsanesi | tartışmalı | 629-630 dolayı |
 | Süryanice İskender Şiiri | tartışmalı | 630-635 dolayı |

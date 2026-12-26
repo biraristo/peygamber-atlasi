@@ -1,6 +1,6 @@
 {
  "ad": "Vahiy zaman çizgisi kayıt şeması",
- "surum": "1.6",
+ "surum": "1.7",
  "tarih": "2026-12-26",
  "yazim": {
   "bicim": "CSV, UTF-8, virgül ayraçlı, ilk satır sütun adları",
@@ -1665,6 +1665,365 @@
     "Kodlama tarih bilgisine bakılmadan yapılır.",
     "En az iki ayrı turda kodlanır, uyuşma ölçülür."
    ]
+  },
+  {
+   "tablo": "onceki_eserler",
+   "dalga": 2,
+   "sorumlu": "arka plan",
+   "ozet": "Kur'an'dan önceki ya da onunla çağdaş dinî metinler, yazıtlar, şiirler ve tarih kitapları.",
+   "anahtar": [
+    "eser"
+   ],
+   "sutunlar": [
+    {
+     "ad": "eser",
+     "tip": "kisa_ad",
+     "zorunlu": true,
+     "aciklama": "Eserin kısa adı: tekvin, talmud-babil"
+    },
+    {
+     "ad": "ad",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Türkçe adı"
+    },
+    {
+     "ad": "tur",
+     "tip": "secim",
+     "zorunlu": true,
+     "secenekler": [
+      "apokrif",
+      "arap-siiri",
+      "dua",
+      "incil",
+      "iran",
+      "kilise",
+      "midras",
+      "suryani",
+      "talmud",
+      "targum",
+      "tevrat",
+      "yahudi-yazar",
+      "yakin-dogu",
+      "yazit",
+      "yunan-roma"
+     ],
+     "aciklama": "Eserin türü"
+    },
+    {
+     "ad": "gelenek",
+     "tip": "secim",
+     "zorunlu": true,
+     "secenekler": [
+      "arap",
+      "hristiyan",
+      "iran",
+      "yahudi",
+      "yakin-dogu",
+      "yunan-roma"
+     ],
+     "aciklama": "Hangi topluluğun eseri"
+    },
+    {
+     "ad": "dil",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Eldeki metnin dili"
+    },
+    {
+     "ad": "tarih",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Tahmini tarihin okunur hali"
+    },
+    {
+     "ad": "yil_bas",
+     "tip": "tamsayi",
+     "zorunlu": false,
+     "aciklama": "Eldeki biçimin en erken yılı; eksi sayı milattan önce"
+    },
+    {
+     "ad": "yil_son",
+     "tip": "tamsayi",
+     "zorunlu": false,
+     "aciklama": "Eldeki biçimin en geç yılı"
+    },
+    {
+     "ad": "kuran_oncesi",
+     "tip": "secim",
+     "zorunlu": true,
+     "secenekler": [
+      "evet",
+      "hayir",
+      "tartismali"
+     ],
+     "aciklama": "Eldeki biçimi Kur'an'dan önce mi"
+    }
+   ],
+   "kurallar": [
+    "Tarihi tartışmalı eser kuran_oncesi sütununda 'tartismali' yazılır; çağdaş ya da sonraki metin 'evet' gösterilemez."
+   ]
+  },
+  {
+   "tablo": "onceki_metinler",
+   "dalga": 2,
+   "sorumlu": "arka plan",
+   "ozet": "Karşılaştırılan bölümler: eserin hangi yeri, nasıl okundu, nerede açılır. Corpus Coranicum'un 713 metninin hepsi burada durur; kayda bağlanmayanlar da silinmez.",
+   "anahtar": [
+    "metin_id"
+   ],
+   "sutunlar": [
+    {
+     "ad": "metin_id",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "CC-0007 (Corpus Coranicum numarası), SF-... (Sefaria), EK-... (elde açılamayan)"
+    },
+    {
+     "ad": "eser",
+     "tip": "kisa_ad",
+     "zorunlu": true,
+     "baglanti": "onceki_eserler.eser",
+     "aciklama": "Eser"
+    },
+    {
+     "ad": "yer",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Bölüm, cümle ya da sayfa"
+    },
+    {
+     "ad": "okuma",
+     "tip": "secim",
+     "zorunlu": true,
+     "secenekler": [
+      "asil-metinle-karsilastirildi",
+      "asil-dilden",
+      "yayindaki-ceviri",
+      "ingilizce-ceviriden",
+      "acilmadi"
+     ],
+     "aciklama": "Metin nasıl okundu"
+    },
+    {
+     "ad": "cc_no",
+     "tip": "tamsayi",
+     "zorunlu": false,
+     "aciklama": "Corpus Coranicum metin numarası"
+    },
+    {
+     "ad": "karsilastiran",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Metni Kur'an'la karşılaştıran araştırmacı"
+    },
+    {
+     "ad": "adres",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Açık adres"
+    },
+    {
+     "ad": "aciklama",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Denetim notu"
+    }
+   ],
+   "kurallar": [
+    "Açılmadan yazılan metin 'acilmadi' diye işaretlenir ve 'aciklama' boş bırakılmaz.",
+    "Alıntının tamamı kopyalanmaz; adres ve kısa özet yeter."
+   ]
+  },
+  {
+   "tablo": "arka_planlar",
+   "dalga": 2,
+   "sorumlu": "arka plan",
+   "ozet": "Kur'an'daki bir kıssa, söz ya da hükmün önceki dinlerde ve toplumlarda bilinen hikâyesi. Benzerlik, 'oradan alındı' demek değildir.",
+   "anahtar": [
+    "arka_plan_id"
+   ],
+   "sutunlar": [
+    {
+     "ad": "arka_plan_id",
+     "tip": "kisa_ad",
+     "zorunlu": true,
+     "aciklama": "Kaydın kısa adı: nuh-tufan"
+    },
+    {
+     "ad": "peygamberler",
+     "tip": "kisa_ad_listesi",
+     "zorunlu": false,
+     "baglanti": "peygamberler.peygamber",
+     "aciklama": "İlgili peygamberler; genel konularda boş"
+    },
+    {
+     "ad": "konu",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Kısa başlık"
+    },
+    {
+     "ad": "tur",
+     "tip": "secim",
+     "zorunlu": true,
+     "secenekler": [
+      "ortak-hikaye",
+      "ortak-motif",
+      "ortak-soz",
+      "ortak-hukum",
+      "tarihi-cevre"
+     ],
+     "aciklama": "Ortaklığın türü"
+    },
+    {
+     "ad": "onceki",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Önceki metinler ne anlatıyor"
+    },
+    {
+     "ad": "kuran",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Kur'an ne anlatıyor"
+    },
+    {
+     "ad": "ortak",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Aynı olan"
+    },
+    {
+     "ad": "fark",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Farklı olan"
+    },
+    {
+     "ad": "karsilastiran",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Karşılaştıran araştırmacılar"
+    },
+    {
+     "ad": "bilinirlik",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Mekke ya da Medine'de bilindiğini gösteren kanıt; yoksa boş"
+    },
+    {
+     "ad": "guven",
+     "tip": "secim",
+     "zorunlu": true,
+     "secenekler": [
+      "yuksek",
+      "orta",
+      "dusuk"
+     ],
+     "aciklama": "Benzerliğin güveni (alıntı iddiasının değil)"
+    },
+    {
+     "ad": "itiraz",
+     "tip": "metin",
+     "zorunlu": false,
+     "aciklama": "Zayıf yan ya da karşı görüş"
+    }
+   ],
+   "kurallar": [
+    "'guven' yalnız benzerliğin açıklığını ölçer.",
+    "Bilindiğine dair kanıt bulunamadıysa 'bilinirlik' boş kalır, tahmin yazılmaz.",
+    "Dayandığı metinlerin hiçbiri Kur'an'dan kesin olarak önce değilse 'itiraz' doldurulur."
+   ]
+  },
+  {
+   "tablo": "arka_plan_ayetleri",
+   "dalga": 2,
+   "sorumlu": "arka plan",
+   "ozet": "Kaydın ilgili olduğu ayet aralıkları.",
+   "anahtar": [
+    "arka_plan_id",
+    "sure_no",
+    "ayet_bas",
+    "ayet_son"
+   ],
+   "sutunlar": [
+    {
+     "ad": "arka_plan_id",
+     "tip": "kisa_ad",
+     "zorunlu": true,
+     "baglanti": "arka_planlar.arka_plan_id",
+     "aciklama": "Kayıt"
+    },
+    {
+     "ad": "sure_no",
+     "tip": "tamsayi",
+     "zorunlu": true,
+     "baglanti": "sureler.sure_no",
+     "en_az": 1,
+     "en_cok": 114,
+     "aciklama": "Sure"
+    },
+    {
+     "ad": "ayet_bas",
+     "tip": "tamsayi",
+     "zorunlu": true,
+     "en_az": 1,
+     "en_cok": 286,
+     "aciklama": "İlk ayet"
+    },
+    {
+     "ad": "ayet_son",
+     "tip": "tamsayi",
+     "zorunlu": true,
+     "en_az": 1,
+     "en_cok": 286,
+     "aciklama": "Son ayet"
+    }
+   ],
+   "kurallar": [
+    "Tabloda bulunmayan ayet 'arka planı yok' demek değildir; taramada görülmedi demektir."
+   ]
+  },
+  {
+   "tablo": "arka_plan_metinleri",
+   "dalga": 2,
+   "sorumlu": "arka plan",
+   "ozet": "Kaydın dayandığı metinler ve her birinin ne dediği.",
+   "anahtar": [
+    "arka_plan_id",
+    "metin_id"
+   ],
+   "sutunlar": [
+    {
+     "ad": "arka_plan_id",
+     "tip": "kisa_ad",
+     "zorunlu": true,
+     "baglanti": "arka_planlar.arka_plan_id",
+     "aciklama": "Kayıt"
+    },
+    {
+     "ad": "sira",
+     "tip": "tamsayi",
+     "zorunlu": true,
+     "en_az": 1,
+     "aciklama": "Gösterim sırası"
+    },
+    {
+     "ad": "metin_id",
+     "tip": "metin",
+     "zorunlu": true,
+     "baglanti": "onceki_metinler.metin_id",
+     "aciklama": "Metin"
+    },
+    {
+     "ad": "ne",
+     "tip": "metin",
+     "zorunlu": true,
+     "aciklama": "Bu metin ne diyor, tek cümle"
+    }
+   ],
+   "kurallar": []
   },
   {
    "tablo": "uzman_kontrolu",

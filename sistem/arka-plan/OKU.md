@@ -7,6 +7,8 @@ Kur'an'daki bir anlatım daha önceki din ve toplumların metinlerinde de geçiy
 - `eserler.txt`: eserlerin künyesi. Tarih, eldeki yazılı biçimin tahmini aralığıdır. Son sütunlardan `kuran_oncesi` şu üç değeri alır: `evet`, `tartismali`, `hayir`.
 - `cc-metinleri.csv`: Corpus Coranicum'un 713 karşılaştırma metni ve denetim sonucu. Araçla üretildi, elle değiştirilmez.
 - `kayitlar/*.txt`: arka plan kayıtları.
+- `yalniz-sozcuk.csv`: yalnız bir sözcüğü ortak olduğu için kayda bağlanmayan metinler ve nedeni.
+- `kapsam.md`: 114 surenin kapsamı ve taramada görülmeyen ayetler. `arka_plan.py kapsam` üretir.
 - `peygamber-ozetleri.json`: her peygamber için kısa özet, benzer ve farklı yanlar.
 
 `python3 sistem/araclar/arka_plan.py yaz` bu dosyalardan `sistem/veri/*.arkaplan.csv` tablolarını üretir. Tablolar elle değiştirilmez.

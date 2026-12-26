@@ -94,7 +94,7 @@ K: Âyet, bunun İsrailoğullarına yazıldığını kendisi söyler ve aynı k�
 =: Söz, sözün yeri ve bağlandığı kıssa aynıdır. Kur'an kaynağı da kendisi bildirir.
 #: Kur'an "bir cana karşılık olmaksızın ya da yeryüzünde bozgunculuk olmaksızın" kaydını koyar. Mişna'nın bazı yazmalarında "İsrail'den bir can" yazar, Kur'an'daki söz bütün insanlar içindir.
 B: Âyetin "İsrailoğullarına yazdık" demesi, sözün Medine'de Yahudi öğretisi olarak bilindiğine işaret eder.
-W: c262 | Mahkemede tanıkları uyarma sözü olarak geçer.
+W: c262 | Mahkemede tanıklar, bir canın bütün bir dünya olduğu söylenerek uyarılır.
 @adem-seytan-duman|adem|Şeytanın insanlar üzerindeki sınırlı yetkisi|motif|orta|15:39-42 17:62-65 34:20-21 38:82-85 4:117-120 14:22
 O: Eyüp kitabında Şeytan, Eyüp'ü denemek için Tanrı'dan izin alır. Jübileler'de cinlerin başı Mastema, kötülerin onda birinin kendisine bırakılmasını ister ve bu verilir.
 K: İblis insanları saptırmak için süre ister. Allah ona izin verir ama içten bağlı kullar üzerinde gücü yoktur.
@@ -124,7 +124,7 @@ W: c24 | Josephus: Nûh onları daha iyi yaşamaya ikna etmeye çalışır, dinl
 W: c56 | Nûh kuşağını azarlar, "Tövbe edin, yoksa tufan gelecek" der.
 W: c106 | Nûh kuşağının içinde Tanrı'nın bir habercisi vardı, o da Nûh'tu.
 W: c108 | "Nûh tövbeyi duyurdu, uyanlar kurtuldu."
-W: c25 | Efrem: Tanrı insanlara tövbe için süre tanır.
+W: c25 | Efrem: Tanrı tufandan önce insanlara tövbe için süre tanır.
 W: c560 | Ümeyye b. Ebi's-Salt'a ait gösterilen şiirde Nûh ve gemi anlatılır; şiirin ona aitliği tartışmalıdır.
 @nuh-gemi-alay|nuh|Gemi yapılırken alay edilmesi|hikaye|yuksek|11:37-39 54:9
 O: Talmud'da insanlar Nûh'a "İhtiyar, bu gemi neden?" diye sorar ve onu küçümser.
@@ -141,11 +141,15 @@ K: Su gökten ve yerden gelir. Nûh ailesini, inananları ve her türden çiftle
 I: Tevrat'taki "Ararat" ülkenin adıdır. Süryanice Peşitta ve Aramice Targum burayı "Kardu dağları" diye çevirir. Cûdî bu bölgededir.
 W: c83 | Nûh'a ailesini ve hayvan çiftlerini alması buyrulur.
 W: c30 | Sular yükselir, gemi yüzer (Tekvin 7).
-W: c87 | Karada yaşayan her şey ölür.
+W: c87 | Burun deliklerinde soluk olan her şey ölür, yalnız Nûh ve gemidekiler kalır.
 W: c88 | Sular çekilir, gemi Ararat dağlarına oturur, Nûh çıkar.
 W: s:Onkelos Genesis 8.4 | Aramice çeviride gemi "Kardu dağlarına" oturur.
 W: x:gilgames XI. tablet | Utnapiştim gemi yapar, canlıları alır, gemi Nisir dağına oturur, kuşlar salar.
 W: x:atrahasis III. tablet | Tufan, tanrı Enki'nin uyarısıyla yapılan gemiyle atlatılır.
+W: c1020 | Theophilos geminin kalıntılarının Arabistan dağlarında gösterildiğini yazar.
+W: c93 | Nûh toplam dokuz yüz elli yıl yaşar (Tekvin 9:28-29).
+W: c94 | Nûh'un üç oğlundan bütün halklar türer; 37:77'deki "yalnız onun soyunu kalıcı kıldık" ile karşılaştırılır (Tekvin 10).
+W: c530 | Ümeyye'ye ait gösterilen şiir Nûh'un gemisini ve tufanı anlatır.
 @nuh-tandir|nuh|"Tandır kaynadı" sözü|motif|orta|11:40 23:27
 O: Rabbânî metinlerde tufan kuşağının kaynar suyla cezalandırıldığı söylenir.
 K: "Emrimiz gelip tandır kaynayınca" gemiye binilmesi buyrulur.
@@ -178,7 +182,7 @@ K: Nûh'un kavmi "Tanrılarınızı bırakmayın" derken bu beş adı sayar.
 #: Nûh kuşağının puta taptığı düşüncesi midraşta vardır, ama bu adlar Arabistan'a aittir.
 B: Ved adını taşıyan yazıt, Mekke'nin güneyindeki ticaret yolunda Karyetü'l-Fâv'da bulundu.
 I: Corpus Coranicum "Yeûk" sinagog yazıtını tanrı adıyla birlikte verir. Yazıttaki ad binanın adıdır; tanrıyla ilgisi kanıtlanmış değildir.
-W: c940 | Mâinli bir tüccarın Ved'e adak yazıtı.
+W: c940 | Mâinli bir tüccarın yazıtı Ved'in adını tanrı adı olarak taşır.
 W: c1430 | Yemen'de "Yeûk" adlı bir Yahudi ibadet yeri kurulur.
 W: c109 | Midraş, tufan kuşağının puta taptığını söyler.
 @ceza-listesi|nuh,lut,hud,salih,musa|Yıkılan kavimlerin art arda sayılması|motif|orta|7:59-93 9:70 11:89 14:9 22:42-45 25:37-40 29:38-40 38:12-14 40:31 50:12-14 51:31-46 53:50-54 54:9-42 69:4-12 89:6-14
@@ -198,6 +202,7 @@ B: Kur'an "Onların yurtları size belli olmuştur" der (29:38). Şiirdeki anıl
 I: Yazıtlardaki "ʿd" ile Kur'an'daki Âd'ın aynı topluluk olduğu yaygın ama tartışmalı bir görüştür. "Ubar bulundu" haberleri kanıtlanmış değildir.
 Y: Yazıtlardaki adı Âd ile ilişkilendiren çalışmalar vardır; hangi yazıtın ne dediği bu çalışmada asıl yayından okunmadı.
 W: x:rum-yazitlari Vâdî Rum | Tapınak ve çevresindeki yazıtlarda İrem adı ve ʿd boyu geçer.
+W: c925 | Büyük kule rüzgârla yıkılır; Âd'ın yapıları ve rüzgârla yok oluşuyla karşılaştırılır (Jübileler 10:26).
 @salih-semud|salih|Semûd kavmi ve oyma evler|tarih|yuksek|7:73-79 11:61-68 15:80-84 26:141-159 27:45-53 41:17-18 51:43-45 54:23-31 69:4-5 85:18 89:9 91:11-15 17:59 29:38 9:70 14:9 25:38 50:12 53:51
 O: Kitab-ı Mukaddes'te Semûd yoktur, ama tarih kayıtları vardır. Asur kralı II. Sargon yazıtında MÖ 715 dolayında "Tamudi"leri yendiğini söyler. Plinius ve Batlamyus onları Kuzeybatı Arabistan'da anar. MS 166-169 tarihli Ruvâfe yazıtını Semûd topluluğu yaptırmıştır.
 K: Sâlih, dağlarda evler yontan Semûd'u uyarır. Deve bir işaret olarak verilir, onu öldürürler ve bir sarsıntı ya da çığlıkla yok olurlar.
@@ -209,6 +214,7 @@ Y: Yazıtlar tarihçilerce bilinir; kıssayla karşılaştıran geniş bir yazı
 W: x:sargon II. Sargon'un yıllıkları, 7. yıl | "Tamudi" adlı Arap boyunun yenildiği yazılır.
 W: x:ruvafe Ruvâfe tapınağı | Semûd topluluğunun Roma imparatorları adına tapınak yaptırdığı yazılır.
 W: x:hicr-nebati Hicr mezar yazıtları | Mezarların Nebatî sahipleri ve yapım yılları yazılıdır.
+W: c525 | Ümeyye'ye ait gösterilen şiir devenin öldürülmesini anlatır.
 @suayb-medyen|suayb|Medyen halkı ve ölçüde hile|hukum|orta|7:85-93 11:84-95 26:176-191 29:36-37 15:78-79 9:70 22:44
 O: Medyen Tevrat'ta vardır: Mûsâ oraya kaçar ve Medyen kâhininin kızıyla evlenir. Eksik ölçüp tartma yasağı da Tevrat'ta birçok kez geçer.
 K: Şuayb, Medyen halkını Allah'a kulluğa ve ölçüyü tam tutmaya çağırır. Dinlemezler ve bir sarsıntıyla yok olurlar.

@@ -1,0 +1,295 @@
+@iyi-soz-agac||İyi söz ağaç gibidir|motif|yuksek|14:24-27
+O: Mezmur 1 doğru kişiyi su başına dikilmiş, meyve veren ağaca benzetir. Yeremya'da Tanrı'ya güvenen böyle bir ağaç, insana güvenen çorak yerdeki çalıdır. İncil "Ağacı meyvesinden tanırsınız" der.
+K: "Güzel söz, kökü sağlam, dalları gökte güzel bir ağaç gibidir. Kötü söz yerden koparılmış kötü ağaç gibidir."
+=: Kökü sağlam, sürekli meyve veren ağaç ile dayanaksız bitki karşıtlığı.
+#: Eski metinlerde ağaç kişidir, Kur'an'da söz.
+W: c499 | Doğru kişi su başındaki ağaç gibidir (Mezmur 1:3).
+W: c516 | Tanrı'ya güvenen ağaç, insana güvenen çalı gibidir (Yeremya 17:5-8).
+W: c785 | "Meyvelerinden tanırsınız" (Matta 7:16-20).
+@kul-ameller||Rüzgârın savurduğu kül|motif|yuksek|3:117 14:18 25:23
+O: Mezmur 1 kötüleri rüzgârın savurduğu saman çöpüne benzetir.
+K: "Rablerini tanımayanların işleri, fırtınalı günde rüzgârın savurduğu kül gibidir."
+=: Rüzgârın dağıttığı hafif şey.
+#: Mezmur'da savrulan kişidir ve samandır; Kur'an'da işlerdir ve küldür.
+W: c437 | Kötüler rüzgârın savurduğu saman gibidir (Mezmur 1:4).
+@orumcek-evi||Örümceğin evi|motif|yuksek|29:41
+O: Eyüp kitabında Tanrı'yı unutanın güvendiği şey örümcek evi gibidir; dayanır, ev durmaz.
+K: "Allah'tan başka koruyucu edinenler, ev yapan örümcek gibidir. Evlerin en çürüğü örümceğin evidir."
+=: Yanlış şeye güvenmenin örümcek eviyle anlatılması.
+#: Eyüp'te sözü söyleyen Bildad'dır; konu tanrılar değil, güvenilen şeydir.
+W: c881 | Güvendiği şey örümcek evidir (Eyüp 8:14-15).
+@deve-igne||Deve iğne deliğinden geçinceye kadar|soz|yuksek|7:40
+O: İncil devenin iğne deliğinden geçmesinin, zenginin Tanrı'nın egemenliğine girmesinden kolay olduğunu söyler. Talmud'da benzer söz fille kurulur.
+K: "Âyetlerimizi yalanlayıp büyüklenenler, deve iğne deliğinden geçmedikçe cennete giremez."
+=: Aynı benzetme ve cennete girememe.
+#: İncil'de konu zenginlik, Kur'an'da yalanlama ve büyüklenmedir.
+W: c374 | Deve ve iğne deliği (Matta 19:24).
+W: x:talmud-babil Berahot 55b | Fil iğne deliğinden geçirilmez.
+@tohum||Yedi başak veren tohum|motif|yuksek|2:261 48:29
+O: İncil'de iyi toprağa düşen tohum otuz, altmış, yüz kat ürün verir. Markos'ta tohum kendiliğinden filiz, başak, dolu tane olur.
+K: "İncil'deki örnekleri filizini çıkaran, güçlenen, gövdesi üzerinde duran ekin gibidir." Malını veren, yedi başak bitiren tohum gibidir.
+=: Kur'an bu örneği İncil'e kendisi bağlar. Aşama aşama büyüme Markos'a, yüz kat ürün Matta'ya yakındır.
+#: İncil'de tohum Tanrı sözüdür; Kur'an'da inananların topluluğu ve verilen maldır.
+W: c436 | Tohum otuz, altmış, yüz kat ürün verdi (Matta 13:8).
+W: x:markos 4:26-29 | Önce filiz, sonra başak, sonra dolu tane.
+@ahiret-ekini||Âhiret ekini|motif|orta|3:145 17:18-19 42:20
+O: Pavlus "İnsan ne ekerse onu biçer" der; bedene eken çürüme, ruha eken sonsuz yaşam biçer.
+K: "Âhiret ekinini isteyenin ekinini artırırız; dünya ekinini isteyene de ondan veririz."
+=: Yaşamın iki tarladan birini ekmeye benzetilmesi.
+#: Pavlus'ta karşıtlık beden ile ruh, Kur'an'da dünya ile âhirettir.
+W: c1170 | "Ne ekerse onu biçer" (Galatyalılar 6:7-8).
+@gozleri-var-gormez||Gözleri var görmez, kulakları var işitmez|soz|yuksek|2:18 2:171 7:179 8:22 10:42-43 22:46 25:44
+O: Hezekiel, Yeremya ve Yeşaya halkı "gözü olup görmeyen, kulağı olup işitmeyen" diye anlatır. Îsâ sözü yineler.
+K: "Gözleri vardır görmezler, kulakları vardır işitmezler. Onlar hayvanlar gibidir."
+=: Aynı kalıp ve aynı suçlama.
+#: Kur'an kalbi de ekler ve hayvanlara benzetir.
+W: c514 | "Gözleri var görmez, kulakları var işitmez" (Hezekiel 12:2).
+W: s:Jeremiah 5.21 | Gözleri var görmeyen akılsız halk.
+W: x:markos 8:18 | "Gözünüz varken görmüyor musunuz?"
+@kalp-ortu||Kalpteki örtü|motif|orta|2:7 2:88 4:155 6:25 17:46 18:57 41:5 47:24
+O: Pavlus, Mûsâ okunurken İsrailoğullarının yüreğinde bir örtü kaldığını yazar. Tevrat ve Yeremya "yüreğin sünnetsizliği"nden söz eder.
+K: "Kalplerimiz örtülüdür, dediler." "Kur'an okuduğunda anlamasınlar diye kalplerine örtü koyduk."
+=: Okunan kitabı anlamayı engelleyen örtü.
+#: Pavlus'ta örtü Mesih'le kalkar. Kur'an'daki "gulf" sözü "yüreğin sünnetsizliği" ile de karşılaştırılmıştır.
+W: c1164 | Yüreklerinde örtü durur (2. Korintliler 3:15).
+W: s:Deuteronomy 10.16 | "Yüreğinizi sünnet edin."
+W: s:Isaiah 6.9-10 | "İşitin ama anlamayın."
+@kalp-katilasma||Taştan katı kalpler|motif|yuksek|5:13 6:43 39:22 57:16
+O: Hezekiel "Taş yüreği çıkarıp size etten yürek vereceğim" der. Zekeriya halkın yüreğini elmas gibi sertleştirdiğini söyler.
+K: "Kalplerini katılaştırdık" (5:13). Taş benzetmesi 2:74'te açıkça geçer.
+=: Yüreğin taşa benzetilmesi.
+#: Kur'an taştan su fışkırdığını, onun da Allah korkusuyla yuvarlandığını ekler.
+W: s:Ezekiel 36.26 | Taş yürek yerine etten yürek.
+W: s:Zechariah 7.12 | Yüreklerini elmas gibi sertleştirdiler.
+@putlar-gucsuz||Putların güçsüzlüğü|motif|yuksek|7:179 7:192-198 10:18 16:20-21 22:73 25:3 35:13-14
+O: Mezmur 115 putların ağzı olup konuşmadığını, gözü olup görmediğini, eli ve ayağı olup işe yaramadığını söyler. Yeremya onların zarar da yarar da veremediğini yazar.
+K: "Yürüyecek ayakları mı var, tutacak elleri mi, görecek gözleri mi, işitecek kulakları mı?"
+=: Organların tek tek sayılması ve zarar da yarar da veremezlik.
+#: Kur'an "Bir sinek bile yaratamazlar" örneğini ekler.
+W: c554 | Ağızları var konuşmaz, ayakları var yürümez (Mezmur 115:5-7).
+W: c1142 | Ne zarar ne yarar verirler (Yeremya 10:5).
+W: s:Isaiah 44.9-20 | Ağacın yarısını yakıp yarısından tanrı yapar.
+@puta-tapma-suc||Puta tapmanın ağır suç oluşu|motif|orta|4:48 4:116 5:72 6:88 39:65
+O: Tevrat başka tanrılara kurban sunana ölüm cezası verir. Pehlevîce metinler de puta tapmaktan kaçınmayı ister; Ardâ Vîrâz'da puta tapan kadın cehenneme gider. Jübileler putları kötü ruhların işine bağlar.
+K: "Allah kendisine ortak koşulmasını bağışlamaz, bunun dışındakini dilediğine bağışlar."
+=: En ağır suç sayılması.
+#: Zerdüşt metinlerinde kendi tanrı anlayışları vardır; tek Tanrı ölçüsü aynı değildir.
+W: c1381 | Puta ve kötü ruhlara tapmaktan kaçınma öğüdü.
+W: c1382 | İnanan adam cennete, puta tapan karısı cehenneme gider.
+W: c920 | Kötü ruhlar insanları put yapmaya yöneltir (Jübileler 11:4-5).
+W: s:Exodus 22.19 | Başka tanrıya kurban sunan yok edilir.
+@kitap-tasiyan-esek||Kitap yüklü eşek|motif|dusuk|62:5
+O: Yeşaya "Öküz sahibini, eşek efendisinin yemliğini bilir; İsrail bilmez" der. Kitap taşıyan eşek benzetmesinin Kur'an öncesi açık örneği bu taramada görülmedi.
+K: "Tevrat'la yükümlü tutulup onu taşımayanlar, kitap taşıyan eşek gibidir."
+=: Tanrı'yı tanımayan halkın eşekle karşılaştırılması.
+#: Yeşaya'da eşek halktan daha bilgilidir ve kitap geçmez.
+W: s:Isaiah 1.3 | Eşek yemliğini bilir, İsrail bilmez.
+@isik-karanlik||Karanlıktan ışığa çıkarma|motif|yuksek|2:257 5:15-16 14:1 14:5 33:43 57:9 65:11
+O: Petrus'un mektubu "Sizi karanlıktan şaşılacak ışığına çağırdı" der. Yeşaya karanlıkta yürüyen halkın ışık gördüğünü yazar.
+K: "İnsanları karanlıklardan ışığa çıkarman için sana indirdiğimiz kitap."
+=: İnanca gelişin karanlıktan ışığa geçiş olması.
+#: Kur'an ışığı çoğu kez kitaba bağlar.
+W: c1157 | Karanlıktan ışığa çağrı (1. Petrus 2:9).
+W: s:Isaiah 9.1 | Karanlıkta yürüyen halk ışık gördü.
+@kitap-rahmet||Kitabın rahmet oluşu|motif|orta|6:154 6:157 7:52 7:154 7:203 10:57 11:17 11:28 12:111 16:64 16:89 17:82 18:65 19:50 27:77 28:86 31:3 45:20 46:12
+O: Yuhanna İncili "Yasa Mûsâ ile verildi, lütuf ve gerçek Îsâ Mesih ile geldi" der.
+K: "Ondan önce de önder ve rahmet olarak Mûsâ'nın kitabı vardır."
+=: Vahiy ile lütuf arasında bağ.
+#: Yuhanna Mûsâ'nın yasasını lütuftan ayırır; Kur'an Mûsâ'nın kitabına da rahmet der.
+W: c218 | Yasa Mûsâ ile, lütuf Mesih ile (Yuhanna 1:17).
+@cok-anlam||Kitabın birden çok anlamı|motif|dusuk|3:7
+O: Midraş Tevrat'ın yetmiş ayrı biçimde açıklanabildiğini söyler.
+K: "Onun bir bölümü açık anlamlıdır, bir bölümü benzer anlamlıdır."
+=: Kitabın tek düz anlamla bitmemesi.
+#: Midraş çok anlamı över; Âl-i İmrân benzer anlamlıların peşine kötü niyetle düşmeyi kınar.
+I: Bu midraş derlemesinin son biçimi Kur'an'dan çok sonradır.
+W: c1335 | Tevrat'ın yetmiş ayrı açıklanma yolu vardır.
+@kotulerin-refahi||Kötülerin zenginliği|motif|yuksek|3:178 3:196-197 9:55 9:85 10:88 19:74-80 23:55-56 43:33-35 68:44-45
+O: Mezmur 73 kötülerin rahatını görüp sarsılan bir inananı anlatır. Mezmur 92 onların ot gibi bitip yok olduğunu söyler. Yeremya "Kötüler neden başarılı?" diye sorar.
+K: "Mallarına ve çocuklarına şaşma. Allah bunlarla dünyada onlara sıkıntı vermek istiyor."
+=: Aynı soru ve refahın geçiciliği.
+#: Kur'an refahın kendisini bir sınav ve yavaş yakalama sayar.
+W: c201 | Kötüler yok olmak için ot gibi biter (Mezmur 92:8).
+W: s:Psalms 73.3-19 | Kötülerin rahatı ve ansızın düşüşü.
+W: s:Jeremiah 12.1 | "Kötülerin yolu neden başarılı?"
+@mal-cogaltma||Çoğaltma yarışı|motif|yuksek|18:46 57:20 89:20 102:1-2 104:2-3
+O: Vaiz "Gümüşü seven gümüşe doymaz" der. Kendine evler, bağlar kuran kral sonunda hepsini boş bulur.
+K: "Çoğaltma yarışı sizi mezarlara varıncaya kadar oyaladı."
+=: Mal hırsının doymaması ve ölümle bitmesi.
+#: Kur'an çoğaltmayı hesap günündeki soruya bağlar.
+W: s:Ecclesiastes 5.9 | Gümüşü seven gümüşe doymaz.
+W: s:Ecclesiastes 2.4-11 | Kurduğu her şeyi boş bulur.
+@aclik-elbise||Açlık ve korku elbisesi|motif|dusuk|16:112
+O: Mezmur 109 laneti giysi gibi giyen birinden söz eder.
+K: "Allah o kente açlık ve korku elbisesini tattırdı."
+=: Kötülüğün üstü saran bir giysi olması.
+#: Mezmur'da kişi, Kur'an'da kent; açlık Mezmur'daki benzetmede geçmez.
+W: c1141 | Lanet giysi gibi giyilir (Mezmur 109:18-19).
+@azap-kirbac||Azap kırbacını dökmek|soz|orta|89:13
+O: Hezekiel'de Tanrı "Öfkemi üzerine dökeceğim" der.
+K: "Rabbin onların üzerine azap kırbacını döktü."
+=: Cezanın dökülmesi; Arapçada kırbaçla "dökmek" alışılmış değildir.
+#: Kırbaç ve dökme bu bölümde aynı sözde geçmez.
+W: c636 | "Öfkemi üzerine dökeceğim" (Hezekiel 7:8).
+@kimse-gormez||"Kimse beni görmüyor" sanmak|motif|yuksek|41:22 58:7 90:5-7 96:14
+O: Mezmur 64'te kötüler tuzak kurup "Bizi kim görecek?" der. Mezmur 94 "Gözü yapan görmez mi?" diye sorar.
+K: "Kimsenin kendisini görmediğini mi sanıyor? Ona iki göz vermedik mi?"
+=: Aynı yanılgı. Mezmur 94'teki göz kanıtı Beled sûresinin hemen sonraki sözüne yakındır.
+#: Kur'an insanın harcadığı malla övünmesini anlatır.
+W: c629 | "Bizi kim görecek?" (Mezmur 64:6).
+W: s:Psalms 94.7-9 | "Gözü yapan görmez mi?"
+@gizli-perde||Görünmez perde|motif|dusuk|17:45 42:51
+O: Talmud'da bir bilge göksel perdenin ardından bir ses duyar.
+K: "Kur'an okuduğunda seninle âhirete inanmayanlar arasına gizli bir perde koyarız." Allah insanla perde arkasından konuşur.
+=: Perde ve perdenin ardından gelen söz.
+#: İsrâ sûresinde perde insanlar arasındadır; Talmud'a Şûrâ sûresi daha yakındır.
+W: c1353 | Perdenin ardından duyulan söz (Hagiga 15a).
+@isra||Kudüs'e gece yolculuğu|hikaye|orta|17:1
+O: Hezekiel bir görüde elle tutulup Kudüs'e götürülür. Tapınak dağının çevresi kutsaldır. Hanok yeryüzünün ortasındaki kutlu yere ve kutsal dağa varır. Jübileler Siyon'u yerin göbeği sayar.
+K: "Kulunu bir gece Mescid-i Haram'dan, çevresini kutlu kıldığımız Mescid-i Aksâ'ya götüren..."
+=: Peygamberin Kudüs'e götürülmesi, çevresi kutlu kılınmış tapınak ve oradaki gösterme.
+#: Hezekiel tapınaktaki putları görmek için götürülür. Kur'an yolculuğu tek âyette anlatır.
+I: Âyetteki en uzak mescidin Kudüs mü, gökteki bir yer mi olduğu araştırmacılar arasında tartışmalıdır.
+Y: Paret, Neuwirth ve Rubin Kudüs'e görülü yolculuk; Schrieke ve Horovitz gök yolculuğu okumasını savunur.
+W: c1334 | Ruh onu görüde Kudüs'e götürür (Hezekiel 8:3).
+W: c1437 | Dağın bütün çevresi kutsaldır (Hezekiel 43:12).
+W: c1325 | Yerin ortasında kutlu yer ve kutsal dağ (Hanok 26).
+W: c1329 | Siyon yeryüzünün göbeğidir (Jübileler 8:19).
+W: c1347 | Tapınak yıkılınca Tanrı'nın payına yasanın dört arşını kaldı (Berahot 8a).
+@tapinak-yikim||İsrailoğullarının iki yıkımı|hikaye|yuksek|17:4-8
+O: Babil ordusu Kudüs'ü ve tapınağı yakar, halkı sürer (MÖ 586). Tapınak yeniden kurulur, Hirodes büyütür, Romalılar 70 yılında yıkar. Tevrat söz dinlenmezse kentlerin yıkılacağını önceden söyler.
+K: "Yeryüzünde iki kez bozgunculuk yapacaksınız. Üzerinize güçlü kullarımızı saldık, evlerin arasına girdiler. İkincisinde mescide girsinler diye..."
+=: İki yıkım, tapınağa giriş ve önceden uyarı.
+#: Kur'an kral, tarih ve kent adı vermez.
+B: Kur'an bunu İsrailoğullarına bildirilmiş bir söz diye anlatır.
+W: c1357 | Babil komutanı tapınağı yakar (2. Krallar 25:9).
+W: c1350 | Hirodes'in tapınağının güzelliği (Sukka 51b).
+W: s:Leviticus 26.31-33 | "Kentlerinizi yıkıntıya çevireceğim."
+@dogru-giris||"Beni doğrulukla girdir, doğrulukla çıkar"|soz|dusuk|17:80
+O: Talmud'da cennet bahçesine giren dört bilgeden yalnız Rabbi Akiva sağ salim çıkar.
+K: "Rabbim, beni doğru bir girişle girdir, doğru bir çıkışla çıkar."
+=: Girişin ve çıkışın iyi olması.
+#: Kur'an girilen yeri söylemez. Tefsirlerin çoğu Mekke'den çıkış ve Medine'ye giriş diye anlar.
+W: c1345 | Rabbi Akiva sağ salim çıkar (Hagiga 14b).
+@rum-savas||Rumların yenilgisi ve zaferi|tarih|yuksek|30:2-6
+O: Persler 614'te Kudüs'ü alır. İmparator Herakleios 615'ten sonra "Tanrım, Romalılara yardım et" yazılı gümüş para bastırır ve 628'de savaşı kazanır. Tarihçi Theophylaktos, Hüsrev'in Perslerin üstünlüğünden sonra Romalıların kazanacağını önceden söylediğini yazar.
+K: "Rumlar en yakın yerde yenildi. Yenilgilerinden sonra birkaç yıl içinde yenecekler. O gün inananlar Allah'ın yardımına sevinecek."
+=: Yenilgi, ardından zafer ve "Tanrı'nın yardımı" sözü.
+#: Theophylaktos bu sözü savaş bittikten sonra yazdı; gerçekten önceden söylendiği belli değildir.
+B: Savaş, Mekke'nin ticaret yaptığı Suriye'de geçti. Kur'an'ın kendisi haberin Mekke'ye ulaştığını gösterir.
+I: Âyetin bir okuyuşunda Rumlar önce yener, sonra yenilir. Bu okuyuş tarihi değiştirir.
+W: c1508 | 614'te Kudüs'ün Perslerce alınması.
+W: c1395 | Sophronios Kudüs'e özlemini şiire döker.
+W: c1479 | Paradaki söz: "Tanrım, Romalılara yardım et."
+W: c1495 | Rum ordusunun savaş çağrısı da Tanrı'dan yardım ister.
+W: c1443 | Hüsrev'in önceden söylediği aktarılan savaş dönüşü.
+W: c1507 | 628'de zafer mektubu Konstantinopolis'te okunur.
+@kadir-gecesi||Kadir gecesi|motif|orta|44:3-5 97:1-5
+O: Luka'da Îsâ'nın doğduğu gece melekler iner ve "yeryüzünde esenlik" der. Efrem'in Noel ilahileri o gecede göktekilerle yerdekilerin birleştiğini söyler. Mezmur 84 "Senin avlunda bir gün, bin günden iyidir" der.
+K: "Kadir gecesi bin aydan hayırlıdır. Melekler ve Ruh o gece iner. O gece tan sökünceye kadar esenliktir."
+=: Melekler, esenlik ve bir vaktin bin vakitten üstün oluşu.
+#: Noel gecesi bir doğumu, Kadir gecesi kitabın inişini anlatır.
+I: Bazı araştırmacılar sûreyi doğrudan Noel ilahisi diye okumayı denedi. Metin bunu söylemez; Mezmur benzerliği de uzaktır.
+W: c622 | Melekler ve yeryüzünde esenlik (Luka 2:13-14).
+W: c147 | Bu gece göktekilerle yerdekiler birleşir (Efrem).
+W: c150 | Bugün bağışlanma ve barışma günüdür (Efrem).
+W: c588 | "Bir gün, bin günden iyidir" (Mezmur 84:11).
+@gogus-genisletme||Göğsün genişletilmesi|soz|orta|6:125 20:25 39:22 94:1-3
+O: Mezmur 4 "Darlıkta bana genişlik verdin" der.
+K: "Göğsünü genişletmedik mi? Belini büken yükünü kaldırmadık mı?"
+=: Sıkıntıdan kurtuluşun genişlik olarak anlatılması.
+#: Mezmur göğüsten söz etmez.
+W: c624 | "Darlıkta bana genişlik verdin" (Mezmur 4:2).
+@rabbin-birakmadi||"Rabbin seni bırakmadı"|soz|orta|93:1-11
+O: Mezmur 22 "Yoksulun sıkıntısını küçümsemedi, yüzünü ondan gizlemedi" der. Mezmur 9'da kurtarılan kişi Tanrı'nın yaptıklarını anlatır.
+K: "Rabbin seni bırakmadı, sana darılmadı. Rabbinin nimetini anlat."
+=: Terk edilmediğini söyleme ve iyiliği anlatma görevi.
+#: Mezmur'da insan Tanrı'dan, Kur'an'da Allah peygamberden söz eder.
+W: c626 | "Yüzünü ondan gizlemedi" (Mezmur 22:25).
+W: c628 | "Bütün işlerini anlatacağım" (Mezmur 9:2).
+@oku||"Oku"|soz|orta|96:1-5
+O: Yeşaya'da bir ses "Seslen!" der, peygamber "Ne sesleneyim?" diye sorar. Buradaki İbranice fiil, "ikra" ile aynı köktendir.
+K: "Yaratan Rabbinin adıyla oku!"
+=: Aynı kökten buyruk. Peygamberin sorusu Kur'an'da yoktur ama siyerdeki "Ne okuyayım?" sözüne benzer.
+#: Nöldeke ve Schwally Arapça fiilin anlamının ayrı geliştiğini savundu.
+I: Siyer anlatısı Kur'an'dan sonra yazıya geçti; soru benzerliği Kur'an'ın kendisinde değildir.
+W: c237 | "Seslen!" "Ne sesleneyim?" (Yeşaya 40:6).
+@dinim-dininiz||"Sizin dininiz size"|soz|dusuk|109:1-6
+O: Yeşaya'da Tanrı "Benim düşüncelerim sizin düşünceleriniz değil, sizin yollarınız benim yollarım değil" der.
+K: "Ben sizin taptığınıza tapmam, siz de benim taptığıma tapmıyorsunuz."
+=: "Ben" ile "siz" arasındaki karşılıklı söz düzeni.
+#: Yeşaya'da konuşan Tanrı, Kâfirûn sûresinde peygamberdir.
+W: c172 | "Yollarınız benim yollarım değil" (Yeşaya 55:8).
+@topluluklar-katilir||Toplulukların dine katılması|motif|orta|110:1-3
+O: Zekeriya "O gün birçok ulus Rabbe katılacak ve halkım olacak" der.
+K: "Allah'ın yardımı ve fetih gelince, insanların akın akın Allah'ın dinine girdiğini görünce..."
+=: Tanrı'nın yardımı ve toplulukların katılması.
+#: Zekeriya gelecekten, Nasr sûresi yaşanan bir dönemden söz eder.
+W: c849 | Birçok ulus Rabbe katılacak (Zekeriya 2:15).
+@peygamberlerin-muhru||Peygamberlerin mührü|soz|orta|33:40
+O: Köln Mani kitabında Mani'nin öğrencilerine onun "elçiliğinin mührü" denir. Tertullianus Mesih için "bütün peygamberlerin mührü" sözünü kullanır.
+K: "Muhammed Allah'ın elçisi ve peygamberlerin mührüdür."
+=: Peygamberlik için mühür benzetmesi.
+#: Mani metninde mühür, peygamberi onaylayan topluluktur. İslam geleneği "mühür" sözünü "sonuncu" diye anlar.
+B: Kitabın Mekke'de bilindiğini gösteren kanıt bu taramada görülmedi.
+W: c526 | Öğrenciler elçiliğinin mührüdür.
+W: x:tertullianus Yahudilere Karşı 8 | Mesih bütün peygamberlerin mührüdür.
+@ummi||Ümmî peygamber|soz|dusuk|2:78 3:20 3:75 7:157-158 62:2
+O: Elçilerin İşleri'nde Petrus ile Yuhanna'nın okuma yazma öğrenmemiş, sıradan kişiler olması dinleyenleri şaşırtır. Yahudiler başka uluslara "dünyanın ulusları" derdi.
+K: "Yanlarındaki Tevrat ve İncil'de yazılı buldukları ümmî peygambere uyarlar."
+=: Okul görmemiş kişinin Tanrı adına konuşması.
+#: "Ümmî" sözünün "okuma yazma bilmeyen" mi, "kitap verilmemiş halktan" mı demek olduğu tartışmalıdır.
+W: c873 | Okuma yazma bilmeyen elçilere şaşarlar (Elçilerin İşleri 4:13).
+@tanricalar||Lât, Uzzâ ve Menât|tarih|yuksek|53:19-23
+O: Herodotos Arapların Alilat adlı bir tanrıçaya taptığını yazar. Kuzey Arabistan ve Nebat yazıtlarında Lât, Uzzâ ve Menât adları geçer; Hicr mezar yazıtları Menât'ı lanet sözlerinde anar.
+K: "Lât'ı, Uzzâ'yı ve üçüncüleri Menât'ı gördünüz mü? Onlar sizin ve atalarınızın koyduğu adlardan başka bir şey değildir."
+=: Üç tanrıçanın adı. Yazıtlar Kur'an'daki adları doğrular.
+#: Kur'an onların gerçek bir güç olduğunu kabul etmez.
+B: Yazıtlar Mekke'nin kuzeyindeki Hicaz'da, Hicr'de de bulundu.
+W: x:herodot 3.8 | Araplar Alilat'a tapar.
+W: x:allat-yazitlari bütün derleme | Kuzey Arabistan yazıtlarında Lât'a yakarışlar.
+@kureys-ticaret||Kureyş'in kış ve yaz yolculuğu|tarih|orta|28:57 106:1-4
+O: Yeşaya Seba'dan altın ve buhur taşıyan develeri anlatır. Yunan ve Roma yazarları Güney Arabistan'dan Suriye'ye giden kervan yolunu yazar.
+K: "Kış ve yaz yolculuklarında kaynaştırıldıkları için bu evin Rabbine kulluk etsinler."
+=: Arabistan'da kervan ticareti.
+#: Eski yazarlar Kureyş'i ve Mekke'yi anmaz.
+I: Patricia Crone, Mekke'nin büyük bir baharat ticareti merkezi olduğu görüşüne karşı çıktı.
+W: s:Isaiah 60.6 | Seba'dan altın ve buhur taşıyan develer.
+W: x:strabon 16.4 | Güney Arabistan'dan kuzeye giden kervanlar.
+@bekke||Bekke ve Mekke adları|tarih|dusuk|3:96 48:24
+O: Batlamyus Arabistan'da Makoraba adlı bir kent sayar. Mezmur 84 hacıların geçtiği "Baka vadisi"ni anar.
+K: "İnsanlar için kurulan ilk ev Bekke'dedir."
+=: Yalnız ses benzerliği.
+#: Mezmur'daki yolculuk Siyon'adır; vadinin adı ağlama ya da bir ağaç adı olarak açıklanır.
+I: Makoraba'nın Mekke olduğu eski bir görüştür, bugün ciddi itirazlar vardır. İki eşleştirme de kanıtlanmış değildir.
+W: x:ptolemaios 6.7 | Arabistan kentleri arasında Makoraba.
+W: s:Psalms 84.7 | Baka vadisinden geçen hacılar.
+@haram-aylar||On iki ay ve kutsal aylar|tarih|yuksek|2:189 2:194 2:217 5:97 9:36-37
+O: Slavca Hanok kitabı Tanrı'nın yaratılışta zamanı yıllara, aylara ve günlere böldüğünü söyler. Yahudi takvimi araya ay ekler. Prokopios Arapların yaz dönümünde iki ayı tanrılarına ayırıp savaşmadığını yazar.
+K: "Allah katında ayların sayısı on ikidir, dördü haram aydır. Ertelemek inkârda ileri gitmektir."
+=: Ayların yaratılıştan beri belirli oluşu. Araplarda savaşın durduğu kutsal aylar Kur'an'dan önce yazılmıştır.
+#: Prokopios iki, Kur'an dört ay söyler. Kur'an ayların ertelenmesini yasaklar.
+B: Prokopios 6. yüzyılda yaşadı ve kendi çağındaki Arapları anlattı.
+W: c1134 | Tanrı yaratılışta zamanı yıllara ve aylara böler.
+W: x:prokopios Savaşlar 2.16 | Araplar iki ay savaşmaz.
+@ruhbanlik||Rahipler ve ruhbanlık|tarih|yuksek|5:82-83 9:31 9:34 24:36-37 57:27
+O: 4. yüzyıldan beri Mısır, Suriye ve Arabistan kıyılarında keşişler yaşar. Câhiliye şairleri gecenin içinde rahibin kandilini anlatır.
+K: "Ruhbanlığı kendileri çıkardılar, biz onu yazmadık. Yalnız Allah'ın hoşnutluğunu istediler ama gereğince uymadılar."
+=: Kur'an yaşayan bir kurumu anlatır ve ağlayan rahiplerden övgüyle söz eder.
+#: Hristiyan yazarlar keşişliği Mesih'in öğüdüne bağlar, Kur'an buyruk olmadığını söyler.
+B: Hem şiir hem Kur'an, Arapların keşişleri tanıdığını gösterir.
+W: x:matta 19:21 | "Eksiksiz olmak istersen malını sat, ardımdan gel."
+W: x:imruulkays Muallaka | Gece rahibinin ışığı.
+@din-adamlari-rab||Din adamlarını rab edinme|motif|orta|3:64 3:79-80 9:30-31
+O: İncil "Yeryüzünde kimseye 'Baba' demeyin; 'Rabbi' diye çağrılmayın" der.
+K: "Bilginlerini ve rahiplerini Allah'tan başka rabler edindiler."
+=: Din adamına Tanrı'ya ait yetkiyi vermeye karşı uyarı.
+#: Kur'an bu sözü iki topluluğa birlikte yöneltir.
+W: x:matta 23:8-10 | "Rabbi" ve "Baba" diye çağrılmayın.
+@sira-disi-hayvan||Aslandan kaçan yaban eşekleri|motif|dusuk|74:49-51
+O: Yabani eşek Eyüp ve Yeremya'da başına buyruk, tutulmaz hayvandır.
+K: "Öğütten yüz çeviriyorlar; aslandan ürkmüş yaban eşekleri gibi."
+=: Yaban eşeğinin söz dinlemez insana benzetilmesi.
+#: Kaçış ve aslan Yeremya'daki benzetmede yoktur.
+W: s:Jeremiah 2.24 | Çöle alışkın yaban eşeği.
+W: s:Job 39.5-8 | Yaban eşeğinin özgürlüğü.

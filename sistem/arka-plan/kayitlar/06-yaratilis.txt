@@ -135,6 +135,7 @@ K: "Yedi gök, yer ve bunlarda olanlar O'nu tesbih eder. Ama siz onların tesbih
 #: Mezmur varlıkları övmeye çağırır, Kur'an zaten övdüklerini bildirir.
 W: c586 | "Gökler Tanrı'nın görkemini anlatır" (Mezmur 19:2).
 W: c443 | Gök, yer ve denizler O'nu övsün (Mezmur 69:35).
+W: s:Psalms 148.3-12 | Güneş, ay, dağlar, ağaçlar, hayvanlar ve insanlar O'nu övsün.
 W: c829 | Philoksenos'un duasında ay ve gece de O'nu över.
 @doga-ayetleri||Yağmur, ekin ve hayvan: Mezmur 104 ile benzerlik|motif|yuksek|2:22 2:164 6:59 6:95-99 7:54 7:57-58 13:2-4 14:32-34 15:16-22 16:10-16 16:65-67 17:12 20:53-54 21:30-33 22:5 22:63 23:17-22 25:45-54 26:7-8 27:60-61 27:63-64 29:60-61 29:63 30:46 30:48-51 31:10 32:27 35:9 35:12-13 35:27-28 36:33-42 39:21 41:10 41:37-40 42:32 43:9-15 45:3-5 45:12 50:6-11 51:47 55:5 55:10-12 71:14-20 77:27 78:6-16 79:27-33 80:24-32 88:17-20
 O: Mezmur 104 yağmuru, otu, ekmeği, şarabı, denizi ve gemileri, geceyi ve gündüzü sayarak Tanrı'yı över. Hanok da insanı doğaya bakmaya çağırır.
