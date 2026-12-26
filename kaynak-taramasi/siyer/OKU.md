@@ -1,14 +1,14 @@
 # Siyer ve tarih eserleriyle olay karşılaştırması
 
-Atlastaki 412 olayın 403'ü için erken siyer, meğâzî, tarih, delâil, tabakat ve şehir tarihi eserlerinde ne yazdığı burada. Katalogdaki 61 eserin 59’undan 1.423 kısmi okuma kaydedildi. muvaffakiyyat ve cemhere için yalnız eşleşme var. Ayrı taramada yer alan tabhalife künyesi araclar/eserler.py dosyasında.
+Atlastaki 412 olayın 403'ü için erken siyer, meğâzî, tarih, delâil, tabakat ve şehir tarihi eserlerinde ne yazdığı burada. Katalogdaki 61 eserin hepsinden toplam 2.738 kısmi okuma kaydedildi. 178 kayıt hâlâ yalnız eşleşme. Ayrı taramada yer alan tabhalife künyesi araclar/eserler.py dosyasında.
 
 | Dosya | İçinde ne var |
 |---|---|
 | `olaylar.json` | Olay olay kayıtlar: eser, cilt ve sayfa, ne dediği, ötekilerden nerede ayrıldığı, haberin dayandığı kişi |
-| `ayrisan-yerler.md` | 276 olayda eserlerin tarih, sayı, kişi ya da neden bakımından ayrıldığı yerler |
+| `ayrisan-yerler.md` | 297 olayda eserlerin tarih, sayı, kişi ya da neden bakımından ayrıldığı yerler |
 | `baglar-siyer.json` | Atlastaki 522 olay-ayet bağından hangilerinin bu eserlerde olayın anlatıldığı yerde geçtiği |
 | `siyerde-gorulmeyenler.md` | Taramada görülmeyen dokuz olay |
-| `okuma/` | Elle yazılan kayıtlar (`y*.txt`) ve arama sözleri (`s*.txt`) |
+| `okuma/` | Elle yazılan kayıtlar (`y*.txt`, ikinci tur `z*.txt`) ve arama sözleri (`s*.txt`) |
 | `araclar/` | Arama, karşılaştırma ve birleştirme betikleri |
 
 ## Nasıl okunmalı

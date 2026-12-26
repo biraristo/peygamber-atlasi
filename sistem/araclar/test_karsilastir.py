@@ -17,9 +17,9 @@ class EkDizin(unittest.TestCase):
 
     def test_olay_ve_eslesme(self):
         self.assertEqual(len(self.e.okuma),403)
-        for d,t,n in [(self.e.okuma,'kismi',1423),(self.e.eslesme,'eslesme',1493)]:
+        for d,t,n in [(self.e.okuma,'kismi',2738),(self.e.eslesme,'eslesme',178)]:
             self.assertEqual(Counter(r['okuma'] for v in d.values() for r in v),{t:n})
-        self.assertEqual(len({r['eser'] for v in self.e.okuma.values() for r in v}),59)
+        self.assertEqual(len({r['eser'] for v in self.e.okuma.values() for r in v}),61)
         self.assertIn('tabhalife',self.e.eser)
 
     def test_izler(self):
