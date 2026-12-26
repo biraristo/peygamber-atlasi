@@ -1,6 +1,6 @@
 # Devam notu
 
-26 Aralık 2026. Çalışma önceki Claude hesabında haftalık kota dolduğu için burada bırakıldı. O hesaptaki sohbetler bu depodan görünmez; bilinmesi gereken her şey bu dosyada ve `devam/` klasöründedir.
+26 Aralık 2026. Çalışma önceki Claude hesabında haftalık kota dolduğu için burada bırakıldı. O hesaptaki sohbetler bu depodan görünmez; bilinmesi gereken her şey bu dosyada ve `devam/` klasöründedir. Kota dolana kadar iş kolları çalışmayı sürdürdü. Bu dosya ile `devam/` altındaki bir not çelişirse `devam/` altındaki daha günceldir.
 
 ## Kısaca durum
 
@@ -9,17 +9,17 @@
 | Sıralamalar | Bitti. 60 liste, sekiz soy | `devam/siralamalar.md`, `siralama/rapor.md` |
 | Kıssa verisi | 439 bölümün hepsi listede, ilk okuma turu bitti. Derveze'nin tefsirinde Mûsâ'nın 93 bölümünden 64'ü okundu, 29'u kaldı | `devam/kissalar.md` |
 | Yöntem ve bağlar | Mûsâ (93 bölüm, 216 bağ) ve İbrâhim (44 bölüm, 110 bağ) yazıldı. İbrâhim'in sonucu belgelere işlenmedi | `devam/sistem.md` |
-| Yayın taraması | 80 eser ve 46 site kayıtlı. Kilit makaleler tam metinden okunuyor | `devam/yayinlar.md` |
+| Yayın taraması | 96 eser ve 46 site kayıtlı, 13 çalışma tam metinden okundu. Eksik kitapların yasal açık kopyaları aranacak | `devam/yayinlar.md` |
 | Uzman kontrolü | Başlamadı. Bir tefsir uzmanı gerekli | |
 | Site | Başlamadı. Proje sahibi istemeden başlanmaz | |
 
 ## Sıradaki adımlar
 
 1. `python3 sistem/araclar/sistem.py denetle` çalıştır. Bu not yazılırken sonuç 20.417 kayıtta 0 hata, 211 uyarıydı.
-2. Tarih aralığı hesabındaki açığı kapat (`devam/sistem.md`, "Yarım kalanlar", 2. madde).
+2. Tarih aralığı hesabındaki açığın kapandığını doğrula (`devam/sistem.md`, "Yarım kalanlar", 2. madde).
 3. İbrâhim'in sonucunu yöntem kitabına ve proje dosyasına işle.
 4. Bağları aynı yöntemle sırayla yaz: Nûh, Yûsuf, Îsâ, sonra ötekiler.
-5. Derveze'nin tefsirini ve kalan makaleleri okumayı bitir, çıkanı bağlara kat.
+5. `kaynak-taramasi/temin-listesi.md` içindeki kitapların yasal açık kopyalarını ara. Derveze'nin tefsirini ve kalan makaleleri okumayı bitir, çıkanı bağlara kat.
 6. Richard Bell'in karşı görüşünü tart: uzun Mûsâ kıssalarının bugünkü biçimini Medine'nin ilk yıllarına koyar. Doğruysa Mûsâ'nın Mekke-Medine karşılaştırması zayıflar.
 
 ### Makalelerden tanık eklerken `kok` sütunu
