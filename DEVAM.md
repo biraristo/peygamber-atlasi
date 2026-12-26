@@ -71,6 +71,10 @@ Makale bir tefsiri aktarıyorsa önce `taniklar.veri.csv` içinde aynı ayet ve 
 
 `kaynak-taramasi/siyer/` klasöründe 403 olay için 61 eserden kısmen okunmuş 2.738 söz var. Eserlerin ayrıldığı yerler ve ayet bağlarının bu eserlerdeki karşılığı da orada. Nasıl okunacağı `OKU.md` içinde. Kayıtlar `sistem/veri/` tablolarına aktarılmadı.
 
+## Ayetlerin iniş sebepleri
+
+`kaynak-taramasi/ayet-inis/` klasöründe, siyer olaylarına bağlanmamış 748 ayet için 1.343 kısa rivayet notu var. Her notta ilk söyleyen, kitap, yer ve varsa hadis hükmü yazılı. Kapsamı ve denetimi `OKU.md` içinde. Siteye henüz eklenmedi.
+
 ## Kitap arayışı
 
 Proje sahibi Derveze'nin *Kur'an'a Göre Hz. Muhammed'in Hayatı* kitabını özellikle sordu. İnternetteki taramalar kişisel yüklemeler olduğu için okunmadı. Kitaplar onda yok, satın da alamıyor; yasal açık kopyalarını Claude arayacak. Tam liste: `kaynak-taramasi/temin-listesi.md`.
