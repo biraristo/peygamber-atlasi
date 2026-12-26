@@ -1,0 +1,137 @@
+@fil
++sifa|Kaynaklar ordudaki fil sayısında birleşmez, bir de bin de denir. Kuşların rengi için üç ayrı söz vardır.
+ezraki|Tâiflilerin Ebrehe'ye kılavuz olarak Ebû Rigāl'i verdiğini, onun Muğammes'te öldüğünü ve Arapların mezarını taşladığını anlatır. Cerîr'in bu taşlamayı anan beytini ekler.|
+taberit|Ebû Rigāl'in ölümünü ve iki yüz deveye el konmasını İbn İshak'tan aktarır. Kureyş ile komşularının savaşmayı düşünüp güçleri yetmeyeceği için vazgeçtiğini söyler.|
+kivam|Ebû Rigāl'in ölümünü, Erâk'ta otlayan iki yüz deveyi ve elçi Hunâta'nın “Savaşmaya değil, bu evi yıkmaya geldim” sözünü aktarır.|
+muntazam|Tâif'in önderi Mes'ûd b. Muattib'in Ebrehe'ye boyun eğip kılavuz verdiğini yazar. Elçinin Mekke'nin ileri gelenini sorduğunu ekler.|
+iktifa|Tâiflilerin tapınağı Lât'a Kâbe'ye gösterilen türden bir saygı gösterdiğini açıklar, ardından Ebû Rigāl'in kılavuzluğunu anlatır.|
+sami|Tâif'teki Lât tapınağını, Ebû Rigāl'in ölümünü ve Ebrehe'nin Mekke'nin önderine gönderdiği haberi aynı sırayla aktarır.|
+@oksuz
++ibnishak|İbn İshak çocuğun altı yaşında olduğunu söyler. İbn Habîb sekiz der, Makrîzî dört diyenleri de anar.
++muhabber|İbn Habîb çocuğu sekiz yaşında gösterir, İbn İshak altı der.
++belazuri|Belâzürî'ye göre annesi kocasının mezarını görmeye gitti ve Abdülmuttalib de yanındaydı. İbn İshak'a göre çocuğu dayılarıyla tanıştırmaya gitti.
++istiab|İbn Abdülber altı ile yedi arasında seçim yapmaz.
++imta|Makrîzî altı yaşı doğru bulur, dört ve sekiz diyenleri de kaydeder.
+beyhaki|İbn İshak'ın sözünü Yûnus b. Bükeyr yoluyla verir. Medine'deki dayılığın, Hâşim'in Neccâroğulları'ndan Selmâ ile evliliğinden geldiğini açıklar.|
+ilam|İbn İshak'ın sözünün ardından Peygamber'in annesinin mezarında ağladığını anlatan Büreyde haberini ekler.|
+kamil|Üç ayrı anlatımı yan yana koyar: dayıları ziyaret, kocasının mezarını ziyaret ve Abdülmuttalib'le yolculuk. Birinciyi doğru bulur.|Aktardığı üçüncü söze göre Âmine Mekke'de öldü ve Ebû Zer vadisine gömüldü. Yaygın anlatım Ebvâ'dır, İbnü'l-Esîr de onu seçer.
+@ebutalib
++kivam|Kıvâmüssünne dedesi öldüğünde sekiz yaşında olduğunu söyler, Makrîzî de aynı yaşı verir.
++imta|Makrîzî sekiz yaşı verir ve bakımında Ümmü Eymen'in payını da anar.
+muntazam|Ebû Tâlib'in seçilmesi için üç neden sıralar: Abdülmuttalib'in vasiyeti, çekilen kura ve çocuğun kendi seçimi. Öteki öz amca Zübeyr'i de hatırlatır.|Öteki eserler yalnız vasiyetten söz eder. İbnü'l-Cevzî kura ile çocuğun seçimini de ekler.
+@coban
++ibnsad|İbn Sa'd'ın aktardığı söze göre güttüğü sürü kendi ailesinindi. Buhârî'nin haberinde Mekkelilerin sürüsünü ücretle güder.
++fakihi|Fâkihî'nin aktardığı söze göre güttüğü sürü kendi ailesinindi, ücretten söz edilmez.
++beyhaki|Buhârî'den gelen bu söze göre sürü Mekkelilerindi ve karşılığında kırat alıyordu. İbn Sa'd'da sürü ailesinindir.
+seyyidunnas|İki sözü yan yana koyar: Mekkelilerin koyunlarını kıratla güttüm ve ailemin koyunlarını Ecyâd'da güttüm. İkincisi deve ve koyun sahiplerinin övünme tartışmasında söylenir.|İki söz sürünün sahibi konusunda ayrılır, eser aralarında seçim yapmaz.
+bidaye|Mekkelilerin koyunlarını kırat karşılığında güttüğünü anlatan Ebû Hüreyre haberini Buhârî'den aktarır.|
+sami|Misvak ağacı yemişini toplarken “Kararanını alın, ben koyun güderken onu toplardım” dediğini ekler. Peygamberlerin neden çobanlık yaptığını da tartışır.|
+@ficar
++ibnhisam|İbn İshak yirmi yaşında olduğunu söyler. İbn Hişâm'ın Ebû Ubeyde'den aktardığı söz ise on dört ya da on beştir.
++munemmak|İbn Habîb savaşı Fil'den yirmi yıl sonraya koyar, bu da yirmi yaşına denk gelir.
++yakubi|Ya'kūbî “çocukken” ve “yirmi yaşında” diyen iki sözü de verir, seçim yapmaz.
+suheyli|“Amcalarıma ok toplardım” sözünü ve İbn İshak'ın yirmi yaş kaydını aktarır. Üstünlüğün sabah Kays'ta, öğlen Kinâne'de olduğunu söyler.|
+muntazam|Savaşı Utbe b. Rebîa'nın barışa çağırıp ölülerin sayılmasıyla bitirdiğini anlatır. Peygamber'in “Birkaç ok attım” sözünü ve yirmi yaş kaydını verir.|İbnü'l-Cevzî yirmi yaşı aktarır ama daha önce verdiği küçük yaşı daha doğru bulur.
+bidaye|İbn İshak'ın yirmi yaş sözünün yanına, İbn Hişâm'ın on dört ya da on beş yaş sözünü koyar.|Yaş için iki söz verir: yirmi ve on dört ya da on beş.
+sifa|Savaşın birkaç gün sürdüğünü, her boyun kendi önderiyle katıldığını yazar. Yirmi yaş kaydını İbn İshak'tan alır.|
+hamis|O gün on dört ya da yirmi yaşında olduğunu, amcalarının eşyasını koruyup düşman oklarını onlara verdiğini yazar.|Yaşı için on dört ve yirmi diyen iki sözü de verir.
+@varaka
++ibnishak|İbn İshak'ta Hatice Varaka'ya yalnız gider. Âişe'den gelen haberde Peygamber'i de götürür.
++abdurrezzak|Âişe'den gelen bu haberde Varaka'ya birlikte giderler. İbn İshak'ta Hatice yalnız gider. Yazı dili burada Arapçadır, başka aktarımlarda İbranicedir.
++usd|İbnü'l-Esîr'in aktarımında Varaka İncil'i İbranice yazar, Abdürrezzâk'ınkinde Arapça.
++fusul|İbn Kesîr Varaka'yı inananlardan sayar. İbn Hacer bu konuda kesin konuşmaz.
+ibnhisam|Hatice'nin üstünü giyinip Varaka'ya yalnız gittiğini anlatır. Varaka “Ona Mûsâ'ya gelen büyük Nâmûs geldi, söyle, dirensin” der.|İbn Hişâm'da Peygamber Varaka'nın yanında değildir. Âişe'den gelen haberde ikisi birlikte gider.
+cemhere|Hatice'nin Peygamber'i Varaka'ya götürdüğünü Âişe'den aktarır. Varaka'nın yaşlı ve kör olduğunu, İncil'den Arapça yazdığını söyler.|
+fakihi|Hatice'nin “Allah seni utandırmaz, akrabanı gözetirsin, konuğu ağırlarsın” sözünü, ardından birlikte Varaka'ya gidişlerini aktarır.|
+taberit|Hatice'nin Varaka'dan getirdiği haberin Peygamber'in kaygısını biraz hafiflettiğini yazar. Nâmûs sözünü Cebrâil diye açıklar.|Taberî bu yolda İbn İshak'ı izler, Hatice Varaka'ya yalnız gider.
+ibnhibbans|İkisinin birlikte gidişini ve Varaka'nın “Keşke genç olsaydım” sözünü aktarır. Varaka'nın yazdığı dil Arapçadır.|
+ebunuaym|Varaka'nın “Senin getirdiğini getiren herkes düşmanlık gördü” sözünü Âişe haberi içinde verir.|
+beyhaki|Âişe haberini verir ve Buhârî ile Müslim'in de aynı yoldan, Abdürrezzâk'tan aldığını belirtir.|
+ibnabdilber|Varaka'nın kısa süre sonra öldüğünü, vahyin kesildiğini ve Peygamber'in çok üzüldüğünü aynı haberin sonunda aktarır.|
+kivam|Hatice'nin Peygamber'i Varaka'ya götürüşünü ve “Beni çıkaracaklar mı?” sorusunu Âişe haberiyle verir.|
+suheyli|Âişe haberini verir: Peygamber titreyerek eve döner, “Beni örtün” der, sonra Hatice'yle Varaka'ya gider.|
+muntazam|Hatice'yle birlikte gidişi aktarır, Varaka “Bu, Mûsâ'ya inen büyük Nâmûs'tur” der.|
+vefa|Varaka'nın “Keşke o günlerde genç olsaydım” sözünü Âişe haberi içinde aktarır.|
+iktifa|İbn İshak'ın anlatımını izler: Hatice Varaka'ya yalnız gider, Peygamber de inzivası bitince Kâbe'yi tavaf eder.|Kelâî'de Hatice yalnız gider, Âişe haberinde ikisi birlikte gider.
+nuveyri|İkisinin birlikte gidişini anlatır. Varaka'nın İbranice yazı bildiğini ve İncil'den İbranice yazdığını söyler.|Nüveyrî yazının dilini İbranice verir, Abdürrezzâk Arapça.
+seyyidunnas|Âişe haberini verir, Varaka'nın İncil'den Arapça yazdığını söyler.|
+zehebi|Âişe haberini verir, ardından Tirmizî'nin Zührî yoluyla gelen Varaka haberini ekler.|
+bidaye|Hatice'nin teselli sözlerini ve “Beni çıkaracaklar mı?” sorusunu Âişe haberiyle aktarır.|
+hasais|Varaka'nın “Bu, Mûsâ'ya inen Nâmûs'tur” sözünü Âişe haberi içinde verir.|
+mevahib|Varaka'nın câhiliye döneminde Hristiyan olduğunu ve İbranice yazdığını aktarır.|Kastallânî yazının dilini İbranice verir, başka aktarımlar Arapça der.
+sami|İkisinin Varaka'ya gidişini Âişe haberiyle verir.|
+hamis|Âişe haberini verir ve bir başka sözü ekler: Hatice Ebû Bekir'den Peygamber'i Varaka'ya götürmesini istemiş.|Diyârbekrî'nin eklediği söze göre Varaka'ya Hatice'yle değil Ebû Bekir'le gitti.
+zurkani|Haberin sonundaki vahiy kesintisini ve Peygamber'in üzüntüsünü açıklar.|
+@hira
++belazuri|Belâzürî ilk vahyin gününü 17 Ramazan pazartesi diye verir.
+taberit|Ubeyd b. Umeyr'in Abdullah b. Zübeyr'e anlattığını aktarır: Her yıl bir ay Hira'da kalır, gelen yoksulları doyururdu. Bunu Kureyş'in eski âdeti sayar.|
+suheyli|İbn İshak'ın anlatımını ve Ebû Tâlib'in Hira'yı anan beytini aktarır. Tehannüs sözünü iyilik ve arınma diye açıklar.|
+iktifa|Önce ağaç ve taşların onu selamladığını, sonra Hira'daki aylık inzivasını anlatır.|
+seyyidunnas|İnziva bitince eve girmeden önce Kâbe'yi yedi kez tavaf ettiğini, ilk vahyin geldiği yıl ailesinin de yanında olduğunu yazar.|
+zehebi|Her yıl bir ay süren inzivayı ve dönüşte ilk iş yaptığı tavafı İbn İshak'tan aktarır.|
+bidaye|Bir aylık inzivayı, yoksulları doyurmasını ve dönüşteki tavafı İbn İshak'tan aktarır.|
+@acikdavet
+vefa|Üç yıl gizli çağrıyı, Hicr 94 ile açık çağrıyı aktarır. Zührî'nin ilk inananları gençler ve güçsüzler diye tanımlayan sözünü ekler.|
+@dag
++belazuri|Belâzürî'ye göre isteği Nadr b. Hâris söyledi. Öteki eserler Kureyş'in ileri gelenlerini topluca konuşturur.
+ibnhisam|Kureyş'in “Bizden daha dar yerde, daha susuz yaşayan yok” diyerek dağların çekilmesini, Şam ve Irak'taki gibi ırmaklar akmasını ve Kusay'ın dirilmesini istediğini aktarır.|
+iktifa|Dağların kaldırılması ve ırmakların yarılması isteğini İbn İshak'ın sözleriyle aktarır.|
+nuveyri|Kureyş'in “İsteklerimizi yaparsan Allah katındaki yerini anlarız” dediğini aktarır.|
+seyyidunnas|Peygamber'in “Allah aramızda hükmedene dek sabrederim” yanıtını, ardından dağlar ve Kusay'la ilgili istekleri kısaltarak verir.|
+bidaye|Dağ, ırmak ve Kusay isteklerini aktarır, atalarının Peygamber'i doğrulaması durumunda inanacaklarını söylediklerini yazar.|
+halebi|Aynı istekleri, belirli bir mucize istenmesine örnek olarak anar.|
+@omer
+ibnhibbans|Nuaym'ın “Abdümenâfoğulları seni sağ bırakır mı?” diye uyarıp Ömer'i kız kardeşine yönlendirdiğini anlatır. Evde Habbâb Tâhâ okutuyordu.|
+ebunuaymm|Olayı iki yoldan verir. Birinde Ömer evde bir sayfa bulur ve “Buna temiz olmayan dokunamaz” yanıtını alır, ötekinde Habbâb Tâhâ okutmaktadır.|
+suheyli|Ömer'in eniştesine saldırdığını, araya giren kız kardeşinin başını yardığını, onların da “Evet, Müslüman olduk” dediğini aktarır.|
+usd|Peygamber'in yoksul bir Müslümanı durumu iyi olanın yanına verdiğini, Habbâb'ın bu yüzden Ömer'in eniştesinin evinde bulunduğunu açıklar.|
+kamil|Müslümanların o sırada Erkam'ın evinde, kırk kişi kadar olduğunu yazar. Nuaym'ın da Müslümanlığını gizlediğini ekler.|
+iktifa|Nuaym'ın uyarısını, eve dönüşü ve Ömer'in okunanı kapıdan duymasını İbn İshak'ın sırasıyla anlatır.|
+nuveyri|Nuaym'la konuşmayı daha sert verir: Ömer “Galiba sen de dinini bıraktın” der, o da “Asıl şaşılacak olan enişten ile kız kardeşin” diye yanıtlar.|
+bidaye|Nuaym'ın uyarısını ve Ömer'in kapıda Habbâb'ın okuyuşunu duymasını aktarır.|
+sami|Nuaym'ın bu sözü Ömer'i Peygamber'den uzak tutmak için söylediğini açıklar.|
+@hamza
++belazuri|Belâzürî'nin Vâkıdî'den aldığı söze göre sövenler üç kişiydi, öteki eserler yalnız Ebû Cehil'i anar. Haber veren kadın için Safiyye'nin azatlısı Selmâ da denir.
+ibnhisam|Ebû Cehil'in Safâ'daki sövgüsünü, avdan dönen Hamza'nın eve gitmeden önce Kâbe'yi tavaf etme alışkanlığını anlatır.|
+taberit|Hamza'nın Kureyş'in en güçlüsü ve en sert huylusu olduğunu söyler. Kadın haberi verdiğinde Peygamber evine dönmüştür.|
+suheyli|Olayı Müddessir'in ilk ayetlerinden hemen sonra, İbn İshak'ın sözleriyle verir.|
+muntazam|Hamza'nın yayıyla Ebû Cehil'in başını yardığını ve “Ona sövüyorsun, ben de onun dinindeyim” dediğini aktarır.|
+usd|Hamza'nın o gün hâlâ kavminin dininde olduğunu belirtir.|
+iktifa|Olayı “Rabbim Allah'tır diyen bir adamı mı öldüreceksiniz?” sahnesinin ardından, İbn İshak'tan aktarır.|
+nuveyri|Vurmanın ardından Mahzûmoğulları'nın Ebû Cehil'e yardım için ayağa kalktığını anlatır.|
+zehebi|Hamza'nın avdan dönünce önce tavaf ettiğini, haberi alınca Ebû Cehil'i topluluk içinde vurduğunu aktarır.|
+sami|Haber verildiğinde Peygamber'in evine dönmüş olduğunu söyleyerek aynı olayı anlatır.|
+hamis|Hamza'nın Ömer'den üç gün önce, Erkam'ın evine girilmesinden sonra Müslüman olduğunu yazar.|
+@habes1
++bed|Makdisî kafilenin başına Osman b. Affân'ı koyar. Kastallânî Osman b. Maz'ûn adını verir, Zührî başkan olmadığını söyler.
++mevahib|Kastallânî başkan olarak Osman b. Maz'ûn'u anar, Zührî ise başkan olmadığını söyler. Makdisî başkanı Osman b. Affân sayar.
+imta|İlk çıkanın eşi Rukayye ile Osman olduğunu, on bir erkek ve dört kadının Şuaybe'de iki ticaret gemisine yarım dinara bindiğini yazar. Kureyş kıyıya geç varır.|
+hamis|Ay Recep, yıl peygamberliğin beşincisidir. Habeşistan'ın Kureyş'in ticaret yeri olduğunu ekler.|Kadın sayısı için dört, beş ve iki diyenleri de verir. Başkan olarak Osman b. Maz'ûn'u anar, Zührî'nin buna itirazını ekler.
+zurkani|İlk çıkanın Osman olduğunu, onlardan haber gecikince Peygamber'in kaygılandığını aktarır.|Sayı için on bir ya da on iki erkek, dört, beş ya da iki kadın diyenleri sıralar.
+@habes2
++ibnhisam|İbn İshak seksen üç erkek sayar ve Ammâr'ın gittiğinden emin değildir. Nüveyrî sayıyı doksan ikiye çıkarır.
++ibnsad|İbn Sa'd seksen üç erkeğe on bir Kureyşli ve yedi yabancı kadını ekler. İbn İshak'ın toplamı yalnız erkekler içindir.
++nuveyri|Nüveyrî İbn Abdülber'in eklediği adlarla doksan iki erkek sayar, İbn İshak seksen üç der.
+suheyli|Küçük yaşta gidenler ve orada doğanlar dışında seksen üç erkek sayar, Ammâr'da kararsızdır. Abdullah b. Hâris'in orada söylediği şiiri verir.|
+iktifa|Önce on kişinin, sonra Ca'fer'in ve ötekilerin gittiğini anlatır. Kimi ailesiyle, kimi tek başına çıkmıştır.|
+sami|Seksen üç erkek, on bir Kureyşli ve yedi yabancı kadın sayar. Ümmü Seleme'nin “En iyi komşu Necâşî'ydi” sözünü ekler.|
+@boykot
++ibnsad|İbn Sa'd belgenin Ebû Cehil'in teyzesinde durduğu sözünü de verir. Öteki eserlerde belge Kâbe'nin içindedir.
++yakubi|Ya'kūbî kuşatmanın üç yıl sürdüğünü söyler. Kastallânî iki ya da üç yıl der.
++mevahib|Belgeyi yazan için Mansûr b. İkrime'nin yanında Bağîz b. Âmir de anılır. Süre iki ya da üç yıldır.
+hasais|Belgeyi yazan Mansûr b. İkrime'nin elinin kuruduğunu, kuşatmanın yedinci yılın Muharrem hilalinde başlayıp üç yıl sürdüğünü yazar. Güve haksız maddeleri yemiştir.|
+hamis|Yiyecek yolunun kesildiğini, yardımın ancak gizlice ulaştığını yazar. Ebû Leheb Kureyş'in yanında kalmıştır.|Süre için iki ve üç yıl, belgeyi yazan için Mansûr ve Bağîz adlarını yan yana verir.
+zurkani|Anlaşmanın kız alıp vermeyi ve alışverişi yasakladığını açıklar. Bu sırada Habeşistan'dan dönenleri de anar.|Süre için “iki ya da üç yıl” der, İbn Sa'd'dan iki yıl sözünü aktarır.
+@haticeolum
++ibnsad|İbn Sa'd ölümü hicretten üç yıl önceye koyar. Urve'ye göre ara iki yıl kadardır.
++belazuri|Urve ölümü hicretten iki yıl, Vâkıdî üç yıl önceye koyar.
++istiab|Hatice ile Ebû Tâlib'in ölümü arasında üç gün, yedi gün ya da bir ay beş gün olduğunu söyleyenler vardır.
++isabe|İbn Hacer hicretten üç, dört ve beş yıl önce diyenleri sıralar.
+sami|Ölümü 10 Ramazan'a, altmış beş yaşına ve boykottan çıkışın ardına koyar. Hacûn'a gömüldüğünü, mezara Peygamber'in indiğini yazar.|Hicretten iki ve beş yıl önce diyenleri de aktarır, Belâzürî'nin beş yılı yanlış bulduğunu söyler. Ebû Tâlib'in ölümüyle arası üç gün ya da bir ay beş gündür.
+@ebutalibolum
++halebi|Halebî Ebû Tâlib'in yakınlarına Peygamber'e uymayı öğütlediğini, kendisinin ise inanmadığını vurgular.
+ibnsad|Peygamber'in “Bir söz söyle, Allah katında sana onunla tanıklık edeyim” dediğini, Ebû Tâlib'in “Abdülmuttalib'in dini üzereyim” diyerek öldüğünü aktarır.|
+ebunuaymm|Aynı konuşmayı Saîd b. Müseyyeb'den aktarır. Ebû Tâlib iman sözünü söylemekten açıkça kaçınır.|
+iktifa|Konuşmayı Müslim'in kitabından alır. Peygamber “Yasaklanmadıkça senin için bağışlanma dileyeceğim” der.|
+seyyidunnas|Konuşmayı Zührî yoluyla aktarır ve ardından inen ayeti anar.|
+sami|Konuşmayı Buhârî ile Müslim'den verir, ardından Tevbe 113'ün indiğini aktarır.|
