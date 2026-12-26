@@ -20,11 +20,11 @@ Yöntemi ve veri altyapısını kurar, kıssaların kime söylendiğini (bağlar
 
 ## Sıradaki adımlar
 
-1. **İlk tur bitti: 439 bölümün hepsinde bağ ve dönem resmi var.** Yeni kanıtlar ve ikinci tur `yerel/ikinci-tur` dalında işlendi; 1, 2 ve 3 numaralı PR birleşince ayrı bir PR olur. Kalan ekler aşağıda.
+1. **İlk tur bitti: 439 bölümün hepsinde bağ ve dönem resmi var.** Yeni kanıtlar ve ikinci tur işlendi. Kalan ekler aşağıda.
    - Proje sahibi, bu konuyu daha önce tartışan kitap, makale ve sitelerden sonuç çıkarılmasını istedi. Ölçü dil değil akademik ağırlıktır; klasik eserlerle modern çalışmalar birlikte ele alınır (yöntem kitabı, 6. bölüm). Her peygamberde önce araştırmacıların vardığı sonuçları topla, sonra kendi sınamamızla karşılaştır (proje dosyası, 8. bölümdeki tablo).
    - Yayın kolunun T-yayin-0119…0203 ve veri kolunun T-komsu tanıkları bağlara eklendi (`ek_tanik.py`). Atlananlar: sonucu değiştirmeyenler ve 28:51 için 0100, 0101 (Medine'yi düşündürür, sure tarihiyle çatışır), 2:135 için 0007, 0011 (2:142'nin sebebidir).
    - Îsâ'da kalanlar:
-     - Yayın kolunun `kaynak-taramasi/yayinlardan-sonuclar.md` dosyası (1 numaralı PR) birleşince Zellentin (43:57-65), Topal, Mevdûdî ve Abdel Haleem (Meryem suresinin tarihi) tanıkları bağlara eklenecek.
+     - Zellentin (43:57-65), Mevdûdî ve Abdel Haleem (Meryem suresinin tarihi) `kaynak-taramasi/yayinlardan-sonuclar.md` içinde özetli, ama tanık olarak yazılmadıkları için bağlarda yok. Topal eklendi.
      - Taramada sonradan bulunan beş söz için tanık yazılmadı, çünkü karşılarında veri kolunun "bulunamadi" kaydı duruyor. O kayıt düzeltilince eklenebilir: Bikāî 5:14 (yerine getirmedikleri bir ad), Râzî 5:75 (yemek yemeleri), Ebû Hayyân 19:34 (yalnız Meryem'in oğlu), Zemahşerî 19:33 (Selam sözü), Ebüssuûd 43:59 (melekler hakkındaki görüşe dokundurma).
      - Mucizelerin yalnız Medine'de anlatıldığı görüşü (Zellentin) ayetlerle ayrıca sınanmadı.
    - Âdem ve Lût'ta kalanlar:

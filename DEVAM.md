@@ -7,9 +7,9 @@
 | İş kolu | Durum | Ayrıntı |
 |---|---|---|
 | Sıralamalar | Bitti. 60 liste, sekiz soy | `devam/siralamalar.md`, `siralama/rapor.md` |
-| Kıssa verisi | 439 bölümün hepsi listede, 3.009 tanık. Derveze'nin tefsiri işlendi. 206 komşu rivayet okunmadı | `devam/kissalar.md` |
+| Kıssa verisi | 439 bölümün hepsi listede, bütün kollarda 3.696 tanık. Derveze'nin tefsiri ve 206 komşu rivayet işlendi | `devam/kissalar.md` |
 | Yöntem ve bağlar | **İlk tur bitti, ikinci tur 65 bölümde yapıldı.** 439 bölümün hepsi sınandı, 1.204 bağ yazıldı. Sırada uzman kontrolü var | `devam/sistem.md` |
-| Yayın taraması | 113 eser, 46 site ve 253 iddia kayıtlı. Berlin'deki Corpus Coranicum'un iniş sırasına göre yorumu okunuyor, 15 sure kaldı | `devam/yayinlar.md`, `kaynak-taramasi/acik-tezler.md` |
+| Yayın taraması | Corpus Coranicum'un kalan sureleri okundu, bütün peygamberler için klasik ve modern görüşler karşılaştırıldı. Güncel sayılar ve açılamayan eserler notta | `devam/yayinlar.md`, `kaynak-taramasi/yayinlardan-sonuclar.md` |
 | Uzman kontrolü | Başlamadı. Bir tefsir uzmanı gerekli | |
 | Site | Başlamadı. Proje sahibi istemeden başlanmaz | |
 
@@ -18,9 +18,8 @@
 1. `python3 sistem/araclar/sistem.py denetle` çalıştır. Bu not yazılırken 0 hata vardı.
 2. **Önceki araştırmaların sonuçlarını** her peygamberde önce topla, sonra bizim sınamamızla karşılaştır. Tablo proje dosyasının 8. bölümünde.
 3. **Bağları güçlendir:** birleşen kolların tanıkları eklendi, ikinci tur 65 bölümde yapıldı. Kalanların listesi `devam/sistem.md` içinde.
-4. Corpus Coranicum'un kalan surelerini oku, sonra `kaynak-taramasi/acik-tezler.md` içindeki tezlere geç. Tam sıra `devam/yayinlar.md` içinde.
-5. 206 komşu rivayeti oku (`devam/kissalar.md`).
-6. Derveze'nin, yayınların ve Corpus Coranicum'un yeni açıklamalarını Mûsâ, İbrâhim ve Nûh bağlarına kat.
+4. `kaynak-taramasi/acik-tezler.md` içindeki tezleri oku. Tam sıra `devam/yayinlar.md` içinde.
+5. Müminler ile dönem ve olay bağlarını bir tefsir uzmanına göster; ikinci turda en oynak çıkan iki başlık bunlar.
 
 ### Makalelerden tanık eklerken `kok` sütunu
 
