@@ -7,19 +7,20 @@
 | İş kolu | Durum | Ayrıntı |
 |---|---|---|
 | Sıralamalar | Bitti. 60 liste, sekiz soy | `devam/siralamalar.md`, `siralama/rapor.md` |
-| Kıssa verisi | 439 bölümün hepsi listede, 3.009 tanık. Derveze'nin tefsiri neredeyse bitti, 25 parçanın kaydı eksik | `devam/kissalar.md` |
-| Yöntem ve bağlar | Mûsâ (93 bölüm, 227 bağ) ve İbrâhim (44 bölüm, 110 bağ) bitti, belgelere işlendi. **Sırada Nûh var** (34 bölüm) | `devam/sistem.md` |
+| Kıssa verisi | 439 bölümün hepsi listede, 3.009 tanık. Derveze'nin tefsiri işlendi. 206 komşu rivayet okunmadı | `devam/kissalar.md` |
+| Yöntem ve bağlar | Mûsâ (93 bölüm, 227 bağ), İbrâhim (44 bölüm, 110 bağ) ve Nûh (34 bölüm, 85 bağ) yazıldı. **Nûh'un sonucu belgelere işlenmedi. Sonra Yûsuf var** | `devam/sistem.md` |
 | Yayın taraması | 96 eser ve 46 site kayıtlı, 13 çalışma tam metinden okundu. Ulaşılamayan kitapların yerine geçecek açık tezler bulundu | `devam/yayinlar.md`, `kaynak-taramasi/acik-tezler.md` |
 | Uzman kontrolü | Başlamadı. Bir tefsir uzmanı gerekli | |
 | Site | Başlamadı. Proje sahibi istemeden başlanmaz | |
 
 ## Sıradaki adımlar
 
-1. `python3 sistem/araclar/sistem.py denetle` çalıştır. Son gönderimde `aramalar.veri.csv` 18 hata veriyordu: yeni tanık eklenen satırlarda "bulunamadi" sözü eskimiş. `veri/calisma/betik/kayit.py` yeniden çalışınca düzelir.
-2. **Nûh'un 34 bölümünün bağlarını yaz.** Adımlar `devam/sistem.md` içinde, "Bir peygamber için sıra" başlığında. Sonra Yûsuf, Îsâ ve ötekiler, birer birer.
-3. Derveze'den kaydı eksik 25 parçayı ve tefsirin mukaddimesini kaydet (`devam/kissalar.md`).
+1. `python3 sistem/araclar/sistem.py denetle` çalıştır. Bu not yazılırken 0 hata vardı.
+2. **Nûh'un sonucunu yöntem kitabına (9. bölüm) ve proje dosyasına (7. ve 13. bölüm) yaz.** Yazılacak sayılar ve bulgular `devam/sistem.md` içinde, "Sıradaki adımlar" 1. maddede.
+3. **Yûsuf'un bağlarını yaz,** sonra Îsâ ve ötekiler, birer birer. Yol `devam/sistem.md` içinde, "Bir peygamber için sıra" başlığında.
 4. `kaynak-taramasi/acik-tezler.md` içindeki tezleri indirip oku, sonra kalan makalelere geç (`devam/yayinlar.md`).
-5. Derveze'nin ve yayınların yeni tanıklarını Mûsâ ve İbrâhim bağlarına kat.
+5. 206 komşu rivayeti oku (`devam/kissalar.md`).
+6. Derveze'nin, yayınların ve Corpus Coranicum'un yeni açıklamalarını Mûsâ, İbrâhim ve Nûh bağlarına kat.
 
 ### Makalelerden tanık eklerken `kok` sütunu
 
@@ -34,8 +35,9 @@ Makale bir tefsiri aktarıyorsa önce `taniklar.veri.csv` içinde aynı ayet ve 
 ## Şu ana kadarki ana sonuçlar
 
 - **Kime söylendiği çoğu zaman bulunuyor.** Mûsâ'nın 93 bölümünün hepsinde en az bir muhatap var.
-- **Hangi olay üzerine söylendiği Mekke'de çoğunlukla bulunamıyor.** Mûsâ'da Mekke için 27 iddiadan 2'si, Medine için 47 iddiadan 32'si ayakta kaldı. İbrâhim'de Mekke için 6 iddianın hiçbiri, Medine için 24 iddiadan 13'ü ayakta kaldı. Mekke surelerine tek bir yıl verilemiyor.
+- **Hangi olay üzerine söylendiği Mekke'de çoğunlukla bulunamıyor.** Mûsâ'da Mekke için 27 iddiadan 2'si, Medine için 47 iddiadan 32'si ayakta kaldı. İbrâhim'de Mekke için 6 iddianın hiçbiri, Medine için 24 iddiadan 13'ü ayakta kaldı. Nûh'ta toplam 23 iddiadan 6'sı ayakta kaldı. Mekke surelerine tek bir yıl verilemiyor.
 - **Mûsâ Medine'de kendi topluluğuyla daha çok anlatılıyor,** ama öteki peygamberlerde de aynı kayma var.
+- **Nûh'ta dikkat çeken bulgu:** "İnananları kovacak değilim" sözü (Hûd 27-31, Şuarâ 111-115), Kureyş önderlerinin yoksul müminleri kovma isteğine karşılık geliyor. Güven orta, yıl vermiyor.
 - **"İlk işaret edilen peygamber Yûnus'tur" sonucunu** yalnız rivayet listeleri veriyor.
 
 ## Kitap arayışı
@@ -46,4 +48,4 @@ Proje sahibi Derveze'nin *Kur'an'a Göre Hz. Muhammed'in Hayatı* kitabını öz
 
 Metin indirmek için ağ izni gereken siteler: `shamela.ws` (Derveze'nin tefsiri), `archive.org` (ve `ia601807.us.archive.org` gibi sunucuları), `dergipark.org.tr`, `www.acarindex.com`, `gcris.pau.edu.tr`, `api.crossref.org`. Açık tezler için ayrıca: `dspace.ankara.edu.tr`, `openaccess.marmara.edu.tr`, `acikerisim.fsm.edu.tr`, `openaccess.29mayis.edu.tr`. Yalnız eldeki kayıtlarla çalışılacaksa gerekmez.
 
-İndirilen tefsir ve makale metinleri depoda yok. Nasıl yeniden indirileceği `devam/` altındaki notlarda yazılı.
+İndirilen tefsir ve makale metinleri depoda yok. Tek istisna `kaynak-taramasi/corpus-coranicum/`: Corpus Coranicum sitesinin sure yorumları. Lisansı doğrulanmadı, depo bu yüzden de gizli kalmalı. Nasıl yeniden indirileceği `devam/` altındaki notlarda yazılı.

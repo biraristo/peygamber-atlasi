@@ -8,7 +8,7 @@ Kur'an'daki bütün peygamber kıssalarının ve göndermelerinin tam dökümün
 
 ## Bitenler
 
-- 439 parça, 3.081 tanık, 139 rivayet, 7.002 "arandı" kaydı. Dosyalar: `sistem/veri/*.veri.csv`, ek listeler `veri/*.csv`.
+- 439 parça, 3.081 tanık, 139 rivayet, 7.030 "arandı" kaydı. Dosyalar: `sistem/veri/*.veri.csv`, ek listeler `veri/*.csv`.
 - **Derveze'nin tefsiri** (*et-Tefsîrü'l-hadîs*, kaynak `derveze-hadis`, kısa kod `DZ`): kıssa geçen bölümler okundu ve işlendi. 439 parçanın hepsinde Derveze'den ya tanık ya da "bulunamadı" satırı var. Mukaddimenin kıssa ve sıralama bulguları da kayda geçti. Baştan sona okunmayan iki bölüm aşağıda.
 - 23 rivayetin sahihlik hükmü Mevsûa'nın dipnotlarından tamamlandı. Rivayet hükümleri: 30 sahih, 8 hasen, 16 zayıf, 19 ihtilaflı, 66 hüküm bulunamadı.
 
@@ -36,6 +36,8 @@ Hepsi `taniklar.veri.csv` içinde, alıntısıyla. "Döngüsel" sözü, tarihi y
 - Sure sırası kısmen içeriğe dayanır. Bu yüzden sıralaması bağımsız tarih kanıtı sayılmamalıdır.
 
 ## Sıradaki adım
+
+Son denetim 26 Aralık 08.33, 0 hata: yöntem kolu yeni Nûh tanıkları ekledikçe `kayit.py` yeniden çalıştırılmalı, yoksa "bulunamadı" satırları hata verir.
 
 1. 206 komşu rivayeti oku, ilgili olanları kaydet (hiç başlanmadı).
 2. İstenirse 7:138-162 ile 9:29-35'in kalan sayfalarını bitir. Kalan sayfalar kıssayla doğrudan ilgili görünmüyor.
