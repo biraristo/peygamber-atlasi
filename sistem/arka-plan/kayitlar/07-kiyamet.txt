@@ -1,0 +1,362 @@
+@saat-bilinmez||Saatin bilinmemesi ve birden gelmesi|motif|yuksek|7:187 16:77 20:15 31:34 33:63 40:59 41:47 42:17-18 43:65-66 43:85 45:26-27 45:32 79:42-44
+O: İncil "O günü ve saati kimse bilmez" der ve hırsız gibi geleceğini söyler. Suruçlu Yakup ve Efrem de sonun kapıda ama saatinin gizli olduğunu anlatır.
+K: "Sana saati sorarlar. Bilgisi yalnız Rabbimin katındadır. Size ansızın gelecektir."
+=: "Saat" sözü, gizliliği ve ansızın gelişi.
+#: İncil'de gelen Mesih'tir. Kur'an saatin bilgisini peygamberden de sorana karşı açıkça uzak tutar.
+W: c1169 | "O günü ve saati kimse bilmez" (Matta 24:36).
+W: c531 | "Ne zaman ansızın üstümüze düşeceğini kimse bilmez."
+W: c685 | Büyük gün yakındır, işaretleri görünür.
+W: c523 | Umeyye'ye verilen şiirde de "ne zaman" sorusu vardır; şiirin eskiliği tartışmalıdır.
+@goz-acip-kapama||Göz açıp kapama kadar kısa|soz|yuksek|16:77 54:50
+O: Pavlus dirilişin "bir anda, göz açıp kapayıncaya kadar" olacağını yazar.
+K: "Saatin işi göz açıp kapama gibi, belki daha yakındır."
+=: Aynı benzetme ve aynı konu.
+#: Kur'an "belki daha yakın" diye ileri götürür.
+W: c185 | "Bir anda, göz açıp kapayıncaya kadar" (1. Korintliler 15:52).
+W: c841 | Efrem de "göz kapağının kıpırtısından hızlı" der.
+@sur||Sûra üflenmesi|motif|yuksek|6:73 18:99 20:102 22:1 23:101 27:87 36:51 39:68-69 50:20 56:4 69:13 73:14 74:8-10 75:8 77:8 78:18 79:6-7 81:1-2 82:2 99:1
+O: Pavlus ölülerin son borazanla kalkacağını yazar. Yuhanna'nın Vahyi'nde yedi melek borazan çalar. Eski Ahit'te boru sesi Rabbin gününü haber verir.
+K: "Sûra üflenir, göklerde ve yerde kim varsa düşüp bayılır. Sonra bir daha üflenir, ayağa kalkarlar."
+=: Boru sesiyle son ve diriliş.
+#: Kur'an'da iki üfleyiş vardır, üfleyenin adı verilmez.
+W: c1168 | "Borazan çalınacak ve ölüler dirilecek" (1. Korintliler 15:52).
+W: c492 | Rab borazan sesiyle iner (1. Selanikliler 4:16).
+W: c123 | Yedinci melek borazanını çalar (Vahiy 11:15).
+W: c534 | Suruçlu Yakup'ta boru çalar, yer sarsılır.
+W: c841 | Boru sesi gömülüleri uyandırır.
+W: s:Joel 2.1 | "Siyon'da boru çalın, Rabbin günü geliyor."
+@yer-sarsinti||Yerin sarsılması ve dağların savrulması|motif|yuksek|13:31 18:47 20:105-107 21:104 27:88 36:29 36:53 37:19 38:15 50:42 52:10 56:4-6 69:14 70:9 73:14 75:7-9 77:10 78:20 78:29 79:6-7 79:13 81:1 81:3 81:6 84:3 88:20 89:21 99:1 101:5
+O: Yeşaya'da yüksek dağlar alçaltılır. Hanok'ta dağlar mum gibi erir. Vahiy'de dağlar yerinden oynar. Süryani şiirler bunları birleştirir. Plutarkhos'a göre İran'da sonunda yeryüzünün dümdüz olacağına inanılır.
+K: "Sana dağları sorarlar. Rabbim onları savuracak, yerlerini dümdüz bırakacak." Yer sarsılır, dağlar atılmış yün gibi olur.
+=: Dağların yok oluşu ve yerin dümdüz olması.
+#: Kur'an'da dağ sahnesi çoğu kez kısa yemin ve koşul cümleleriyle verilir. "Atılmış yün" benzetmesi incelenen metinlerde görülmedi.
+W: c784 | "Yüksek dağlar sarsılacak, mum gibi eriyecek" (Hanok 1).
+W: c1148 | Yüksek dağlara karşı Rabbin günü (Yeşaya 2:12-14).
+W: c125 | "Her dağ ve ada yerinden oynadı" (Vahiy 6:14).
+W: c128 | Büyük deprem (Vahiy 11:13).
+W: c533 | Ses, sarsıntı ve yıkılan dağlar.
+W: c536 | Süryani şiirde sarsıntı ve gök cisimlerinin sönmesi.
+W: c1462 | Plutarkhos'ta yeryüzü "düz ve eşit" olur.
+W: s:Isaiah 40.4 | Her vadi yükselir, her dağ alçalır.
+@gok-durulur||Göğün kitap gibi dürülmesi|soz|yuksek|21:104 39:67
+O: Yeşaya "Gökler tomar gibi dürülecek" der. Yuhanna'nın Vahyi ve Efrem sözü yineler.
+K: "O gün göğü, yazılı sayfaları dürer gibi düreriz."
+=: Yazılı tomar benzetmesinin aynısı.
+#: Kur'an dürmeyi yeniden yaratmaya bağlar: "İlk yaratmaya başladığımız gibi onu geri getiririz."
+W: c476 | "Gökler tomar gibi dürülecek" (Yeşaya 34:4).
+W: c126 | "Gök, dürülen tomar gibi çekildi" (Vahiy 6:14).
+W: c839 | Efrem'in başka bir vaazında da gök titreyerek dürülür, yıldızlar dökülür.
+W: c840 | "Gök kitap tomarı gibi dürülür" der Efrem.
+@gok-erir||Göğün ve madenin erimesi|motif|orta|18:29 55:35 70:8
+O: Petrus'un mektubu ve 2. Clemens göklerin ateşte eriyeceğini yazar. Zerdüşt metinlerinde erimiş maden doğruyu yalancıdan ayırır.
+K: "O gün gök erimiş maden gibi olur." Cehennemde erimiş maden gibi su verilir.
+=: Eriyen gök ve sınayan sıvı maden.
+#: Zerdüşt inancında maden sınavından iyiler incinmeden geçer; Kur'an'da böyle bir sınav yoktur.
+W: c233 | Ögeler yanarak erir (2. Petrus 3:12).
+W: c234 | Gökler ve yer ateşte eriyen kurşun gibi olur.
+W: c235 | Göğün ordusu çözülüp dağılır (Yeşaya 34:4).
+W: c1456 | Erimiş maden yalancıya zarar, doğruya yarar verir.
+W: c1455 | Cehennemdeki bir kadının ayakları altından erimiş bakır akar.
+W: c1463 | Lactantius sıvı gibi akan tanrısal ateşi anlatır.
+@gunes-kararir||Güneşin kararması, ayın tutulması, yıldızların dökülmesi|motif|yuksek|53:1 75:7-9 77:8 81:1-2 82:1-2
+O: Yeşaya, Hezekiel ve Yoel güneşin, ayın ve yıldızların kararacağını söyler. İncil "Yıldızlar gökten düşecek" der.
+K: "Güneş dürüldüğünde, yıldızlar döküldüğünde..." "Ay tutulduğunda, güneş ile ay bir araya getirildiğinde..."
+=: Güneş, ay ve yıldızların aynı sırayla sönmesi.
+#: Güneş için "dürülme", güneş ile ayın birleşmesi Kur'an'a özgü sözlerdir.
+W: c151 | Yıldızlar, güneş ve ay kararır (Hezekiel 32:7).
+W: c124 | Güneş kıl çuval gibi kararır (Vahiy 6:12).
+W: c406 | "Güneş kararacak" (Markos 13:24).
+W: c278 | Yıldızlar yere düşer (Vahiy 6:13).
+W: c500 | "Yıldızlar gökten düşecek" (Markos 13:25).
+W: s:Joel 3.3-4 | Güneş karanlığa, ay kana döner.
+@olum-isteme||Dağların altına girme ve ölmeyi isteme|motif|yuksek|4:42 43:77 69:27 75:10-12 78:40
+O: Hoşea ve Yuhanna'nın Vahyi insanların dağlara "Üzerimize düşün" dediğini anlatır. Vahiy'de insanlar ölümü arar, bulamaz.
+K: Suçlular "Keşke yer bizi örtse" der. "Kaçacak yer neresi?" diye sorarlar. "Keşke toprak olsaydım" derler.
+=: Kaçıp gizlenme isteği ve ölümün gelmemesi.
+#: Kur'an'da kişi toprak olmayı ister.
+W: c127 | "Üzerimize düşün, bizi gizleyin" (Vahiy 6:16).
+W: c213 | "Ölümü arayacak, bulamayacaklar" (Vahiy 9:6).
+W: s:Hosea 10.8 | Dağlara "Bizi örtün" derler.
+@o-gun||"O gün" sahneleri|soz|orta|4:42 6:16 7:8 14:49 16:87 18:99-100 20:102 20:108-109 22:56 23:101 24:25 25:22 25:24 25:26 27:89 28:66 30:4 30:14 30:43 30:57 37:33 40:9 42:47 43:67 45:27 52:11 55:39 69:15-18 70:11 74:9 75:10 75:12-13 75:22 75:24 75:30 77:15 77:19 77:24 77:28 77:34 77:37 77:40 77:45 77:47 77:49 79:8 80:37-38 80:40 82:19 83:10 83:15 88:2 88:8 89:22-23 89:25 99:4 99:6 100:11 102:8
+O: Peygamber kitapları "Rabbin günü"nü anlatırken "o gün" sözünü yineler. İncil de aynı sözü kullanır.
+K: "O gün" sözü kıyamet sahnelerini açar.
+=: Yaklaşan yargı gününü aynı sözle anmak.
+#: Peygamber kitaplarında "o gün" çoğu kez bir savaş ya da yıkımdır. Kur'an'da neredeyse hep diriliş ve hesaptır.
+W: c619 | "O gün öfke günüdür" (Sefanya 1:15).
+W: c1195 | "O gün yalnız Rab yücelir" (Yeşaya 2:11).
+W: c1196 | Rabbin günü anlatılır (Zekeriya 14).
+W: c1197 | İnsanoğlu'nun gelişi (Matta 24:30).
+W: c1198 | "O gün üzerinize birden inmesin" (Luka 21:34).
+W: c638 | "O gün birçokları bana 'Ya Rab' diyecek" (Matta 7:22).
+@gebe-kadin||Emzirenin çocuğunu unutması, gebenin düşürmesi|motif|yuksek|22:2 73:17
+O: Hanok o günlerde gebelerin çocuk düşürdüğünü, emzirenlerin çocuklarını attığını söyler. İncil "Gebe olanlara ve emzirenlere ne yazık" der.
+K: "Onu gördüğünüz gün her emziren emzirdiğini unutur, her gebe yükünü bırakır."
+=: Aynı iki örnek.
+#: Kur'an'da çocuk unutulur; Hanok'ta anne bilerek atar. İncil'deki söz savaştan kaçış içindir.
+W: c902 | Gebeler düşürür, emzirenler çocuğunu bırakır (Hanok 99).
+W: x:matta 24:19 | Gebelere ve emzirenlere yazık denir.
+@aile-kacis||Kişinin ailesinden kaçması|motif|orta|23:101 31:33 70:10-14 80:34-37
+O: Mika ve İncil son günlerde kardeşin kardeşi, çocuğun anne babasını ele vereceğini söyler.
+K: "O gün kişi kardeşinden, annesinden, babasından, eşinden ve çocuklarından kaçar."
+=: En yakın bağların kopması.
+#: İncil'de baskı altında düşmanlık vardır, Kur'an'da herkes kendi derdine düşer.
+W: c215 | Kardeş kardeşi ele verir (Matta 10:21).
+W: s:Micah 7.6 | "Kişinin düşmanı kendi ev halkıdır."
+@yer-olulerini||Yerin ölüleri çıkarması|motif|yuksek|36:51 50:44 82:4 84:3-4 99:2 100:9
+O: Yeşaya, Hanok ve 4. Ezra yerin kendisine emanet edilen ölüleri geri vereceğini söyler. Süryani şiir yeri doğuran kadına benzetir.
+K: "Yer ağırlıklarını dışarı çıkardığında..." "İçindekini atıp boşaldığında..."
+=: Yerin ölüleri geri vermesi ve yük benzetmesi.
+#: Kur'an'da yer ayrıca haberlerini anlatır.
+W: c904 | "Yer emaneti geri verecek" (Hanok 51:1).
+W: c539 | Yer sancılanır, mezarlar ölüleri püskürtür.
+W: s:Isaiah 26.19 | "Toprakta yatanlar uyanıp sevinin."
+W: s:Daniel 12.2 | Toprakta uyuyanların çoğu uyanır.
+W: s:Ezekiel 37.12 | "Mezarlarınızı açacağım."
+@yer-hayvani||Yerden çıkan canlı|motif|dusuk|27:82
+O: Yuhanna'nın Vahyi'nde biri denizden, biri yerden iki canavar çıkar ve insanları saptırır.
+K: "Söz başlarına gelince onlara yerden bir canlı çıkarırız, onlarla konuşur."
+=: Yerden çıkan ve konuşan varlık.
+#: Vahiy'deki canavar saptırıcıdır. Kur'an'daki canlı insanlara inanmadıklarını söyler.
+W: c95 | Yerden çıkan ikinci canavar (Vahiy 13:11).
+@amel-defteri||Yapılanların yazılması ve kitapların açılması|motif|yuksek|10:21 10:61 17:13-14 17:71 18:49 23:62 39:69 43:80 45:28-29 50:4 50:17-18 54:52-53 69:18-20 69:25-26 78:29 81:10 83:7-9 83:18-20 84:7-12 99:6-8
+O: Daniel'de mahkeme kurulur ve kitaplar açılır. Hanok, Vahiy ve Süryanice Baruh yazılı suçlardan söz eder. Talmud'da yılbaşında üç kitap açılır. Zerdüşt metinlerinde de kişinin dünyada yaptıkları sorulur.
+K: "Kitap ortaya konur. 'Bu nasıl kitap! Küçük büyük bırakmadan hepsini saymış' derler." Herkesin kitabı boynuna bağlanır, sağından ya da solundan verilir.
+=: Göksel kayıt, kitabın açılması ve ona göre yargı.
+#: Kur'an'da herkes kendi kitabını okur. Kitabın sağdan ya da soldan verilmesi incelenen eski metinlerde görülmedi.
+W: s:Daniel 7.9-10 | "Mahkeme oturdu ve kitaplar açıldı."
+W: c130 | Ölüler kitaplarda yazılanlara göre yargılanır (Vahiy 20:12).
+W: c914 | Yaşayanların kitapları açılır (Hanok 47:3).
+W: c915 | Her haksızlık her gün yazılır (Hanok 98).
+W: c892 | Yeşaya gökte yazılı amelleri okur.
+W: c1265 | "Günahların yazılı olduğu kitaplar açılacak."
+W: c1071 | Yılbaşında üç kitap açılır.
+W: c1303 | Gatha'da Tanrı gizli konuşmayı bile görür.
+W: c1392 | İnsanın dünyadaki malından hesap verdiği yer sorulur.
+@terazi||Terazi|motif|yuksek|7:8-9 18:105 21:47 23:102-103 55:7-9 101:6-9
+O: Mısır'ın Ölüler Kitabı'nda kalp terazide tartılır. Daniel'de krala "Tartıldın, eksik bulundun" denir. Hanok'ta ve Pehlevîce Ardâ Vîrâz kitabında insanların işleri tartılır.
+K: "O gün tartı haktır. Tartıları ağır gelenler kurtulur." Hardal tanesi kadar iş bile getirilir.
+=: İşlerin tartılması.
+#: Mısır'da kalbin hafif olması iyidir; Kur'an'da iyi işlerin ağır gelmesi kurtarır.
+W: c903 | İşler Ruhların Rabbi tarafından tartılır (Hanok 38:2).
+W: s:Daniel 5.27 | "Terazide tartıldın, eksik geldin."
+W: c1384 | Adalet tanrısı Raşn iyinin ve kötünün işlerini altın terazide tartar.
+W: x:olum-kitabi 125. bölüm | Kalp, düzeni simgeleyen tüyle tartılır.
+@hardal||Hardal tanesi|soz|orta|21:47 31:16
+O: İncil'de en küçük ölçü olarak hardal tanesi kadar imandan söz edilir.
+K: "Hardal tanesi ağırlığınca bile olsa onu getiririz."
+=: En küçük ölçü için aynı tane.
+#: İncil imanın gücünü, Kur'an hesabın inceliğini anlatır.
+W: c217 | "Hardal tanesi kadar imanınız olsa" (Matta 17:20).
+@organ-tanik||Bedenin tanıklık etmesi|motif|yuksek|17:36 24:24 36:65 41:19-23
+O: Talmud kişinin kendi organlarının ona karşı tanıklık edeceğini söyler. Suruçlu Yakup bedeni, üzerinde işlerin yazılı olduğu tomara benzetir.
+K: "O gün ağızlarını mühürleriz, elleri konuşur, ayakları tanıklık eder." Derileri de konuşur.
+=: Organların kişiye karşı tanıklığı.
+#: Kur'an'da ağız kapatılır, kişi derisine "Neden tanıklık ettin?" diye sorar. Bu konuşma eski metinlerde görülmedi.
+W: s:Taanit 11a | "Kişinin organları ona karşı tanıklık eder."
+W: s:Chagigah 16a | Evin taşları ve kişinin canı tanıklık eder.
+W: c535 | Bedenler, işlerin yazıldığı tomarlardır.
+@beden-can-birlikte||Kötülüğün bütün bedenle hesaba çekilmesi|motif|dusuk|17:36 36:65
+O: Talmud'da biri kör, biri topal iki bekçinin meyve çalması anlatılır; beden ile can birlikte yargılanır.
+K: "Kulak, göz ve gönül, bunların hepsi ondan sorumludur."
+=: Sorumluluğun hem bedene hem içe ait olması.
+#: Kur'an'da benzetme yoktur; bağ yalnız düşüncededir.
+W: s:Sanhedrin 91b | Kör ile topal bekçi benzetmesi.
+@fidye-yok||Kurtulmalığın kabul edilmemesi|motif|yuksek|2:48 2:123 2:254 3:91 5:36 6:70 26:100 30:13 31:33 35:18 40:18 57:15 70:11 74:48 80:37 82:19
+O: Mezmur 49 "Kimse kardeşini fidyeyle kurtaramaz" der. İncil "İnsan canına karşılık ne verebilir?" diye sorar.
+K: "Kimseden kurtulmalık alınmaz." Yeryüzü dolusu altın verse kabul edilmez.
+=: Paranın kurtaramaması ve kimsenin başkasını kurtaramaması.
+#: Mezmur ölümden, Kur'an hesap gününden söz eder.
+W: c550 | "Kimse kardeşinin canını satın alamaz" (Mezmur 49:8).
+W: c592 | "Canına karşılık ne verebilir?" (Matta 16:26).
+W: c921 | Rüşvet almayan yargıç Tanrı (Jübileler 5).
+@mal-fayda-vermez||Malın yarar sağlamaması|motif|yuksek|3:10 3:14 3:116 7:48 9:55 15:84 26:88 26:207 34:37 39:50 40:82 45:10 58:17 69:28 92:11 104:1-3 111:2
+O: Özdeyişler "Öfke gününde servet yarar sağlamaz" der. Hanok ve Sefanya altının kurtarmayacağını söyler. İncil zengine serveti dağıtmasını öğütler.
+K: "O gün ne mal yarar sağlar ne oğullar." "Malı bana hiç yarar sağlamadı."
+=: Aynı söz.
+#: Kur'an mal ile oğulları birlikte anar.
+W: c684 | "Öfke gününde servet yaramaz" (Özdeyişler 11:4).
+W: c923 | Servet kötüyü o gün kurtarmaz.
+W: c214 | Zengine servete güvenmemesi söylenir (1. Timoteos 6:17).
+W: c633 | Zenginlerin girmesi zordur (Markos 10:23).
+W: s:Zephaniah 1.18 | "Gümüşleri de altınları da kurtaramaz."
+@kendi-yuku||Kimse başkasının yükünü taşımaz|soz|yuksek|2:286 4:111 6:164 17:15 35:18 39:7 53:38-41
+O: Hezekiel "Günah işleyen can ölür; oğul babanın suçunu taşımaz" der. Pavlus "Herkes kendi yükünü taşıyacak" diye yazar.
+K: "Hiçbir yük taşıyan başkasının yükünü taşımaz." "İnsana ancak çalıştığının karşılığı vardır."
+=: Yük benzetmesi ve kişisel sorumluluk.
+#: Kur'an sözü Mûsâ'nın ve İbrâhim'in sahifelerine bağlar (53:36-38).
+W: c153 | "Herkes kendi yükünü taşıyacak" (Galatyalılar 6:5).
+W: c186 | Yunanca Efrem vaazında kimse kimseye yardım edemez.
+W: c154 | Herkes kendi emeğine göre ödül alır (1. Korintliler 3:8).
+W: s:Ezekiel 18.20 | Oğul babanın suçunu taşımaz.
+@sefaat||Şefaat|motif|orta|2:48 2:123 2:254-255 6:19-24 6:51 6:70 10:3 10:28-29 11:101 14:31 17:97-99 19:87 20:109 21:28 26:100 30:13 31:33 32:4 34:23 40:18 43:86 53:26 82:19
+O: Hristiyanlar Mesih'in Tanrı katında aracılık ettiğini söyler. Efrem çok tanrılıları tanrılarının kurtaramadığını anlatır.
+K: "O gün hiçbir aracılık yarar sağlamaz." Allah'ın izin verdiği bunun dışındadır.
+=: Aracı düşüncesinin tartışılması.
+#: Kur'an aracılığı kendiliğinden bir hak olarak görmez, izne bağlar.
+W: c632 | Mesih bizim için aracılık eder (Romalılar 8:34).
+W: c694 | Tanrıları onlar için hiç üzülmez.
+W: c830 | Aynı parça; tek Tanrı'nın tanınması.
+@sag-sol||Sağdakiler ve soldakiler|motif|yuksek|55:41 56:8-9 56:27 56:41 69:19 69:25 74:39 84:7-10 90:18-19
+O: Platon'un Devlet'inde yargıçlar doğruları sağa ve yukarı, kötüleri sola ve aşağı yollar. İncil'de koyunlar sağda, keçiler soldadır.
+K: "Sağın adamları, ne mutlu sağın adamlarına! Solun adamları, ne yazık solun adamlarına!"
+=: Sağın kurtuluş, solun ceza yanı olması.
+#: Kur'an'da bir de öne geçenler vardır, topluluk üçe ayrılır.
+W: c828 | Doğrular sağa, kötüler sola gönderilir.
+W: c33 | Koyunlar sağda, keçiler solda (Matta 25:33).
+@melek-saflari||Meleklerin saf saf gelmesi|motif|orta|25:25 37:1 37:165 78:38 89:22
+O: İncil'de İnsanoğlu bütün melekleriyle gelir. Hanok'ta göğün ordusu tahtın önünde durur.
+K: "Rabbin gelir, melekler de saf saf." "Ruh ve melekler saf halinde durur."
+=: Yargı günü meleklerin toplu görünmesi.
+#: İncil'de gelen İnsanoğlu'dur.
+W: c29 | Bütün melekleriyle gelir (Matta 25:31).
+W: c913 | Göğün ordusu önünde durur (Hanok 47:3).
+@yeni-yaratilis||Yeni yaratılış, yeni yer ve gök|motif|yuksek|13:5 14:19 14:48 17:49 17:98 21:104 29:19-20 32:10 34:7 35:16 36:81 50:15
+O: Yeşaya "Yeni gökler ve yeni yer yaratıyorum" der. Yuhanna'nın Vahyi aynı sözü son gün için söyler.
+K: "O gün yer başka bir yere dönüştürülür, gökler de." Diriliş "yeni bir yaratılış"tır.
+=: Yerin ve göğün değişmesi, "yeni yaratılış" sözü.
+#: Pavlus'ta "yeni yaratılış" bu dünyada inananın değişmesidir.
+W: s:Isaiah 65.17 | "Yeni gökler ve yeni bir yer yaratıyorum."
+W: c132 | Yeni gök ve yeni yer (Vahiy 21:1).
+W: c1185 | "Her şeyi yeniliyorum" (Vahiy 21:5).
+W: c305 | "Önemli olan yeni yaratılıştır" (Galatyalılar 6:15).
+@dirilis-inkar||Dirilişi inkâr edenlere cevap|motif|yuksek|13:5 17:49-51 19:66-67 23:35-37 32:10 36:78-79 37:16-17 45:24 50:3 56:47-48 75:3-4 79:10-12
+O: Pavlus Korint'te "ölülerin dirilişi yoktur" diyenlerle tartışır. Talmud'da imparator "Toprak nasıl dirilir?" diye sorar; "İlk kez sudan yaratan toprakla da yaratabilir" denir.
+K: "Çürümüş kemikleri kim diriltecek? De ki: Onları ilk kez yaratan."
+=: Aynı soru ve ilk yaratılıştan çıkarılan aynı cevap.
+#: Kur'an'da soranlar Mekke'nin inkârcılarıdır.
+W: c1184 | "Aranızda nasıl diriliş yok diyenler var?" (1. Korintliler 15:12).
+W: s:Sanhedrin 91a | Sudan yaratan topraktan da yaratır.
+W: s:Ezekiel 37.3-6 | "Bu kemikler dirilir mi?"
+W: x:theophilos 1:8 | İlk yaratan yeniden de yaratır denir.
+@kemikler||Parmak uçlarına kadar yeniden kurma|motif|dusuk|75:3-4
+O: Hezekiel'in gördüğü vadide kuru kemikler birleşir, üzerlerine sinir, et ve deri gelir.
+K: "İnsan kemiklerini toplayamayacağımızı mı sanıyor? Parmak uçlarını bile düzenlemeye gücümüz yeter."
+=: Kemiklerin toplanması.
+#: Hezekiel'deki sahne İsrail halkının yeniden doğuşunu simgeler.
+W: s:Ezekiel 37.7-8 | Kemikler birleşir, etle örtülür.
+@iki-olum||İlk ölüm ve ikinci ölüm|soz|orta|37:58-59 40:11 44:35-56
+O: Yuhanna'nın Vahyi cehennemi "ikinci ölüm" diye adlandırır. Targumlar da kötüler için aynı sözü kullanır.
+K: "Orada ilk ölümden başka ölüm tatmazlar." Suçlular "Bizi iki kez öldürdün, iki kez dirilttin" der.
+=: Ölümün sayılması ve iyilerin yalnız ilk ölümü tatması.
+#: Kur'an cehenneme "ikinci ölüm" demez; orada ölümün olmadığını söyler.
+W: c1016 | "İkinci ölüm budur: ateş gölü" (Vahiy 20:14).
+W: c148 | "Üstün gelen ikinci ölümden zarar görmez" (Vahiy 2:11).
+@olum-tatma||Ölümü tatma|soz|orta|3:185 21:35 29:57 44:56
+O: İncil'de "ölümü tatmayacak" sözü geçer.
+K: "Her can ölümü tadacaktır."
+=: Aynı söz.
+#: Söz Aramicede de Arapçada da yaygındır. Kur'an'da herkesi kapsar.
+W: c547 | "Ölümü tatmayacak olanlar var" (Matta 16:28).
+@gec-pismanlik||Dünyaya geri dönme isteği|motif|yuksek|6:27-28 7:53 14:44 23:99-100 23:107-108 26:102 32:12 35:37 39:58 40:11-12 40:84-85 42:44 44:12-15 63:10
+O: Hanok'ta kötü krallar ceza meleklerinden bir süre ister, ama alamaz. İncil'deki zengin adam da yardım ister ve geri çevrilir.
+K: "Rabbimiz, bizi geri gönder, iyi iş yapalım" derler. "Orada kalın, benimle konuşmayın" denir.
+=: Geç gelen pişmanlık, süre isteği ve ret.
+#: Hanok'ta isteyenler yalnız kral ve güçlülerdir.
+W: c912 | "Bize biraz dinlenme verilseydi" (Hanok 63).
+W: c597 | Ölülerden biri dönse bile inanmazlar (Luka 16:31).
+@perde-ucurum||İki yer arasındaki perde ve uçurum|motif|yuksek|7:44-50 37:50-57 57:13
+O: İncil'de zengin adam alevler içinden Lazar'ı görür ve su ister; aralarında aşılmaz bir uçurum vardır.
+K: Cehennem halkı cennettekilere "Bize biraz su verin" diye seslenir. Aralarında bir perde ve yüksek yerler vardır.
+=: Karşılıklı konuşma, su isteme ve geçilmez sınır.
+#: İncil'de iki kişi konuşur, Kur'an'da iki topluluk. Kur'an'da sınırın üzerinde duranlar vardır.
+W: c598 | Aşılmaz uçurum ve su isteği (Luka 16:24-26).
+@araf||Arada kalanlar|motif|orta|7:46-48
+O: Zerdüşt metinlerinde iyiliği ile kötülüğü eşit olanlar "hamîstagân" denen ara yerde bekler. Talmud da orta halli insanlardan söz eder.
+K: "Yüksek yerlerin üzerinde herkesi yüzünden tanıyan adamlar vardır. Girmeyi umarlar, henüz girmemişlerdir."
+=: Arada bekleyen topluluk.
+#: Kur'an onların kim olduğunu söylemez. İşleri eşit olanlar yorumu tefsirlerden gelir.
+W: c1319 | Cennet, cehennem ve "hep duranlar"ın yeri sorulur.
+W: c1320 | İyiliği ile günahı eşit olanlar son güne kadar orada durur.
+W: s:Rosh Hashanah 16b | Kitap, orta halli olanlar için de açılır.
+@berzah||Ölüm ile diriliş arasındaki engel|motif|orta|23:100
+O: 4. Ezra ölen canların son güne kadar ayrı odalarda beklediğini anlatır. Zerdüşt metinlerinde ara yer vardır.
+K: "Arkalarında, diriltilecekleri güne kadar bir engel vardır."
+=: Dirilişe kadar süren ara dönem.
+#: Kur'an yerin nasıl olduğunu anlatmaz.
+W: c1319 | Ara yerde bekleyenler anılır.
+W: c1320 | Dirilişe kadar arada kalan canlar.
+W: x:ezra4 7:75-101 | Canların bekleme yerleri.
+@seytan-ordu||Şeytanın ordularıyla ateşe atılması|motif|orta|7:18 15:42-43 17:63 26:91-95 38:85
+O: İncil ateşin şeytan ve melekleri için hazırlandığını söyler. Suruçlu Yakup şeytanın ordularıyla ateşe düştüğünü anlatır.
+K: "Onlar, azgınlar ve İblis'in orduları, hepsi tepetaklak oraya atılır."
+=: İblis'in ordusuyla birlikte cezası.
+#: Kur'an'da onlara uyan insanlar da aynı cümlededir.
+W: c538 | Şeytan ve orduları ateşe düşer.
+W: c537 | Ateş kötüyü ve güçlerini yutar.
+W: c589 | "Şeytan ve melekleri için hazırlanan ateş" (Matta 25:41).
+@toplama||Kötülerin toplanıp ateşe götürülmesi|motif|orta|19:68 37:22-24 39:71 41:19
+O: İncil'de melekler kötülük yapanları toplayıp fırına atar.
+K: "Haksızlık edenleri, eşlerini ve taptıklarını toplayın, onlara cehennemin yolunu gösterin."
+=: Meleklere verilen toplama buyruğu.
+#: Kur'an'da tapılanlar da toplanır ve sorgu vardır.
+W: c1014 | Melekler suçluları toplar (Matta 13:41-42).
+@koruyucu-melek||Gözetleyen ve koruyan melekler|motif|orta|6:61 10:21 13:11 43:80 50:17-18 82:10-12 86:4
+O: Mezmur 91 meleklerin insanı her yolunda koruduğunu söyler. Talmud'da cumartesi akşamı insana biri iyi, biri kötü iki melek eşlik eder.
+K: "Önünde ve arkasında onu izleyen melekler vardır." Biri sağda, biri solda iki yazıcı oturur.
+=: İnsana eşlik eden iki melek ve koruma.
+#: Kur'an'da asıl iş yazmaktır; Talmud'daki melekler dua eder.
+W: c653 | İki melek cumartesi akşamı eve kadar gelir (Şabat 119b).
+W: c556 | Melekler bütün yollarında korur (Mezmur 91:11).
+W: s:Taanit 11a | İnsana eşlik eden iki melek tanıklık eder.
+@olum-melegi||Ölüm meleği ve canın alınması|motif|yuksek|4:97 6:61 6:93 7:37 8:50 16:28 16:32 32:11 47:27 56:83-85 75:26-30 79:1-2
+O: Talmud ölüm meleğini elinde kılıçla hastanın başında anlatır. Perpetua'nın öyküsünde dört melek canı doğuya taşır. Yunanca Efrem vaazında melekler kötüleri döver.
+K: "Size görevli ölüm meleği canınızı alır." Melekler inkârcıların yüzlerine ve arkalarına vurarak canlarını alır; iyilere selam verir.
+=: Canı alan melek, iyiye yumuşak, kötüye sert davranış.
+#: Kur'an meleğe ad vermez. Azrail adı sonraki geleneğe aittir.
+W: s:Avodah Zarah 20b | Ölüm meleği baştan başa gözle kaplıdır.
+W: s:Ketubot 77b | Melek bir bilgeyle konuşur.
+W: c1188 | Dört melek canı taşır.
+W: c187 | Sert melekler kötüleri vurarak sürer.
+@sehit-diri||Allah yolunda öldürülenlerin diri olması|motif|yuksek|2:154 3:157-158 3:167-170 22:58
+O: Tertullianus öteki canlar beklerken yalnız şehitlerin cennete hemen girdiğini söyler. Efrem şehitlerin cennette yıldız gibi parladığını anlatır.
+K: "Allah yolunda öldürülenleri ölü sanmayın. Rablerinin katında diridirler, rızık verilir."
+=: Şehidin beklemeden Tanrı katında yaşaması.
+#: Hristiyan metinlerinde şehit, inancı için öldürülen kişidir. Kur'an savaşta öldürülenleri de sayar.
+Y: Tor Andrae ikisini karşılaştırdı.
+W: c190 | Tertullianus şehitlerin yerini ötekilerden ayırır.
+W: c833 | Kılıçla ölenler cennette yıldız gibidir.
+W: c591 | Tanrı için evini bırakana karşılık verilir (Matta 19:29).
+@huzurlu-can||Huzura eren can|motif|orta|50:31-35 89:27-30
+O: Efrem Tanrı'dan korkan canı ölümün bile korkutamadığını söyler. Yahudi geleneğinde melekler iyi kişiyi "Esenlikle gel" diye karşılar.
+K: "Ey huzura eren can, dön Rabbine, sen O'ndan razı, O senden razı."
+=: Ölüm karşısında güven ve karşılama.
+#: Kur'an'da çağrıyı Allah yapar.
+W: c838 | Tanrı'dan korkanın canı korku duymaz.
+W: s:Ketubot 104a | Üç melek topluluğu iyi kişiyi karşılar.
+@ummet-eceli||Toplumların belirli süresi|motif|orta|7:34 10:49 15:4-5 23:43
+O: Pavlus Tanrı'nın milletlerin zamanlarını belirlediğini söyler. İncil "milletlerin zamanı doluncaya kadar" der.
+K: "Her topluluğun bir süresi vardır. Süreleri gelince ne bir an geri kalırlar ne öne geçerler."
+=: Milletler için belirlenmiş zaman.
+#: Arap şiirinde "ecel" kişinin ölüm vaktidir. Kur'an bunu topluma da uygular.
+W: c1158 | Milletlerin zamanlarını belirledi (Elçilerin İşleri 17:26).
+W: c1474 | "Milletlerin zamanı doluncaya kadar" (Luka 21:24).
+@dunya-ahiret||Bu dünya ve öteki dünya|soz|yuksek|2:4 2:85-86 2:94 2:114 2:130 2:200-201 2:204 2:212 2:217 2:220 3:14 3:22 3:45 3:56-57 3:85 3:117 3:145 3:148 3:152 3:176 3:185 4:74 4:77 4:94 4:109 4:134 5:5 5:33 5:41 6:29 6:32 6:70 6:92 6:113 6:130 6:150 7:32 7:45 7:147 7:151-152 7:156 7:169 8:67 9:38 9:55 9:69 9:74 9:85 10:7 10:23-24 10:64 10:70 10:88 10:98 11:15-16 11:19 11:22 11:60 11:103 12:37 12:57 12:101 12:109 13:26 13:34 14:3 14:27 16:22 16:30 16:41 16:60 16:107 16:109 16:122 17:7 17:10 17:19 17:21 17:45 17:72 17:104 18:28 18:45-46 18:104 20:72 20:127 20:131 22:9 22:11 22:15 23:33 23:37 23:74 24:14 24:19 24:23 24:33 27:3-5 27:66 28:42 28:60-61 28:70 28:77 28:79 28:83 29:20 29:25 29:27 29:64 30:7 30:16 31:4 31:15 31:33 33:28-29 33:57 34:1 34:8 34:21 35:5 39:9-10 39:26 39:45 40:39 40:43 40:51 41:7 41:16 41:31 42:20 42:36 43:32 43:35 45:24 45:35 46:20 47:36 53:25 53:27 53:29 57:20 59:3 60:13 68:33 74:53 75:21 79:25 79:38 87:16-17 92:13 93:4
+O: Yahudi bilgeler "bu dünya" ile "gelecek dünya"yı karşılaştırır. Eski Ahit "günlerin sonu" der.
+K: "Dünya hayatı" ile "âhiret" karşılaştırılır.
+=: İki dünyalı düşünce ve sözcük çifti.
+#: Eski Ahit'te "günlerin sonu" çoğu kez tarihin içindeki bir zamandır.
+B: Mişna'nın bu sözü Yahudilerin ortak inancıydı; Medine'de Yahudi toplulukları vardı.
+W: c642 | "Bütün İsrail'in gelecek dünyada payı vardır."
+W: c1360 | "Günlerin sonunda" (Yeşaya 2:2).
+W: c1361 | "Günlerin sonunda" (Tesniye 4:30).
+@son-gun||Son gün|soz|yuksek|2:8 2:62 2:126 2:177 2:228 2:232 2:264 3:114 4:38-39 4:59 4:136 4:162 5:69 9:18-19 9:29 9:44-45 9:99 24:2 29:36 33:21 50:42 58:22 60:6 65:2
+O: Yuhanna İncili "son gün" der: "Onu son gün dirilteceğim." Süryanicesi "yavmâ ahrâyâ"dır.
+K: "Allah'a ve son güne inanmak" iman sözünün parçasıdır.
+=: Aynı ad ve aynı kökten sözcükler.
+#: Yuhanna'da dirilten Mesih'tir.
+W: c304 | "Onu son gün dirilteceğim" (Yuhanna 6:40).
+W: c649 | Söz onu son gün yargılar (Yuhanna 12:48).
+@ziyan||Asıl zarar|soz|orta|2:27 2:121 3:85 3:149 4:119 5:5 6:12 6:31 7:9 7:53 8:37 9:29 10:45 10:95 11:21-22 16:109 17:82 18:103 22:11 23:103 27:5 29:52 35:39 39:15 39:63 40:78 41:23 41:25 42:45 45:27 58:19 63:9 65:9 103:2
+O: İncil "Bütün dünyayı kazanıp canını yitirirse ne yarar?" der. Süryanicesinde "hsar" sözü geçer.
+K: "İnsan zarardadır." "Asıl zarar edenler kendilerini ve ailelerini yitirenlerdir."
+=: Ticaret sözüyle anlatım ve aynı kökten fiil.
+#: Kur'an ticaret benzetmesini satma, kâr ve tartı sözleriyle genişletir.
+W: c178 | Dünyayı kazanıp canını yitirmek (Luka 9:25).
+W: c179 | Kazancı zarar saymak (Filipililer 3:7).
+@cehennem-bekcileri||Cehennem bekçileri|motif|orta|39:71 40:49 43:77 66:6 67:8 74:30-31 96:18
+O: Pavlus'un Görümü ve benzeri kitaplar cehennemde acımasız ceza meleklerini anlatır. Hanok'ta da ceza melekleri vardır.
+K: "Başında katı ve sert melekler vardır." Sayıları on dokuzdur. Bekçiye "Ey Mâlik!" diye seslenirler.
+=: Cehennemde görevli melekler.
+#: On dokuz sayısı incelenen metinlerde görülmedi. Kur'an sayının Kitap verilenlere kesin bilgi olacağını söyler, ama hangi metne işaret ettiği bilinmiyor.
+W: c912 | Ceza meleklerinden dinlenme istenir (Hanok 63:1).
+W: x:pavlus-gorumu 34-36 | Cezayı uygulayan melekler.

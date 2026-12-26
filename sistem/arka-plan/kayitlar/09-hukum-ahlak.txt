@@ -1,0 +1,443 @@
+@on-emir||On emirle örtüşen buyruklar|hukum|yuksek|2:83 4:36 6:151-152 17:22-39 23:1-11 25:68 25:72 46:13-17 60:12
+O: Tevrat'taki on emir tek Tanrı'ya kulluğu, anne babaya saygıyı buyurur; öldürmeyi, zinayı, çalmayı, yalan tanıklığı ve başkasının malına göz dikmeyi yasaklar.
+K: "Rabbiniz yalnız kendisine kulluk etmenizi ve anne babaya iyiliği buyurdu." Çocukları ve canı öldürmek, zina, yetim malı ve hileli ölçü yasaklanır.
+=: Tek Tanrı ile anne babanın yan yana gelmesi ve yasakların çoğu.
+#: Cumartesi, heykel yapma ve Tanrı'nın adını boşuna anma Kur'an'daki dizilerde yoktur. Yoksulluk korkusuyla çocuk öldürme, yetim malı ve ölçü eklenmiştir.
+Y: Hirschfeld ve Speyer iki diziyi karşılaştırdı; Speyer sayıların tam örtüşmediğini gösterir.
+W: c255 | On emir (Çıkış 20:1-17).
+W: c256 | Îsâ emirleri sayar (Matta 19:18-19).
+W: c1362 | Philon anne babaya saygıyı Tanrı'ya kulluğun sınırına koyar.
+@anne-hakki||Annenin taşıma ve doğum sıkıntısı|motif|orta|17:23-24 29:8 31:14 46:15
+O: Sirak "Annenin doğum sancılarını unutma" der.
+K: "Annesi onu zahmetle taşıdı, zahmetle doğurdu." Anne babaya "öf" bile denmez.
+=: Saygının gerekçesi olarak doğum sıkıntısı.
+#: Kur'an taşıma ve sütten kesmeye otuz ay sayar.
+W: c1067 | "Annenin sancılarını unutma" (Sirak 7:27).
+W: s:Ben Sira 3.12-13 | Yaşlı babaya, aklı azalsa da anlayışlı ol.
+@cocuk-oldurme||Kız çocuklarını öldürmenin yasaklanması|hukum|yuksek|6:137 6:140 6:151 16:57-59 17:31 60:12 81:8-9
+O: Güney Arabistan'dan bir yazıt bir şehrin halkına kız çocuklarını öldürmeyi yasaklar. Tevrat çocukların ateşe verilmesini yasaklar.
+K: "Çocuklarınızı yoksulluk korkusuyla öldürmeyin." "Diri gömülen kıza hangi suçtan öldürüldüğü sorulduğunda..."
+=: Arabistan'da uygulamanın varlığı ve yasaklanması.
+#: Yazıt bir şehre ait kuraldır, Kur'an bunu hesap gününe taşır.
+B: Yazıt, uygulamanın Kur'an'dan önce Arabistan'da bilindiğini gösterir.
+W: c1037 | Kız çocuğu öldürmek yasaktır.
+W: s:Deuteronomy 18.10 | Oğlunu, kızını ateşten geçiren bulunmasın.
+@yiyecek-kan||Leş, kan, domuz ve puta kesilen|hukum|yuksek|2:173 5:3-5 6:145-146 16:114-115 16:118
+O: Tevrat kanı, leşi ve domuzu yasaklar. Elçilerin İşleri'nde Yahudi olmayan inananlardan yalnız putlara sunulandan, kandan, boğulmuş hayvandan ve fuhuştan kaçınmaları istenir.
+K: "Size leş, kan, domuz eti, Allah'tan başkası adına kesilen, boğulmuş hayvan... haram kılındı."
+=: Kan, boğulmuş hayvan ve puta sunulan. Dizi Elçilerin İşleri'ndekine çok yakındır.
+#: Domuz elçilerin kararında yoktur, Tevrat'ta vardır. Kur'an zorda kalana izin verir.
+W: c271 | Dört kaçınma kuralı (Elçilerin İşleri 15:29).
+W: c272 | "Hiçbir canlının kanını yemeyin" (Levililer 17:14).
+W: s:Deuteronomy 14.21 | Kendiliğinden ölen hayvan yenmez.
+W: s:Leviticus 11.7-8 | Domuz yasağı.
+@yahudi-yiyecek||Yahudilere yasaklanan tırnaklılar ve iç yağı|hukum|yuksek|3:93 4:160 6:146 16:114-118
+O: Tevrat geviş getirmeyen ya da çatal tırnaklı olmayan hayvanları ve sığır ile koyunun iç yağını yasaklar.
+K: "Yahudilere bütün tırnaklı hayvanları yasakladık. Sığır ve koyunun iç yağlarını da; sırt, bağırsak ve kemik yağları dışında." Bunu yaptıkları haksızlığa karşılık diye açıklar.
+=: İç yağı yasağı ayrıntılarına kadar örtüşür.
+#: Tevrat yasağı ceza değil kutsallık kuralı olarak verir.
+B: Medine'de Yahudiler bu kuralları uyguluyordu.
+W: c269 | Yenecek ve yenmeyecek hayvanlar (Levililer 11).
+W: c1144 | Sığır, koyun ve keçi iç yağı yasağı (Levililer 7:23).
+W: s:Leviticus 3.9-10 | İç organları örten yağ ve böbrek yağları.
+@besmeleyle-kesim||Hayvanı Tanrı adıyla kesme|hukum|orta|5:4 6:118-121 22:28 22:34 22:36
+O: Yahudi kesiminde önce Tanrı'nın adıyla övgü söylenir. Tevrat avlanan hayvanın kanının akıtılmasını ister.
+K: "Üzerine Allah'ın adı anılandan yiyin, anılmayandan yemeyin."
+=: Kesimi Tanrı'nın adıyla yapmak ve kanı akıtmak.
+#: Kur'an'da adı anmak yenebilme koşulu olarak yazılmıştır.
+W: s:Leviticus 17.13 | Avın kanı akıtılıp toprakla örtülür.
+W: x:talmud-babil Pesahim 7b | Kesimden önce söylenen övgü sözü.
+@faiz||Faiz yasağı|hukum|yuksek|2:275-276 2:278-281 3:130 4:160-161 30:39
+O: Tevrat İsrailli kardeşten faiz almayı yasaklar, yabancıdan alınmasına izin verir. Hezekiel faiz almayanı doğru kişi sayar. 585'teki Doğu Süryani kurulu bütün inananlara yasaklar.
+K: "Allah alışverişi helal, faizi haram kıldı." Yahudilerin de yasaklandığı halde faiz aldığı söylenir.
+=: Yasak ve yoksulu koruma gerekçesi.
+#: Kur'an yabancı ile kardeşi ayırmaz.
+I: Tor Andrae bu nedenle Hristiyan kurallarını daha yakın bulur; bu bir görüştür.
+W: c493 | Kardeşten faiz alınmaz, yabancıdan alınabilir (Tesniye 23:20-21).
+W: c1069 | Faizle borç vermeyen doğru kişi yaşar (Hezekiel 18:8).
+W: c1070 | Philon yasağın kardeşliği koruduğunu söyler.
+W: c245 | "İnananlardan hiç kimse faiz almasın" (585).
+W: s:Leviticus 25.35-37 | Yoksul düşen kardeşten faiz alınmaz.
+@borc-yazma||Borcun yazılması ve tanıklar|hukum|orta|2:282-283
+O: Yeremya tarla alırken belgeyi yazar, mühürler ve tanık tutar. Tevrat iki tanık ister ve rehin alınırken yoksulu korur.
+K: "Belli bir süreye kadar borçlandığınızda onu yazın. İki tanık tutun." Yolculukta rehin alınır.
+=: Yazılı belge, iki tanık ve rehin.
+#: Kur'an yazıcının ve tanıkların görevlerini tek tek anlatır; bir erkek yerine iki kadın tanığı kabul eder.
+W: s:Jeremiah 32.10-12 | Belge yazılır, mühürlenir, tanık tutulur.
+W: s:Deuteronomy 19.15 | İki ya da üç tanık.
+W: s:Deuteronomy 24.10-13 | Rehinle yoksul gecelemesin.
+@borc-erteleme||Borçluya süre verme ve bağışlama|hukum|orta|2:280
+O: Tevrat her yedi yılda bir alacakların bırakılmasını ister.
+K: "Borçlu darda ise kolaylığa kadar süre verin. Bağışlamanız sizin için daha hayırlıdır."
+=: Dardaki borçluya kolaylık.
+#: Kur'an'da belirli yıl yoktur.
+W: s:Deuteronomy 15.1-2 | Yedinci yılın sonunda alacak bırakılır.
+@olcu-tarti||Ölçü ve tartıda dürüstlük|hukum|yuksek|6:152 17:35 55:8-9 83:1-6
+O: Tevrat "Doğru terazi, doğru ağırlık kullanın" der. Amos ölçüyü küçültüp fiyatı büyütenleri kınar. Eski Mısır ve Mezopotamya öğütlerinde de aynı uyarı vardır.
+K: "Yazık ölçüde hile yapanlara! Aldıklarında tam ölçer, verdiklerinde eksik tartarlar."
+=: İki ayrı ölçü kullanma suçu.
+#: Kur'an bunu dirilişe inanmamaya bağlar.
+W: s:Leviticus 19.35-36 | "Doğru terazi, doğru ağırlık."
+W: s:Deuteronomy 25.13-16 | Torbada büyük ve küçük iki ağırlık olmasın.
+W: s:Amos 8.5 | Ölçüyü küçültüp ağırlığı büyütürler.
+W: s:Proverbs 11.1 | Hileli terazi Tanrı'nın nefret ettiği şeydir.
+@oruc||Orucun yazılması|hukum|yuksek|2:183-187
+O: Yahudilerin en büyük orucu yedinci ayın onuncu günüdür. Yeşaya gerçek orucun aç olanı doyurmak olduğunu söyler. Hristiyanlar Paskalya'dan önce oruç tutar.
+K: "Sizden öncekilere yazıldığı gibi size de oruç yazıldı." "Kullarım beni sorarsa, ben yakınım."
+=: Kur'an önceki toplulukları kendisi anar. Yakın olan ve duayı duyan Tanrı sözü Yeşaya'nın oruç bölümünde de vardır.
+#: Bir ay süren ve gündüz tutulan oruç Yahudi takviminde yoktur.
+B: Hadisler Medine Yahudilerinin âşûrâ orucunu tuttuğunu aktarır; bu kaynaklar Kur'an'dan sonradır.
+W: c1147 | "O zaman çağırırsın, Rab cevap verir" (Yeşaya 58:9).
+W: s:Leviticus 16.29-31 | Yedinci ayın onunda oruç.
+W: s:Leviticus 23.27 | Kefaret günü.
+@iplik||Beyaz iplik ile siyah iplik|motif|yuksek|2:187
+O: Mişna sabah duasının vaktini mavi ile beyazın ayırt edilmesiyle belirler.
+K: "Fecrin beyaz ipliği siyah iplikten ayırt edilinceye kadar yiyin, için."
+=: Işığı iki rengin ayrılmasıyla ölçmek.
+#: Mişna'da dua, Kur'an'da oruç vaktidir. Renkler de aynı değildir.
+W: c1176 | Mavi ile beyaz ayırt edilince (Berahot 9b).
+@kible||Kıble|hukum|yuksek|2:142-150
+O: Daniel pencereleri Kudüs'e açık odasında dua eder. Talmud herkesin Kudüs'teki tapınağa dönmesini söyler. Hristiyanlar doğuya döner.
+K: "Yüzünü Mescid-i Haram yönüne çevir." Önceki kıble bir sınavdı.
+=: Duada belli bir yöne dönme.
+#: Yön Mekke'ye değişir. Kitap verilenlerin birbirinin kıblesine uymadığı söylenir (2:145); bu, Yahudi ve Hristiyan yönlerinin ayrı oluşuna uyar.
+B: Medine'de Yahudiler Kudüs'e dönerek dua ediyordu.
+W: s:Daniel 6.11 | Kudüs'e açık pencerede günde üç dua.
+W: s:Berakhot 28b | Mişna: Dönemeyen, yüreğini Kudüs'teki Kutsalların Kutsalı'na yöneltir.
+W: s:I Kings 8.48 | Seçtiğin kente dönerek dua edenler.
+@namaz-vakit||Dua vakitleri|hukum|orta|2:238 11:114 17:78-79 20:130 24:58 30:17-18 50:39-40 52:49 73:1-9 74:32-34 76:25-26 81:17-18 84:16-18 89:1-4 91:1-4 92:1-2 93:1-2
+O: Daniel günde üç kez dua eder. Mezmur 119 gece yarısı ve sabahın erken saatinde kalkmayı anlatır. Zerdüşt metni her gün üç kez güneşe karşı dua ister. Hristiyan keşişler gece duasına kalkar.
+K: "Gündüzün iki ucunda ve gecenin yakın saatlerinde namaz kıl." Gece namazı da istenir.
+=: Güne yayılan belirli dua vakitleri ve gece ibadeti.
+#: Kur'an beş vakti sayıyla söylemez. Güneşe dönmeyi yasaklar (41:37).
+B: Câhiliye şairleri geceleri ışığı yanan rahiplerden söz eder.
+W: c640 | "Gece yarısı kalkar, şükrederim" (Mezmur 119:62).
+W: c625 | "Tan sökmeden kalkarım" (Mezmur 119:147).
+W: c1372 | Her gün üç kez dua (Zerdüşt metni).
+W: s:Berakhot 26b | Üç duanın atalara bağlanması.
+W: s:Psalms 55.18 | "Akşam, sabah ve öğle yakarırım."
+@abdest||Namazdan önce yıkanma ve toprakla temizlenme|hukum|yuksek|4:43 5:6
+O: Yahudilikte duadan önce el yıkanır; su yoksa toprak, taş ya da çöple silinir. Tevrat cinsel ilişkiden sonra yıkanmayı ister. Tapınak görevlileri ellerini ve ayaklarını yıkar.
+K: "Yüzünüzü, ellerinizi yıkayın, başınızı silin, ayaklarınızı da. Su bulamazsanız temiz toprakla yüzünüzü ve ellerinizi silin."
+=: El ve ayak yıkama ve su yokken toprak kullanma.
+#: Kur'an'daki sıra ve baş silme incelenen metinlerde görülmedi.
+W: s:Berakhot 15a | Suyu olmayan toprakla ellerini siler.
+W: s:Exodus 30.19-20 | Kâhinler ellerini ve ayaklarını yıkar.
+W: s:Leviticus 15.16-18 | Boşalmadan ve ilişkiden sonra yıkanma.
+@sarhos-namaz||Sarhoşken namaza yaklaşmama|hukum|yuksek|4:43
+O: Tevrat kâhinlerin çadıra içkili girmesini yasaklar. Talmud sarhoşun duasını kabul etmez.
+K: "Sarhoşken, ne dediğinizi bilinceye kadar namaza yaklaşmayın."
+=: İçkili ibadetin yasaklanması.
+#: Kur'an'da kural herkes içindir.
+W: s:Leviticus 10.9 | "Çadıra girerken şarap içmeyin."
+W: x:talmud-babil Eruvin 64a | Sarhoş dua ederse duası geçersizdir.
+@icki||İçki ve kumar|hukum|orta|2:219 4:43 5:90 16:67
+O: Bir Nebatî yazıtı "şarap içmeyen tanrı"dan söz eder. Yunanca Baruh kitabı asmayı Âdem'i saptıran bitki sayar ve kötülüklerini sayar. Bazı adanmış kişiler, Rekavlılar ve Nazirler şarap içmezdi.
+K: "İçki, kumar, dikili taşlar ve fal okları şeytan işi pisliktir." İkisinde büyük günah ve bazı yararlar vardır.
+=: Şaraptan uzak durma ve zararlarının sayılması.
+#: Yahudilik ve Hristiyanlık şarabı genel olarak yasaklamaz.
+B: Yazıt, Arap çevresinde içki içmeyen toplulukların İslam'dan önce var olduğunu gösterir.
+W: c1268 | "Şarap içmeyen tanrı Şay' el-Kavm."
+W: c1270 | Asma şeytanın diktiği ağaçtır.
+W: s:Jeremiah 35.6 | Rekavlılar şarap içmez.
+W: s:Numbers 6.3 | Nazir şaraptan uzak durur.
+@fal-oklari||Fal okları|motif|yuksek|5:3 5:90
+O: Hezekiel Babil kralının yol ayrımında ok sallayarak fala baktığını anlatır.
+K: "Fal oklarıyla pay aramanız size yasaklandı."
+=: Okla karar arama.
+#: Kur'an bunu yasaklar; Hezekiel yalnız anlatır.
+W: s:Ezekiel 21.26 | Okları salladı, putlara danıştı, karaciğere baktı.
+@yemin-kefaret||Yemin ve kefareti|hukum|yuksek|2:224-225 5:89 16:91-94 66:2 68:10
+O: Tevrat verilen sözün tutulmasını ister. Düşünmeden yemin eden kurban getirir; gücü yetmeyen kuş, ona da yetmeyen un sunar.
+K: "Kefareti on yoksulu doyurmak, giydirmek ya da bir köle azat etmektir. Bulamayan üç gün oruç tutar."
+=: Kefaret ve gücü yetmeyene kolay seçenek.
+#: Kur'an'da kurban yerine yoksula yardım ve oruç vardır.
+W: c502 | Gücü yetmeyen iki kuş, o da olmazsa un getirir (Levililer 5).
+W: c1145 | Adağını geciktirme (Tesniye 23:22-24).
+W: s:Leviticus 5.4 | Düşünmeden yemin eden kişi.
+@evlilik-yasak||Evlenilmesi yasak yakınlar|hukum|yuksek|4:22-23
+O: Tevrat anneyi, üvey anneyi, kız kardeşi, torunu, halayı, teyzeyi, gelini, iki kız kardeşi birden ve bir kadınla kızını almayı yasaklar.
+K: Aynı yakınlar sayılır, süt akrabalığı eklenir.
+=: Dizinin çoğu aynıdır.
+#: Yeğenle evlenmek Tevrat'ta açıkça yasak değildir, Kur'an'da yasaktır. Süt akrabalığı Tevrat'ta yoktur.
+W: c477 | Yasak yakınların dizisi (Levililer 18:6-18).
+@bosanma||Boşanma, üçüncü boşama ve bekleme süresi|hukum|yuksek|2:226-232 2:234-237 33:49 65:1-6
+O: Tevrat'ta boşanan kadın başkasıyla evlenip ayrılırsa ilk kocasına bir daha dönemez. Mişna boşanan ve dul kalan kadının yeniden evlenmeden üç ay beklemesini ister.
+K: "Üçüncü kez boşarsa kadın başka biriyle evlenmedikçe ona helal olmaz." Boşanan üç dönem bekler.
+=: Bekleme süresi; gebeliğin anlaşılması gerekçesi.
+#: İkinci evlilik Tevrat'ta dönüşü engeller, Kur'an'da mümkün kılar. Bu, tam ters bir kuraldır.
+W: s:Deuteronomy 24.1-4 | İlk koca onu yeniden alamaz.
+W: s:Yevamot 41a | Üç ay beklemeden evlenilmez.
+@adet-hali||Âdet gören kadın|hukum|yuksek|2:222
+O: Tevrat âdet gören kadını yedi gün temiz saymaz; dokunduğu her şey de kirlenir. Bu günlerde ilişki yasaktır.
+K: "O bir sıkıntıdır. Âdet günlerinde kadınlardan uzak durun, temizleninceye kadar yaklaşmayın."
+=: İlişki yasağı.
+#: Kur'an'da dokunma, yatak ve eşya yasağı yoktur.
+B: Hadisler Medineli Yahudilerin âdet gören kadınla birlikte yemek yemediğini aktarır; bu kaynaklar sonradır.
+W: s:Leviticus 15.19-24 | Yedi gün; dokunduğu şeyler kirlenir.
+W: s:Leviticus 18.19 | İlişki yasağı.
+@cok-eslilik||Eşler arasında adalet|hukum|orta|4:3 4:129
+O: Tevrat iki eşi olan adamın sevmediği eşin oğluna haksızlık etmesini yasaklar. Kralın çok kadın almaması istenir. Talmud'da dört eş sınırı öğüt olarak geçer.
+K: "İkişer, üçer, dörder evlenin; adaletli olamamaktan korkarsanız bir tane."
+=: Çok eşliliğe sınır ve eşitlik kaygısı.
+#: Kur'an adaleti koşul yapar.
+W: s:Deuteronomy 21.15-17 | Sevilen ve sevilmeyen eşin çocukları.
+W: s:Yevamot 44a | Dörtten çok eş alınmaması öğüdü.
+@miras||Mirasta erkek ve kız payı|hukum|orta|4:11-12 4:176
+O: Tevrat'ta kız ancak oğul yoksa mirasçı olur. İlk doğan oğul iki pay alır.
+K: "Erkeğe iki kızın payı kadar." Anne, baba ve eş de pay alır.
+=: Kızın mirasçı olabilmesi ve iki pay ölçüsü.
+#: Kur'an'da oğul varken de kız pay alır. İlk çocuğa ayrıcalık yoktur.
+W: s:Numbers 27.8-11 | Oğul yoksa miras kıza geçer.
+W: s:Deuteronomy 21.17 | İlk doğana iki pay.
+@zina-ceza||Zina ve dört tanık|hukum|orta|4:15-16 4:25 24:2-5
+O: Tevrat evli kadınla ilişkiye ölüm cezası verir ve suç için en az iki tanık ister.
+K: Zina edene yüz değnek; iftira edene seksen değnek. Dört tanık gerekir.
+=: Cezanın tanığa bağlanması.
+#: Kur'an'da yazılı ceza değnektir ve tanık sayısı dörttür.
+B: Hadisler Medineli Yahudilerin recm hükmünü tartıştığını aktarır; bu kaynaklar sonradır.
+W: s:Leviticus 20.10 | İkisine de ölüm cezası.
+W: s:Deuteronomy 17.6 | İki ya da üç tanık olmadan ölüm cezası verilmez.
+W: s:Deuteronomy 22.13-21 | Karısına iftira eden koca cezalandırılır.
+@lian||Karısını suçlayan kocanın durumu|hukum|orta|24:6-9
+O: Tevrat'ta kuşkulanan koca karısını kâhine götürür. Kadın lanet sözlerini kabul eder, acı su içer.
+K: Koca dört kez Allah'a yemin eder, beşincide laneti üzerine alır. Kadın da aynı biçimde yemin ederek cezadan kurtulur.
+=: Tanıksız suçlamada yemin ve lanet.
+#: Kur'an'da iki taraf da yemin eder, su sınavı yoktur.
+W: s:Numbers 5.11-31 | Kuşkulu kadın için lanetli su.
+@hirsizlik||Hırsızlığın cezası|hukum|dusuk|5:38-39
+O: Tevrat hırsızdan çaldığının iki ile beş katını ödemesini ister. Hammurabi yasalarında bazı suçlar için el kesme vardır.
+K: "Hırsızlık eden erkeğin ve kadının elini kesin." Tövbe edip düzeleni Allah bağışlar.
+=: Hammurabi ile el kesme cezası; Tevrat ile hırsızlığın yasak oluşu.
+#: Tevrat'ta karşılık ödemedir. Hammurabi'deki el kesme maddeleri hırsızlığın kendisi için değildir.
+W: s:Exodus 21.37 | Çalınan sığır için beş, koyun için dört kat ödenir.
+W: x:hammurabi 195, 218, 253. maddeler | El kesme cezası verilen suçlar.
+@yetim-yoksul||Yetim, yoksul ve yolda kalmış|hukum|yuksek|2:177 2:215 4:2 4:6 4:10 4:36 6:152 17:26 17:34 59:7 69:34 74:44 76:8 83:17-18 90:12-16 93:9-10 107:1-3
+O: Tevrat dul, yetim ve yabancıyı korumayı buyurur; ürünün onda birinden onlara verilir. Yeşaya açla ekmeğini paylaşmayı, çıplağı giydirmeyi ister.
+K: "Yetimi itip kakan, yoksulu doyurmaya özendirmeyen odur." "Yetim malına yaklaşmayın."
+=: Aynı korunan kişiler; doyurma ve ibadet ilişkisi.
+#: Kur'an'da dul yerine çoğu kez akraba, yolcu ve köle sayılır.
+W: c637 | Yabancı, yetim ve dul yiyip doysun (Tesniye 14:29).
+W: c5 | Açla ekmeğini paylaş (Yeşaya 58:7).
+W: s:Exodus 22.21-23 | Dula ve yetime eziyet etmeyin.
+W: s:Zechariah 7.9-10 | Dulu, yetimi, yabancıyı ezmeyin.
+W: s:Job 31.16-22 | Yetime yemeğinden vermediysem...
+@zekat-hasat||Hasatta ve malda yoksulun payı|hukum|orta|2:267 6:141 9:60 51:19 70:24-25
+O: Tevrat tarlanın kenarının biçilmemesini, düşen başakların yoksula bırakılmasını ister. Onda bir pay verilir.
+K: "Hasat günü hakkını verin." "Mallarında isteyenin ve yoksulun belli bir hakkı vardır."
+=: Üründe yoksulun hakkı.
+#: Kur'an'da oran yazılmaz. "Zekât" sözü Aramice "zâkûtâ" ile aynı köktendir.
+W: s:Leviticus 19.9-10 | Tarlanın kenarı yoksula bırakılır.
+W: s:Deuteronomy 26.12 | Üçüncü yılın onda biri.
+@borc-allaha||Allah'a güzel bir borç verme|soz|yuksek|2:245 5:12 57:11 57:18 64:17 73:20
+O: Özdeyişler "Yoksula acıyan Rabbe ödünç verir" der.
+K: "Allah'a güzel bir borç verecek kim var? O da kat kat artırsın."
+=: Yardımın Tanrı'ya borç diye anlatılması.
+#: Kur'an karşılığın katlanacağını ekler.
+W: s:Proverbs 19.17 | "Yoksula veren Tanrı'ya ödünç verir."
+@gizli-sadaka||Gösteriş için ibadet ve gizli yardım|motif|yuksek|2:264 2:271 4:38 4:142 107:4-7
+O: İncil "Sağ elin verdiğini sol elin bilmesin", "İkiyüzlüler gibi sokakta görünmek için dua etmeyin" der.
+K: "Yazık o namaz kılanlara ki namazlarını önemsemez, gösteriş yaparlar." "Yardımı gizli yaparsanız daha hayırlıdır."
+=: Gösterişin karşılığı boşa çıkarması ve gizli yardım.
+#: Kur'an açıktan yardımı da iyi sayar.
+W: c266 | Gösterişli dua ve yardım (Matta 6:1-6).
+@soyleyip-yapmama||Söyleyip yapmamak|motif|yuksek|2:44 61:2-3
+O: İncil din bilginleri için "Söylediklerini yapın, yaptıklarını yapmayın; çünkü söyler ama yapmazlar" der.
+K: "İnsanlara iyiliği buyurup kendinizi unutuyor musunuz? Kitap'ı da okuyorsunuz."
+=: Kitap okuyup uygulamayanların kınanması.
+#: Kur'an İsrailoğullarına seslenir; Saf sûresinde aynı uyarı inananlaradır.
+W: c1155 | "Söyler ama yapmazlar" (Matta 23:3).
+W: s:Isaiah 29.13 | Dudaklarıyla sayar, kalpleri uzaktır.
+@altin-yigma||Altın ve gümüş yığanlar|motif|yuksek|3:180 9:34-35 102:1-2 104:1-3
+O: Yakup'un mektubu zenginlere "Altınınız paslandı, pası etinizi ateş gibi yiyecek" der.
+K: "Altın ve gümüş cehennem ateşinde kızdırılır; alınları, yanları ve sırtları onunla dağlanır."
+=: Yığılan malın sahibinin etini yakması.
+#: Kur'an'da bu söz bazı din bilginleri ve rahipler anıldıktan hemen sonra gelir.
+W: c1160 | "Pası etinizi ateş gibi yiyecek" (Yakup 5:3).
+@orta-yol||Ne saçıp savurma ne cimrilik|hukum|orta|17:26-29 25:67
+O: Talmud servetin beşte birinden çoğunu dağıtmamayı öğütler ki kişi başkasına muhtaç olmasın.
+K: "Elini boynuna bağlama, büsbütün de açma; yoksa kınanır, eli boş kalırsın."
+=: Yardımda ölçü ve aynı gerekçe.
+#: Kur'an oran vermez.
+W: c1064 | "Beşte birden çoğunu harcamasın" (Ketubot 50a).
+@insallah||"Allah dilerse" demeden söz vermeme|soz|yuksek|18:23-24 68:18
+O: Yakup'un mektubu "Yarın şunu yaparız" diyenlere "Rab dilerse yaşar, şunu bunu yaparız" demelerini öğütler.
+K: "Hiçbir şey için 'Bunu yarın yapacağım' deme; 'Allah dilerse' de."
+=: "Yarın" örneği ve eklenen koşul.
+#: Yakup'un mektubu kazanç hesabı yapan tüccarlara, Kur'an peygambere seslenir.
+W: c1165 | "Rab dilerse" (Yakup 4:13-15).
+W: s:Proverbs 27.1 | "Yarınla övünme."
+@giybet||Kardeşinin etini yemek|soz|yuksek|49:11-12 104:1
+O: Süryanicede iftira etmek "parça et yemek" anlamındaki "âkel karsâ" sözüyle anlatılır. Tevrat halk arasında dedikoduyla dolaşmayı yasaklar.
+K: "Biriniz ölü kardeşinin etini yemekten hoşlanır mı?"
+=: Arkadan konuşmanın et yemeye benzetilmesi.
+#: Kur'an sözü deyimden çıkarıp canlı bir sahneye çevirir.
+W: c811 | Süryanice Levililer 19:16'da "et yeme" deyimi geçer.
+W: s:Psalms 15.3 | Diliyle iftira etmeyen kişi.
+@bagislama||Kötülüğü iyilikle savma|motif|yuksek|3:134 13:22 23:96 24:22 28:54 41:34-35 42:40
+O: Özdeyişler "Düşmanın açsa doyur" der. Pavlus "Kötülüğü iyilikle yen" diye yazar. İncil düşmanı sevmeyi ister.
+K: "Kötülüğü en güzel olanla sav. O zaman aranızda düşmanlık bulunan kişi yakın bir dost gibi olur."
+=: İyilikle karşılık.
+#: Kur'an düşmanın dosta dönüşmesini söyler ve aynı ölçüde karşılığa da izin verir.
+W: s:Proverbs 25.21-22 | Düşmanın açsa ekmek ver.
+W: x:romalilar 12:21 | "Kötülüğü iyilikle yen."
+W: x:matta 5:44 | "Düşmanlarınızı sevin."
+@dusmana-adalet||Kin duyulana ve yoksula da adalet|hukum|yuksek|4:135 5:8 6:152
+O: Tevrat düşmanının yolunu şaşırmış hayvanını geri götürmeyi ister; yargıda ne yoksulu ne güçlüyü kayırmayı kabul eder.
+K: "Bir topluluğa duyduğunuz kin sizi adaletsizliğe itmesin." "Zengin de olsa yoksul da olsa adaleti ayakta tutun."
+=: Duyguya ve duruma göre yargı vermeme.
+#: Kur'an kişinin kendi aleyhine tanıklığını da ister.
+W: s:Exodus 23.3-6 | Yoksulu kayırma, düşmanına yardım et.
+W: s:Leviticus 19.15 | Ne yoksulu ne büyüğü kayır.
+@rusvet||Rüşvet|hukum|orta|2:188 5:42 5:62-63
+O: Tevrat rüşvetin görenleri kör ettiğini söyler.
+K: "Mallarınızı haksızca yemeyin, bilerek yemek için yöneticilere sunmayın."
+=: Rüşvet yasağı.
+#: Kur'an Mâide sûresinde bazı Yahudileri haram yemekle eleştirir.
+W: s:Exodus 23.8 | "Rüşvet görenleri kör eder."
+@kibir||Kibirle yürüyenler|motif|orta|4:36 16:23 17:37 25:63 31:18
+O: Özdeyişler "Rab kibirliden iğrenir" der. Yeşaya burnu havada yürüyen kadınları kınar.
+K: "Yeryüzünde böbürlenerek yürüme. Allah kendini beğeneni sevmez."
+=: Kibrin sevilmemesi ve yürüyüşten anlaşılması.
+#: Kur'an "Yeri yaramazsın, dağlara erişemezsin" sözünü ekler.
+W: c1152 | "Kibirli her yürek Rab için iğrençtir" (Özdeyişler 16:5).
+W: s:Isaiah 3.16 | Boyunları havada yürürler.
+@ziynet-gizleme||Süsü ayak vurarak belli etme|motif|orta|24:31
+O: Yeşaya Siyon kızlarının ayaklarındaki halkaları şıngırdatarak yürüdüğünü söyler.
+K: "Gizledikleri süsleri bilinsin diye ayaklarını vurmasınlar."
+=: Ayak halkasının sesi.
+#: Yeşaya'da bu gurur suçudur, Kur'an'da örtünme kuralının parçası.
+W: s:Isaiah 3.16 | "Ayaklarını şıngırdatırlar."
+@izin-isteme||Evlere izinle girme|hukum|orta|24:27-29 24:58-59
+O: Talmud başkasının evine, hatta kendi evine bile habersiz girmemeyi öğütler.
+K: "Kendi evinizden başka evlere izin istemeden ve selam vermeden girmeyin."
+=: Habersiz girmeme.
+#: Kur'an üç özel vakit ve çocuklar için de kural koyar.
+W: s:Pesachim 112a | "Evine birden girme, dostunun evine hiç girme."
+W: s:Niddah 16b | Habersiz giren sevilmeyen kişidir.
+@alaycilarla-oturma||Alaycılarla oturmama|motif|orta|4:140 6:68
+O: Mezmur 1 "Alaycıların toplantısında oturmayana ne mutlu" der.
+K: "Allah'ın âyetleriyle alay edildiğini duyunca, başka söze geçmedikçe onlarla oturmayın."
+=: Alay edilen yerde oturmama.
+#: Kur'an konu değişince oturmaya izin verir.
+W: c552 | "Alaycıların arasında oturmayan" (Mezmur 1:1).
+@tasiyamayacagi-yuk||Gücün yetmeyeceği yük|soz|yuksek|2:233 2:286 6:152 7:42 23:62 65:7
+O: Pavlus "Tanrı gücünüzün üstünde sınanmanıza izin vermez" der.
+K: "Allah kimseye gücünün yettiğinden fazlasını yüklemez."
+=: Sınırın kişinin gücü olması.
+#: Pavlus sınanmadan, Kur'an çoğunlukla yükümlülükten söz eder.
+W: c590 | "Gücünüzü aşan biçimde denenmezsiniz" (1. Korintliler 10:13).
+@herkes-gunahli||Herkes suçuna göre yakalansaydı|motif|orta|16:61 35:45
+O: Mezmur 130 "Suçları tutsaydın, kim ayakta kalırdı?" diye sorar.
+K: "Allah insanları haksızlıkları yüzünden yakalasaydı yeryüzünde canlı bırakmazdı; ama belli bir süreye erteler."
+=: Suç hesabı tutulsa kimsenin kalmaması.
+#: Mezmur bağışlanmayı, Kur'an ertelemeyi söyler.
+W: c1154 | "Suçları tutsan kim ayakta kalır?" (Mezmur 130:3).
+@iyilige-aracilik||İyi işe aracı olmanın payı|motif|dusuk|4:85
+O: Talmud başkası için dua eden kişinin aynı şeye ihtiyacı varsa önce onun duasının kabul edildiğini söyler.
+K: "Güzel bir işe aracılık edenin ondan bir payı olur, kötü işe aracılık edenin de."
+=: Aracının pay alması.
+#: Talmud duadan söz eder. Âyetin savaş ve toplum işleriyle ilgisi daha açıktır.
+W: c1177 | Dost için dua eden önce cevap alır (Bava Kama 92a).
+@aileden-once||Allah sevgisini aileden üstün tutma|motif|yuksek|3:195 9:23-24 29:8 58:22 64:14
+O: İncil "Annesini ya da babasını benden çok seven bana layık değildir" der ve evini bırakana karşılık söz verir.
+K: "Babalarınız, oğullarınız, eşleriniz ve mallarınız size Allah'tan sevimliyse bekleyin." Yurdundan göçenlere karşılık vardır.
+=: Aile, ev ve malın sayılması ve öncelik sorusu.
+#: Kur'an'da bağlam göç ve savunmadır.
+W: c1159 | "Babasını benden çok seven" (Matta 10:37).
+W: c591 | Evini, kardeşini, tarlasını bırakan (Matta 19:29).
+@ucretsiz||Peygamberin ücret istememesi|soz|yuksek|6:90 10:72 11:29 11:51 12:104 23:72 25:57 26:109 26:127 26:145 26:164 26:180 34:47 36:20-21 38:86-87 42:23 52:40 68:46
+O: Pavlus müjdeyi karşılıksız bildirdiğini söyler. İncil öğrencilere "Karşılıksız aldınız, karşılıksız verin" der.
+K: "Sizden ücret istemiyorum; benim ücretim âlemlerin Rabbi'ne aittir."
+=: Çağrının karşılıksız olması.
+#: Kur'an'da bu söz neredeyse her peygamberin ağzında yinelenir.
+W: c169 | Müjdeyi karşılıksız duyurdum (2. Korintliler 11:7).
+W: c170 | "Karşılıksız verin" (Matta 10:8).
+@kurban-et||Kurbanın eti değil saygı ulaşır|motif|yuksek|6:14 22:28 22:37 51:56-58
+O: Mezmur 50 "Aç olsam sana söylemem, dünya benimdir" der. Hoşea "Kurban değil sevgi isterim" diye yazar. Mika ve Amos adaleti kurbandan üstün tutar.
+K: "Onların etleri de kanları da Allah'a ulaşmaz; O'na sizin sakınmanız ulaşır." "Beni doyurmalarını istemiyorum."
+=: Tanrı'nın yiyeceğe muhtaç olmaması ve içtenliğin aranması.
+#: Kur'an kurbanı kaldırmaz, yenmesini ve dağıtılmasını buyurur.
+W: c651 | "Kurban değil sevgi isterim" (Hoşea 6:6).
+W: s:Psalms 50.8-14 | "Aç olsam sana söylemem."
+W: s:Isaiah 1.11-17 | Kurbanlardan bıktım, adaleti arayın.
+W: s:Micah 6.6-8 | Rab senden adalet ister.
+@kurban-namaz||"Namaz kıl ve kurban kes"|soz|orta|6:162 108:2
+O: Mezmur 4 "Doğruluk kurbanları sunun ve Rabbe güvenin" der.
+K: "Rabbin için namaz kıl ve kurban kes."
+=: Dua ile kurbanın birlikte buyrulması.
+#: Bağlam ayrıdır; bağ yalnız sözün yapısındadır.
+W: c623 | "Doğruluk kurbanları sunun" (Mezmur 4:6).
+@savas-sayi||Az kişinin çoğa üstün gelmesi|motif|yuksek|2:249 3:13 8:65-66
+O: Tevrat "Beşiniz yüz kişiyi kovalayacak" der.
+K: "Sizden sabırlı yirmi kişi iki yüz kişiyi yener." Sonra oran ikiye bir yapılır.
+=: Sayı oranıyla verilen söz.
+#: Kur'an oranı hafifletir ve sabra bağlar.
+W: s:Leviticus 26.8 | Beş kişi yüz kişiyi kovalar.
+W: s:Deuteronomy 32.30 | Biri bin kişiyi kovalar.
+@ganimet||Ganimette Allah'ın payı|hukum|orta|8:1 8:41 59:6-8
+O: Tevrat'ta Midyan savaşından sonra ganimet ikiye bölünür. Savaşanların payının beş yüzde biri, halkın payının ellide biri kutsal işlere ayrılır.
+K: "Ganimetin beşte biri Allah'ın, elçinin, yakınların, yetimlerin, yoksulların ve yolda kalmışlarındır."
+=: Tanrı için ayrılan belirli pay.
+#: Kur'an payı yetime ve yoksula da verir.
+W: s:Numbers 31.25-31 | Ganimetten Rabbe ayrılan pay.
+@baris-cagrisi||Savaştan önce barış ve anlaşma|hukum|orta|4:90 8:61 9:6
+O: Tevrat bir kente saldırmadan önce barış önerilmesini ister.
+K: "Barışa yanaşırlarsa sen de yanaş."
+=: Barışa öncelik.
+#: Tevrat'ta kabul eden kent angaryaya bağlanır; sözü geçen âyette böyle bir koşul yoktur.
+W: s:Deuteronomy 20.10-14 | Kente önce barış öner.
+@kole-azat||Köleyle azat sözleşmesi|hukum|orta|2:177 5:89 9:60 24:33 90:13
+O: Tevrat İbrani köleyi yedinci yılda özgür bırakır. Yeşaya ezilenleri özgür bırakmayı ister.
+K: "Azatlık sözleşmesi isteyenlerle, onlarda iyilik görürseniz sözleşme yapın, onlara maldan verin."
+=: Özgür bırakmanın yolunun açılması ve eli boş gönderilmemesi.
+#: Tevrat'ta süre bellidir; Kur'an'da sözleşme ve kefaret yolları vardır.
+W: s:Deuteronomy 15.12-14 | Yedinci yıl azat et, eli boş gönderme.
+W: c5 | "Ezilenleri özgür bırak" (Yeşaya 58:6).
+@cadi-fal||Büyü, üfürük ve düğümler|motif|orta|7:116 113:1-5 114:1-6
+O: Akad büyü bozma metinleri büyücü kadınların bağladığı düğümlerin çözülmesinden söz eder. Tevrat büyüyü ve bağ büyüsünü yasaklar.
+K: "Düğümlere üfleyenlerin kötülüğünden tan yerinin Rabbine sığınırım."
+=: Düğümle yapılan büyü ve ondan korunma sözü.
+#: Akad metinleri bozma için tören yapar; Kur'an yalnız sığınma sözü öğretir.
+W: x:maklu I. levha | Büyücünün düğümü çözülsün denir.
+W: s:Deuteronomy 18.10-11 | Büyü ve bağ büyüsü yasaktır.
+@vesvese||Kötünün fısıldaması|motif|orta|7:20 20:120 50:16 114:4-5
+O: Mısır çölündeki keşişlerin sözlerinde yılan Havva'yı fısıldayarak kandırır.
+K: "İnsanların göğüslerine fısıldayan sinsinin kötülüğünden." Şeytan Âdem'e ve eşine fısıldar.
+=: Kandırmanın fısıltıyla olması.
+#: Kur'an'da fısıldayan cin de insan da olabilir.
+W: c1232 | Yılan fısıldayarak Havva'yı cennetten çıkardı.
+@bilmedigin||Bilmediğin şeyin ardına düşme|motif|orta|3:66 17:36-37 22:3 22:8
+O: Afrahat insana "Göğe çıkmadın, yerin altına inmedin, yine de görmediğini söylüyorsun" der.
+K: "Bilmediğin şeyin ardına düşme. Yeryüzünde böbürlenerek yürüme; yeri yaramazsın."
+=: İnsan bilgisinin sınırı; yerin derinine inememe.
+#: Kur'an sorumluluğu kulak, göz ve gönle bağlar.
+W: c1390 | "Yukarı çıkmadın, aşağı inmedin."
+@sabir||Sabır|motif|orta|2:153-157 3:146 3:200 11:11 12:18 12:83 16:42 28:54 28:80 31:17 38:44 46:35 90:17 103:3
+O: Jübileler İbrâhim'in on sınavda sabırlı bulunduğunu söyler. Arap şiiri de dayanıklılığı över.
+K: "Allah sabredenlerle birliktedir." "Birbirlerine sabrı öğütleyenler başka."
+=: Sınanan ve sabırlı bulunan inanan.
+#: Arap şiirinde sabır kişinin gururudur, Kur'an'da Allah'a bağlılık.
+W: c929 | İbrâhim bütün sınavlarda sabırlı bulundu.
+@omur-kisalik||Yaşlılıkta güçsüzlüğe dönüş|motif|orta|16:70 22:5 30:54 36:68
+O: Vaiz yaşlılığın karanlık günlerini evin bekçilerinin titremesi gibi benzetmelerle anlatır. Mezmur 90 insan ömrünü yetmiş seksen yıl sayar.
+K: "Sizi güçsüz yarattı, sonra güç verdi, sonra yine güçsüzlük ve ak saç verdi."
+=: Ömrün çıkışı ve inişi.
+#: Kur'an bunu yaratana ve dirilişe bağlar.
+W: s:Ecclesiastes 12.1-5 | Yaşlılık benzetmeleri.
+W: s:Psalms 90.10 | Yetmiş, güçlüysek seksen yıl.
+@peygamber-gunah||Öldürülen peygamberler|motif|yuksek|2:61 2:87 2:91 3:21 3:112 3:181 4:155 5:70 40:28
+O: Yeremya "Kılıcınız peygamberlerinizi yedi" der. Nehemya aynı suçlamayı yineler. İncil "Ey peygamberleri öldüren Kudüs" diye seslenir.
+K: "Haksız yere peygamberleri öldürüyorlardı."
+=: Aynı suçlama. Bu, İsrail peygamberlerinin kendi halkına yönelttiği eski bir sözdür.
+#: Kur'an çoğu yerde ad vermez.
+W: c296 | "Kılıcınız peygamberlerinizi yedi" (Yeremya 2:30).
+W: c297 | "Peygamberleri öldüren Kudüs" (Matta 23:37).
+W: s:Nehemiah 9.26 | Uyaran peygamberleri öldürdüler.
+@kitabi-elle-yazma||Kitabı değiştirme suçlaması|motif|orta|2:75 2:79 3:78 4:46 5:13 5:41
+O: Yeremya "Yazıcıların yalancı kalemi yasayı yalana çevirdi" der. Justinus Yahudileri bazı cümleleri çıkarmakla suçlar.
+K: "Kitap'ı elleriyle yazıp 'Bu Allah katındandır' diyenlere yazıklar olsun." Sözleri yerinden oynatanlar vardır.
+=: Yazıcıların metni değiştirdiği suçlaması.
+#: Kur'an'daki değiştirmenin yazıda mı, yorumda mı olduğu tefsirlerde tartışılmıştır.
+W: s:Jeremiah 8.8 | Yazıcıların yalancı kalemi.
+W: x:justinus Tryphon ile Diyalog 71-73 | Kitaptan çıkarıldığı söylenen cümleler.

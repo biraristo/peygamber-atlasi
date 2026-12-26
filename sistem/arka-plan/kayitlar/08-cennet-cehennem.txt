@@ -1,0 +1,212 @@
+@adn-naim||Aden bahçesi|soz|yuksek|5:65 9:72 10:9 13:23 16:31 18:31 19:61 20:76 22:56 26:85 31:8 35:33 37:43 38:50 40:8 56:12 61:12 68:34 98:8
+O: Tevrat'ta ilk insanın bahçesi Aden'dedir. Sonraki Yahudi ve Hristiyan metinleri iyi insanların gideceği yere de Aden bahçesi der. İbranicede "eden" haz demektir.
+K: "Aden cennetleri" ve "naîm (nimet) cennetleri" iyilerin yurdudur.
+=: Aynı yer adı ve haz anlamı.
+#: Kur'an Âdem'in bahçesine Aden adını vermez.
+W: c616 | Aden bahçesinden çıkarılış (Tekvin 3:23-24).
+W: s:Berakhot 28b | Bir bilge ölürken önündeki iki yolu, Aden bahçesi ile cehennemi anar.
+@golge-pinar||Gölge ve pınarlar|motif|yuksek|4:57 13:35 15:45-48 16:30-31 36:56 44:52 51:15 54:54 56:30-31 76:13-14 77:41
+O: Yuhanna'nın Vahyi "Güneş onları çarpmayacak, Kuzu onları pınarlara götürecek" der. Efrem iyilerin uykudan uyanır gibi hazır sofrayı bulduğunu anlatır.
+K: "Sakınanlar gölgelerde ve pınar başlarındadır."
+=: Gölge, su ve sofra.
+#: Vahiy'de pınarlara Mesih götürür.
+W: c115 | "Güneş onları çarpmayacak" (Vahiy 7:16).
+W: c601 | Sıkıntı biter, sofra kurulmuştur.
+W: s:Isaiah 49.10 | Acıkmazlar, susamazlar, sıcak çarpmaz.
+@konaklar||Öteki dünyada evler|motif|orta|3:151 6:127-128 9:72 10:25 16:29-30 28:77 28:83 29:58 29:64 29:68 33:29 39:20 39:32 39:60 39:72 40:39 40:76 41:24 47:12 61:12 66:11
+O: İncil "Babamın evinde birçok yer var" der. Talmud her doğru kişiye onuruna uygun bir ev yapıldığını söyler.
+K: "Esenlik yurdu", "güzel konutlar", "üst üste odalar".
+=: Öteki dünyanın ev diye anlatılması.
+#: Kur'an aynı sözü ceza yeri için de kullanır.
+W: c219 | Babanın evinde birçok konut (Yuhanna 14:2).
+W: c220 | Her doğruya onuruna göre ev (Şabat 152a).
+W: s:Bava Batra 75a | Her doğruya yedi gölgelik yapılır.
+@sedir-ipek||Tahtlar, sedirler ve ipek|motif|orta|15:47 18:31 22:23 35:33 36:56-57 44:53 55:54 56:15 56:89 76:12-14 83:23 88:13-16
+O: Efrem iyilerin çardaklarını meyve ve çiçekle süslü anlatır. Pehlevîce kitapta doğrular süslü bir taht üzerinde oturur.
+K: "Orada altın bileziklerle süslenir, ince ve kalın ipekten yeşil giysiler giyer, tahtlara yaslanırlar."
+=: Süslü oturma yeri ve sürekli rahat.
+#: Efrem bunları simge sayar. Kur'an'daki "ibrîk, istebrak" gibi sözler Farsçadan gelir ve saray yaşamını çağrıştırır.
+W: c609 | Doğruların çardakları kokulu ve çiçeklidir.
+W: c1332 | Doğru kişi süslü tahta oturtulur.
+@irmaklar||Süt, bal, şarap ve su ırmakları|motif|yuksek|2:25 3:15 47:15
+O: Tevrat'ta Aden'den çıkan ırmak dörde ayrılır. Pavlus'un Görümü'nde kentin çevresinde bal, süt, şarap ve yağ ırmakları vardır. Efrem'de şarap, süt, bal ve tereyağı pınarları akar.
+K: "Bozulmayan su, tadı değişmeyen süt, içene tat veren şarap ve süzme bal ırmakları."
+=: Dört ırmak; süt, bal ve şarabın ortak oluşu.
+#: Hristiyan metinlerinde dördüncü yağdır, Kur'an'da su.
+W: c835 | "Şarap, süt, bal ve tereyağı" pınarları.
+W: x:pavlus-gorumu 22-23 | Bal, süt, yağ ve şarap ırmakları.
+W: s:Genesis 2.10-14 | Irmak dört kola ayrılır.
+@meyveler||Eli uzatınca alınan meyveler|motif|yuksek|38:51 43:73 44:55 52:22 55:54 56:12-38 69:23 76:14
+O: Efrem'in ilahisinde ağaçlar dallarını eğer; meyve elin önüne sırayla gelir, üstte meyveden, altta çiçekten örtü vardır. Ağaçlar her ay meyve verir.
+K: "Meyveleri kolayca toplanacak kadar yakındır." "Bitmeyen ve yasaklanmayan meyveler."
+=: Eğilen dal, mevsimsiz meyve, dalın altında yaslanma.
+#: Efrem bunların ruhsal anlamda olduğunu vurgular.
+W: c610 | Meyveler elin önüne dizilir.
+W: c836 | Ağaçta her olgunlukta meyve bulunur.
+W: s:Ezekiel 47.12 | Ağaçlar her ay taze meyve verir.
+@kadeh||Dolu kadeh ve şölen|motif|orta|37:45 43:71 52:22-23 56:17-18 56:20-21 76:5 76:15 76:17-18 78:34 83:25-28 88:14
+O: Mezmur 23 "Önüme sofra kurarsın, kâsem dolup taşar" der. Zerdüşt metinlerinde ölen doğru kişiye en güzel yiyecek sunulur. İncil Tanrı'nın egemenliğini şölene benzetir.
+K: "Pınardan doldurulmuş kadehler dolaştırılır, başları ağrıtmaz, sarhoş etmez."
+=: Taşan kâse ve sunulan yiyecek.
+#: Kur'an içkinin sarhoş etmediğini özellikle söyler.
+W: c631 | "Kâsem dolup taşar" (Mezmur 23:5).
+W: c1324 | Doğruya bahar yağı sunulur.
+W: c1383 | "Ona en güzel yiyeceği getirin."
+W: x:matta 26:29 | "Yeni şarabı Babamın egemenliğinde içeceğim."
+@huriler||Cennetteki eşler|motif|orta|2:25 3:15 37:48-49 38:52 44:54 52:20 55:56-58 55:62 55:72-74 56:22 78:31-34
+O: Zerdüşt metinlerinde doğru kişinin kendi vicdanı, on beş yaşında çok güzel bir kız biçiminde karşısına çıkar. Efrem'de içkiden ve evlilikten uzak durmuş kişiyi cennetin asmaları kucağına alır.
+K: "Yanlarında iri gözlü, bakışlarını yalnız onlara çevirmiş eşler vardır."
+=: Karşılayan güzel kız biçimi ve uzak durmanın ödüllendirilmesi.
+#: Zerdüşt metninde kız bir eş değil, kişinin iyi işleridir. Efrem'deki sözcük asmadır.
+I: Tor Andrae Efrem'le bağ kurdu. Edmund Beck buna karşı çıktı. Luxenberg'in "beyaz üzüm" okuması araştırmacıların çoğunca kabul edilmedi.
+W: c1407 | Vicdan on beş yaşında güzel bir kız biçiminde gelir.
+W: c1409 | Ardâ Vîrâz aynı karşılamayı görür.
+W: c1411 | "Ben kız değilim, senin iyi işlerinim."
+W: c1412 | Köprüde güzel bir kız iyileri karşılar.
+W: c1451 | Aynı sahnenin yinelenmesi.
+W: c603 | Cennetin asmaları bakir yaşamış kişiyi kucaklar.
+@sakli-yumurta||Saklı yumurta benzetmesi|soz|yuksek|37:49
+O: İmruülkays sevdiği kadını devekuşunun ilk yumurtasına benzetir.
+K: "Sanki onlar saklı yumurtalardır."
+=: Aynı benzetme.
+#: Şiir aşkı, Kur'an cenneti anlatır.
+B: Şiir Kur'an'dan önceki Arap edebiyatındandır; benzetme dinleyenlerce biliniyordu.
+W: c1015 | "Devekuşunun ilk yumurtası gibi."
+@ayni-yas||Aynı yaşta dirilmek|motif|orta|38:52 56:35-37 78:33
+O: Yuhanna'ya verilen bir metinde herkes otuz yaşında dirilir. Efrem kimsenin ötekinden büyük ya da küçük olmayacağını, yaşlıların gençleşeceğini söyler.
+K: "Yaşıt eşler." "Onları yeniden yarattık, bâkire, sevgi dolu, yaşıt yaptık."
+=: Dirilişte tek yaş ve gençleşme.
+#: Kur'an sayı vermez; otuz ya da otuz üç yaş hadislerde geçer. Kur'an'daki söz eşler içindir.
+W: c183 | "Herkes otuz yaşında dirilecek."
+W: c606 | Dirilenlerin biri ötekinden büyük olmaz.
+W: c605 | Cennetin kokusu yaşlıları gençleştirir.
+@inci-gencler||İnciye benzeyen gençler|motif|orta|52:24 56:17-18 56:23 76:19
+O: Suruçlu Yakup küçük yaşta ölen çocukları denizden çıkarılıp kralın tacına konan inciye benzetir.
+K: "Çevrelerinde saçılmış inci sanacağın ölümsüz gençler dolaşır."
+=: Cennette gençler ve inci benzetmesi.
+#: Kur'an onların kim olduğunu söylemez. Hizmet etmeleri şiirde yoktur.
+W: c181 | Ölen çocuk denizden çıkan incidir.
+@ne-sicak-ne-soguk||Ne yakıcı güneş ne dondurucu soğuk|motif|yuksek|38:57 76:13 78:24-25
+O: Efrem "Orada zararlı soğuk da yakıcı sıcak da yoktur" der. Avesta'da Yima'nın çağında soğuk da sıcak da yoktu. Zerdüşt metinlerinde ve Pavlus'un Görümü'nde cehennem hem sıcak hem soğuktur.
+K: "Orada ne yakıcı güneş görürler ne dondurucu soğuk."
+=: Sıcak ile soğuğun birlikte yok sayılması.
+#: Cehennemdeki aşırı soğuk Kur'an'da açık değildir; "gassâk" sözünü böyle yorumlayanlar vardır.
+W: c604 | "Ne zararlı don ne yakıcı sıcak" (Efrem).
+W: c1272 | Yima'nın çağında soğuk ve sıcak yoktu.
+W: c1399 | Aynı söz başka bir Avesta ilahisinde.
+W: c1473 | Mithra'nın evinde ne soğuk ne sıcak rüzgâr vardır.
+W: c1271 | Cehennemde kar, soğuk ve ateş bir aradadır.
+W: c1302 | Cehennemde hem çok soğuk hem çok sıcak yer vardır.
+W: c1274 | Pavlus soğukla cezalananları görür.
+@cennet-dereceleri||İki çift bahçe ve dereceler|motif|orta|8:4 17:21 20:75 55:46 55:62 56:7-11 58:11
+O: Zerdüşt metinlerinde can yıldız, ay ve güneş katlarından geçip dördüncü adımda sonsuz ışığa varır. Efrem de cennetin alt, orta ve üst yerlerinden söz eder.
+K: "Rabbinin huzurunda durmaktan korkana iki bahçe vardır." "Bunların altında iki bahçe daha vardır."
+=: Dört basamak ve herkese işine göre yer.
+#: Kur'an'da bahçeler gök cisimlerine bağlanmaz.
+W: c1304 | Yıldız, ay, güneş ve ötesi.
+W: c1330 | İyi düşünce, iyi söz, iyi iş ve sonsuz ışık.
+W: c1333 | Ardâ Vîrâz bu katları sırayla gezer.
+W: c1454 | Aynı dört adım.
+W: c1461 | Yıldızlar, ay ve güneş onu selamlar.
+W: x:efrem Cennet İlahileri II, 11 | Aşağı, orta ve yukarı yerler.
+@yorgunluk-yok||Üzüntünün ve yorgunluğun bitmesi|motif|yuksek|7:43 15:47-48 35:34-35
+O: Yeşaya "Bütün yüzlerden gözyaşını silecek" der. Yuhanna'nın Vahyi "Artık ölüm, yas ve acı olmayacak" diye sürdürür.
+K: "Üzüntüyü bizden gideren Allah'a övgüler olsun. Burada bize ne yorgunluk ne bıkkınlık dokunur."
+=: Acının bitişi.
+#: Kur'an'da bunu cennettekiler şükür olarak söyler.
+W: c136 | "Artık yas ve acı olmayacak" (Vahiy 21:4).
+W: s:Isaiah 25.8 | Bütün yüzlerden gözyaşını siler.
+@goz-gormedi||Gözlerin görmediği ödül|soz|yuksek|32:17
+O: Yeşaya'daki bir söz Pavlus'ta "Gözün görmediği, kulağın işitmediği, Tanrı'nın kendisini sevenlere hazırladıkları" biçimini alır. Talmud ve Süryani duaları sözü öteki dünya için kullanır.
+K: "Hiç kimse, yaptıklarına karşılık kendileri için saklanan göz aydınlığını bilemez."
+=: Saklanan ve bilinmeyen ödül.
+#: Söz İncil'dekine en yakın biçimiyle bir kudsî hadiste geçer; Kur'an'daki biçim daha kısadır.
+W: c173 | "Gözün görmediği" iyilikler (Süryani duası).
+W: s:Isaiah 64.3 | "Göz görmedi, senden başka bir tanrı."
+W: x:korintliler1 2:9 | Gözün görmediği, kulağın işitmediği.
+W: s:Sanhedrin 99a | Gelecek dünya için "Göz görmedi" denir.
+@tahtta-dogrular||Doğruların kralın yanında oturması|motif|orta|15:47 37:44 54:55
+O: Eyüp kitabında Tanrı doğruları krallarla birlikte tahta oturtur.
+K: "Güçlü bir hükümdarın yanında, doğruluk makamındadırlar."
+=: Yüksek yerde oturma ve hükümdar.
+#: Eyüp kitabı bu dünyadan söz eder.
+W: c1222 | Doğruları krallarla tahta oturtur (Eyüp 36:7).
+@hosnutluk||Razı olunan ve hoşnut kalan|motif|dusuk|5:119 9:100 58:22 69:21 88:8-9 89:28 92:20-21 93:5 98:8 101:7
+O: Mezmur 20 "Gönlünün istediğini sana versin" der.
+K: "Rabbin sana verecek, sen de hoşnut olacaksın." "Allah onlardan razı, onlar da O'ndan."
+=: İstenenin verilmesi.
+#: Mezmur kralın başarısı için duadır. Bağ zayıftır.
+W: c627 | "Gönlünün istediğini versin" (Mezmur 20:5).
+@allahi-gorme||Rabbe bakan yüzler|motif|yuksek|10:26 75:22-23 83:15
+O: İncil "Yüreği temiz olanlar Tanrı'yı görecek" der. Tevrat'ta Tanrı Mûsâ'ya "Yüzümü göremezsin" der. Talmud doğruların Tanrı'nın ışığından yararlanacağını söyler.
+K: "O gün bazı yüzler parlaktır, Rablerine bakar." Suçlular ise O'nu görmekten yoksun kalır.
+=: Öteki dünyada Tanrı'nın görülmesi.
+#: Âyetin gözle görmeyi mi, beklemeyi mi anlattığı İslam düşünürlerince tartışılmıştır.
+W: x:matta 5:8 | "Yüreği temiz olanlar Tanrı'yı görecek."
+W: s:Berakhot 17a | Doğrular taçlarıyla oturur, tanrısal ışıktan tat alır.
+W: s:Exodus 33.20 | "İnsan beni görüp yaşayamaz."
+@isik-yuruyen||Işığı olanlar ve ışık isteyenler|motif|yuksek|57:12-15 66:8
+O: İncil'de on kızdan beşinin kandilinde yağ yoktur. Ötekilerden isterler, "Gidin satın alın" cevabını alırlar; döndüklerinde kapı kapanmıştır.
+K: İkiyüzlüler "Bekleyin, ışığınızdan alalım" der. "Arkanıza dönün, ışık arayın" denir. Aralarına kapılı bir duvar çekilir.
+=: Işık isteme, geri çevrilme ve kapanan kapı.
+#: İncil'de benzetmedir, Kur'an'da hesap günü sahnesidir.
+W: x:matta 25:1-13 | On kız ve kandilleri.
+@hazir-ates||Hazırlanmış ateş|motif|yuksek|2:24 3:131 4:56 9:63 9:68 17:97 18:29 23:104 27:90 39:16 40:72 52:13-14 54:48 59:20 64:10 66:6 69:31 70:15 73:12 74:26-27 76:4 77:31-32 79:36 79:39 82:14-15 83:16 85:10 87:12 90:20 92:14 98:6 101:11 102:6 104:6-9 111:3
+O: İncil ateşin "şeytan ve melekleri için hazırlandığını" söyler. Hanok kötülerin ateşte yanacağını anlatan ilk kitaplardandır. Hinnom vadisinin adı sonraki metinlerde cehennem adı olur.
+K: "Yakıtı insanlar ve taşlar olan, inkârcılar için hazırlanmış ateş." Cehennem sözü aynı yer adından gelir.
+=: Hazırlanmış ateş ve cehennem adı.
+#: Yakıtın taş ve insan olması Kur'an'a özgü bir sözdür.
+W: c589 | "Hazırlanmış sonsuz ateş" (Matta 25:41).
+W: c931 | Kötüler ateşte yanar (Hanok 108).
+W: s:Jeremiah 7.31-32 | Hinnom vadisi "öldürme vadisi" olacak.
+W: s:Isaiah 66.24 | Ateşleri sönmez.
+@cehennem-yiyecegi||Cehennemin yiyeceği ve içeceği|motif|yuksek|2:174 4:10 6:70 10:4 14:16-17 18:29 37:62-68 38:57-58 44:43-46 47:15 56:51-56 69:35-37 73:12-13 78:24-25 88:5-7
+O: Zerdüşt metinlerinde kötülere zehirli ve kokuşmuş yiyecek sunulur. Pehlevîce kitap yılan ve akrep zehri verildiğini söyler.
+K: Zakkum ağacı, kuru diken, irin ve kaynar su.
+=: Kötülüğe karşılık iğrenç yiyecek.
+#: Zakkum ağacı ve kaynar su Kur'an'a özgüdür.
+W: c1267 | Yalancılara "kötü yiyecek" (Yasna 31).
+W: c1269 | Yalancıların canı kötü yiyecekle karşılanır.
+W: c1318 | Yılan ve akrep zehri yedirilir.
+W: c1346 | "Zehir ve zehirli koku" yiyeceği.
+W: c1400 | Bir adama pislik yedirilir.
+@zincirler||Zincirler ve ateş sütunları|motif|yuksek|13:5 14:49 25:13 34:33 40:71 69:30-32 73:12 76:4 104:8-9
+O: Hanok kötüler için hazırlanan ağır demir zincirleri ve ateş sütunlarıyla dolu bir yeri görür.
+K: "Zincirler ve halkalar hazırladık." Ateş uzun sütunlar içinde üzerlerine kapatılır.
+=: Zincir ve sütun.
+#: Hanok'ta zincirler düşmüş melekler içindir.
+W: c910 | Çok ağır demir zincirler (Hanok 54).
+W: c922 | Ateş sütunları olan uçurum (Hanok 21).
+@yedi-kapi||Yedi kapı|motif|orta|15:43-44 39:71
+O: Sümer anlatısında yeraltının yedi kapısı vardır. Talmud cehennemin yedi adını ve yedi bölümünü, bir yerde de üç kapısını sayar.
+K: "Onun yedi kapısı vardır; her kapıya onlardan bir pay ayrılmıştır."
+=: Yedi sayısı.
+#: Sümer'deki yeraltı bütün ölülerin yeridir, ceza yeri değildir.
+W: c1083 | Yeraltının yedi kapısı kilitlenir.
+W: s:Eruvin 19a | Cehennemin yedi adı ve üç kapısı.
+W: s:Sotah 10b | Cehennemin yedi bölümü.
+@hutame-ucurum||Dipsiz uçurum|motif|orta|19:59 101:9-11
+O: Yuhanna'nın Vahyi cehennemi dipsiz uçurum diye anlatır.
+K: "Onun anası hâviyedir. Kızgın bir ateş."
+=: Düşülen derin yer.
+#: "Hâviye" sözünün anlamı tartışmalıdır; "uçurum" yalnız bir yorumdur.
+W: c114 | "Uçurumun kuyusu" açılır (Vahiy 9:2).
+@yuz-karasi||Yüzlerin kararması ve ağarması|motif|orta|3:106 9:35 10:27 20:102 39:60 55:41 68:16 75:22-25 80:38-41
+O: Pavlus'un Görümü'nde evlilik dışı ilişkiye girenler ateş çukurunda kapkara yüzlü görünür. Hanok'ta doğruların yüzü parlar.
+K: "O gün bazı yüzler ağarır, bazı yüzler kararır."
+=: Kötülüğün yüze renk olarak yansıması.
+#: Kur'an'da bütün insanlar iki yüz rengine ayrılır. Bu renk ten rengi değil, simgedir.
+W: c1379 | Ateş çukurunda kapkara yüzler (Pavlus'un Görümü 38).
+@sonsuz-deri||Azabın bitmemesi|motif|orta|4:56 14:17 20:74 35:36 87:13
+O: Yeşaya "Kurtları ölmez, ateşleri sönmez" der. Lactantius ateşin yaktığı bedeni yenilediğini söyler.
+K: "Derileri yandıkça başka derilerle değiştiririz." Orada ne ölür ne yaşarlar.
+=: Yanan bedenin yenilenmesi.
+#: Kur'an'da yenilenen deridir.
+W: c1463 | Ateş yaktığını yeniden kurar.
+W: s:Isaiah 66.24 | "Kurtları ölmez, ateşleri sönmez."
+@dunyada-tuketti||Payını dünyada tüketenler|motif|yuksek|11:15-16 17:18 46:20
+O: İncil'de İbrâhim zengine "Sen iyi şeyleri hayattayken aldın" der. Talmud'da da kötülerin iyiliklerinin karşılığını bu dünyada aldığı söylenir.
+K: "İyi şeylerinizi dünya hayatında tükettiniz, bugün alçaltıcı azapla karşılık görürsünüz."
+=: Aynı gerekçe, neredeyse aynı cümle.
+#: Kur'an sebebi büyüklenmeye bağlar.
+W: c1171 | "İyi şeyleri yaşarken aldın" (Luka 16:25).

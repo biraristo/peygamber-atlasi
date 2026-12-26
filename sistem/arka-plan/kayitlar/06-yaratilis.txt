@@ -1,0 +1,345 @@
+@alti-gun||Göklerin ve yerin altı günde yaratılması|hikaye|yuksek|7:54 10:3 11:7 25:59 32:4
+O: Tevrat'ın ilk bölümü yaratılışı altı güne ayırır; Tanrı yedinci gün dinlenir. Philon ve Augustinus günlerin gerçek süre olmadığını söyler.
+K: "Rabbiniz gökleri ve yeri altı günde yaratan, sonra arşa hükmeden Allah'tır." Bir yerde yer iki, dağlar ve besinler dört, gökler iki günde diye ayrılır.
+=: Altı gün, sonra yönetme ya da dinlenme.
+#: Kur'an günlerin içini tek tek saymaz ve dinlenmeyi reddeder.
+B: Medine'de Yahudiler yaşıyor ve cumartesi gününü tutuyordu.
+W: c1112 | Altı günün anlatımı (Tekvin 1).
+W: c1113 | Jübileler altı günde yirmi iki iş sayar.
+W: c1114 | Philon, Tanrı'nın süreye ihtiyacı olmadığını söyler.
+W: c1115 | Josephus altı günü anar.
+@yorulmadi||Yaratmanın O'nu yormaması|motif|yuksek|2:255 46:33 50:15 50:38
+O: Tevrat "Yedinci gün dinlendi" der. Midraş ve Augustinus bunun yorgunluk anlamına gelmediğini açıklar. Yeşaya da "Yorulmaz" der.
+K: "Gökleri ve yeri altı günde yarattık, bize hiçbir yorgunluk dokunmadı."
+=: Yorgunluğun reddedilmesi.
+#: Kur'an'da bu bir yorum değil, âyetin kendi sözüdür.
+W: c1137 | Midraş, yaratmanın yorucu bir iş olmadığını söyler.
+W: c1138 | Augustinus dinlenmeyi yorgunluk diye anlamayı reddeder.
+W: s:Genesis 2.2-3 | Yedinci gün dinlenme.
+W: s:Isaiah 40.28 | "Yorulmaz, bitkin düşmez."
+@ars-su||Arşın su üzerinde olması|motif|orta|7:54 9:129 10:3 11:7 13:2 20:5 21:22 23:86 23:116 25:59 27:26 32:4 43:82 57:4 69:17 81:20 85:15
+O: Tevrat'ın başında yer boş ve karanlıktır, Tanrı'nın ruhu suların üzerindedir. Hezekiel ve Yeşaya Tanrı'nın tahtını görür.
+K: "Arşı su üzerindeydi." Yaratılıştan sonra arşa hükmeder.
+=: Başlangıçtaki su ve yaratanın tahtı.
+#: Tevrat'ta suyun üzerinde taht değil ruh vardır.
+W: c1136 | "Tanrı'nın ruhu suların üzerindeydi" (Tekvin 1:2).
+W: c1139 | Slavca Hanok'ta taht yaratılışın içinde kurulur.
+W: c639 | Hezekiel canlıların üstünde bir taht görür.
+@yer-gok-bitisik||Yer ile göğün bitişikken ayrılması|motif|orta|21:30
+O: Tevrat'ta Tanrı suyu sudan ayırır ve araya göğü koyar. Mezopotamya ve Mısır anlatılarında da gök ile yer sonradan ayrılır.
+K: "Gökler ve yer bitişikti, biz onları ayırdık."
+=: Ayırarak yaratma.
+#: Kur'an'da araya giren tanrılar ya da su savaşı yoktur.
+W: s:Genesis 1.6-8 | Suyun ortasında bir kubbe ve ayrılma.
+W: x:gilgames Gılgamış, Enkidu ve ölüler ülkesi, giriş | Göğün yerden ayrıldığı gün anılır.
+@sudan-hayat||Her canlının sudan yaratılması|motif|orta|21:30 24:45 25:54
+O: Tevrat'ta sular canlı varlıklarla dolar. 4. Ezra konuşmayan suyun canlılar çıkardığını söyler.
+K: "Her canlı şeyi sudan yaptık."
+=: Suyun canlı çıkarması.
+#: Tevrat'ta yalnız balıklar ve kuşlar sudan çıkar, Kur'an bütün canlılar der.
+W: c1117 | Su balık ve kuş çıkarır (4. Ezra 6).
+W: s:Genesis 1.20-21 | "Sular canlılarla kaynasın."
+@yedi-gok||Yedi gök|motif|yuksek|2:29 17:44 23:17 23:86 41:12 65:12 67:3 71:15 78:12
+O: Yahudi ve Hristiyan metinleri üst üste yedi gök anlatır. Talmud her birine ad verir. Pavlus "üçüncü gök"ten söz eder.
+K: "Yedi göğü tabaka tabaka yarattı." Her göğe işini bildirdi.
+=: Yedi kat gök.
+#: Kur'an katların adını ve içini anlatmaz. Kitaplarda ise katlar arasında yolculuk vardır.
+W: c1121 | Talmud'da yedi göğün adları sayılır.
+W: c699 | Yeşaya yedinci göğe çıkarılır.
+W: c1123 | Hanok yedinci göğe çıkarılır; metnin eldeki biçimi Kur'an'dan sonradır.
+W: c1124 | Levi göklerin katlarını görür.
+W: c1125 | İrenaeus, Valentinusçuların yedi göğünü anlatır.
+W: c1122 | Pavlus üçüncü göğe alınan birini anar.
+W: c1128 | Talmud "göğün yolları"ndan söz eder; Kur'an'da da "yedi yol" denir.
+@direksiz-gok||Göğün direksiz yükseltilmesi|motif|orta|13:2 31:10
+O: Eyüp ve Hanok göğün direklerinden söz eder. Philoksenos'un duasında gök desteksiz durur.
+K: "Gökleri görebildiğiniz bir direk olmadan yükseltti."
+=: Göğün neyle durduğu sorusu.
+#: Kur'an direk düşüncesini reddeder ya da görünmediğini söyler.
+W: c698 | Göğün direksiz kurulması övülür.
+W: c1129 | Karşı örnek: göğün direkleri titrer (Eyüp 26:11).
+W: c1130 | Karşı örnek: Hanok göğü taşıyan rüzgârları görür.
+@gok-tavan||Göğün korunan tavan olması|motif|orta|2:22 21:32 40:64 52:5
+O: Süryani şairler göğü evin damına, cennetteki yerleri üst kat odalarına benzetir.
+K: "Göğü korunmuş bir tavan yaptık." Cennette üst üste odalar vardır.
+=: Gök için tavan, cennet için üst kat odası benzetmesi.
+#: Süryani metinlerde evren iki katlı bir evdir; Kur'an böyle bir plan çizmez.
+W: c192 | Suruçlu Yakup göğü koruyan bir örtü diye anlatır.
+W: c1599 | Narsai göğü insana yakın bir dama benzetir.
+W: c1601 | Yusuf Hazzaya, Nûh'un gemisinin katlarını iki dünyaya benzetir; Kur'an'dan sonradır.
+@bos-yere-degil||Hiçbir şeyin boşuna yaratılmaması|motif|orta|3:191 21:16 23:115 38:27 44:38
+O: Talmud "Tanrı dünyasında hiçbir şeyi boşuna yaratmadı" der ve sineğe kadar örnek verir.
+K: "Göğü, yeri ve aralarındakileri boşuna yaratmadık."
+=: Aynı düşünce ve aynı kökten "bâtıl" sözü.
+#: Talmud hayvanların yararını sayar. Kur'an sözü hesap gününe bağlar.
+W: c1116 | "Hiçbir şeyi boşuna yaratmadı" (Şabat 77b).
+W: s:Isaiah 45.18 | Yeri boş kalsın diye değil, oturulsun diye yarattı.
+@guzel-yaratti||Yarattığı her şeyi güzel yapması|motif|orta|32:7 64:3 95:4
+O: Tevrat'ta Tanrı yarattığı her şeye bakar ve çok iyi olduğunu görür.
+K: "Yarattığı her şeyi güzel yapan O'dur."
+=: Yaratılanın güzel oluşu.
+#: Kur'an'da gözden geçirme sahnesi yoktur.
+W: c1189 | "Hepsi çok iyiydi" (Tekvin 1:31).
+@gunes-ay||Güneş, ay ve zaman hesabı|motif|yuksek|2:189 6:96 10:5 17:12 25:61 36:38-40 71:16 78:13
+O: Tevrat'ta gök ışıkları günleri, yılları ve bayramları ayırmak için yapılır. Sirak ayı zamanın işareti sayar.
+K: "Güneşi ışık, ayı aydınlık yaptı, yılların sayısını bilesiniz diye aya duraklar koydu."
+=: Işıkların takvim için yaratılması ve yollarından şaşmaması.
+#: Kur'an ayın duraklarını ayrıca anar. Tevrat ayı "küçük ışık" diye adlandırır.
+W: c750 | Büyük ve küçük ışık (Tekvin 1:14-16).
+W: c1131 | Işıklar yollarından sapmaz.
+W: c1331 | Ay bayramların ve zamanın işaretidir.
+W: c964 | Süryani şiir dördüncü günü ve güneş ile ayı anlatır.
+W: s:Psalms 104.19 | Ay mevsimler için, güneş batacağı yeri bilir.
+@yildiz-sus||Yıldızların süs olması|motif|orta|15:16 37:6 67:5
+O: Sirak yıldızların göğün süsü olduğunu söyler.
+K: "En yakın göğü yıldızlarla süsledik."
+=: Yıldızın süs diye anılması.
+#: Kur'an süse şeytanlara karşı korunmayı da ekler.
+W: c1127 | "Göğün güzelliği yıldızların parıltısıdır" (Sirak 43:9).
+@seytan-kovma||Göğü dinleyen cinler ve atılan yıldızlar|motif|yuksek|15:16-18 26:210-212 26:221-223 37:6-10 41:12 67:5 72:1-11
+O: Talmud'da cinler geleceği perdenin ardından dinleyerek öğrenir. Süleyman'ın Vasiyeti'nde de düşen yıldızlar bununla açıklanır. Zerdüşt metinlerinde yıldızlar kötü varlıklarla savaşır.
+K: Cinler göğü dinlemek ister, üzerlerine ateş parçaları atılır.
+=: Gökten haber çalmaya çalışma ve yıldızın kovucu silah olması.
+#: Kur'an bununla vahye cin karışmadığını söyler.
+B: Hadis ve siyer kitapları kâhinlerin cinden haber aldığı inancını Câhiliye Arapları için de anlatır; bunlar Kur'an'dan sonra yazılmıştır.
+W: c737 | Cinler "perdenin ardından" dinler (Hagiga 16a).
+W: x:suleyman-vasiyeti 20:12-17 | Göğe uçan cinler yorulup yıldız gibi düşer.
+W: c1349 | Bazı yıldızlar cinleri ve büyücüleri göğün kapılarından uzak tutar.
+W: c1466 | Yıldız Tiştrya kötü varlıklara karşı yaratılmıştır.
+@melek-kanat||Kanatlı melekler|motif|orta|35:1
+O: Yeşaya tapınakta altı kanatlı melekler görür.
+K: "Melekleri ikişer, üçer, dörder kanatlı elçiler yapan Allah."
+=: Meleğin çok kanatlı oluşu.
+#: Kanatların sayısı aynı değildir; Kur'an "dilediği kadar artırır" der.
+W: c1149 | Altı kanatlı serafimler (Yeşaya 6:2).
+W: s:Ezekiel 1.6 | Dört yüzlü ve dört kanatlı varlıklar.
+@ars-tasiyan||Arşı taşıyan ve bağışlanma dileyen melekler|motif|orta|39:75 40:7-9 42:5 69:17
+O: Yeşaya ve Hezekiel tahtın çevresinde meleklerin övgüsünü anlatır. Levi'nin Vasiyeti'nde melekler doğruların bilmeden işlediği günahlar için aracılık eder.
+K: "Arşı taşıyanlar ve çevresindekiler Rablerini övgüyle tesbih eder, inananlar için bağışlanma diler." Hesap günü taşıyanlar sekizdir.
+=: Tahtın çevresinde övgü ve insanlar için dilek.
+#: Hezekiel'de taşıyanlar dörttür.
+W: c1140 | "Kutsal, kutsal, kutsal" övgüsü (Yeşaya 6:3).
+W: c1126 | Melekler doğrular için kurban sunar (Levi 3).
+W: c639 | Tahtı dört canlı varlık taşır.
+@melek-tesbih||Meleklerin gece gündüz övgüsü|motif|orta|2:30 4:172 7:206 13:13 16:49 21:19-20 37:164-166 39:75 40:7 41:38 42:5
+O: Mezmur 148 melekleri, güneşi ve ayı övgüye çağırır. Yuhanna'nın Vahyi'nde tahtın çevresindekiler gece gündüz durmaz.
+K: "Gece gündüz tesbih eder, ara vermezler."
+=: Aralıksız övgü.
+#: Kur'an bununla meleklerin tanrının kızları ya da ortağı olmadığını da gösterir.
+W: c444 | "Övün O'nu ey bütün melekleri" (Mezmur 148:2).
+W: x:yuhanna-vahyi 4:8 | Gece gündüz durmadan "kutsal" derler.
+@evren-tesbih||Göklerin, dağların ve kuşların övmesi|motif|yuksek|17:44 22:18 24:41 57:1 59:1 59:24 61:1 62:1 64:1
+O: Mezmurlar'da gökler Tanrı'nın görkemini anlatır; deniz, dağ, ağaç ve kuş O'nu över.
+K: "Yedi gök, yer ve bunlarda olanlar O'nu tesbih eder. Ama siz onların tesbihini anlamazsınız."
+=: Bütün varlığın övgüsü.
+#: Mezmur varlıkları övmeye çağırır, Kur'an zaten övdüklerini bildirir.
+W: c586 | "Gökler Tanrı'nın görkemini anlatır" (Mezmur 19:2).
+W: c443 | Gök, yer ve denizler O'nu övsün (Mezmur 69:35).
+W: c829 | Philoksenos'un duasında ay ve gece de O'nu över.
+@doga-ayetleri||Yağmur, ekin ve hayvan: Mezmur 104 ile benzerlik|motif|yuksek|2:22 2:164 6:59 6:95-99 7:54 7:57-58 13:2-4 14:32-34 15:16-22 16:10-16 16:65-67 17:12 20:53-54 21:30-33 22:5 22:63 23:17-22 25:45-54 26:7-8 27:60-61 27:63-64 29:60-61 29:63 30:46 30:48-51 31:10 32:27 35:9 35:12-13 35:27-28 36:33-42 39:21 41:10 41:37-40 42:32 43:9-15 45:3-5 45:12 50:6-11 51:47 55:5 55:10-12 71:14-20 77:27 78:6-16 79:27-33 80:24-32 88:17-20
+O: Mezmur 104 yağmuru, otu, ekmeği, şarabı, denizi ve gemileri, geceyi ve gündüzü sayarak Tanrı'yı över. Hanok da insanı doğaya bakmaya çağırır.
+K: Kur'an yağmur, bitki, hayvan, gece, gündüz, deniz ve gemiyi "düşünen bir topluluk için işaret" diye sayar.
+=: Aynı doğa öğeleri, çoğu yerde benzer sırayla. En yakın yerler 16:10-16 ve 78:6-16'dır.
+#: Mezmur bir övgü şarkısıdır. Kur'an aynı öğeleri tek Allah'a ve dirilişe kanıt yapar.
+W: c557 | Mezmur 104'ün bütünü.
+W: c558 | Mezmur 104 ile Nahl sûresinin karşılaştırılması.
+W: c188 | Mezmur 104 ile Nebe sûresinin karşılaştırılması.
+W: c189 | Hayvana ot, insana ekmek verir (Mezmur 104:14).
+W: c909 | Hanok gök ışıklarına, ağaçlara ve mevsimlere bakmaya çağırır.
+@yagmur-rizik||Yağmurla besleyen Tanrı|motif|orta|30:48 32:27 35:9 42:28
+O: Yeremya "Putlardan yağmur yağdıran var mı?" diye sorar. Elçilerin İşleri'nde yağmur Tanrı'nın tanıklığıdır.
+K: "Suyu çorak yere sürüp onunla ekin çıkarırız, görmüyorlar mı?"
+=: Yağmurun Tanrı'nın varlığına tanık olması.
+#: Kur'an'da aynı örnek dirilişi de anlatır.
+W: c1190 | Yağmur yağdıran putlar değildir (Yeremya 14:22).
+W: c1191 | "Rabden yağmur isteyin" (Zekeriya 10:1).
+W: c1192 | Yağmur ve ürün Tanrı'nın tanıklığıdır (Elçilerin İşleri 14:17).
+@olu-toprak||Ölü toprağın ve ölülerin diriltilmesi|motif|yuksek|7:57 22:5 30:50 35:9 36:33 41:39 42:9 43:11 46:33 50:9-11 75:40
+O: Yahudi günlük duası yağmur ile ölülerin dirilişini aynı övgüde anar. Clemens ekilen tohumu dirilişe örnek verir. Talmud'da çıplak ekilen buğdayın giyinik çıktığı söylenir.
+K: "Ölü toprağı dirilten, ölüleri de diriltir."
+=: Yağmur, tohum ve diriliş bağlantısı.
+#: Kur'an kanıtı her dinleyenin gözleyebileceği kuru toprağa dayandırır.
+W: c1031 | Rüzgâr ve yağmur sözü dirilişle aynı duadadır.
+W: c1133 | Gece, gündüz ve tohum dirilişin örneğidir.
+W: s:Sanhedrin 90b | Buğday örneği.
+W: x:korintliler1 15:36-38 | Ekilen tohum ölmedikçe dirilmez.
+@gece-gunduz||Gece ile gündüzün, ölü ile dirinin çıkarılması|motif|orta|2:164 3:27 6:95 10:31 17:12 25:62 30:19 31:29 35:13 36:37 39:5
+O: Clemens gece ile gündüzün ardışmasını dirilişe benzetir. Efrem de akşam uyuyup sabah uyanmayı dirilişe benzetir.
+K: "Geceyi gündüze, gündüzü geceye katarsın. Ölüden diri, diriden ölü çıkarırsın."
+=: Günün ve mevsimin dönüşünden dirilişe geçmek.
+#: Kur'an'daki sözde peş peşe dört karşıtlık vardır.
+W: c1133 | "Gündüz ve gece dirilişi gösterir."
+W: c842 | Akşam uyku, sabah uyanış dirilişin simgesidir.
+@iki-deniz||Tatlı ve tuzlu iki deniz|motif|orta|25:53 27:61 35:12 55:19-20
+O: Philon tatlı su ile deniz suyunun ayrılığını anlatır. Talmud'da okyanusun tuzlu suyu bulutlarda tatlanır. Mezopotamya'da da tatlı su ve tuzlu su iki ayrı ilk varlıktır.
+K: "İki denizi salıveren O'dur. Biri tatlı, biri tuzlu. Aralarına engel koydu."
+=: İki suyun karşıtlığı ve düzeni.
+#: Kur'an'da engel sözü öne çıkar.
+W: c1118 | Philon tatlı su ile denizi ayırır.
+W: c1119 | Tuzlu su bulutta tatlanır (Taanit 9b).
+@ruzgar-hazine||Rüzgârların ve yağmurun hazineleri|motif|orta|15:21-22
+O: Hanok gökte rüzgârların, bulutların ve karın depolarını görür. Câhiliye şairi Abîd yağmur yüklü bulutu gebe deveye benzetir.
+K: "Hazineleri yanımızda olmayan hiçbir şey yoktur, onu belli bir ölçüyle indiririz. Rüzgârları aşılayıcı gönderdik."
+=: Gökteki depo ve ölçü, rüzgâr ile gebelik benzetmesi.
+#: Kur'an depoyu yalnız doğa olayları için değil her şey için söyler.
+B: Abîd'in şiiri benzetmenin Arapça şiirde bilindiğini gösterir.
+W: c930 | Rüzgâr, bulut ve çiy depoları.
+W: c1017 | Yağmur yüklü bulutların anlatımı.
+W: s:Job 38.22 | "Karın depolarına girdin mi?"
+@temiz-su||Gökten temiz su|soz|dusuk|8:11 25:48
+O: Hezekiel'de Tanrı "Üzerinize temiz su serpeceğim, arınacaksınız" der.
+K: "Gökten tertemiz su indirdik." Bedir'de yağmur inananları temizler.
+=: Aynı kökten "temiz su" sözü.
+#: Furkân sûresinde su doğa nimetidir; Hezekiel'de günahtan arınmadır. Enfâl sûresindeki temizlenme ona daha yakındır.
+W: c1120 | "Temiz su serpeceğim" (Hezekiel 36:25).
+@kuslar||Havada tutulan kuşlar|motif|dusuk|16:79 67:19
+O: İncil'de bir serçenin bile Tanrı'nın bilgisi dışında düşmediği söylenir.
+K: "Kuşları gökte Allah'tan başkası tutmaz."
+=: Kuşun Tanrı'nın gözetiminde olması.
+#: İncil kuşu insana güven vermek için, Kur'an gücün kanıtı olarak anar.
+W: c1161 | Serçe örneği (Matta 10:29).
+@her-canli-rizik||Her canlının rızkını vermesi|motif|orta|11:6 29:60 51:58
+O: Mezmurlar bütün canlıların yiyeceğini Tanrı'dan beklediğini söyler. İncil "Gökteki kuşlara bakın; ekmez, biçmezler" der.
+K: "Yeryüzünde rızkı Allah'a ait olmayan hiçbir canlı yoktur." "Nice canlı rızkını taşımaz."
+=: Rızkını taşımayan hayvan örneği.
+W: s:Psalms 145.15-16 | Herkesin gözü sende, yiyeceklerini verirsin.
+W: x:matta 6:26 | Kuşlar ekmez biçmez, Tanrı besler.
+#: İncil sözü kaygılanmamaya, Kur'an hem güvene hem Allah'ın bilgisine bağlar.
+@gemi-deniz||Fırtınada dua, kurtulunca unutma|motif|yuksek|6:63-64 10:22-23 17:67 29:65 31:31-32
+O: Mezmur 107 denizcilerin fırtınada Tanrı'ya yakardığını ve kurtulduğunu anlatır.
+K: Fırtınada yalnız Allah'a yalvarırlar, karaya çıkınca ortak koşarlar.
+=: Dalga, korku, dua ve kurtuluş.
+#: Mezmur şükre çağırır. Kur'an nankörlüğü eleştirir.
+W: c555 | Fırtına ve dua (Mezmur 107:23-32).
+@gemi-ayet||Gemilerin nimet ve işaret oluşu|motif|orta|14:32 16:14 36:41-42 42:32 43:12
+O: Süleyman'ın Bilgeliği gemiyi tanrısal bilgeliğin yönettiğini söyler. Yusuf Hazzaya insanların gemi yapmayı Nûh'un gemisinden öğrendiğini anlatır.
+K: "Soylarını dolu gemide taşımamız onlar için bir işarettir. Onlara binecekleri benzerlerini de yarattık."
+=: Bütün gemilerin Nûh'un gemisine bağlanması.
+#: Kur'an'da öğrenme sahnesi yoktur.
+W: c1600 | Gemicilik Nûh'un gemisiyle başlar; metin Kur'an'dan sonradır.
+W: x:suleyman-bilgeligi 14:1-6 | Tanrı denizde yol açar, dünya bir tahta gemiyle kurtulur.
+W: s:Psalms 104.26 | Denizde gemiler gidip gelir.
+@bin-yil||Tanrı katında bir gün bin yıl|soz|yuksek|22:47 32:5 70:4
+O: Mezmur 90 "Bin yıl gözünde dün gibi" der. Petrus'un mektubu, Barnabas ve başkaları bunu son günün gecikmesine cevap yapar.
+K: "Rabbinin katında bir gün, saydıklarınızdan bin yıl gibidir." Bir yerde elli bin yıl geçer.
+=: Bir gün ile bin yıl eşitliği. 22:47'de Petrus'un mektubu gibi "Azap nerede kaldı?" sorusuna cevaptır.
+#: Barnabas ve İrenaeus dünyanın ömrünü bundan hesaplar. Kur'an böyle bir hesap yapmaz.
+W: c160 | "Bin yıl dün gibi" (Mezmur 90:4).
+W: c918 | Jübileler Âdem'in ölümünü bununla açıklar.
+W: c1166 | "Bir gün bin yıl, bin yıl bir gün gibidir" (2. Petrus 3:8).
+W: c1183 | Aynı bölüm Secde sûresiyle karşılaştırılır.
+W: c1186 | Barnabas altı günü altı bin yıl sayar.
+W: c1233 | Justinus da "Rabbin günü bin yıldır" der.
+W: c1234 | İrenaeus aynı hesabı yapar.
+W: c959 | Suruçlu Yakup sözü yineler.
+@anne-karni||Çocuğun anne karnında oluşması|motif|yuksek|3:6 16:78 22:5 23:13-14 39:6 40:67 75:37-39 76:2 80:18-19 86:5-7 96:2
+O: Eyüp insanın süt gibi döküldüğünü, peynir gibi katılaştığını söyler. Hekim Galenos dört aşama sayar: tohum, kan, et, biçimlenmiş beden. Süryani yazarlar çocuğun anne karnında biçimlenmesini anlatır.
+K: "Damladan, sonra asılı pıhtıdan, sonra bir çiğnem etten." Kemikler etle örtülür, sonra başka bir yaratılış olur.
+=: Tohum, kan görünümü, et ve kemik sırası.
+#: Kur'an'da amaç tıp bilgisi değil, dirilişe kanıttır. Galenos ruhun gelişini anlatmaz.
+I: Galenos'un Mekke'de bilindiğine dair kanıt yoktur. Aşama düşüncesi Eski Çağ'da çok yaygındı.
+W: c986 | Galenos'un dört aşaması.
+W: c1066 | Bedenin tohum ve kandan katılaşması (Süleyman'ın Bilgeliği 7:2).
+W: s:Job 10.9-11 | Süt gibi dökülme, deri, et ve kemikle giydirilme.
+W: c955 | Suruçlu Yakup bedenin anne karnında kurulmasını anlatır.
+W: c969 | "Biçim verme" sözü Süryanicede de aynı köktendir.
+W: c702 | "Seni ana karnında biçimlendiren" (Yeşaya 44:24).
+W: x:vayikra-rabba 14:8-9 | Midraş çocuğun aşamalarını konuşur.
+@comlek-toprak||Çömlekçi gibi topraktan yaratma|motif|orta|15:26 32:7-9 55:14
+O: Tevrat insanın topraktan yapıldığını söyler. Süryani şiirde Yaradan çömlekçiye benzetilir. Sirak insana göz, kulak ve kalp verildiğini ekler.
+K: "İnsanı çömlek gibi kuru çamurdan yarattı." Sonra ona kulak, göz ve gönül verdi.
+=: Çömlek benzetmesi ve verilen duyular.
+#: Suruçlu Yakup'un sözü hayvanların yaratılışı için söylenir.
+W: c191 | "Çömlekçi gibi" sözü Suruçlu Yakup'ta geçer.
+W: c1094 | Topraktan yaratma; göz, kulak ve kalp (Sirak 17).
+W: s:Isaiah 64.7 | "Biz çamuruz, sen çömlekçimizsin."
+@cift-yaratma||Her şeyin çift ve karşıt yaratılması|motif|orta|36:36 51:49 53:43-45 78:8 92:3
+O: Vaiz "Ağlamanın zamanı var, gülmenin zamanı var; doğmanın ve ölmenin zamanı var" der. Sirak bütün işlerin ikişer ikişer, karşılıklı olduğunu söyler.
+K: "Güldüren de ağlatan da O'dur. Öldüren de dirilten de O'dur." "Her şeyden iki eş yarattık."
+=: Gülme ile ağlama, ölüm ile doğum karşıtlığı ve ikili düzen.
+#: Vaiz zamanın dönüşünü, Kur'an bunu yapanı öne çıkarır.
+W: c482 | "Ağlama ve gülme zamanı" (Vaiz 3:4).
+W: x:sirak 33:15 | "Hepsi ikişer ikişer, biri ötekinin karşısında."
+@diller-renkler||Dillerin ve renklerin ayrılığı|motif|orta|30:22 49:13
+O: Tevrat dillerin Babil'de kule yapan insanları durdurmak için karıştırıldığını anlatır. Mişna ise insanların tek kişiden gelip birbirine benzememesini Tanrı'nın büyüklüğü sayar.
+K: "Dillerinizin ve renklerinizin ayrı oluşu O'nun işaretlerindendir."
+=: Dil ayrılığının Tanrı'ya bağlanması; Mişna'da çeşitliliğin övgü olması.
+#: Tevrat'ta dil ayrılığı engeldir, Kur'an'da güzel bir işarettir.
+W: c238 | Babil'de dillerin karışması (Tekvin 11).
+W: s:Mishnah Sanhedrin 4.5 | Herkes tek mühürden basılır, kimse kimseye benzemez.
+@tek-ata-esitlik||Ortak ata ve insanların eşitliği|motif|yuksek|49:13
+O: Mişna "İnsan tek yaratıldı ki kimse ötekine 'babam senin babandan üstün' demesin" der. Pavlus Atina'da bütün milletlerin tek kandan yaratıldığını söyler.
+K: "Sizi bir erkek ve bir kadından yarattık, tanışasınız diye milletlere ayırdık. En değerliniz en çok sakınanınızdır."
+=: Ortak atadan soy üstünlüğü olmadığını çıkarmak.
+#: Kur'an üstünlüğü açıkça davranışa bağlar.
+W: s:Mishnah Sanhedrin 4.5 | "Babam senin babandan büyük" denmesin diye.
+W: c1158 | Tek soydan bütün milletler (Elçilerin İşleri 17:26).
+@isik-ayeti||Işık âyeti|motif|orta|24:35
+O: Zekeriya zeytinyağıyla beslenen yedi kandilli bir şamdan ve iki zeytin ağacı görür. Tapınakta saf zeytinyağıyla sürekli kandil yanar. Yuhanna'nın mektubu "Tanrı ışıktır" der. Hristiyan manastırlarında kandil geceleri yanardı.
+K: "Allah göklerin ve yerin ışığıdır. Işığı, içinde kandil bulunan bir oyuk gibidir. Kandil bir camın içindedir. Ne doğuya ne batıya ait mübarek bir zeytin ağacından yakılır."
+=: Kandil, zeytin ağacı, saf yağ ve Tanrı'nın ışığı.
+#: Zekeriya'da ağaçlar iki kişiyi simgeler. Kur'an'daki ağaç yeryüzünde bir yöne ait değildir.
+I: Zekeriya ile doğrudan bağ kesin değildir.
+B: Hicazlı ve kuzeyli şairlerin rahip kandilinden söz eden dizeleri, bu görüntünün Araplarca bilindiğini gösterir.
+W: c435 | Şamdan ve iki zeytin ağacı (Zekeriya 4).
+W: s:Exodus 27.20 | Sürekli kandil için saf zeytinyağı.
+W: x:yuhanna 8:12 | "Dünyanın ışığı benim."
+W: x:imruulkays Muallaka, 40. beyit dolayı | Rahibin akşam kandili anılır.
+@allah-anlatilan-murekkep||Denizler mürekkep, ağaçlar kalem olsa|soz|yuksek|18:109 31:27
+O: Talmud'da "Bütün denizler mürekkep, sazlar kalem, gökler kâğıt, insanlar yazıcı olsa" sözü geçer. Yuhanna İncili, yapılanlar yazılsa dünyaya sığmayacağını söyler.
+K: "Deniz Rabbimin sözleri için mürekkep olsa, sözler bitmeden deniz tükenir." "Ağaçlar kalem olsa..."
+=: Aynı benzetme ve aynı öğeler.
+#: Talmud'da söz, yönetimin derinliği için söylenir; başka Yahudi metinlerinde Tevrat bilgisi için kullanılır. Kur'an'da Allah'ın sözleri içindir.
+Y: Benzetmenin yaygınlığını R. Köhler ve I. Linn halk edebiyatı araştırmalarında topladı; yayınları bu çalışmada açılmadı.
+W: s:Shabbat 11a | "Denizler mürekkep, sazlar kalem olsa."
+W: x:yuhanna 21:25 | Yazılan kitaplar dünyaya sığmazdı.
+@rahman-suresi-nakarat||Rahmân sûresindeki tekrar|motif|yuksek|55:1-78
+O: Mezmur 136'da yaratılış sayılır ve her cümleden sonra "Çünkü sevgisi sonsuzdur" denir.
+K: Rahmân sûresinde yaratılış ve cennet sayılır, "Rabbinizin hangi nimetini yalanlıyorsunuz?" sorusu 31 kez yinelenir.
+=: Yaratılış dizisi ve düzenli tekrar.
+#: Mezmur sonra Mısır'dan çıkışı anlatır, sûre hesap gününe ve cennete geçer. Mezmurdaki tekrar övgü, sûredeki soru ve uyarıdır.
+Y: Angelika Neuwirth ikisini ayrıntılı karşılaştırdı.
+W: c585 | Her cümlede yinelenen nakarat (Mezmur 136).
+@yalniz-allah-kalir||Her şey yok olur, O kalır|motif|yuksek|28:88 55:26-27
+O: Mezmur 102 "Gökler yok olacak, sen kalacaksın" der. Süryani şiir geçen günleri anlatıp Tanrı'nın kaldığını söyler.
+K: "Yeryüzündeki herkes yok olacak, Rabbinin yüzü kalacak."
+=: Yaratılanın geçiciliği karşısında Tanrı'nın kalıcılığı.
+#: Kur'an'da "yüz" sözü kullanılır.
+W: s:Psalms 102.26-28 | Gökler giysi gibi eskir, Tanrı değişmez.
+W: c120 | Yer ile gök tahtın önünden kaçar (Vahiy 20:11).
+W: c532 | Suruçlu Yakup zamanın gölge gibi geçtiğini söyler.
+@levh-mahfuz||Korunan levha ve göksel kitap|motif|orta|13:39 43:4 56:77-79 80:13-16 85:21-22
+O: Jübileler ve Hanok göklerde yazılı levhalardan söz eder. Yasalar ve gelecek onlarda yazılıdır.
+K: "O, korunan levhada şanlı bir Kur'an'dır." Katında ana kitap vardır.
+=: Gökte yazılı asıl metin.
+#: Kitaplarda levhada geleceğin olayları ve yasalar yazılıdır. Kur'an'da vahyin aslı öne çıkar.
+W: c703 | Yasalar göksel levhalara yazılır.
+W: c905 | Hanok göksel levhaları okur.
+W: x:bereshit-rabba 1:1 | Tevrat yaratılıştan önce vardır.
+@goge-yukselme||Yükselme yolları|motif|orta|32:5 57:4 70:3-4
+O: Ya'kûb düşünde yere dayalı, tepesi göğe değen bir merdiven ve inip çıkan melekler görür.
+K: Allah "yükselme yollarının sahibi"dir. Melekler ve ruh O'na elli bin yıl süren bir günde yükselir.
+=: Meleklerin yerden göğe çıkışı.
+#: Ya'kûb'un düşü belli bir yerin kutsallığını anlatır.
+W: c1326 | Ya'kûb'un merdiveni Jübileler'de.
+W: s:Genesis 28.12 | Merdivende inip çıkan melekler.
+@sina-kutsal||Sina dağı üzerine yemin|motif|orta|23:20 52:1 95:2
+O: Jübileler yeryüzünde Tanrı'ya ait dört yerden birinin Sina olduğunu söyler.
+K: "İncire, zeytine, Sina dağına ve bu güvenli şehre andolsun."
+=: Sina'nın kutsal yerler arasında sayılması.
+#: Kur'an Mekke'yi de bu diziye koyar. Jübileler Mekke'yi anmaz.
+W: c924 | Dört kutsal yer: Aden, doğudaki dağ, Sina ve Siyon.
+@bitki-dunya||Yağmurla yeşerip kuruyan ot gibi dünya|motif|yuksek|3:14 10:24 18:45-46 57:20
+O: Mezmur 103 ve Yeşaya insanın ömrünü bir günde solan ota benzetir.
+K: "Dünya hayatı gökten indirdiğimiz su gibidir. Bitkiler onunla yeşerir, sonra çer çöp olur."
+=: Otun yeşerip kuruması.
+#: Kitapta insan ömrü, Kur'an'da dünya hayatının çekiciliği anlatılır.
+W: c1143 | "İnsanın günleri ot gibidir" (Mezmur 103:15).
+W: s:Isaiah 40.6-8 | "Ot kurur, çiçek solar."
+@uyku-olum||Uykuda canın alınıp geri verilmesi|motif|yuksek|6:60 39:42
+O: Yahudi sabah duası canı geri veren Tanrı'ya şükreder. Talmud uykuyu ölümün altmışta biri sayar.
+K: "Allah ölenin canını ölünce, ölmeyenin canını uykusunda alır. Ölümüne karar verdiğini tutar, ötekini bırakır."
+=: Uykuda canın Tanrı'ya gidip sabah dönmesi.
+#: Kur'an bunu dirilişe kanıt yapar.
+W: s:Berakhot 60b | "Canları ölü bedenlere geri veren" duası.
+W: s:Berakhot 57b | Uyku ölümün altmışta biridir.
