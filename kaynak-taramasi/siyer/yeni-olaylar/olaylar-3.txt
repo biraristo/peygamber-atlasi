@@ -1,0 +1,168 @@
+@cocukgeri|Uhud'a gelen çocuklar|625|medine1|Uhud yolu|uhudayril|tek|uhud
+A Savaşa katılmak isteyen çocukları geri çevirdi. İkisi hünerleriyle izin alabildi.
+D On beş yaşındaki Râfi' b. Hadîc'i de önce geri çevirmişti, iyi ok attığı söylenince aldı. Semüre b. Cündüb için “O Râfi'i güreşte yener” dediler, ona da izin verdi. Üsâme, Abdullah b. Ömer, Zeyd b. Sâbit ve Berâ b. Âzib gibi küçükler döndü. Onlar on beş yaşına gelince Hendek'te katıldı.
+P Râfi' b. Hadîc; Semüre b. Cündüb; Üsâme; Abdullah b. Ömer; Zeyd b. Sâbit; Berâ b. Âzib
+K ibnhisam 2/66|Kabul edilenleri ve geri çevrilenleri sayar.|
+@ebuducane|Ebû Dücâne'nin kılıcı|625|medine1|Uhud|uhud|coklu|uhud
+A Peygamber Uhud'da “Bu kılıcı hakkıyla kim alır?” dedi. Ebû Dücâne aldı ve düşman safını yardı.
+D Birkaç kişi istedi, vermedi. Ebû Dücâne “Hakkı nedir?” diye sordu. “Eğilinceye kadar düşmana vurman.” Kırmızı sarığını sarıp safların arasında gururla yürüdü. Peygamber “Allah bu yürüyüşü yalnız böyle bir yerde hoş görür” dedi.
+P Ebû Dücâne
+K ibnhisam 2/66|Kırmızı sarığı ve yürüyüşünü anlatır.|
+H Müslim 2470|muslim:2470|“Kim hakkıyla alır?” sorusuna Ebû Dücâne “Ben” dedi.
+@hanzale|Hanzale'nin şehit olması|625|medine1|Uhud|ebuducane|tek|uhud
+A Yeni evli Hanzale savaş çağrısını duyunca yıkanmadan koştu ve şehit düştü. “Onu melekler yıkıyor” dendi.
+D Ebû Süfyân'ı alt etmişti. Tam o sırada Şeddâd b. Esved yetişip onu öldürdü. Peygamber meleklerin onu yıkadığını söyleyince karısına soruldu. Kadın onun boy abdesti almadan çıktığını anlattı. Bu yüzden “meleklerin yıkadığı” diye anıldı. Babası Ebû Âmir ise o gün Kureyş'in yanındaydı.
+P Hanzale b. Ebû Âmir; Ebû Süfyân
+K ibnhisam 2/75|Çarpışmayı ve karısının sözünü aktarır.|
+@amrtopal|Topal Amr b. Cemûh'un katılması|625|medine1|Uhud|hanzale|tek|uhud
+A Ağır topal olan yaşlı Amr'ı dört oğlu savaştan alıkoymak istedi. O gitmekte direndi ve şehit düştü.
+D Oğulları “Allah seni özürlü saydı” dedi. Amr Peygamber'e gidip “Bu topal ayağımla cennette yürümek istiyorum” dedi. Peygamber ona cihadın zorunlu olmadığını söyledi, oğullarına da “Onu engellemeyin, belki Allah şehitlik nasip eder” dedi.
+P Amr b. Cemûh
+K ibnhisam 2/90|Selime oğullarının yaşlılarından aktarır.|
+@yemanolum|Yemân'ın yanlışlıkla öldürülmesi|625|medine1|Uhud|amrtopal|coklu|uhud
+A Huzeyfe'nin yaşlı babası Yemân'ı, karışıklıkta tanımayan Müslümanlar öldürdü. Huzeyfe onları bağışladı.
+D Yemân ile Sâbit b. Vakş yaşlı oldukları için kadın ve çocuklarla kalede bırakılmıştı. “Ömrümüzden ne kaldı ki?” deyip kılıçlarını alarak savaşa gittiler. Huzeyfe “Babam o!” diye bağırdı, ama yetişemedi. “Allah sizi bağışlasın” dedi. Peygamber kan bedeli ödemek isteyince Huzeyfe onu Müslümanlara bağışladı.
+P Huzeyfe; Yemân; Sâbit b. Vakş
+K ibnhisam 2/87|İki yaşlının konuşmasını ve kan bedelini aktarır.|
+H Buhârî 4065|bukhari:4065|Huzeyfe “Babam, babam!” dedi, öldürülünce “Allah sizi bağışlasın” dedi.
+@usayrim|Hiç namaz kılmadan şehit olan Usayrim|625|medine1|Uhud|yemanolum|tek|uhud
+A Kavminin çağrısına yıllarca uymayan Usayrim, Uhud günü Müslüman olup savaşa girdi ve aynı gün öldü.
+D Yaralılar arasında bulan akrabaları şaşırdı: “Seni kavmine acıman mı getirdi, İslam mı?” “İslam” dedi ve ellerinde öldü. Peygamber “O cennetliktir” dedi. Ebû Hüreyre “Hiç namaz kılmadan cennete giren kim?” diye sorar, bilemeyince onu anlatırdı.
+P Usayrim (Amr b. Sâbit)
+K ibnhisam 2/90|Akrabalarıyla konuşmasını ve Peygamber'in sözünü aktarır.|
+@kuzman|Kuzmân'ın sonu|625|medine1|Uhud|usayrim|tek|uhud
+A Uhud'da büyük yiğitlik gösteren Kuzmân, yalnız kabilesinin onuru için savaştığını söyledi ve yarasına dayanamayıp canına kıydı.
+D Peygamber onun adı geçtiğinde “O ateşliktir” derdi. Tek başına yedi sekiz kişi öldürdü. Yaralı hâlde eve taşınınca “Müjde sana” dediler. “Ne müjdesi? Yalnız kavmimin onuru için savaştım” dedi. Acısı artınca kendini öldürdü.
+P Kuzmân
+K ibnhisam 2/88|Olayı Âsım b. Ömer'den aktarır.|
+@muhayrik|Yahudi Muhayrîk'in Uhud'da ölmesi|625|medine1|Uhud|kuzman|tek|uhud
+A Medineli Yahudi Muhayrîk, anlaşma gereği Peygamber'e yardım etmeye çıktı ve savaşta öldü.
+D Kavmine “Ona yardım etmenin üzerinize borç olduğunu biliyorsunuz” dedi. “Bugün cumartesi” cevabına “Size cumartesi yok” dedi. Kılıcını alırken “Ölürsem malım Muhammed'indir, dilediğini yapsın” diye vasiyet etti. Peygamber'in onun için “Yahudilerin en hayırlısı” dediği aktarılır.
+P Muhayrîk
+K ibnhisam 2/88|Konuşmasını ve vasiyetini yazar.|
+@sadrebison|Sa'd b. Rebî'nin son sözü|625|medine1|Uhud|muhayrik|tek|uhud
+A Savaştan sonra Peygamber Sa'd b. Rebî'yi arattı. Ölmek üzere bulunan Sa'd, kavmine bir söz yolladı.
+D “Ölüler arasındayım. Ona selamımı söyle, Allah bir peygambere verdiği en iyi karşılığı ona versin” dedi. Kavmine de “Gözünüz kırpılırken peygamberinize bir şey olursa Allah katında özrünüz olmaz” diye haber gönderdi. Yıllar sonra Ebû Bekir onun küçük kızını göğsünde severken “Benden hayırlı birinin kızı” dedi.
+P Sa'd b. Rebî; Ebû Bekir
+K ibnhisam 2/94|Sa'd'ın sözünü ve Ebû Bekir'in anısını verir.|
+@katadegoz|Katâde'nin gözü|625|medine1|Uhud|okculat|tek|uhud
+A Katâde b. Nu'mân'ın gözü çıkıp yanağına düştü. Peygamber'in onu yerine koyduğu ve iyileştiği anlatılır.
+D Peygamber o gün yayı kırılana kadar ok attı, kırık yayı Katâde sakladı. Torunu Âsım b. Ömer, gözün sonradan iki gözün en iyi göreni olduğunu aktarır.
+P Katâde b. Nu'mân
+K ibnhisam 2/82|Torunu Âsım b. Ömer'den aktarır.|
+@harissuveyd|Mücezzer'in öldürülmesi|625|medine1|Uhud|sadrebison|tartismali|uhud
+A Müslümanlarla savaşa çıkan Hâris b. Süveyd, kargaşada Mücezzer'i öldürüp Mekke'ye kaçtı.
+D Mücezzer, Medine'deki eski iç savaşta Hâris'in babasını öldürmüştü. Hâris fırsat bulunca öcünü aldı. Peygamber yakalanırsa öldürülmesini istedi. Hâris kardeşine haber yollayıp tövbe ederek dönmek istedi.
+P Hâris b. Süveyd; Mücezzer b. Ziyâd
+K ibnhisam 2/89|İki kişiyi öldürdüğünü yazar. İbn Hişâm yalnız Mücezzer'i öldürdüğünü söyler.|Öldürülen: Mücezzer ile Kays b. Zeyd ya da yalnız Mücezzer.
+V 3:86|İbn İshak, İbn Abbas'tan bu ayetin Hâris için indiğini aktarır.
+@ebuazze|Şair Ebû Azze'nin sözünü bozması|625|medine1|Hamrâülesed|hamraulesed|tek
+A Bedir'de karşılıksız bırakılan şair Ebû Azze, savaşmama sözünü bozdu. Uhud'dan sonra yakalanıp öldürüldü.
+D Bedir'de “Yoksulum, çocuklarım var” demiş, bir daha karşı çıkmayacağına söz verip serbest kalmıştı. Safvân b. Ümeyye onu ailesine bakma sözüyle ikna etti, o da kabileleri şiirle savaşa çağırdı. Yeniden af dileyince “Mekke'de 'Muhammed'i iki kez aldattım' diyemezsin” cevabını aldı. “Mümin aynı delikten iki kez ısırılmaz” sözü bu olaya bağlanır.
+P Ebû Azze; Safvân b. Ümeyye
+K ibnhisam 2/104|Son konuşmayı verir. Safvân'ın onu ikna etmesi 2/61 sayfasındadır.|
+@cabirborc|Câbir'in babasının borcu|625|medine1|Medine|ebuazze|coklu
+A Uhud'da ölen Abdullah b. Amr geride borç ve altı kız bıraktı. Oğlu Câbir'in hurması bereketlenip borca yetti.
+D Alacaklılar Câbir'i sıkıştırıyordu. Peygamber hurmaları cinslerine göre yığmasını istedi, en büyük yığının çevresinde dolaşıp oturdu. “Arkadaşlarını çağır” dedi ve ölçerek dağıttı. Câbir “Kız kardeşlerime bir hurma kalmasa da razıydım” der. Borç bitti, yığınlar olduğu gibi duruyordu.
+P Câbir b. Abdullah; Abdullah b. Amr b. Harâm
+H Buhârî 2781|bukhari:2781|Câbir altı kız kardeşini, alacaklıları ve hurmanın yetmesini anlatır.
+H Buhârî 2127|bukhari:2127|Hurmaları cins cins ayırıp ölçerek borcun tamamını ödedi.
+@ebuselemeolum|Ebû Seleme'nin ölümü|625|medine1|Medine|katan|coklu
+A İlk Müslümanlardan, süt kardeşi Ebû Seleme eski yarası açılınca öldü. Gözlerini Peygamber kapattı.
+D Uhud'da kolundan okla yaralanmıştı. İyileşti sanılırken Katan seferinden dönünce yara yeniden açıldı. Evdekiler ağlamaya başlayınca “Kendiniz için yalnız iyilik dileyin, melekler söylediğinize âmin der” dedi ve ona dua etti. Eşi Ümmü Seleme bir süre sonra Peygamber'le evlendi.
+P Ebû Seleme; Ümmü Seleme
+K ibnsad 8/69|Oğlundan aktarır: Yarası bir ayda iyileşti, Katan seferinden dönünce yeniden açıldı.|
+H Müslim 920|muslim:920|Gözlerini kapattı: “Ruh alınınca göz onu izler” dedi ve dua etti.
+@torunabdullah|Torunu Abdullah'ın ölümü|625|medine1|Medine|ebuselemeolum|tek
+A Rukıyye ile Osman'ın oğlu Abdullah altı yaşında öldü.
+D Rukıyye onu Habeşistan'da doğurmuştu, Osman'ın “Ebû Abdullah” künyesi ondan gelir. Bir horoz gözünü gagaladı, hastalandı ve hicretin dördüncü yılında Cemâziyelevvel ayında öldü. Namazını Peygamber kıldırdı, kabrine babası indi.
+P Abdullah b. Osman; Osman; Rukıyye
+K ibnsad 3/39|Yaşını, ölüm nedenini ve cenazesini yazar.|
+@atyarisi|Medine'de at yarışları|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|savasistek|tek
+A Peygamber idmanlı ve idmansız atlar için iki ayrı yarış düzenletti.
+D İdmanlı atlar Hafyâ'dan Seniyyetülvedâ'ya beş altı mil, ötekiler oradan Züreyk oğullarının mescidine bir mil koştu. Abdullah b. Ömer de yarışanlardandı.
+P Abdullah b. Ömer
+H Buhârî 2868|bukhari:2868|İbn Ömer iki yarışın yerini anlatır: “Ben de koşanlardandım.”
+@ummusad|Sa'd'ın annesi için kuyu|626 dolayları|medine1|Medine|dume|coklu
+A Sa'd b. Ubâde uzaktayken annesi öldü. Sa'd onun adına bahçesini bağışladı.
+D Dönünce “Annem için sadaka versem ona yararı olur mu?” diye sordu. “Evet” cevabını alınca meyve bahçesini sadaka yaptı. Bir rivayette “Hangi sadaka daha iyi?” diye sorar, “Su sağlamak” cevabını alır. Peygamber'in, ölümünden bir ay sonra onun için namaz kıldığı da aktarılır.
+P Sa'd b. Ubâde
+K ibnsad 3/461|Bir ay sonra kılınan namazı ve adağını yerine getirmesini aktarır.|
+H Buhârî 2756|bukhari:2756|Bahçesini annesi adına sadaka verdi.
+H Nesâî 3664|nasai:3664|“Hangi sadaka daha iyi?” sorusuna “Su sağlamak” dedi.
+@ruzgar|Müreysî' dönüşünde rüzgâr|627|medine1|Medine yolu|ubeysoz|coklu|mureysi
+A Dönüş yolunda sert bir rüzgâr çıktı. Peygamber bunun bir ikiyüzlünün ölümü için estiğini söyledi.
+D İnsanlar korktu, “Korkmayın” dedi. Medine'ye varınca Kaynukā kabilesinden Rifâa b. Zeyd'in o gün öldüğünü öğrendiler. Rifâa ikiyüzlülerin sığınağı sayılan önemli bir kişiydi. Müslim adını vermeden “büyük bir ikiyüzlü” der.
+P Rifâa b. Zeyd b. Tâbût
+K ibnhisam 2/292|Ölenin adını verir.|
+H Müslim 2782|muslim:2782|“Bu rüzgâr bir ikiyüzlünün ölümü için gönderildi” dedi.
+@hurmateklif|Gatafân'a hurma önerisi|627|medine1|Hendek|<nuaym|tek|hendek
+A Kuşatma ağırlaşınca Gatafân'a çekilmeleri için Medine hurmasının üçte birini vermeyi düşündü. İki Sa'd karşı çıktı.
+D Yazı hazırlandı, ama imzalanmadı. Sa'd b. Muâz ile Sa'd b. Ubâde “Bu Allah'ın buyruğu mu, bizim için düşündüğün bir şey mi?” diye sordu. “Sizin için. Araplar tek yaydan ok atar gibi üstünüze geldi” dedi. Sa'd b. Muâz “Putlara taparken bile bizden bir hurma alamazlardı, şimdi mi malımızı vereceğiz? Onlara yalnız kılıç var” dedi ve yazıyı sildi.
+P Sa'd b. Muâz; Sa'd b. Ubâde; Uyeyne b. Hısn; Hâris b. Avf
+K ibnhisam 2/223|Öneriyi, danışmayı ve yazının silinmesini Zührî'den aktarır.|
+@nevfelceset|Nevfel'in cesedi|627|medine1|Hendek|hurmateklif|tek|hendek
+A Hendek'i atıyla aşmak isterken ölen Mahzûmlu Nevfel'in cesedini Kureyş satın almak istedi. Para kabul edilmedi.
+D “Ne cesedine ne parasına ihtiyacımız var” deyip almalarına izin verdi. İbn Hişâm on bin dirhem önerildiğini Zührî'den duyduğunu yazar.
+P Nevfel b. Abdullah b. Mugīre
+K ibnhisam 2/253|Öneriyi ve cevabı aktarır.|
+@huzeyfegece|Huzeyfe'nin düşman kampına girmesi|627|medine1|Hendek|nuaym|coklu|hendek
+A Fırtınalı son gece Huzeyfe tek başına Kureyş kampına gönderildi ve çekilme haberini getirdi.
+D Peygamber üç kez “Bana kim haber getirir?” dedi, soğuktan ve korkudan kimse kalkmadı. Sonunda adını söyledi: “Onları bana karşı kışkırtma.” Huzeyfe Ebû Süfyân'ı ateşte sırtını ısıtırken gördü, okunu yaya koydu, ama bu sözü hatırlayıp atmadı. Ebû Süfyân dönüş emrini veriyordu. Dönünce titremeye başladı. Peygamber onu kendi örtüsüyle örttü, sabaha kadar uyudu: “Kalk, uykucu!”
+P Huzeyfe; Ebû Süfyân
+K ibnhisam 2/231|Huzeyfe'nin Kûfeli bir adama anlattığını aktarır.|
+H Müslim 1788|muslim:1788|Huzeyfe geceyi kendi ağzından anlatır.
+@amrsuda|Sözünü tutan Amr b. Su'dâ|627|medine1|Kurayza yurdu|<ebululabe|tek|kurayza
+A Kurayza'nın anlaşmayı bozmasına katılmayan Amr b. Su'dâ gece kaleden çıktı. Nöbetçi onu serbest bıraktı.
+D Baştan beri “Muhammed'e asla hainlik etmem” demişti. Nöbetçi Muhammed b. Mesleme onu tanıyınca yolundan çekildi. Amr o gece mescidin kapısına kadar geldi, sonra nereye gittiği bilinmedi. Peygamber “Allah onu sözünde durduğu için kurtardı” dedi. Bağlandığı ipin boş bulunduğu da söylenir.
+P Amr b. Su'dâ; Muhammed b. Mesleme
+K ibnhisam 2/238|Çıkışını ve Peygamber'in sözünü aktarır.|
+@zebir|Sâbit b. Kays'ın iyilik borcu|627|medine1|Kurayza yurdu|saad|tek|kurayza
+A Kurayzalı yaşlı Zebîr, eski savaşta Sâbit b. Kays'ın canını bağışlamıştı. Sâbit de onun canını istedi, ama Zebîr yaşamak istemedi.
+D Peygamber Zebîr'in canını, sonra ailesini ve malını da bağışladı. Zebîr kabilesinin önderlerini tek tek sordu, hepsinin öldüğünü öğrendi. “Onlardan sonra yaşamanın tadı yok, beni dostlarıma kavuştur” dedi. Ebû Bekir bu sözü duyunca “Onlara ateşte kavuşur” dedi.
+P Zebîr b. Bâtâ; Sâbit b. Kays; Ebû Bekir
+K ibnhisam 2/242|Zührî'den aktarır.|
+@reyhane|Reyhâne|627|medine1|Medine|zebir|tartismali|kurayza
+A Kurayza esirlerinden Reyhâne bint Amr, Peygamber'in evinde kaldı. Eşi mi cariyesi mi olduğu kaynaklarda ayrılır.
+D İbn İshak'a göre önce dinini bırakmak istemedi, bir süre sonra Müslüman oldu. Peygamber evlenmeyi önerdi, o “Böyle kalmam ikimiz için daha kolay” dedi. İbn Sa'd ise azat edilip evlendiğini bildiren rivayetleri de verir.
+P Reyhâne bint Amr; Sa'lebe b. Sa'ye
+K ibnhisam 2/245|Cariye olarak kaldığını söyler.|Konumu: cariye.
+K ibnsad 8/102|Azat edip evlendiğini bildiren rivayetleri verir.|Konumu: eş.
+@yagmurdua|Cuma hutbesinde yağmur duası|Medine dönemi, yılı bilinmiyor|belirsiz|Mescid-i Nebevî|minber|coklu
+A Hutbede bir adam kuraklıktan yakındı. Peygamber ellerini kaldırıp dua etti ve bir hafta yağmur yağdı.
+D Enes gökte bulut olmadığını, birden kalkan benzeri bir bulutun gelip büyüdüğünü anlatır. Ertesi cuma biri “Mallar gitti, yollar kesildi” dedi. “Allah'ım, üstümüze değil, çevremize” diye dua edince yağmur dindi.
+P Enes b. Mâlik
+H Buhârî 1013|bukhari:1013|Enes duayı, bir hafta süren yağmuru ve dinmesini anlatır.
+H Buhârî 1014|bukhari:1014|Aynı olayın başka bir yolu.
+@hudeybiyesu|Hudeybiye'de suyun çoğalması|628|medine2|Hudeybiye konak yeri|hudeybiye|coklu|hudeybiye
+A Hudeybiye kuyusu tükenince suyun çoğaldığı birkaç ayrı anlatımla aktarılır.
+D Berâ b. Âzib'e göre Peygamber kuyunun başına oturup abdest aldı, ağzına aldığı suyu kuyuya döktü ve dua etti. İbn İshak'a göre bir ok verdi, ok kuyunun dibine saplanınca su fışkırdı. Câbir ise elini koyduğu kaptan parmakları arasından su çıktığını anlatır. “Yüz bin kişi olsak yeterdi, bin beş yüz kişiydik” der.
+P Câbir b. Abdullah; Berâ b. Âzib; Nâciye b. Cündeb
+K ibnhisam 2/310|Oku indirenin Nâciye b. Cündeb olduğunu aktarır.|Nasıl: kuyuya saplanan ok, dökülen abdest suyu ya da parmaklarının arasından su.
+H Buhârî 4150|bukhari:4150|Berâ, kuyuya dökülen suyu anlatır, sayıyı bin dört yüz verir.
+H Buhârî 4152|bukhari:4152|Câbir, parmakların arasından çıkan suyu anlatır.
+@fatimaesed|Fâtıma bint Esed'in ölümü|Medine dönemi, yılı bilinmiyor|medine1|Medine|torunabdullah|zayif
+A Ali'nin annesi ve Peygamber'i yanında büyüten Fâtıma bint Esed Medine'de öldü. Peygamber'in kabrine uzandığı aktarılır.
+D Rivayete göre onu kendi gömleğiyle kefenledi ve kabrine indi. Nedenini soranlara “Ebû Tâlib'den sonra bana ondan iyi davranan olmadı” dedi. Hicretten önce öldüğünü söyleyenler de vardır. İbn Abdülber bunu yanlış bulur, Medine'ye göçtüğünü yazar.
+P Fâtıma bint Esed; Ali
+K istiab 4/1891|Medine'de öldüğünü savunur, gömlek ve kabir haberini aktarır.|Ölüm yeri: Medine ya da hicretten önce Mekke.
+@kurata|Muhammed b. Mesleme'nin Kuratâ seferi|627|medine2|Necid|lihyan|tek
+A Otuz atlıyla Kilâb kabilesinin bir koluna baskın yapıldı. Yüz elli deve ve üç bin koyun alındı.
+D Muharrem ayında çıktılar, gece yürüyüp gündüz gizlendiler. Karşı taraftan birkaç kişi öldü, ötekiler kaçtı. Kadınlara dokunulmadı. Ganimetin beşte biri ayrıldı, kalanı paylaşıldı. Birlik on dokuz gece sonra döndü.
+P Muhammed b. Mesleme
+K ibnsad 2/60|Tarihi, sayıları ve yolu verir.|
+@cemum|Zeyd'in Cemûm seferi|627|medine2|Medine çevresi|zulkassa|tek|zeydseri
+A Zeyd b. Hârise Süleym kabilesine gönderildi. Yerlerini gösteren kadın ve kocası serbest bırakıldı.
+D Rebîülâhir ayında Batn-ı Nahl yakınındaki Cemûm'a vardılar. Müzeyneli Halîme adlı kadın onlara bir konak yerini gösterdi. Alınan esirler arasında kocası da vardı. Peygamber kadını da kocasını da bıraktı.
+P Zeyd b. Hârise; Halîme el-Müzeniyye
+K ibnsad 2/66|Seferi ve kadının bırakılmasını yazar.|
+@taraf|Zeyd'in Taraf seferi|627|medine2|Medine çevresi|ebulas|tek|zeydseri
+A Zeyd on beş kişiyle Sa'lebe kabilesine gitti. Kabile kaçtı, yirmi deveyle dönüldü.
+D Taraf, Medine'ye otuz altı mil uzaktaki bir sudur. Çatışma olmadı, birlik dört gece dışarıda kaldı.
+P Zeyd b. Hârise
+K ibnsad 2/67|Yeri, sayıyı ve sonucu verir.|
+@hisma|Dihye'nin soyulması ve Hismâ seferi|627|medine2|Hismâ|taraf|tartismali|zeydseri
+A Suriye'den dönen elçi Dihye, Cüzâmlılarca soyuldu. Zeyd beş yüz kişiyle üzerlerine gönderildi.
+D Cüzâm'dan Dubeyb oğulları Dihye'nin eşyasını geri aldı. Zeyd sabah baskını yaptı, Hüneyd ile oğlu öldürüldü, hayvanlar ve esirler alındı. Aynı kabileden Müslüman olanlar ellerindeki yazıyla Peygamber'e geldi. Ali'yi gönderip alınanları geri verdirdi. Dihye'nin Bizans kralından geliyor olması, tarihi hicrî altı veren bu anlatımla mektupların tarihi arasında güçlük çıkarır.
+P Zeyd b. Hârise; Dihye b. Halîfe; Ali; Rifâa b. Zeyd el-Cüzâmî
+K ibnsad 2/67|Seferi hicrî altının Cemâziyelâhir ayına koyar.|

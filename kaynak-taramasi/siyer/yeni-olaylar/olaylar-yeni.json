@@ -3,6 +3,7 @@
  "yeni_kisiler": [
   "A'şâ",
   "Abdullah b. Ebü'l-Hamsâ",
+  "Abdullah b. Osman",
   "Abdullah b. Sâmir",
   "Abdüddâr oğulları",
   "Abdümenâf oğulları",
@@ -11,11 +12,14 @@
   "Amr b. Ebû Süfyân",
   "Amr b. Hâris el-Cürhümî",
   "Amr b. Luhay",
+  "Amr b. Su'dâ",
   "Ayyâş b. Ebû Rebîa",
   "Berâ b. Ma'rûr",
   "Damdam b. Amr",
   "Dırâr b. Hattâb",
   "Ebû Ahmed b. Cahş",
+  "Ebû Azze",
+  "Ebû Dücâne",
   "Ebû Eyyûb",
   "Ebû Kays Sırma",
   "Ebû Kuhâfe",
@@ -24,42 +28,62 @@
   "Ebû Üzeyhir",
   "Eksem b. Cevn",
   "Evs b. Hucr",
+  "Fâtıma bint Esed",
   "Hakem b. Ebü'l-Âs",
+  "Halîme el-Müzeniyye",
+  "Hanzale b. Ebû Âmir",
   "Hişâm b. Velîd",
   "Hişâm b. Âs",
   "Husayn b. Ubeyd",
   "Hâlid b. Saîd",
   "Hâris b. Abdülmuttalib",
+  "Hâris b. Avf",
+  "Hâris b. Süveyd",
   "Hâşim b. Abdümenâf",
+  "Katâde b. Nu'mân",
   "Kisrâ",
   "Kus b. Sâide",
   "Kusay b. Kilâb",
+  "Kuzmân",
   "Külsûm b. Hidm",
   "Mecdî b. Amr",
   "Mes'ûd b. Hüneyde",
   "Meysere",
   "Mikrez b. Hafs",
+  "Muhayrîk",
   "Muttalib b. Abdümenâf",
   "Muâz b. Afrâ",
   "Muâz b. Amr b. Cemûh",
+  "Mücezzer b. Ziyâd",
   "Nestûrâ",
+  "Nevfel b. Abdullah b. Mugīre",
   "Nevfel b. Huveylid",
+  "Nâciye b. Cündeb",
+  "Reyhâne bint Amr",
+  "Rifâa b. Zeyd b. Tâbût",
+  "Rifâa b. Zeyd el-Cüzâmî",
   "Rukayka bint Ebû Sayfî",
+  "Râfi' b. Hadîc",
   "Sa'd b. Hayseme",
   "Sa'd b. Nu'mân",
+  "Sa'lebe b. Sa'ye",
   "Sehl b. Huneyf",
   "Selmâ bint Amr",
   "Selâme b. Selâme",
+  "Semüre b. Cündüb",
   "Sevâd b. Gaziyye",
   "Sevâd b. Kārib",
   "Seyf b. Zîyezen",
+  "Sâbit b. Vakş",
   "Sâib b. Ebü's-Sâib",
   "Süveybe",
   "Umeyr b. Humâm",
+  "Usayrim (Amr b. Sâbit)",
   "Utbe b. Gazvân",
   "Uteybe b. Ebû Leheb",
   "Vehriz",
   "Yemân",
+  "Zebîr b. Bâtâ",
   "Zeyd b. Amr",
   "Zeyd b. Sâbit",
   "Zûnüvâs",
@@ -362,16 +386,32 @@
   "ummukulsum",
   "hafsa",
   "uhudayril",
+  "cocukgeri",
   "uhud",
+  "ebuducane",
+  "hanzale",
+  "amrtopal",
+  "yemanolum",
+  "usayrim",
+  "kuzman",
+  "muhayrik",
+  "sadrebison",
+  "harissuveyd",
   "okculat",
+  "katadegoz",
   "olduhaberi",
   "hamzaolum",
   "enes",
   "sehitler",
   "hamraulesed",
+  "ebuazze",
+  "cabirborc",
   "miras",
   "yetimmal",
   "katan",
+  "ebuselemeolum",
+  "torunabdullah",
+  "fatimaesed",
   "sufyanhalid",
   "reci",
   "amrumeyye",
@@ -388,9 +428,11 @@
   "rika",
   "gavres",
   "dume",
+  "ummusad",
   "mureysi",
   "cuveyriye",
   "ubeysoz",
+  "ruzgar",
   "ifk",
   "teyemmum",
   "zeyneb",
@@ -402,20 +444,30 @@
   "cabir",
   "aliamr",
   "safiyyehala",
+  "hurmateklif",
+  "nevfelceset",
   "nuaym",
+  "huzeyfegece",
   "kurayza",
+  "amrsuda",
   "ebululabe",
   "saad",
+  "zebir",
+  "reyhane",
   "zihar",
   "secme",
   "siraesler",
   "evhalki",
   "gizli",
   "lihyan",
+  "kurata",
   "gamr",
   "zulkassa",
+  "cemum",
   "zeydseri",
   "ebulas",
+  "taraf",
+  "hisma",
   "avf",
   "fedekali",
   "ummukirfe",
@@ -423,6 +475,7 @@
   "sumame",
   "ureyne",
   "hudeybiye",
+  "hudeybiyesu",
   "kabucre",
   "elciler",
   "ridvan",
@@ -527,6 +580,7 @@
   "makam",
   "sevgili",
   "minber",
+  "yagmurdua",
   "lakap",
   "zubeyr",
   "sevban",
@@ -534,6 +588,7 @@
   "rahip",
   "agirayet",
   "savasistek",
+  "atyarisi",
   "koradam",
   "dehnamaz",
   "evkapi",
@@ -4754,7 +4809,7 @@
    "dt": "Ali develerle düğün yemeği için satacağı otu taşıyacaktı. Hayvanları kesilmiş görünce ağlayarak Peygamber'e gitti. Hamza'yı azarladıklarında o kızarmış gözlerle bakıp “Siz babamın köleleri değil misiniz?” dedi. Peygamber sarhoş olduğunu anlayıp geri çekildi.",
    "kay": [
     "Buhârî 3091",
-    "Müslim 1979"
+    "Buhârî 2375"
    ],
    "ki": [
     "Ali",
@@ -4775,9 +4830,9 @@
      "Ali olayı kendi ağzından anlatır."
     ],
     [
-     "Müslim 1979",
-     "muslim:1979",
-     "Aynı olayı Ali'den daha uzun aktarır."
+     "Buhârî 2375",
+     "bukhari:2375",
+     "Aynı olay, sonunda bunun içki yasaklanmadan önce olduğu belirtilir."
     ]
    ],
    "zi": [
@@ -4789,7 +4844,1427 @@
    "sonra": "<fatima",
    "belge": "coklu",
    "kaynak": [],
-   "dn": "Buhârî ve Müslim"
+   "dn": "Buhârî"
+  },
+  {
+   "id": "cocukgeri",
+   "tur": "Y",
+   "ad": "Uhud'a gelen çocuklar",
+   "yil": "625",
+   "evre": "medine1",
+   "yer": "Uhud yolu",
+   "anl": "Savaşa katılmak isteyen çocukları geri çevirdi. İkisi hünerleriyle izin alabildi.",
+   "dt": "On beş yaşındaki Râfi' b. Hadîc'i de önce geri çevirmişti, iyi ok attığı söylenince aldı. Semüre b. Cündüb için “O Râfi'i güreşte yener” dediler, ona da izin verdi. Üsâme, Abdullah b. Ömer, Zeyd b. Sâbit ve Berâ b. Âzib gibi küçükler döndü. Onlar on beş yaşına gelince Hendek'te katıldı.",
+   "kay": [
+    "İbn Hişâm, 2. cilt"
+   ],
+   "ki": [
+    "Râfi' b. Hadîc",
+    "Semüre b. Cündüb",
+    "Üsâme",
+    "Abdullah b. Ömer",
+    "Zeyd b. Sâbit",
+    "Berâ b. Âzib"
+   ],
+   "yn": [
+    "Uhud yolu"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "uhudayril",
+    "uhud",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "uhudayril",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/66",
+     "ne": "Kabul edilenleri ve geri çevrilenleri sayar.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    }
+   ],
+   "ust": "uhud",
+   "dn": "İbn Hişâm"
+  },
+  {
+   "id": "ebuducane",
+   "tur": "Y",
+   "ad": "Ebû Dücâne'nin kılıcı",
+   "yil": "625",
+   "evre": "medine1",
+   "yer": "Uhud",
+   "anl": "Peygamber Uhud'da “Bu kılıcı hakkıyla kim alır?” dedi. Ebû Dücâne aldı ve düşman safını yardı.",
+   "dt": "Birkaç kişi istedi, vermedi. Ebû Dücâne “Hakkı nedir?” diye sordu. “Eğilinceye kadar düşmana vurman.” Kırmızı sarığını sarıp safların arasında gururla yürüdü. Peygamber “Allah bu yürüyüşü yalnız böyle bir yerde hoş görür” dedi.",
+   "kay": [
+    "İbn Hişâm, 2. cilt"
+   ],
+   "ki": [
+    "Ebû Dücâne"
+   ],
+   "yn": [
+    "Uhud"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Müslim 2470",
+     "muslim:2470",
+     "“Kim hakkıyla alır?” sorusuna Ebû Dücâne “Ben” dedi."
+    ]
+   ],
+   "zi": [
+    "uhud",
+    "hanzale",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "uhud",
+   "belge": "coklu",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/66",
+     "ne": "Kırmızı sarığı ve yürüyüşünü anlatır.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    }
+   ],
+   "ust": "uhud",
+   "dn": "Müslim"
+  },
+  {
+   "id": "hanzale",
+   "tur": "Y",
+   "ad": "Hanzale'nin şehit olması",
+   "yil": "625",
+   "evre": "medine1",
+   "yer": "Uhud",
+   "anl": "Yeni evli Hanzale savaş çağrısını duyunca yıkanmadan koştu ve şehit düştü. “Onu melekler yıkıyor” dendi.",
+   "dt": "Ebû Süfyân'ı alt etmişti. Tam o sırada Şeddâd b. Esved yetişip onu öldürdü. Peygamber meleklerin onu yıkadığını söyleyince karısına soruldu. Kadın onun boy abdesti almadan çıktığını anlattı. Bu yüzden “meleklerin yıkadığı” diye anıldı. Babası Ebû Âmir ise o gün Kureyş'in yanındaydı.",
+   "kay": [
+    "İbn Hişâm, 2. cilt"
+   ],
+   "ki": [
+    "Hanzale b. Ebû Âmir",
+    "Ebû Süfyân"
+   ],
+   "yn": [
+    "Uhud"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "ebuducane",
+    "amrtopal",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "ebuducane",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/75",
+     "ne": "Çarpışmayı ve karısının sözünü aktarır.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    }
+   ],
+   "ust": "uhud",
+   "dn": "İbn Hişâm"
+  },
+  {
+   "id": "amrtopal",
+   "tur": "Y",
+   "ad": "Topal Amr b. Cemûh'un katılması",
+   "yil": "625",
+   "evre": "medine1",
+   "yer": "Uhud",
+   "anl": "Ağır topal olan yaşlı Amr'ı dört oğlu savaştan alıkoymak istedi. O gitmekte direndi ve şehit düştü.",
+   "dt": "Oğulları “Allah seni özürlü saydı” dedi. Amr Peygamber'e gidip “Bu topal ayağımla cennette yürümek istiyorum” dedi. Peygamber ona cihadın zorunlu olmadığını söyledi, oğullarına da “Onu engellemeyin, belki Allah şehitlik nasip eder” dedi.",
+   "kay": [
+    "İbn Hişâm, 2. cilt"
+   ],
+   "ki": [
+    "Amr b. Cemûh"
+   ],
+   "yn": [
+    "Uhud"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "hanzale",
+    "yemanolum",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "hanzale",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/90",
+     "ne": "Selime oğullarının yaşlılarından aktarır.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    }
+   ],
+   "ust": "uhud",
+   "dn": "İbn Hişâm"
+  },
+  {
+   "id": "yemanolum",
+   "tur": "Y",
+   "ad": "Yemân'ın yanlışlıkla öldürülmesi",
+   "yil": "625",
+   "evre": "medine1",
+   "yer": "Uhud",
+   "anl": "Huzeyfe'nin yaşlı babası Yemân'ı, karışıklıkta tanımayan Müslümanlar öldürdü. Huzeyfe onları bağışladı.",
+   "dt": "Yemân ile Sâbit b. Vakş yaşlı oldukları için kadın ve çocuklarla kalede bırakılmıştı. “Ömrümüzden ne kaldı ki?” deyip kılıçlarını alarak savaşa gittiler. Huzeyfe “Babam o!” diye bağırdı, ama yetişemedi. “Allah sizi bağışlasın” dedi. Peygamber kan bedeli ödemek isteyince Huzeyfe onu Müslümanlara bağışladı.",
+   "kay": [
+    "İbn Hişâm, 2. cilt"
+   ],
+   "ki": [
+    "Huzeyfe",
+    "Yemân",
+    "Sâbit b. Vakş"
+   ],
+   "yn": [
+    "Uhud"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 4065",
+     "bukhari:4065",
+     "Huzeyfe “Babam, babam!” dedi, öldürülünce “Allah sizi bağışlasın” dedi."
+    ]
+   ],
+   "zi": [
+    "amrtopal",
+    "usayrim",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "amrtopal",
+   "belge": "coklu",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/87",
+     "ne": "İki yaşlının konuşmasını ve kan bedelini aktarır.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    }
+   ],
+   "ust": "uhud",
+   "dn": "Buhârî"
+  },
+  {
+   "id": "usayrim",
+   "tur": "Y",
+   "ad": "Hiç namaz kılmadan şehit olan Usayrim",
+   "yil": "625",
+   "evre": "medine1",
+   "yer": "Uhud",
+   "anl": "Kavminin çağrısına yıllarca uymayan Usayrim, Uhud günü Müslüman olup savaşa girdi ve aynı gün öldü.",
+   "dt": "Yaralılar arasında bulan akrabaları şaşırdı: “Seni kavmine acıman mı getirdi, İslam mı?” “İslam” dedi ve ellerinde öldü. Peygamber “O cennetliktir” dedi. Ebû Hüreyre “Hiç namaz kılmadan cennete giren kim?” diye sorar, bilemeyince onu anlatırdı.",
+   "kay": [
+    "İbn Hişâm, 2. cilt"
+   ],
+   "ki": [
+    "Usayrim (Amr b. Sâbit)"
+   ],
+   "yn": [
+    "Uhud"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "yemanolum",
+    "kuzman",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "yemanolum",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/90",
+     "ne": "Akrabalarıyla konuşmasını ve Peygamber'in sözünü aktarır.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    }
+   ],
+   "ust": "uhud",
+   "dn": "İbn Hişâm"
+  },
+  {
+   "id": "kuzman",
+   "tur": "Y",
+   "ad": "Kuzmân'ın sonu",
+   "yil": "625",
+   "evre": "medine1",
+   "yer": "Uhud",
+   "anl": "Uhud'da büyük yiğitlik gösteren Kuzmân, yalnız kabilesinin onuru için savaştığını söyledi ve yarasına dayanamayıp canına kıydı.",
+   "dt": "Peygamber onun adı geçtiğinde “O ateşliktir” derdi. Tek başına yedi sekiz kişi öldürdü. Yaralı hâlde eve taşınınca “Müjde sana” dediler. “Ne müjdesi? Yalnız kavmimin onuru için savaştım” dedi. Acısı artınca kendini öldürdü.",
+   "kay": [
+    "İbn Hişâm, 2. cilt"
+   ],
+   "ki": [
+    "Kuzmân"
+   ],
+   "yn": [
+    "Uhud"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "usayrim",
+    "muhayrik",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "usayrim",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/88",
+     "ne": "Olayı Âsım b. Ömer'den aktarır.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    }
+   ],
+   "ust": "uhud",
+   "dn": "İbn Hişâm"
+  },
+  {
+   "id": "muhayrik",
+   "tur": "Y",
+   "ad": "Yahudi Muhayrîk'in Uhud'da ölmesi",
+   "yil": "625",
+   "evre": "medine1",
+   "yer": "Uhud",
+   "anl": "Medineli Yahudi Muhayrîk, anlaşma gereği Peygamber'e yardım etmeye çıktı ve savaşta öldü.",
+   "dt": "Kavmine “Ona yardım etmenin üzerinize borç olduğunu biliyorsunuz” dedi. “Bugün cumartesi” cevabına “Size cumartesi yok” dedi. Kılıcını alırken “Ölürsem malım Muhammed'indir, dilediğini yapsın” diye vasiyet etti. Peygamber'in onun için “Yahudilerin en hayırlısı” dediği aktarılır.",
+   "kay": [
+    "İbn Hişâm, 2. cilt"
+   ],
+   "ki": [
+    "Muhayrîk"
+   ],
+   "yn": [
+    "Uhud"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "kuzman",
+    "sadrebison",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "kuzman",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/88",
+     "ne": "Konuşmasını ve vasiyetini yazar.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    }
+   ],
+   "ust": "uhud",
+   "dn": "İbn Hişâm"
+  },
+  {
+   "id": "sadrebison",
+   "tur": "Y",
+   "ad": "Sa'd b. Rebî'nin son sözü",
+   "yil": "625",
+   "evre": "medine1",
+   "yer": "Uhud",
+   "anl": "Savaştan sonra Peygamber Sa'd b. Rebî'yi arattı. Ölmek üzere bulunan Sa'd, kavmine bir söz yolladı.",
+   "dt": "“Ölüler arasındayım. Ona selamımı söyle, Allah bir peygambere verdiği en iyi karşılığı ona versin” dedi. Kavmine de “Gözünüz kırpılırken peygamberinize bir şey olursa Allah katında özrünüz olmaz” diye haber gönderdi. Yıllar sonra Ebû Bekir onun küçük kızını göğsünde severken “Benden hayırlı birinin kızı” dedi.",
+   "kay": [
+    "İbn Hişâm, 2. cilt"
+   ],
+   "ki": [
+    "Sa'd b. Rebî",
+    "Ebû Bekir"
+   ],
+   "yn": [
+    "Uhud"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "muhayrik",
+    "harissuveyd",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "muhayrik",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/94",
+     "ne": "Sa'd'ın sözünü ve Ebû Bekir'in anısını verir.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    }
+   ],
+   "ust": "uhud",
+   "dn": "İbn Hişâm"
+  },
+  {
+   "id": "katadegoz",
+   "tur": "Y",
+   "ad": "Katâde'nin gözü",
+   "yil": "625",
+   "evre": "medine1",
+   "yer": "Uhud",
+   "anl": "Katâde b. Nu'mân'ın gözü çıkıp yanağına düştü. Peygamber'in onu yerine koyduğu ve iyileştiği anlatılır.",
+   "dt": "Peygamber o gün yayı kırılana kadar ok attı, kırık yayı Katâde sakladı. Torunu Âsım b. Ömer, gözün sonradan iki gözün en iyi göreni olduğunu aktarır.",
+   "kay": [
+    "İbn Hişâm, 2. cilt"
+   ],
+   "ki": [
+    "Katâde b. Nu'mân"
+   ],
+   "yn": [
+    "Uhud"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "okculat",
+    "olduhaberi",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "okculat",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/82",
+     "ne": "Torunu Âsım b. Ömer'den aktarır.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    }
+   ],
+   "ust": "uhud",
+   "dn": "İbn Hişâm"
+  },
+  {
+   "id": "harissuveyd",
+   "tur": "Y",
+   "ad": "Mücezzer'in öldürülmesi",
+   "yil": "625",
+   "evre": "medine1",
+   "yer": "Uhud",
+   "anl": "Müslümanlarla savaşa çıkan Hâris b. Süveyd, kargaşada Mücezzer'i öldürüp Mekke'ye kaçtı.",
+   "dt": "Mücezzer, Medine'deki eski iç savaşta Hâris'in babasını öldürmüştü. Hâris fırsat bulunca öcünü aldı. Peygamber yakalanırsa öldürülmesini istedi. Hâris kardeşine haber yollayıp tövbe ederek dönmek istedi.",
+   "kay": [
+    "İbn Hişâm, 2. cilt"
+   ],
+   "ki": [
+    "Hâris b. Süveyd",
+    "Mücezzer b. Ziyâd"
+   ],
+   "yn": [
+    "Uhud"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "sadrebison",
+    "okculat",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "sadrebison",
+   "belge": "tartismali",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/89",
+     "ne": "İki kişiyi öldürdüğünü yazar. İbn Hişâm yalnız Mücezzer'i öldürdüğünü söyler.",
+     "ayrilik": "Öldürülen: Mücezzer ile Kays b. Zeyd ya da yalnız Mücezzer.",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    }
+   ],
+   "ust": "uhud",
+   "ayet_baglari": [
+    {
+     "ayet": "3:86",
+     "aciklama": "İbn İshak, İbn Abbas'tan bu ayetin Hâris için indiğini aktarır."
+    }
+   ],
+   "dn": "İbn Hişâm"
+  },
+  {
+   "id": "ebuazze",
+   "tur": "Y",
+   "ad": "Şair Ebû Azze'nin sözünü bozması",
+   "yil": "625",
+   "evre": "medine1",
+   "yer": "Hamrâülesed",
+   "anl": "Bedir'de karşılıksız bırakılan şair Ebû Azze, savaşmama sözünü bozdu. Uhud'dan sonra yakalanıp öldürüldü.",
+   "dt": "Bedir'de “Yoksulum, çocuklarım var” demiş, bir daha karşı çıkmayacağına söz verip serbest kalmıştı. Safvân b. Ümeyye onu ailesine bakma sözüyle ikna etti, o da kabileleri şiirle savaşa çağırdı. Yeniden af dileyince “Mekke'de 'Muhammed'i iki kez aldattım' diyemezsin” cevabını aldı. “Mümin aynı delikten iki kez ısırılmaz” sözü bu olaya bağlanır.",
+   "kay": [
+    "İbn Hişâm, 2. cilt"
+   ],
+   "ki": [
+    "Ebû Azze",
+    "Safvân b. Ümeyye"
+   ],
+   "yn": [
+    "Hamrâülesed"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "hamraulesed",
+    "cabirborc",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "hamraulesed",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/104",
+     "ne": "Son konuşmayı verir. Safvân'ın onu ikna etmesi 2/61 sayfasındadır.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    }
+   ],
+   "dn": "İbn Hişâm"
+  },
+  {
+   "id": "cabirborc",
+   "tur": "Y",
+   "ad": "Câbir'in babasının borcu",
+   "yil": "625",
+   "evre": "medine1",
+   "yer": "Medine",
+   "anl": "Uhud'da ölen Abdullah b. Amr geride borç ve altı kız bıraktı. Oğlu Câbir'in hurması bereketlenip borca yetti.",
+   "dt": "Alacaklılar Câbir'i sıkıştırıyordu. Peygamber hurmaları cinslerine göre yığmasını istedi, en büyük yığının çevresinde dolaşıp oturdu. “Arkadaşlarını çağır” dedi ve ölçerek dağıttı. Câbir “Kız kardeşlerime bir hurma kalmasa da razıydım” der. Borç bitti, yığınlar olduğu gibi duruyordu.",
+   "kay": [
+    "Buhârî 2781",
+    "Buhârî 2127"
+   ],
+   "ki": [
+    "Câbir b. Abdullah",
+    "Abdullah b. Amr b. Harâm"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 2781",
+     "bukhari:2781",
+     "Câbir altı kız kardeşini, alacaklıları ve hurmanın yetmesini anlatır."
+    ],
+    [
+     "Buhârî 2127",
+     "bukhari:2127",
+     "Hurmaları cins cins ayırıp ölçerek borcun tamamını ödedi."
+    ]
+   ],
+   "zi": [
+    "ebuazze",
+    "miras",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "ebuazze",
+   "belge": "coklu",
+   "kaynak": [],
+   "dn": "Buhârî"
+  },
+  {
+   "id": "ebuselemeolum",
+   "tur": "Y",
+   "ad": "Ebû Seleme'nin ölümü",
+   "yil": "625",
+   "evre": "medine1",
+   "yer": "Medine",
+   "anl": "İlk Müslümanlardan, süt kardeşi Ebû Seleme eski yarası açılınca öldü. Gözlerini Peygamber kapattı.",
+   "dt": "Uhud'da kolundan okla yaralanmıştı. İyileşti sanılırken Katan seferinden dönünce yara yeniden açıldı. Evdekiler ağlamaya başlayınca “Kendiniz için yalnız iyilik dileyin, melekler söylediğinize âmin der” dedi ve ona dua etti. Eşi Ümmü Seleme bir süre sonra Peygamber'le evlendi.",
+   "kay": [
+    "İbn Sa'd, 8. cilt"
+   ],
+   "ki": [
+    "Ebû Seleme",
+    "Ümmü Seleme"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Müslim 920",
+     "muslim:920",
+     "Gözlerini kapattı: “Ruh alınınca göz onu izler” dedi ve dua etti."
+    ]
+   ],
+   "zi": [
+    "katan",
+    "torunabdullah",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "katan",
+   "belge": "coklu",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "8/69",
+     "ne": "Oğlundan aktarır: Yarası bir ayda iyileşti, Katan seferinden dönünce yeniden açıldı.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "dn": "Müslim"
+  },
+  {
+   "id": "torunabdullah",
+   "tur": "Y",
+   "ad": "Torunu Abdullah'ın ölümü",
+   "yil": "625",
+   "evre": "medine1",
+   "yer": "Medine",
+   "anl": "Rukıyye ile Osman'ın oğlu Abdullah altı yaşında öldü.",
+   "dt": "Rukıyye onu Habeşistan'da doğurmuştu, Osman'ın “Ebû Abdullah” künyesi ondan gelir. Bir horoz gözünü gagaladı, hastalandı ve hicretin dördüncü yılında Cemâziyelevvel ayında öldü. Namazını Peygamber kıldırdı, kabrine babası indi.",
+   "kay": [
+    "İbn Sa'd, 3. cilt"
+   ],
+   "ki": [
+    "Abdullah b. Osman",
+    "Osman",
+    "Rukıyye"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "ebuselemeolum",
+    "fatimaesed",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "ebuselemeolum",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "3/39",
+     "ne": "Yaşını, ölüm nedenini ve cenazesini yazar.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "atyarisi",
+   "tur": "Y",
+   "ad": "Medine'de at yarışları",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Peygamber idmanlı ve idmansız atlar için iki ayrı yarış düzenletti.",
+   "dt": "İdmanlı atlar Hafyâ'dan Seniyyetülvedâ'ya beş altı mil, ötekiler oradan Züreyk oğullarının mescidine bir mil koştu. Abdullah b. Ömer de yarışanlardandı.",
+   "kay": [
+    "Buhârî 2868"
+   ],
+   "ki": [
+    "Abdullah b. Ömer"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 2868",
+     "bukhari:2868",
+     "İbn Ömer iki yarışın yerini anlatır: “Ben de koşanlardandım.”"
+    ]
+   ],
+   "zi": [
+    "savasistek",
+    "koradam",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "savasistek",
+   "belge": "tek",
+   "kaynak": [],
+   "dn": "Buhârî"
+  },
+  {
+   "id": "ummusad",
+   "tur": "Y",
+   "ad": "Sa'd'ın annesi için kuyu",
+   "yil": "626 dolayları",
+   "evre": "medine1",
+   "yer": "Medine",
+   "anl": "Sa'd b. Ubâde uzaktayken annesi öldü. Sa'd onun adına bahçesini bağışladı.",
+   "dt": "Dönünce “Annem için sadaka versem ona yararı olur mu?” diye sordu. “Evet” cevabını alınca meyve bahçesini sadaka yaptı. Bir rivayette “Hangi sadaka daha iyi?” diye sorar, “Su sağlamak” cevabını alır. Peygamber'in, ölümünden bir ay sonra onun için namaz kıldığı da aktarılır.",
+   "kay": [
+    "İbn Sa'd, 3. cilt"
+   ],
+   "ki": [
+    "Sa'd b. Ubâde"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 2756",
+     "bukhari:2756",
+     "Bahçesini annesi adına sadaka verdi."
+    ],
+    [
+     "Nesâî 3664",
+     "nasai:3664",
+     "“Hangi sadaka daha iyi?” sorusuna “Su sağlamak” dedi."
+    ]
+   ],
+   "zi": [
+    "dume",
+    "mureysi",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "dume",
+   "belge": "coklu",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "3/461",
+     "ne": "Bir ay sonra kılınan namazı ve adağını yerine getirmesini aktarır.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "dn": "Buhârî ve Nesâî"
+  },
+  {
+   "id": "ruzgar",
+   "tur": "Y",
+   "ad": "Müreysî' dönüşünde rüzgâr",
+   "yil": "627",
+   "evre": "medine1",
+   "yer": "Medine yolu",
+   "anl": "Dönüş yolunda sert bir rüzgâr çıktı. Peygamber bunun bir ikiyüzlünün ölümü için estiğini söyledi.",
+   "dt": "İnsanlar korktu, “Korkmayın” dedi. Medine'ye varınca Kaynukā kabilesinden Rifâa b. Zeyd'in o gün öldüğünü öğrendiler. Rifâa ikiyüzlülerin sığınağı sayılan önemli bir kişiydi. Müslim adını vermeden “büyük bir ikiyüzlü” der.",
+   "kay": [
+    "İbn Hişâm, 2. cilt"
+   ],
+   "ki": [
+    "Rifâa b. Zeyd b. Tâbût"
+   ],
+   "yn": [],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Müslim 2782",
+     "muslim:2782",
+     "“Bu rüzgâr bir ikiyüzlünün ölümü için gönderildi” dedi."
+    ]
+   ],
+   "zi": [
+    "ubeysoz",
+    "ifk",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "ubeysoz",
+   "belge": "coklu",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/292",
+     "ne": "Ölenin adını verir.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    }
+   ],
+   "ust": "mureysi",
+   "dn": "Müslim"
+  },
+  {
+   "id": "hurmateklif",
+   "tur": "Y",
+   "ad": "Gatafân'a hurma önerisi",
+   "yil": "627",
+   "evre": "medine1",
+   "yer": "Hendek",
+   "anl": "Kuşatma ağırlaşınca Gatafân'a çekilmeleri için Medine hurmasının üçte birini vermeyi düşündü. İki Sa'd karşı çıktı.",
+   "dt": "Yazı hazırlandı, ama imzalanmadı. Sa'd b. Muâz ile Sa'd b. Ubâde “Bu Allah'ın buyruğu mu, bizim için düşündüğün bir şey mi?” diye sordu. “Sizin için. Araplar tek yaydan ok atar gibi üstünüze geldi” dedi. Sa'd b. Muâz “Putlara taparken bile bizden bir hurma alamazlardı, şimdi mi malımızı vereceğiz? Onlara yalnız kılıç var” dedi ve yazıyı sildi.",
+   "kay": [
+    "İbn Hişâm, 2. cilt"
+   ],
+   "ki": [
+    "Sa'd b. Muâz",
+    "Sa'd b. Ubâde",
+    "Uyeyne b. Hısn",
+    "Hâris b. Avf"
+   ],
+   "yn": [
+    "Hendek"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "safiyyehala",
+    "nevfelceset",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "<nuaym",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/223",
+     "ne": "Öneriyi, danışmayı ve yazının silinmesini Zührî'den aktarır.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    }
+   ],
+   "ust": "hendek",
+   "dn": "İbn Hişâm"
+  },
+  {
+   "id": "nevfelceset",
+   "tur": "Y",
+   "ad": "Nevfel'in cesedi",
+   "yil": "627",
+   "evre": "medine1",
+   "yer": "Hendek",
+   "anl": "Hendek'i atıyla aşmak isterken ölen Mahzûmlu Nevfel'in cesedini Kureyş satın almak istedi. Para kabul edilmedi.",
+   "dt": "“Ne cesedine ne parasına ihtiyacımız var” deyip almalarına izin verdi. İbn Hişâm on bin dirhem önerildiğini Zührî'den duyduğunu yazar.",
+   "kay": [
+    "İbn Hişâm, 2. cilt"
+   ],
+   "ki": [
+    "Nevfel b. Abdullah b. Mugīre"
+   ],
+   "yn": [
+    "Hendek"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "hurmateklif",
+    "nuaym",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "hurmateklif",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/253",
+     "ne": "Öneriyi ve cevabı aktarır.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    }
+   ],
+   "ust": "hendek",
+   "dn": "İbn Hişâm"
+  },
+  {
+   "id": "huzeyfegece",
+   "tur": "Y",
+   "ad": "Huzeyfe'nin düşman kampına girmesi",
+   "yil": "627",
+   "evre": "medine1",
+   "yer": "Hendek",
+   "anl": "Fırtınalı son gece Huzeyfe tek başına Kureyş kampına gönderildi ve çekilme haberini getirdi.",
+   "dt": "Peygamber üç kez “Bana kim haber getirir?” dedi, soğuktan ve korkudan kimse kalkmadı. Sonunda adını söyledi: “Onları bana karşı kışkırtma.” Huzeyfe Ebû Süfyân'ı ateşte sırtını ısıtırken gördü, okunu yaya koydu, ama bu sözü hatırlayıp atmadı. Ebû Süfyân dönüş emrini veriyordu. Dönünce titremeye başladı. Peygamber onu kendi örtüsüyle örttü, sabaha kadar uyudu: “Kalk, uykucu!”",
+   "kay": [
+    "İbn Hişâm, 2. cilt"
+   ],
+   "ki": [
+    "Huzeyfe",
+    "Ebû Süfyân"
+   ],
+   "yn": [
+    "Hendek"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Müslim 1788",
+     "muslim:1788",
+     "Huzeyfe geceyi kendi ağzından anlatır."
+    ]
+   ],
+   "zi": [
+    "nuaym",
+    "kurayza",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "nuaym",
+   "belge": "coklu",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/231",
+     "ne": "Huzeyfe'nin Kûfeli bir adama anlattığını aktarır.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    }
+   ],
+   "ust": "hendek",
+   "dn": "Müslim"
+  },
+  {
+   "id": "amrsuda",
+   "tur": "Y",
+   "ad": "Sözünü tutan Amr b. Su'dâ",
+   "yil": "627",
+   "evre": "medine1",
+   "yer": "Kurayza yurdu",
+   "anl": "Kurayza'nın anlaşmayı bozmasına katılmayan Amr b. Su'dâ gece kaleden çıktı. Nöbetçi onu serbest bıraktı.",
+   "dt": "Baştan beri “Muhammed'e asla hainlik etmem” demişti. Nöbetçi Muhammed b. Mesleme onu tanıyınca yolundan çekildi. Amr o gece mescidin kapısına kadar geldi, sonra nereye gittiği bilinmedi. Peygamber “Allah onu sözünde durduğu için kurtardı” dedi. Bağlandığı ipin boş bulunduğu da söylenir.",
+   "kay": [
+    "İbn Hişâm, 2. cilt"
+   ],
+   "ki": [
+    "Amr b. Su'dâ",
+    "Muhammed b. Mesleme"
+   ],
+   "yn": [
+    "Kurayza yurdu"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "kurayza",
+    "ebululabe",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "<ebululabe",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/238",
+     "ne": "Çıkışını ve Peygamber'in sözünü aktarır.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    }
+   ],
+   "ust": "kurayza",
+   "dn": "İbn Hişâm"
+  },
+  {
+   "id": "zebir",
+   "tur": "Y",
+   "ad": "Sâbit b. Kays'ın iyilik borcu",
+   "yil": "627",
+   "evre": "medine1",
+   "yer": "Kurayza yurdu",
+   "anl": "Kurayzalı yaşlı Zebîr, eski savaşta Sâbit b. Kays'ın canını bağışlamıştı. Sâbit de onun canını istedi, ama Zebîr yaşamak istemedi.",
+   "dt": "Peygamber Zebîr'in canını, sonra ailesini ve malını da bağışladı. Zebîr kabilesinin önderlerini tek tek sordu, hepsinin öldüğünü öğrendi. “Onlardan sonra yaşamanın tadı yok, beni dostlarıma kavuştur” dedi. Ebû Bekir bu sözü duyunca “Onlara ateşte kavuşur” dedi.",
+   "kay": [
+    "İbn Hişâm, 2. cilt"
+   ],
+   "ki": [
+    "Zebîr b. Bâtâ",
+    "Sâbit b. Kays",
+    "Ebû Bekir"
+   ],
+   "yn": [
+    "Kurayza yurdu"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "saad",
+    "reyhane",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "saad",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/242",
+     "ne": "Zührî'den aktarır.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    }
+   ],
+   "ust": "kurayza",
+   "dn": "İbn Hişâm"
+  },
+  {
+   "id": "reyhane",
+   "tur": "Y",
+   "ad": "Reyhâne",
+   "yil": "627",
+   "evre": "medine1",
+   "yer": "Medine",
+   "anl": "Kurayza esirlerinden Reyhâne bint Amr, Peygamber'in evinde kaldı. Eşi mi cariyesi mi olduğu kaynaklarda ayrılır.",
+   "dt": "İbn İshak'a göre önce dinini bırakmak istemedi, bir süre sonra Müslüman oldu. Peygamber evlenmeyi önerdi, o “Böyle kalmam ikimiz için daha kolay” dedi. İbn Sa'd ise azat edilip evlendiğini bildiren rivayetleri de verir.",
+   "kay": [
+    "İbn Hişâm, 2. cilt",
+    "İbn Sa'd, 8. cilt"
+   ],
+   "ki": [
+    "Reyhâne bint Amr",
+    "Sa'lebe b. Sa'ye"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "zebir",
+    "zihar",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "zebir",
+   "belge": "tartismali",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/245",
+     "ne": "Cariye olarak kaldığını söyler.",
+     "ayrilik": "Konumu: cariye.",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    },
+    {
+     "eser": "ibnsad",
+     "yer": "8/102",
+     "ne": "Azat edip evlendiğini bildiren rivayetleri verir.",
+     "ayrilik": "Konumu: eş.",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "kurayza",
+   "dn": "İbn Hişâm"
+  },
+  {
+   "id": "yagmurdua",
+   "tur": "Y",
+   "ad": "Cuma hutbesinde yağmur duası",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Mescid-i Nebevî",
+   "anl": "Hutbede bir adam kuraklıktan yakındı. Peygamber ellerini kaldırıp dua etti ve bir hafta yağmur yağdı.",
+   "dt": "Enes gökte bulut olmadığını, birden kalkan benzeri bir bulutun gelip büyüdüğünü anlatır. Ertesi cuma biri “Mallar gitti, yollar kesildi” dedi. “Allah'ım, üstümüze değil, çevremize” diye dua edince yağmur dindi.",
+   "kay": [
+    "Buhârî 1013",
+    "Buhârî 1014"
+   ],
+   "ki": [
+    "Enes b. Mâlik"
+   ],
+   "yn": [
+    "Mescid-i Nebevî"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 1013",
+     "bukhari:1013",
+     "Enes duayı, bir hafta süren yağmuru ve dinmesini anlatır."
+    ],
+    [
+     "Buhârî 1014",
+     "bukhari:1014",
+     "Aynı olayın başka bir yolu."
+    ]
+   ],
+   "zi": [
+    "minber",
+    "lakap",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "minber",
+   "belge": "coklu",
+   "kaynak": [],
+   "dn": "Buhârî"
+  },
+  {
+   "id": "hudeybiyesu",
+   "tur": "Y",
+   "ad": "Hudeybiye'de suyun çoğalması",
+   "yil": "628",
+   "evre": "medine2",
+   "yer": "Hudeybiye konak yeri",
+   "anl": "Hudeybiye kuyusu tükenince suyun çoğaldığı birkaç ayrı anlatımla aktarılır.",
+   "dt": "Berâ b. Âzib'e göre Peygamber kuyunun başına oturup abdest aldı, ağzına aldığı suyu kuyuya döktü ve dua etti. İbn İshak'a göre bir ok verdi, ok kuyunun dibine saplanınca su fışkırdı. Câbir ise elini koyduğu kaptan parmakları arasından su çıktığını anlatır. “Yüz bin kişi olsak yeterdi, bin beş yüz kişiydik” der.",
+   "kay": [
+    "İbn Hişâm, 2. cilt"
+   ],
+   "ki": [
+    "Câbir b. Abdullah",
+    "Berâ b. Âzib",
+    "Nâciye b. Cündeb"
+   ],
+   "yn": [
+    "Hudeybiye konak yeri"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 4150",
+     "bukhari:4150",
+     "Berâ, kuyuya dökülen suyu anlatır, sayıyı bin dört yüz verir."
+    ],
+    [
+     "Buhârî 4152",
+     "bukhari:4152",
+     "Câbir, parmakların arasından çıkan suyu anlatır."
+    ]
+   ],
+   "zi": [
+    "hudeybiye",
+    "kabucre",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "hudeybiye",
+   "belge": "coklu",
+   "kaynak": [
+    {
+     "eser": "ibnhisam",
+     "yer": "2/310",
+     "ne": "Oku indirenin Nâciye b. Cündeb olduğunu aktarır.",
+     "ayrilik": "Nasıl: kuyuya saplanan ok, dökülen abdest suyu ya da parmaklarının arasından su.",
+     "okuma": "kismi",
+     "ad": "İbn Hişâm"
+    }
+   ],
+   "ust": "hudeybiye",
+   "dn": "Buhârî"
+  },
+  {
+   "id": "fatimaesed",
+   "tur": "Y",
+   "ad": "Fâtıma bint Esed'in ölümü",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "medine1",
+   "yer": "Medine",
+   "anl": "Ali'nin annesi ve Peygamber'i yanında büyüten Fâtıma bint Esed Medine'de öldü. Peygamber'in kabrine uzandığı aktarılır.",
+   "dt": "Rivayete göre onu kendi gömleğiyle kefenledi ve kabrine indi. Nedenini soranlara “Ebû Tâlib'den sonra bana ondan iyi davranan olmadı” dedi. Hicretten önce öldüğünü söyleyenler de vardır. İbn Abdülber bunu yanlış bulur, Medine'ye göçtüğünü yazar.",
+   "kay": [
+    "İbn Abdülber, 4. cilt"
+   ],
+   "ki": [
+    "Fâtıma bint Esed",
+    "Ali"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "torunabdullah",
+    "sufyanhalid",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "torunabdullah",
+   "belge": "zayif",
+   "kaynak": [
+    {
+     "eser": "istiab",
+     "yer": "4/1891",
+     "ne": "Medine'de öldüğünü savunur, gömlek ve kabir haberini aktarır.",
+     "ayrilik": "Ölüm yeri: Medine ya da hicretten önce Mekke.",
+     "okuma": "kismi",
+     "ad": "İbn Abdülber"
+    }
+   ],
+   "dn": "İbn Abdülber"
+  },
+  {
+   "id": "kurata",
+   "tur": "Y",
+   "ad": "Muhammed b. Mesleme'nin Kuratâ seferi",
+   "yil": "627",
+   "evre": "medine2",
+   "yer": "Necid",
+   "anl": "Otuz atlıyla Kilâb kabilesinin bir koluna baskın yapıldı. Yüz elli deve ve üç bin koyun alındı.",
+   "dt": "Muharrem ayında çıktılar, gece yürüyüp gündüz gizlendiler. Karşı taraftan birkaç kişi öldü, ötekiler kaçtı. Kadınlara dokunulmadı. Ganimetin beşte biri ayrıldı, kalanı paylaşıldı. Birlik on dokuz gece sonra döndü.",
+   "kay": [
+    "İbn Sa'd, 2. cilt"
+   ],
+   "ki": [
+    "Muhammed b. Mesleme"
+   ],
+   "yn": [
+    "Necid"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "lihyan",
+    "gamr",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "lihyan",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "2/60",
+     "ne": "Tarihi, sayıları ve yolu verir.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "cemum",
+   "tur": "Y",
+   "ad": "Zeyd'in Cemûm seferi",
+   "yil": "627",
+   "evre": "medine2",
+   "yer": "Medine çevresi",
+   "anl": "Zeyd b. Hârise Süleym kabilesine gönderildi. Yerlerini gösteren kadın ve kocası serbest bırakıldı.",
+   "dt": "Rebîülâhir ayında Batn-ı Nahl yakınındaki Cemûm'a vardılar. Müzeyneli Halîme adlı kadın onlara bir konak yerini gösterdi. Alınan esirler arasında kocası da vardı. Peygamber kadını da kocasını da bıraktı.",
+   "kay": [
+    "İbn Sa'd, 2. cilt"
+   ],
+   "ki": [
+    "Zeyd b. Hârise",
+    "Halîme el-Müzeniyye"
+   ],
+   "yn": [
+    "Medine çevresi"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "zulkassa",
+    "zeydseri",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "zulkassa",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "2/66",
+     "ne": "Seferi ve kadının bırakılmasını yazar.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "zeydseri",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "taraf",
+   "tur": "Y",
+   "ad": "Zeyd'in Taraf seferi",
+   "yil": "627",
+   "evre": "medine2",
+   "yer": "Medine çevresi",
+   "anl": "Zeyd on beş kişiyle Sa'lebe kabilesine gitti. Kabile kaçtı, yirmi deveyle dönüldü.",
+   "dt": "Taraf, Medine'ye otuz altı mil uzaktaki bir sudur. Çatışma olmadı, birlik dört gece dışarıda kaldı.",
+   "kay": [
+    "İbn Sa'd, 2. cilt"
+   ],
+   "ki": [
+    "Zeyd b. Hârise"
+   ],
+   "yn": [
+    "Medine çevresi"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "ebulas",
+    "hisma",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "ebulas",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "2/67",
+     "ne": "Yeri, sayıyı ve sonucu verir.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "zeydseri",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "hisma",
+   "tur": "Y",
+   "ad": "Dihye'nin soyulması ve Hismâ seferi",
+   "yil": "627",
+   "evre": "medine2",
+   "yer": "Hismâ",
+   "anl": "Suriye'den dönen elçi Dihye, Cüzâmlılarca soyuldu. Zeyd beş yüz kişiyle üzerlerine gönderildi.",
+   "dt": "Cüzâm'dan Dubeyb oğulları Dihye'nin eşyasını geri aldı. Zeyd sabah baskını yaptı, Hüneyd ile oğlu öldürüldü, hayvanlar ve esirler alındı. Aynı kabileden Müslüman olanlar ellerindeki yazıyla Peygamber'e geldi. Ali'yi gönderip alınanları geri verdirdi. Dihye'nin Bizans kralından geliyor olması, tarihi hicrî altı veren bu anlatımla mektupların tarihi arasında güçlük çıkarır.",
+   "kay": [
+    "İbn Sa'd, 2. cilt"
+   ],
+   "ki": [
+    "Zeyd b. Hârise",
+    "Dihye b. Halîfe",
+    "Ali",
+    "Rifâa b. Zeyd el-Cüzâmî"
+   ],
+   "yn": [],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "taraf",
+    "avf",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "taraf",
+   "belge": "tartismali",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "2/67",
+     "ne": "Seferi hicrî altının Cemâziyelâhir ayına koyar.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "zeydseri",
+   "dn": "İbn Sa'd"
   }
  ]
 }
