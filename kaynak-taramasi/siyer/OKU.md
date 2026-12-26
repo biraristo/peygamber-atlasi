@@ -16,6 +16,6 @@ Atlastaki 412 olayın 403'ü için erken siyer, meğâzî, tarih, delâil, tabak
 - `okuma` alanı `kismi` ise eserdeki ilgili parça okundu, eserin ya da bölümün tamamı okunmadı.
 - `okuma` alanı `eslesme` ise sayfa okunmadı. Bilgisayar, okunan eserle ortak cümleler buldu. Bu kayıtlar eser sayısına katılmaz ve ayrı tanık değildir.
 - Eserlerin çoğu İbn İshak ile Vâkıdî'den aktarır. On eserin aynı haberi vermesi on tanık demek değildir. `kok` alanı bunun için var, yalnız metinde bir aktarma sözüne bağlı adlar yazılır.
-- `baglar-siyer.json` bir metin taramasıdır. 255 bağın ayeti olayın anlatıldığı yerde görüldü, 213'ünde ayetten hemen önce bir iniş sözü var. Rastgele 14 yer gözle bakıldı, hepsi tuttu. Listede olmayan bağ "yok" değil, "taramada görülmedi" demektir.
+- `baglar-siyer.json` bir metin taramasıdır. 255 bağın ayeti olayın anlatıldığı yerde görüldü, 216'sında en az bir eser ayeti bir iniş sözüyle bağlıyor. `indi: false` olan yer iniş kanıtı değildir, ayet orada yalnız anılıyor. Rastgele 14 yer gözle bakıldı, hepsi tuttu. Listede olmayan bağ "yok" değil, "taramada görülmedi" demektir.
 
 Metinler OpenITI arşivinden indirildi ve depoya konmadı. Cilt ve sayfa numaraları o arşivdeki baskınındır. Betikler `ham-metin/siyer/` klasöründe çalışır ve olay listesini proje klasöründeki `tasarim/zaman-tuneli/v2/veri.json` dosyasından alır.

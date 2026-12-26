@@ -15,6 +15,10 @@ for a,L in Q.items():
     for w in L:
         for i in range(len(w)-3): yerler[tuple(w[i:i+4])].add(a)
 IN=re.compile(r'(?:نزل|انزل|نزول)\w*')
+def kisa(t,p,W):
+    """ayet yalnız ilk sözleriyle anılıp kesilmişse: iniş sözü + ayetin ilk üç sözü, yakındaki metinde"""
+    z=re.sub(r'[^\u0621-\u064a]+',' ',t[max(0,p-700):p+300])
+    return any(len(w)>2 and re.search(r'(?<!\w)[وف]?(?:نزل|نزلت|انزل|انزلت|انزلهن) (?:\w+ ){0,7}?'+' '.join(w[:3])+r'(?!\w)',z) for w in W)
 S={}
 for o in v:
     if o['tur']=='K': continue
@@ -30,7 +34,7 @@ for o in v:
                 for i in range(len(m)-3):
                     g=tuple(q[1] for q in m[i:i+4])
                     if g in G:
-                        p=x0+m[i][0];S.setdefault(o['id'],{}).setdefault(f'{su}:{b}-{e}' if b!=e else f'{su}:{b}',[]).append(dict(eser=r['k'],yer=yer(T,r['k'],p),indi=bool(IN.search(t[max(0,p-160):p])),x=p));break
+                        p=x0+m[i][0];S.setdefault(o['id'],{}).setdefault(f'{su}:{b}-{e}' if b!=e else f'{su}:{b}',[]).append(dict(eser=r['k'],yer=yer(T,r['k'],p),indi=kisa(t,p,Q.get((su,b),[])) or bool(IN.search(t[max(0,p-160):p])),x=p));break
 json.dump(S,open('baglar.json','w'),ensure_ascii=False)
 n=sum(len(o.get('ay') or []) for o in v if o['tur']!='K')
 print('olay-ayet bağı',n,'metni siyerde bulunan',sum(map(len,S.values())),'iniş sözüyle',sum(any(z['indi'] for z in L) for d in S.values() for L in d.values()))
