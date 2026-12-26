@@ -1,6 +1,6 @@
 # Vahiy zaman çizgisi: proje dosyası
 
-Sürüm 2.3, 26 Aralık 2026. Bu sürümde Nûh'un 34, Yûsuf'un 3 bölümünün sonucu, ayetler indiğinde neler yaşandığını gösteren tablo (7. bölüm) ve önceki araştırmaların sonuçlarının karşılaştırması (8. bölüm) eklendi. İlk sürüm `arsiv/vahiy-zaman-cizgisi-proje-ozgun-2026-12-25.md` dosyasında olduğu gibi duruyor. Neyin neden değiştiği 14. bölümde.
+Sürüm 3.0, 26 Aralık 2026. Bu sürümde 439 bölümün hepsi ilk kez sınandı. Yan yana sonuç 7. bölümde "Hepsi yan yana" başlığında, önceki araştırmalarla karşılaştırma 8. bölümde. İlk sürüm `arsiv/vahiy-zaman-cizgisi-proje-ozgun-2026-12-25.md` dosyasında olduğu gibi duruyor. Neyin neden değiştiği 14. bölümde.
 
 ## 1. Temel fikir
 
@@ -160,7 +160,7 @@ Dönem ve olay bağının güveni, tarihin güvenini aşamaz.
 - **Dönem bağı:** Gösterilemedi. "Sabret" öğüdü Mekke'nin bütün yıllarına uyar
 - **Yenilik:** Sıralama kesinleşmeden "ilk işaret" denemez
 
-## 7. Katman karşılaştırması: on peygamber
+## 7. Katman karşılaştırması: bütün kıssalar
 
 ### Mûsâ: 93 bölümün sonucu
 
@@ -381,6 +381,109 @@ Bu üçü Arap topraklarının elçileri. Hûd Âd'a, Sâlih Semûd'a, Şuayb Me
 
 **Rol değişti mi?** Üçünde de belirgin bir değişim yok. Beş sıralama soyunun hiçbiri üç konuda ortak bir kayma göstermiyor.
 
+### İshak, Ya'kûb, Hârûn ve İsmâil: 52 bölümün sonucu
+
+Bu dördü çoğu yerde başka bir elçinin kıssasında ya da bir listede anılır. Toplam 141 bağ yazıldı; aynı ayet İbrâhim, Mûsâ ya da Yûsuf'ta işlendiyse oradaki hüküm aynen kullanıldı.
+
+| | İshak | Ya'kûb | Hârûn | İsmâil |
+|---|---|---|---|---|
+| Bölüm ve bağ | 14 bölüm, 34 bağ | 14 bölüm, 40 bağ | 14 bölüm, 38 bağ | 10 bölüm, 29 bağ |
+| En güçlü muhatap | 9'unda ayette açık, 5'inde orta | 10'unda ayette açık, 4'ünde orta | 7'sinde ayette açık, 7'sinde orta | 6'sında ayette açık, 3'ünde orta, 1'inde düşük |
+| Dönem ya da olay bağı | 7 iddiadan 4'ü ayakta | 14 iddiadan 7'si ayakta | 7 iddiadan 2'si ayakta | 10 iddiadan 6'sı ayakta |
+
+**Aynı adlar iki şehirde iki ayrı iş görüyor.** Mekke'de Peygamber'e örnek ve teselli, Mekkelilere hatırlatmadır: Meryem 54'te Mekkelilere, soyundan gelmekle övündükleri İsmâil anlatılır. Medine'de Kitap ehline cevaptır: "Yoksa İbrâhim, İsmâil, İshak, Ya'kûb ve torunları Yahudi ya da Hristiyan mıydı diyorsunuz?" (Bakara 140).
+
+**Tutmayan üç bağ öğreticidir.** "Ey Hârûn'un kız kardeşi" sözü (Meryem 28) Necranlıların sorusuna bağlanır, oysa soru ayet okunurken sorulmuştu. Peygamber'in Ali için Mûsâ'nın sözleriyle ettiği dua da ayetten sonradır. "Sen bana, Mûsâ'nın yanındaki Hârûn yerindesin" hadisi sahihtir, ama kıssanın sonradan bir olaya uygulanmasıdır. Ayet olaydan önceyse olay onun iniş sebebi olamaz.
+
+### Dâvûd, Süleymân, Yûnus ve kalan on dört: 63 bölümün sonucu
+
+Toplam 160 bağ yazıldı. 63 bölümün hepsinde kime söylendiği arandı; 25'inde ayette açık, 36'sında orta, 2'sinde düşük. 45 dönem ya da olay iddiasının 16'sı ayakta kaldı, 24'ü gösterilemedi, 5'i çürüdü.
+
+| Kıssa | O gün kime ne söylüyordu? | O sırada ne oluyordu? |
+|---|---|---|
+| Dâvûd | "Söylediklerine sabret ve Dâvûd'u an" (Sâd 17): doğrudan Peygamber'e. Medine'de Câlût'u yenen Dâvûd, savaşa çağrılan Müslümanlara (Bakara 251) | Savaş yılları ayakta (orta). Ebû Tâlib'in yanındaki tartışma surenin başını açıklar, kıssanın o gün indiği gösterilemedi |
+| Süleymân | Mekke'de gücüne aldanmayan hükümdar ve inanan Sebe kraliçesi, Mekkelilere örnek (Neml). Medine'de "Süleymân büyücü değildi" (Bakara 102): Yahudilere cevap | Yahudilerle tartışma ayakta (orta). Sebe halkının Yemenli Ferve'nin sorusu üzerine anlatıldığı görüşü çürüdü |
+| Yûnus | "Balık sahibi gibi olma" (Kalem 48): Peygamber'e, kavmini bırakma. Yûnus 98: Mekkelilere, vakit geçmeden inanın | Uhud'da kaçanlara beddua rivayeti çürüdü. Tâif ve hicret gösterilemedi |
+| Eyyûb | "Kulumuz Eyyûb'u da an" (Sâd 41): sabretmesi istenen Peygamber'e, onunla birlikte baskı gören Müslümanlara | Hüzün Yılı gösterilemedi |
+| Zekeriyyâ ve Yahyâ | Mekke'de Peygamber'e anlatılan bir rahmet (Meryem 2). Medine'de Îsâ üzerine tartışmanın girişi (Âl-i İmrân 35-41) | Hristiyanlarla tartışma ayakta (orta), Necran heyeti gösterilemedi |
+| Üzeyr | "Üzeyr Allah'ın oğludur" sözünün çürütülmesi (Tevbe 30) | Tebük çağrısı (düşük). Kıblenin değişmesi çürüdü |
+| Zülkarneyn | "Sana soruyorlar" (Kehf 83): soru ayette açık, soran değil | Kureyş'in Yahudilerden soru alması en yakın adaydır, ama rivayetin zincirinde adı verilmeyen biri var: gösterilemedi |
+| Lokmân | Büyüklenen Mekkelilere, tanıdıkları bir bilgenin öğüdü | Sa'd'ın annesinin açlık yemini (düşük; 29:8 için de söylenir) |
+| Yâsîn elçileri | "Onlara o kent halkını örnek ver" (Yâsîn 13): Mekkelilere | Bir olay görülmedi |
+| Hızır | Yoksullarla oturmak istemeyenlere (düşük) | Yahudilerin soruları gösterilemedi |
+| Tâlût'un peygamberi | Savaşa çağrılan Müslümanlara (Bakara 246-248) | Savaş yılları ayakta (orta) |
+| İlyâs, Elyesa, İdrîs, Zülkifl | Peygamber'e örnek ve teselli, Mekkelilere öğüt | Bir olaya bağlanamadı |
+| Adsız elçiler | Tübba' kavmi: "Onlar mı üstün, bunlar mı?" (Duhân 37), Mekkelilere. Çok soru soranlar (Mâide 101): Müslümanlara | Minberde sorulara cevap ayakta (orta, Buhârî ile Müslim). Mekke'deki kıtlık (Nahl 112, düşük) |
+
+### Hepsi yan yana: 439 bölümün sonucu
+
+Bütün bölümler sınandı: 439 bölüm, 1.085 bağ. Bölümlerin 222'sinde en güçlü muhatap ayette açık ya da ona yakın (yüksek), 192'sinde orta, 25'inde düşük.
+
+Bir ayet birkaç peygamberin altında yer alabildiği için aşağıdaki oranlar bölümleri değil **ayrı yerleri** sayar. Örtüşen bölümler birleşince 272 ayrı yer kalıyor: 191'i Mekke, 74'ü Medine surelerinde, 7'si yeri tartışmalı surelerde.
+
+| Kime söylendi? | Mekke'de 191 yer | Medine'de 74 yer |
+|---|---|---|
+| Karşı çıkanlar | 170 (%89) | 15 (%20) |
+| Peygamber | 117 (%61) | 17 (%23) |
+| Müminler | 30 (%16) | 33 (%45) |
+| Kitap ehli | 12 (%6) | 51 (%69) |
+| Münafıklar | 0 | 2 (%3) |
+
+Bir yer birden çok kişiye dönebilir, bu yüzden oranların toplamı yüzü aşar.
+
+| Hangi dönem ya da olay? | Mekke | Medine |
+|---|---|---|
+| Sınanan ayrı iddia | 111 | 103 |
+| Ayakta | 20 (%18) | 62 (%60) |
+| Gösterilemedi | 82 | 37 |
+| Çürüdü | 9 | 4 |
+
+**Buradan çıkanlar:**
+
+1. **Kıssaların işi şehirle birlikte değişiyor.** Mekke'de kıssa neredeyse her yerde karşı çıkanlara uyarı, yarıdan çok yerde de Peygamber'e destek. Medine'de önce Kitap ehline cevap, sonra Müslümanlara ders.
+2. **Mekke için "kime" sorusunun cevabı var, "hangi gün" sorusunun çoğu zaman yok.** Beş iddiadan biri bile ayakta kalmadı. Hüzün Yılı 9, öldürme planı 8, hicret 8, Yahudilere sordurma 7, işkence yılları 7 ayrı yerde denendi ve tutmadı. Bunlar olmadı demek değildir; kıssayı onlara bağlayan kanıt yoktur.
+3. **Mekke'de ayakta kalan güçlü bağlar bir yıla değil bir duruma bağlı.** Yoksul inananların küçümsenmesi dört ayrı yerde ayakta: Nûh (Hûd 27, Şuarâ 111), Âdem (Kehf 50) ve Sâlih (A'râf 75). Farklı surelerin aynı duruma dönmesi, bu gerilimin Mekke'de uzun sürdüğünü düşündürüyor.
+4. **Medine'de en çok yinelenen bağ Yahudilerle tartışma** (21 ayrı yer), sonra savaş yılları ve Hristiyanlarla tartışma (beşer yer).
+5. **Elçiden elçiye ağırlık değişiyor.** Sâlih, Hûd, Lût ve Şuayb'ın Mekke'deki 67 bölümünün 65'i karşı çıkanlara, 49'u Peygamber'e dönüyor: önce uyarı. Yûnus, Eyyûb ve İdrîs'te ise Peygamber'e destek önde; Yûnus'un beş Mekke bölümünün beşi de ona söyleniyor. Mûsâ, İbrâhim ve Îsâ her topluluğa ayrı bir yüzüyle anlatılıyor.
+
+Bu oranlar bizim kayıtlarımızı sayar. Bir yerde bir muhatabın yazılmaması, tefsirlerde öyle bir sözün taramada görülmediği anlamına gelir.
+
+**Peygamber peygamber sayılar.** Her hücrede önce bölüm sayısı, sonra o muhataba dönen bölüm sayısı yazılı. Yeri tartışmalı surelerdeki bölümler (Hac gibi) son iki sütuna girmedi.
+
+| Peygamber | Bölüm | Mekke | Medine |
+|---|---|---|---|
+| Mûsâ | 93 | 57: karşı çıkanlar 48, Peygamber 30, müminler 8, Kitap ehli 3 | 35: karşı çıkanlar 3, Peygamber 8, müminler 15, Kitap ehli 25, münafıklar 1 |
+| İbrâhim | 44 | 25: karşı çıkanlar 21, Peygamber 17, müminler 2, Kitap ehli 4 | 16: karşı çıkanlar 6, Peygamber 4, müminler 4, Kitap ehli 9, münafıklar 1 |
+| Îsâ | 38 | 11: karşı çıkanlar 9, Peygamber 4, Kitap ehli 2 | 27: karşı çıkanlar 2, Peygamber 7, müminler 12, Kitap ehli 21 |
+| Âdem | 36 | 26: karşı çıkanlar 23, Peygamber 4, müminler 2, Kitap ehli 3 | 7: karşı çıkanlar 2, Peygamber 2, müminler 3, Kitap ehli 4 |
+| Nûh | 34 | 27: karşı çıkanlar 26, Peygamber 20, müminler 1, Kitap ehli 3 | 6: karşı çıkanlar 1, Peygamber 2, Kitap ehli 2, münafıklar 1 |
+| Lût | 24 | 21: karşı çıkanlar 19, Peygamber 18, müminler 4 | 2: karşı çıkanlar 1, münafıklar 1 |
+| Sâlih | 23 | 21: karşı çıkanlar 21, Peygamber 14, müminler 4 | 1: münafıklar 1 |
+| Hûd | 20 | 18: karşı çıkanlar 18, Peygamber 12, müminler 1 | 1: münafıklar 1 |
+| İshak | 14 | 10: karşı çıkanlar 9, Peygamber 10, müminler 1, Kitap ehli 1 | 4: Peygamber 1, Kitap ehli 4 |
+| Ya'kûb | 14 | 9: karşı çıkanlar 7, Peygamber 8, müminler 1, Kitap ehli 1 | 5: Peygamber 1, Kitap ehli 5 |
+| Hârûn | 14 | 12: karşı çıkanlar 11, Peygamber 10, müminler 3, Kitap ehli 1 | 2: Peygamber 1, müminler 1, Kitap ehli 1 |
+| Dâvûd | 11 | 8: karşı çıkanlar 6, Peygamber 6, müminler 2 | 3: Peygamber 2, müminler 1, Kitap ehli 2 |
+| İsmâil | 10 | 6: karşı çıkanlar 4, Peygamber 6, Kitap ehli 1 | 4: karşı çıkanlar 2, Peygamber 1, Kitap ehli 4 |
+| Şuayb | 9 | 7: karşı çıkanlar 7, Peygamber 5, müminler 2 | 1: münafıklar 1 |
+| Adsız elçiler | 9 | 6: karşı çıkanlar 6, Peygamber 3, müminler 1 | 2: müminler 2, Kitap ehli 1 |
+| Süleymân | 8 | 6: karşı çıkanlar 6, Peygamber 5 | 2: Peygamber 1, Kitap ehli 2 |
+| Yûnus | 6 | 5: karşı çıkanlar 2, Peygamber 5, müminler 1 | 1: Peygamber 1, Kitap ehli 1 |
+| Üzeyr | 4 | 2: karşı çıkanlar 2 | 2: karşı çıkanlar 1, müminler 2, Kitap ehli 2 |
+| Zekeriyyâ | 4 | 3: karşı çıkanlar 1, Peygamber 3, Kitap ehli 1 | 1: Kitap ehli 1 |
+| Yahyâ | 4 | 3: karşı çıkanlar 1, Peygamber 3, Kitap ehli 1 | 1: müminler 1, Kitap ehli 1 |
+| Eyyûb | 4 | 3: karşı çıkanlar 2, Peygamber 3, müminler 2 | 1: Peygamber 1, Kitap ehli 1 |
+| Yûsuf | 3 | 3: karşı çıkanlar 3, Peygamber 2, müminler 2 | yok |
+| İlyâs | 2 | 2: karşı çıkanlar 2, Peygamber 2 | yok |
+| Elyesa | 2 | 2: karşı çıkanlar 2, Peygamber 2 | yok |
+| İdrîs | 2 | 2: karşı çıkanlar 1, Peygamber 2 | yok |
+| Zülkifl | 2 | 2: karşı çıkanlar 1, Peygamber 2 | yok |
+| Hızır | 1 | 1: karşı çıkanlar 1, Peygamber 1 | yok |
+| Zülkarneyn | 1 | 1: karşı çıkanlar 1, müminler 1 | yok |
+| Lokmân | 1 | 1: karşı çıkanlar 1 | yok |
+| Yâsîn elçileri | 1 | 1: karşı çıkanlar 1, Peygamber 1, müminler 1 | yok |
+| İsrâil peygamberi | 1 | yok | 1: Peygamber 1, müminler 1 |
+
 ### Mûsâ'nın ilk beş durağında deneme sonucu
 
 | Durak | Tarih | Kime ne söylüyor? | Bağın güveni |
@@ -439,7 +542,7 @@ Bu tablo ilk sürümdeki 15 duraktır, hepsi sınandı. "Durum" sütunu, ilk sü
 
 Mûsâ bölümlerinin hepsi işlendi. İlk seçkide olmayan sureler: Âl-i İmrân, Nisâ, En'âm, Enfâl, Tevbe, Hûd, İbrâhim, Nahl, İsrâ, Meryem, Enbiyâ, Hac, Mü'minûn, Furkān, Neml, Ankebût, Secde, Sâffât, Sâd, Fussılet, Şûrâ, Duhân, Câsiye, Ahkāf, Fetih, Kāf, Zâriyât, Tûr, Hadîd, Saf, Cum'a, Tahrîm, Hâkka, Nâziât, Burûc, Fecr ve Tîn. Bazılarında yalnız Firavun, İsrâiloğulları ya da Tûr dağı anılır.
 
-İbrâhim, Nûh, Yûsuf, Îsâ, Âdem, Lût, Sâlih, Hûd ve Şuayb da işlendi. Sıra öteki peygamberlerde.
+Öteki peygamberlerin bölümleri de işlendi.
 
 ## 8. Kaynaklar
 
@@ -468,6 +571,11 @@ Fikir yeni değil. Klasik müfessirler kıssaların Peygamber'in durumuna ne sö
 | Sâlih | Mekkelilere uyarı, tuzakla karşılaşan Peygamber'e güç (Taberî, Bikāî, İbn Âşûr, Derveze) | Geçmişin, Peygamber'in kendi mücadelesine ayna yapıldığı ilk örnek Şems suresidir (Horovitz) | Neml'deki suikast: İbn Âşûr ile Halefullah Mekke'deki plana bağlar, Neuwirth ve ekibi gerçek bir plan gerekmediğini yazar | Uyarı tutuyor. Safâ isteği ayakta (orta). Öldürme planı gösterilemedi |
 | Hûd | Kureyş'e, kendilerinden güçlü bir kavmin sonu; Peygamber'e teselli (Taberî, Râzî, Bikāî, İbn Âşûr) | Mekkeliler Âd ile Semûd'un başına gelenle açıkça korkutulur (Horovitz, Speyer) | Hirschfeld'e göre amaç, bu haberleri bilmenin mucize olduğunu göstermek | Uyarı ayette yazılı. Hiçbir Mekke olayı gösterilemedi |
 | Şuayb | Baskı gören Müslümanlara umut, Kureyş'e uyarı (İbn Âşûr, Taberî, Derveze) | Korunan elçi Peygamber'in durumuna benzer (Sipahioğlu (t)) | Kovma tehdidi bütün elçilere yöneltilir (Speyer) | Yolların tutulması ayakta (orta), kabile koruması düşük |
+| İshak ve Ya'kûb | Medine'de onları sahiplenen Kitap ehline cevap; Mekke'de Peygamber'e örnek (Taberî, İbn Âşûr, Derveze) | Ayrı bir çalışma görülmedi | Ya'kûb'un vasiyeti için zincirsiz bir iniş anlatısı var (Mukātil); İbn Âşûr senetsiz sayar | Muhataplar uyuşuyor. Kitap ehliyle tartışma ayakta (orta) |
+| İsmâil | Mekkelilere atalarının örneği (Mukātil, Bikāî, İbn Âşûr) | Mekke'de İbrâhim, İsmâil ve İshak birlikte, Medine'nin Kâbe ayetlerinde yalnız İbrâhim ile İsmâil (Déroche) | Kurban edilecek oğul ilk kuşaklarda da tartışmalı | Kıble bağı ayakta (orta) |
+| Hârûn | Peygamber'e destek örneği (Bikāî, İbn Âşûr, Derveze) | Yardımcı isteği Peygamber'in Ömer için duasına benzetilir (Ünsal) | Ünsal benzerliği tarihe çevirir | Destek tutuyor. Ömer ve Ali bağı tutmuyor |
+| Dâvûd ve Süleymân | Sabır ve güç örneği (Taberî, Râzî, İbn Âşûr, Derveze) | Sıkışmış inananlara sabır ve tövbe örneği (Neuwirth ve ekibi). Sâd 17 Peygamber'e teselli (Kurt). Tâlût kıssası Bedir günleriyle örtüşür (Adıgüzel) | Sâd'ın yılı: peygamberliğin 5-6. ya da 10. yılı (Kurt'un aktarımı). İbn Âşûr Süleymân'ı Peygamber'e örnek saymaz | Sabır buyruğu ayette yazılı. Savaş yılları ayakta (orta), tek bir yıl gösterilemedi |
+| Yûnus | Peygamber'e, kavmini bırakma (Râzî, İbn Kesîr, İbn Âşûr) | Surenin başındaki "deli" suçlamasıyla bağlı (Doğan, Kabakçılı). Odak kavmi değil elçinin tepkisidir (Sümer) | Söylemez kıssayı Mekke'den izinsiz ayrılma düşüncesine bağlar; Doğan kesin olay göstermez | Buyruk ayette yazılı. Uhud çürüdü, hicret gösterilemedi |
 
 **Hepsinden çıkan sonuç:** Klasik müfessirlerle modern araştırmacılar kıssanın kime ve ne için anlatıldığında büyük ölçüde birleşiyor. Hangi yıl ya da olay üzerine anlatıldığında ayrılıyorlar. Yıl verenlerin çoğu tarihi kıssanın içeriğinden çıkarıyor. Aynı içerikten farklı yılların çıkması bu yolun güvenilmez olduğunu gösteriyor; Sipahioğlu ile Çonkor da Mevdûdî'nin tarihlerinde bu sorunu göstermiş.
 - **Döngü sorunu literatürde de var.** Tâhâ, içindeki hicret temasına bakılarak Habeşistan göçüne tarihlenmiş, sonra bu göçü anlattığı söylenmiş.
@@ -528,10 +636,13 @@ Fikir yeni değil. Klasik müfessirler kıssaların Peygamber'in durumuna ne sö
 | Âdem'in 36 bölümünde tanık ve bağ | İlk tur tamam: 238 tanık, 73 bağ. İkinci tur ve uzman gözü gerekli |
 | Lût'un 24 bölümünde tanık ve bağ | İlk tur tamam: 151 tanık, 56 bağ. İkinci tur ve uzman gözü gerekli |
 | Sâlih (23), Hûd (20) ve Şuayb'ın (9) bölümlerinde tanık ve bağ | İlk tur tamam: 145, 120 ve 67 tanık; 53, 40 ve 24 bağ. İkinci tur ve uzman gözü gerekli |
-| Ayetler indiğinde neler yaşanıyordu? | Bağı yazılan on peygamber için yazıldı |
+| İshak (14), Ya'kûb (14), Hârûn (14) ve İsmâil'in (10) bölümlerinde tanık ve bağ | İlk tur tamam: 34, 40, 38 ve 29 bağ. İkinci tur ve uzman gözü gerekli |
+| Dâvûd, Süleymân, Yûnus ve kalan on dördün 63 bölümünde tanık ve bağ | İlk tur tamam: 160 bağ. İkinci tur ve uzman gözü gerekli |
+| Bütün peygamberlerin yan yana karşılaştırması | Tamam, 7. bölümde |
+| Ayetler indiğinde neler yaşanıyordu? | Bütün peygamberler için yazıldı |
 | Sıralama listeleri | 60 liste sistemde, tarihler ve kayma bunlarla ölçüldü |
 | Kitap ve makale taraması | İlk tur tamam, tam metin okuması sürüyor |
-| Öteki peygamberler | Tanıkların çoğu toplandı, bağlar yazılmadı. Sırada İshak, Yâkûb, Hârûn ve İsmâil var |
+| İkinci kodlama turu | Başlamadı. İlk turu görmeden yapılmalı |
 | 114 surenin tarih aralığı | Tamam. Mekke sureleri için yıl verilemiyor |
 | Uzman kontrolü | Başlamadı, bir tefsir uzmanı gerekli |
 

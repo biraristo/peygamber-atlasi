@@ -9,15 +9,17 @@ Yöntemi ve veri altyapısını kurar, kıssaların kime söylendiğini (bağlar
 ## Bitenler
 
 - **Yöntem kitabı, şema, denetim aracı, sınama aracı, veritabanı** kuruldu.
-- **Mûsâ:** 93 bölüm, 227 bağ. **İbrâhim:** 44 bölüm, 110 bağ. **Nûh:** 34 bölüm, 85 bağ. **Yûsuf:** 3 bölüm, 17 bağ. **Îsâ:** 38 bölüm, 99 bağ. **Âdem:** 36 bölüm, 73 bağ. **Lût:** 24 bölüm, 56 bağ. **Sâlih:** 23 bölüm, 53 bağ. **Hûd:** 20 bölüm, 40 bağ. **Şuayb:** 9 bölüm, 24 bağ. Hepsi yöntem kitabının 9. ve proje dosyasının 7. bölümünde anlatılıyor.
+- **Mûsâ:** 93 bölüm, 227 bağ. **İbrâhim:** 44 bölüm, 110 bağ. **Nûh:** 34 bölüm, 85 bağ. **Yûsuf:** 3 bölüm, 17 bağ. **Îsâ:** 38 bölüm, 99 bağ. **Âdem:** 36 bölüm, 73 bağ. **Lût:** 24 bölüm, 56 bağ. **Sâlih:** 23 bölüm, 53 bağ. **Hûd:** 20 bölüm, 40 bağ. **Şuayb:** 9 bölüm, 24 bağ. **İshak:** 14 bölüm, 34 bağ. **Ya'kûb:** 14 bölüm, 40 bağ. **Hârûn:** 14 bölüm, 38 bağ. **İsmâil:** 10 bölüm, 29 bağ. **Kalan 17 peygamber ve topluluk:** 63 bölüm, 160 bağ. Toplam 439 bölüm, 1.085 bağ. Hepsi yöntem kitabının 9. ve proje dosyasının 7. bölümünde anlatılıyor.
 - **Dönem resmi tablosu** (`donem_resmi.sistem.csv`): ayetler indiğinde neler yaşandığını, kıssayla ilgisi gösterilemeyenleri de katarak yazar. Bağı yazılan bütün peygamberler için dolu. Yûsuf'un satırları `yusuf_bag.py` içinde, ötekiler `resim.py <peygamber>` ile üretilir: sınanmış satırlar bağlardan, arka plan `sure_resmi.py` dosyasından gelir. Bağlar değişince yeniden çalıştır.
+- **Yan yana karşılaştırma:** `karsilastir.py` örtüşen bölümleri birleştirip sayar. Bağlar değişince yeniden çalıştır; proje dosyasının 7. bölümündeki sayıları ve tabloyu ona göre düzelt.
+- **Ortak ayetler:** `soy_ortak.py` aynı ayetin başka peygamberdeki hükmünü taşır. Kaynak bağ değişirse taşıyan peygamberler için `pyaz.py` yeniden çalıştırılmalı. Bağ numarasında tireli adların yalnız ilk parçası kullanılır (`BG-israil-…`, `BG-yasin-…`).
 - **Tarih aralığı hesabı** düzeltildi: yalnız bütün surenin tarihi aktarılır, eşit sıra veren soy çekimser sayılır, en az iki soy sıra belirtmelidir.
 - **Tartışmalı zincir kuralı:** "İbn İshak, Muhammed b. Ebû Muhammed, Saîd ya da İkrime, İbn Abbas" yolu `ihtilafli` yazılır. Yalnız ona dayanan olay bağı "düşük"ü aşamaz.
 - Derveze'nin ilk tanıkları ve yayın kolunun tanıkları 41 bağa işlendi. Bell'in karşı görüşü yöntem kitabına yazıldı.
 
 ## Sıradaki adımlar
 
-1. **İshak (14), Yâkûb (14), Hârûn (14) ve İsmâil'in (10) bağlarını ve dönem resmini yaz.** Sonra ötekiler, birer birer.
+1. **İlk tur bitti: 439 bölümün hepsinde bağ ve dönem resmi var.** Kalan ekler aşağıda. Çoğu 1 ve 3 numaralı PR birleşince yapılır.
    - Proje sahibi, bu konuyu daha önce tartışan kitap, makale ve sitelerden sonuç çıkarılmasını istedi. Ölçü dil değil akademik ağırlıktır; klasik eserlerle modern çalışmalar birlikte ele alınır (yöntem kitabı, 6. bölüm). Her peygamberde önce araştırmacıların vardığı sonuçları topla, sonra kendi sınamamızla karşılaştır (proje dosyası, 8. bölümdeki tablo).
    - Corpus Coranicum'un Nûh yorumu bağlara henüz katılmadı. Metinler `kaynak-taramasi/corpus-coranicum/sNNN.txt`, tanıklar `taniklar.yayin.csv` içinde (`corpus-coranicum-yorum`), açıklamalar `kaynak-taramasi/iddialar.csv` içinde. Yorum bağı olaya değil koşula kurar; sure sırası kısmen kıssalara dayandığı için bağımsız tarih kanıtı sayılmaz.
    - Yayın kolunun yeni notları (1 numaralı PR, `taniklar.yayin.csv` T-yayin-0119 ve sonrası) bağlara katılacak. Nûh: 17:3, 21:76-77, 25:37 ve 19:58. Yûsuf: 12:44'teki "karışık düşler" sözü, 21:5'te vahye yöneltilen aynı suçlamaya bakıyor olabilir (yorum "belki" der). Bizans ile Sâsânî savaşı okumaları (17:2-8, 18:83-98, 27:15-44) tek kaynak sayılır.
@@ -44,10 +46,16 @@ Yöntemi ve veri altyapısını kurar, kıssaların kime söylendiğini (bağlar
      - 1 numaralı PR birleşince eklenecek tanıklar: T-yayin-0129, 0187, 0188 (Şems), 0157 ve 0158 (Neml 48-50, ikincisi sınır koyar), 0135 (İsrâ 59), 0189, 0190, 0191, 0195, 0196, 0197, 0198, 0199, 0202, 0203 ve 0127 (Fecr).
      - "Bulunamadi" kaydı yüzünden `bag` tanığı yazılamayan sözler: İbn Atıyye 27:45 (Kureyş'e örnek), İbn Âşûr 46:21, Taberî 46:26, İbn Atıyye 46:27 (Kureyş'e sesleniş). Zemahşerî 7:86, Şinkītî 11:91 `kosul`, İbn Kesîr 26:187 `metin` katmanıyla yazıldı.
      - Şems 11-15'in dönem resmi boş: surenin ilk on ayeti o günlerden bir şey anlatmıyor.
+   - Son 21 peygamberde kalanlar:
+     - `KS-goc` ile Mukātil'in 2:133 anlatısı (R-sistem-0025) İbrâhim'in kayıtlarına eklenmedi.
+     - "Bulunamadi" kaydı yüzünden tanık yazılamayan sözler: Râzî 16:112 (kent Mekke değil, Mekke'ye örnektir), Mâverdî 31:19 ve İbn Atıyye 31:19 (gür sesle övünme).
+     - Yûnus kıssasını Mekke'den izinsiz ayrılma düşüncesine bağlayan görüş (Söylemez, Aydın) bağ olarak sınanmadı, çünkü yayın tanığı yok.
+     - Sâd 21-26 ile Zeyneb evliliği arasında bağ kuran bir tanık taramada görülmedi.
+     - Zülkarneyn için soru anlatısının başka yolları aranmalı; şimdiki zincirde adı verilmeyen bir kişi var.
    - Yûsuf'ta bakılmayanlar: fetihte 12:92'nin okunduğu rivayetin sıhhat hükmü (R-sistem-0019) ve Ali Akbar'ın 2022 tarihli Yûsuf makalesinin bağlara katılması.
 2. Mûsâ'da tek müfessire dayanan bağların tefsir metnini baştan sona oku (gerekçesinde "yalnız" geçenler).
 3. Derveze'nin ve yayın kolunun yeni tanıklarını bağlara kat. Mûsâ'nın 93 bölümünün hepsinde Derveze artık kayıtlı; ilk 64'ü işlendi.
-4. Sonra: ikinci kodlama turu, uzman kontrolü.
+4. Sonra: ikinci kodlama turu (ilk turu görmeden, rastgele seçilen bölümlerde), uzman kontrolü.
 
 ### Bir peygamber için sıra
 
@@ -58,9 +66,9 @@ Yöntemi ve veri altyapısını kurar, kıssaların kime söylendiğini (bağlar
 5. `<peygamber>_tanik.py` ve `<peygamber>_bag.py` yaz, `pyaz.py <veri> <peygamber>` ile tabloya geçir. Örnek: `isa_tanik.py`, `isa_bag.py`, ardından `resim.py isa`. `_bag` dosyasındaki `DR` listesi dönem resmidir.
 6. `sistem.py denetle`, `ozet.py <peygamber>` ile say, belgeleri güncelle, `sistem.py kur`.
 
-Dikkat: `pyaz.py veri ibrahim` yeniden çalıştırılırsa ardından `derveze_ekle.py` ve `zincir_duzelt.py` de çalıştırılmalı. Sonraki boş numaralar: T-sistem-0236 (0209 ve 0210 da boş), R-sistem-0025, BG-musa-0228. 21:76 için İbn Atıyye'nin genel sözü (T-sistem-0114) Enbiyâ suresindeki bütün peygamberler için ikinci küme sayılır.
+Dikkat: `pyaz.py veri ibrahim` yeniden çalıştırılırsa ardından `derveze_ekle.py` ve `zincir_duzelt.py` de çalıştırılmalı. Sonraki boş numaralar: T-sistem-0257 (0209, 0210 ve 0252 de boş), R-sistem-0027, BG-musa-0228. 21:76 için İbn Atıyye'nin genel sözü (T-sistem-0114) Enbiyâ suresindeki bütün peygamberler için ikinci küme sayılır.
 
-"Genel söz" olduğu için güveni düşük tutulacak yerler: 21:72-73 (İshak, Yakub), 21:74-75 (Lût), 21:85-86 (İdrîs, Zülkifl), 21:89-90 (Zekeriyyâ, Yahyâ), 38:45-47 (İshak, Yakub).
+Bir dizinin bütünü için söylenen sözler (Enbiyâ 72-90, Sâd 45-48) iki bağımsız küme bulunca "orta" yazıldı, tek küme varsa "düşük".
 
 ## Çalışma düzeni
 

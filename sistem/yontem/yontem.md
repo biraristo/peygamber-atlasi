@@ -308,6 +308,8 @@ Nöldeke soyu çıkarılınca birinci ve üçüncü sıra değişmiyor. İkinci 
 
 **Sâlih, Hûd ve Şuayb'da:** Üç konunun hiçbirinde kayma gösterilemedi. Hûd'da Allah ile elçisi arasındaki ilişkide beş soydan biri belirgin çıktı; on beş ölçümde bir tanesi rastlantıyla da beklenir. Kendi topluluğunun payı Hûd'da hiç değişmiyor (0,00), çünkü bütün bölümler kavmine karşı duruşunu anlatıyor.
 
+**Öteki peygamberlerde** kodlanmış sure altıdan az, bu yüzden kayma ölçülemedi.
+
 - **Birinci sıra**, ilk varsayımın yarısını doğruluyor: kendi topluluğuyla uğraşan elçi Medine'de öne çıkıyor. Ama öteki peygamberlere toplu bakınca da aynısı görülüyor.
 - **Üçüncü sıra** beklenmedik bir bulgu. Allah'ın Mûsâ'yı çağırdığı, yatıştırdığı, ona mucize ve kitap verdiği sahneler Medine'de azalıyor, öteki peygamberlerde azalmıyor. Örneğin çağrı ve görevlendirme Mekke'de 39 ayette, Medine'de hiç yok; korku ve yalvarış 26 ayete karşı 1. Karşılaştırmadan Hz. Îsâ çıkarılınca da sonuç aynı kalıyor. Yine de Medine'deki Mûsâ ayetleri az (107) ve bu soru önceden sorulmamıştı, birkaç konu birden denenirken çıktı. O yüzden **keşif** sayılır, kesin bulgu değil; ayrı bir sınamayla doğrulanmalı.
 - **Mekke içinde** gelenek listeleri belirgin bir değişim göstermiyor (+0,17), metne bakan listeler gösteriyor. Aradaki fark, uzun ayetli surelerin hem geç sayılmasından hem topluluk konularını daha çok işlemesinden gelebilir. Şimdilik "Mekke yılları boyunca Mûsâ değişti" denemez.
@@ -523,6 +525,43 @@ Mekke'de 9 bölüm karşı çıkanlara, 4 bölüm Peygamber'e, 2 bölüm Kitap e
 3. **Kendi denediğimiz bağ açıkça işaretlenir.** Tevbe 70 ile Tebük yolundaki Hicr geçişi arasında kaynak bulunamadı. Dayanak `yorum`, sonuç `gosterilemedi` yazıldı.
 4. **Safâ rivayeti sağlam, sure tarihi geniş.** Bu yüzden İsrâ 59'un olay bağı ayakta ama güveni orta. Derveze'nin itirazı karşı tanık olarak duruyor.
 5. **Hûd 7:74 tek başına zayıf:** Ayet için muhatap belirten bir tefsir görülmedi, bağ içinde geçtiği kıssaya dayanıyor (düşük).
+
+### İshak, Ya'kûb, Hârûn ve İsmâil'in 52 bölümünde sonuç
+
+| | İshak | Ya'kûb | Hârûn | İsmâil |
+|---|---|---|---|---|
+| Bağ | 34 | 40 | 38 | 29 |
+| Muhatap bağı | 27, hepsi ayakta | 26, 25'i ayakta | 31, hepsi ayakta | 19, hepsi ayakta |
+| Bölümün en güçlü muhatabı | 9 ayette açık, 5 orta | 10 ayette açık, 4 orta | 7 ayette açık, 7 orta | 6 ayette açık, 3 orta, 1 düşük |
+| Dönem ya da olay bağı | 7: 4 ayakta, 2 gösterilemedi, 1 çürüdü | 14: 7 ayakta, 6 gösterilemedi, 1 çürüdü | 7: 2 ayakta, 2 gösterilemedi, 3 çürüdü | 10: 6 ayakta, 3 gösterilemedi, 1 çürüdü |
+
+1. **Aynı ayet iki hüküm almaz.** Ayet başka bir peygamberin altında işlendiyse hüküm oradan okunup taşınır (`soy_ortak.py`). Metin ve tanıklar peygambere göre değişebilir, sonuç ve güven değişmez.
+2. **Ayetten sonraki olay iniş sebebi olamaz.** Necranlıların sorusu ve Peygamber'in Ali için duası ayetin sözünü zaten bilir. Bu iki bağ `curudu` yazıldı.
+3. **Bir dizinin tümü için söylenen söz**, dizideki her elçi için kanıttır ama ayrı kanıt sayılmaz. Enbiyâ 72-90 bu yüzden en çok "orta"dır.
+
+### Kalan 17 peygamber ve topluluğun 63 bölümünde sonuç
+
+| | Bağ | Muhatap bağı | En güçlü muhatap | Dönem ya da olay bağı |
+|---|---|---|---|---|
+| Dâvûd (11) | 25 | 20 | 3 ayette açık, 8 orta | 5: 2 ayakta, 3 gösterilemedi |
+| Süleymân (8) | 19 | 14 | 2 ayette açık, 6 orta | 5: 2 ayakta, 2 gösterilemedi, 1 çürüdü |
+| Yûnus (6) | 15 | 10 | 3 ayette açık, 3 orta | 5: 1 ayakta, 3 gösterilemedi, 1 çürüdü |
+| Adsız elçiler (9) | 23 | 15 | 3 ayette açık, 6 orta | 8: 4 ayakta, 3 gösterilemedi, 1 çürüdü |
+| Öteki on üç (29) | 78 | 56, biri çürüdü | 14 ayette açık, 13 orta, 2 düşük | 22: 7 ayakta, 13 gösterilemedi, 2 çürüdü |
+
+1. **Üç yeni olay:** `O-minber-sorulari` (Mâide 101, Buhârî ile Müslim), `O-hac-sorusu`, `O-sad-annesi`. Hiçbirinin yılı bilinmiyor; aralık bütün Medine ya da Mekke yıllarıdır.
+2. **Sahih rivayet de iki ayete birden söylenebilir.** Sa'd'ın annesi hem Lokmân 15 hem Ankebût 8 için anlatılır. Bu durumda olay bağının güveni düşük kalır.
+3. **Soru ayette, soran değil.** Kehf 83 "Sana soruyorlar" der. Bu, muhatap bağını güçlendirir ama rivayetteki olayı kanıtlamaz; zincir ayrıca sınanır.
+4. **"Hakkında" sözü çoğu zaman benzetmedir.** Ümeyye b. Ebü's-Salt sözü sahabiye kadar sahihtir, İbn Kesîr yine de onu benzetme sayar.
+5. **Süleymân için karşı görüş var.** İbn Âşûr onun durumunu Peygamber'inkine benzetmez. Muhatap bağı ayakta, itiraz karşı tanık olarak duruyor.
+
+### 439 bölümün yan yana sonucu
+
+`karsilastir.py` örtüşen bölümleri birleştirir, çünkü aynı ayet yedi peygamberin altında olabilir. 439 bölümden 272 ayrı yer çıkar (191 Mekke, 74 Medine, 7 tartışmalı). Bir dönem ya da olay iddiası aynı yerde birkaç peygamber için sınandıysa bir kez sayılır, en güçlü sonucu alınır.
+
+- **Muhatap:** Mekke'de karşı çıkanlar %89, Peygamber %61, müminler %16, Kitap ehli %6. Medine'de Kitap ehli %69, müminler %45, Peygamber %23, karşı çıkanlar %20.
+- **Dönem ve olay:** Mekke'de 111 ayrı iddianın 20'si, Medine'de 103 iddianın 62'si ayakta. Ayakta kalanlardan orta güvenli olan Mekke'de 10, Medine'de 45. Yüksek güvenli olan yok.
+- **Okurken dikkat:** Medine'deki yüksek oranın bir nedeni, koşulların daha belirli olmasıdır (kiminle tartışıldığı ayette yazar). Bir nedeni de "Yahudilerle tartışma" gibi geniş koşulların kolay tutmasıdır; 62 bağın 21'i odur. Oran, Medine'deki kıssaların tek tek olaylara bağlandığını göstermez: yalnız olaylar sayılınca Medine'de 64 iddianın 28'i, Mekke'de 75 iddianın 10'u ayakta.
 
 ### Açık kalan üç soru
 
