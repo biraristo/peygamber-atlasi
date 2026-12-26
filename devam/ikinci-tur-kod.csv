@@ -1,0 +1,121 @@
+pasaj_id,tur,kod_id,ilk,kod,not,karar
+006-002-002-adem,muhatap,,karsi-cikanlar,karsi-cikanlar,,
+050-013-013-lut,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar,,
+061-014-014-isa,muhatap,,muminler,muminler,,
+004-163-165-ibrahim,muhatap,,peygamber+ehl-i-kitap,ehl-i-kitap,,ilk hüküm kaldı: peygamber
+022-042-044-salih,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar,,
+014-009-017-nuh,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar,,
+033-007-008-ibrahim,muhatap,,peygamber,peygamber,,
+050-012-014-adsiz,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar,,
+021-085-086-idris,muhatap,,peygamber,peygamber+karsi-cikanlar+muminler,,eklendi: karsi-cikanlar+muminler
+003-084-084-isa,muhatap,,ehl-i-kitap,ehl-i-kitap,,
+006-155-157-musa,muhatap,,karsi-cikanlar,karsi-cikanlar,,
+004-153-155-musa,muhatap,,peygamber+ehl-i-kitap,peygamber+ehl-i-kitap,,
+019-058-059-yakub,muhatap,,karsi-cikanlar+ehl-i-kitap,karsi-cikanlar+ehl-i-kitap,,
+040-031-031-hud,muhatap,,karsi-cikanlar,karsi-cikanlar,,
+002-253-253-isa,muhatap,,peygamber+muminler+ehl-i-kitap,peygamber+muminler+ehl-i-kitap,,
+040-023-046-musa,muhatap,,peygamber+karsi-cikanlar+muminler,peygamber+karsi-cikanlar+muminler,,
+025-038-039-hud,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar,,
+021-087-088-yunus,muhatap,,peygamber+muminler,peygamber+karsi-cikanlar+muminler,,eklendi: karsi-cikanlar
+061-006-006-isa,muhatap,,peygamber+karsi-cikanlar+ehl-i-kitap,peygamber+karsi-cikanlar+muminler+ehl-i-kitap,,eklendi: muminler
+022-078-078-ibrahim,muhatap,,karsi-cikanlar+muminler,karsi-cikanlar+muminler,,
+002-102-102-suleyman,muhatap,,ehl-i-kitap,ehl-i-kitap,,
+021-098-103-isa,muhatap,,karsi-cikanlar,karsi-cikanlar,,
+048-029-029-musa,muhatap,,muminler,muminler,,
+038-012-015-musa,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar,,
+004-163-165-davud,muhatap,,peygamber+ehl-i-kitap,ehl-i-kitap,,ilk hüküm kaldı: peygamber
+037-123-132-ilyas,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar+muminler,,eklendi: muminler
+006-084-090-ilyas,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar+muminler,,eklendi: muminler
+003-093-093-musa,muhatap,,ehl-i-kitap,ehl-i-kitap,,
+028-047-051-musa,muhatap,,karsi-cikanlar,karsi-cikanlar,,
+037-075-082-nuh,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar,,
+006-084-090-musa,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar,,
+034-010-013-davud,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar,,
+033-069-069-musa,muhatap,,muminler,muminler,,
+034-012-014-suleyman,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar,,
+033-007-008-nuh,muhatap,,peygamber,peygamber,,
+005-020-026-musa,muhatap,,peygamber+muminler+ehl-i-kitap,peygamber+ehl-i-kitap,,ilk hüküm kaldı: muminler
+038-048-048-ismail,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar,,
+004-163-165-ishak,muhatap,,peygamber+ehl-i-kitap,ehl-i-kitap,,ilk hüküm kaldı: peygamber
+007-080-084-lut,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar+muminler,,eklendi: muminler
+005-078-079-isa,muhatap,,ehl-i-kitap,ehl-i-kitap,,
+003-084-084-ibrahim,muhatap,,ehl-i-kitap,ehl-i-kitap,,
+053-051-051-salih,muhatap,,karsi-cikanlar,karsi-cikanlar,,
+011-110-110-musa,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar,,
+007-074-074-hud,muhatap,,karsi-cikanlar,karsi-cikanlar,,
+002-108-108-musa,muhatap,,muminler,muminler,,
+002-092-093-musa,muhatap,,ehl-i-kitap,ehl-i-kitap,,
+002-049-074-musa,muhatap,,peygamber+karsi-cikanlar+muminler+ehl-i-kitap,peygamber+karsi-cikanlar+ehl-i-kitap,,ilk hüküm kaldı: muminler
+038-012-015-salih,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar,,
+007-031-032-adem,muhatap,,karsi-cikanlar,karsi-cikanlar,,
+004-163-165-harun,muhatap,,peygamber+ehl-i-kitap,ehl-i-kitap,,ilk hüküm kaldı: peygamber
+009-070-070-lut,muhatap,,munafiklar,karsi-cikanlar+munafiklar,,eklendi: karsi-cikanlar
+007-111-151-harun,muhatap,,karsi-cikanlar+muminler,peygamber+karsi-cikanlar+muminler,,eklendi: peygamber
+002-135-141-ishak,muhatap,,ehl-i-kitap,karsi-cikanlar+ehl-i-kitap,,eklendi: karsi-cikanlar
+022-043-044-lut,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar,,
+009-111-111-isa,muhatap,,muminler,muminler,,
+076-001-002-adem,muhatap,,karsi-cikanlar,karsi-cikanlar,,
+053-037-049-ibrahim,muhatap,,karsi-cikanlar,karsi-cikanlar,,
+005-110-120-isa,muhatap,,peygamber+ehl-i-kitap,peygamber+muminler+ehl-i-kitap,,eklendi: muminler
+053-036-049-musa,muhatap,,karsi-cikanlar,karsi-cikanlar,,
+004-047-047-musa,muhatap,,ehl-i-kitap,ehl-i-kitap,,
+037-011-011-adem,muhatap,,karsi-cikanlar,karsi-cikanlar,,
+031-012-019-lokman,muhatap,,karsi-cikanlar,karsi-cikanlar,,
+002-133-133-ishak,muhatap,,ehl-i-kitap,karsi-cikanlar+ehl-i-kitap,,eklendi: karsi-cikanlar
+029-036-037-suayb,muhatap,,karsi-cikanlar+muminler,peygamber+karsi-cikanlar+muminler,,eklendi: peygamber
+037-114-122-musa,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar+muminler,,eklendi: muminler
+061-014-014-isa,olay,BG-isa-0093,ayakta,ayakta,,
+061-014-014-isa,donem,BG-isa-0094,ayakta,ayakta,,
+061-014-014-isa,olay,BG-isa-0095,gosterilemedi,gosterilemedi,,
+004-163-165-ibrahim,olay,BG-ibrahim-0037,ayakta,gosterilemedi,,İlk hüküm kaldı (düşük): zincirin tartışmalı olduğu kâğıtta görünmüyordu
+022-042-044-salih,donem,BG-salih-0023,ayakta,ayakta,,
+014-009-017-nuh,olay,BG-nuh-0028,gosterilemedi,gosterilemedi,,
+033-007-008-ibrahim,donem,BG-ibrahim-0089,gosterilemedi,gosterilemedi,,
+021-085-086-idris,olay,BG-idris-0005,gosterilemedi,gosterilemedi,,
+004-153-155-musa,donem,BG-musa-0056,ayakta,ayakta,,
+019-058-059-yakub,olay,BG-yakub-0034,gosterilemedi,gosterilemedi,,
+040-023-046-musa,olay,BG-musa-0163,gosterilemedi,gosterilemedi,,
+021-087-088-yunus,olay,BG-yunus-0010,gosterilemedi,gosterilemedi,,
+061-006-006-isa,olay,BG-isa-0091,ayakta,ayakta,,
+002-102-102-suleyman,donem,BG-suleyman-0002,ayakta,ayakta,,
+002-102-102-suleyman,olay,BG-suleyman-0003,gosterilemedi,gosterilemedi,,
+021-098-103-isa,olay,BG-isa-0070,ayakta,gosterilemedi,,İlk hüküm kaldı (düşük): bir yolu hasen sayılıyor
+048-029-029-musa,olay,BG-musa-0184,ayakta,ayakta,,
+004-163-165-davud,olay,BG-davud-0006,ayakta,gosterilemedi,,İlk hüküm kaldı (düşük): zincirin tartışmalı olduğu kâğıtta görünmüyordu
+003-093-093-musa,donem,BG-musa-0049,ayakta,ayakta,,
+028-047-051-musa,olay,BG-musa-0145,gosterilemedi,gosterilemedi,,
+033-069-069-musa,donem,BG-musa-0153,ayakta,ayakta,,
+033-069-069-musa,olay,BG-musa-0154,ayakta,ayakta,,
+033-007-008-nuh,donem,BG-nuh-0056,gosterilemedi,gosterilemedi,,
+004-163-165-ishak,olay,BG-ishak-0011,ayakta,gosterilemedi,,İlk hüküm kaldı (düşük): zincirin tartışmalı olduğu kâğıtta görünmüyordu
+007-080-084-lut,donem,BG-lut-0005,gosterilemedi,gosterilemedi,,
+002-108-108-musa,olay,BG-musa-0029,gosterilemedi,curudu,"Medine suresi, istek Mekke'den","İlk hüküm kaldı: Mücâhid'e kadar zincir sahih, aksini gösteren kanıt yok"
+002-108-108-musa,olay,BG-musa-0223,gosterilemedi,gosterilemedi,,
+002-108-108-musa,olay,BG-musa-0224,gosterilemedi,gosterilemedi,,
+002-092-093-musa,donem,BG-musa-0026,ayakta,ayakta,,
+002-049-074-musa,donem,BG-musa-0019,ayakta,ayakta,,
+038-012-015-salih,olay,BG-salih-0035,gosterilemedi,gosterilemedi,,
+007-031-032-adem,donem,BG-adem-0024,ayakta,ayakta,,
+004-163-165-harun,olay,BG-harun-0005,ayakta,gosterilemedi,,İlk hüküm kaldı (düşük): zincirin tartışmalı olduğu kâğıtta görünmüyordu
+009-070-070-lut,donem,BG-lut-0007,ayakta,ayakta,,
+007-111-151-harun,donem,BG-harun-0010,curudu,curudu,"Bölüm Mekke'de indi, Medenî sayılan 163-172 bölümün dışında",
+002-135-141-ishak,donem,BG-ishak-0005,ayakta,ayakta,,
+002-135-141-ishak,olay,BG-ishak-0006,curudu,gosterilemedi,,İlk hüküm kaldı: sayılan kişiler aynı yılda bir araya gelemez
+002-135-141-ishak,olay,BG-ishak-0007,ayakta,gosterilemedi,,İlk hüküm kaldı (düşük): zincirin tartışmalı olduğu kâğıtta görünmüyordu
+022-043-044-lut,donem,BG-lut-0026,ayakta,ayakta,,
+009-111-111-isa,olay,BG-isa-0057,curudu,gosterilemedi,,İlk hüküm kaldı: sure sekiz yıl sonradır
+009-111-111-isa,olay,BG-isa-0058,ayakta,ayakta,,
+076-001-002-adem,olay,BG-adem-0070,gosterilemedi,curudu,"Olay Medine'de geçer, liste soylarının çoğu sureyi Mekke'ye koyar",İlk hüküm kaldı: surenin şehri tartışmalı
+053-037-049-ibrahim,olay,BG-ibrahim-0102,gosterilemedi,gosterilemedi,,
+005-110-120-isa,donem,BG-isa-0048,gosterilemedi,ayakta,Yalnız Derveze; surenin çevresi destekler,"İlk hüküm kaldı: vesile kıssanın yinelenmesinden çıkarılmış, bu döngüdür"
+053-036-049-musa,olay,BG-musa-0005,gosterilemedi,gosterilemedi,,
+004-047-047-musa,donem,BG-musa-0053,ayakta,ayakta,,
+004-047-047-musa,olay,BG-musa-0220,ayakta,gosterilemedi,,İlk hüküm kaldı (düşük): zincirin tartışmalı olduğu kâğıtta görünmüyordu
+037-011-011-adem,olay,BG-adem-0054,gosterilemedi,gosterilemedi,,
+031-012-019-lokman,olay,BG-lokman-0003,ayakta,ayakta,Sa'd'ın sözü sahih kaynakta; İbn Âşûr karşı,
+031-012-019-lokman,olay,BG-lokman-0004,gosterilemedi,gosterilemedi,,
+031-012-019-lokman,olay,BG-lokman-0005,gosterilemedi,gosterilemedi,,
+002-133-133-ishak,donem,BG-ishak-0002,ayakta,ayakta,,
+002-133-133-ishak,olay,BG-ishak-0003,gosterilemedi,gosterilemedi,,
+029-036-037-suayb,donem,BG-suayb-0019,gosterilemedi,ayakta,,İlk hüküm kaldı: işkence yıllarını ayıran bir söz yok
+037-114-122-musa,donem,BG-musa-0157,gosterilemedi,gosterilemedi,,

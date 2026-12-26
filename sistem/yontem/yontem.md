@@ -559,9 +559,35 @@ Mekke'de 9 bölüm karşı çıkanlara, 4 bölüm Peygamber'e, 2 bölüm Kitap e
 
 `karsilastir.py` örtüşen bölümleri birleştirir, çünkü aynı ayet yedi peygamberin altında olabilir. 439 bölümden 272 ayrı yer çıkar (191 Mekke, 74 Medine, 7 tartışmalı). Bir dönem ya da olay iddiası aynı yerde birkaç peygamber için sınandıysa bir kez sayılır, en güçlü sonucu alınır.
 
-- **Muhatap:** Mekke'de karşı çıkanlar %89, Peygamber %61, müminler %16, Kitap ehli %6. Medine'de Kitap ehli %69, müminler %45, Peygamber %23, karşı çıkanlar %20.
-- **Dönem ve olay:** Mekke'de 111 ayrı iddianın 20'si, Medine'de 103 iddianın 62'si ayakta. Ayakta kalanlardan orta güvenli olan Mekke'de 10, Medine'de 45. Yüksek güvenli olan yok.
-- **Okurken dikkat:** Medine'deki yüksek oranın bir nedeni, koşulların daha belirli olmasıdır (kiminle tartışıldığı ayette yazar). Bir nedeni de "Yahudilerle tartışma" gibi geniş koşulların kolay tutmasıdır; 62 bağın 21'i odur. Oran, Medine'deki kıssaların tek tek olaylara bağlandığını göstermez: yalnız olaylar sayılınca Medine'de 64 iddianın 28'i, Mekke'de 75 iddianın 10'u ayakta.
+- **Muhatap:** Mekke'de karşı çıkanlar %93, Peygamber %63, müminler %32, Kitap ehli %11. Medine'de Kitap ehli %69, müminler %47, Peygamber %27, karşı çıkanlar %23. İkinci turdan önce müminlerin Mekke'deki payı %16 görünüyordu; aşağıya bak.
+- **Dönem ve olay:** Mekke'de 116 ayrı iddianın 20'si, Medine'de 103 iddianın 62'si ayakta. Ayakta kalanlardan orta güvenli olan Mekke'de 10, Medine'de 45. Yüksek güvenli olan yok.
+- **Okurken dikkat:** Medine'deki yüksek oranın bir nedeni, koşulların daha belirli olmasıdır (kiminle tartışıldığı ayette yazar). Bir nedeni de "Yahudilerle tartışma" gibi geniş koşulların kolay tutmasıdır; 62 bağın 21'i odur. Oran, Medine'deki kıssaların tek tek olaylara bağlandığını göstermez: yalnız olaylar sayılınca Medine'de 64 iddianın 28'i, Mekke'de 78 iddianın 10'u ayakta.
+
+### İkinci tur: aynı bölümler yeniden yargılandı
+
+**Nasıl yapıldı?** `ikinci_tur.py sec` sabit bir tohumla 45 bölüm seçti, buna dönem ya da olay iddiası taşıyanlardan 20 bölüm ekledi. Turdan hemen önce sonucu görülmüş 58 bölüm (`ek_liste.py`) çekilişe girmedi. `goster` komutu ayeti, çevresini, tanıkları ve sınanan iddiayı verir; ilk hükmü, güveni ve gerekçeyi vermez. Örneklem `devam/ikinci-tur-orneklem.csv`, iki turun hükümleri ve verilen kararlar `devam/ikinci-tur-kod.csv` içindedir. Hesap: `ikinci_tur.py olc`.
+
+| | Ölçülen | Uyuşma | Kappa |
+|---|---|---|---|
+| Peygamber | 45 bölüm | 0,93 | 0,86 |
+| Karşı çıkanlar | 45 | 0,96 | 0,91 |
+| Müminler | 45 | 0,87 | 0,64 |
+| Kitap ehli | 45 | 1,00 | 1,00 |
+| Dönem ve olay | 55 iddia | 0,76 | 0,57 |
+
+Aynı ayetler birkaç peygamberde durduğu için bir kez sayılınca (37 yer, 50 iddia) kappa sırasıyla 0,95, 0,89, 0,59, 1,00 ve 0,64 olur. **Müminler ile dönem-olay, 0,60 sınırının çevresindedir;** ikisi de güvenle kullanılacak kadar oturmuş sayılmaz.
+
+**Farklar nereden geldi?**
+
+1. **Müminler ilk turda eksikti.** Özellikle Derveze'nin "Peygamber'i ve müminleri teselli" sözü çoğu yerde yalnız Peygamber'e yazılmıştı. `muhatap_tara.py` bütün tanıkları bu gözle taradı; `ikinci_tur_ek.py` eksik muhatap bağlarını ekledi. Tek müfessire dayananlar "düşük" yazıldı.
+2. **Tartışmalı zincir.** Altı iddiada ikinci tur "gösterilemedi" dedi, çünkü kâğıtta zincirin hükmü yoktu. Kural değişmedi: bu zincire dayanan olay bağı "düşük" kalır. Bu tek zincir bağ tablosunda yirmiden çok satır taşır; zincir düşerse hepsi birlikte düşer.
+3. **"Gösterilemedi" ile "çürüdü" arasındaki sınır.** Dört iddia bu yüzden ayrıldı. İlk hüküm kaldı.
+4. **İtirazın ağırlığı.** Enbiyâ 101'de İbnü'z-Zibârâ rivayetini ikinci tur tutmaz saydı, ilk tur düşük güvenle tuttu. Bir yolu hasen sayıldığı için ilk hüküm kaldı.
+5. **Zayıf dönem bağına gevşek davranma.** İkinci tur iki yerde (Mâide 110-120, Ankebût 36-37) surenin havasına bakıp "ayakta" dedi. İlk turun itirazı haklıydı: biri döngüsel, öteki dönemi ayırt etmiyor.
+
+**Sınır:** İki turu da aynı model yaptı. İddianın metni ikinci turda da görünüyordu; müfessirlerin sözleri de ilk turda seçilmişti. Yani ölçülen, kanıtın yeniden okunması değil, aynı kanıttan aynı hükmün çıkıp çıkmadığıdır.
+
+**Yayınlardan ve komşu rivayetlerden gelen kanıtlar** `ek_tanik.py` ile eklendi: 69 tanık var olan bağlara girdi, altı yeni bağ yazıldı. Hiçbir düşük bağ bu yüzden yükselmedi. Yeni dönem ve olay iddialarının hepsi (Bizans ile Sâsânî savaşı üzerinden üç okuma, Neml 56'daki kovma tehdidi, Yûsuf 9 ile Habeşistan) gösterilemedi.
 
 ### Açık kalan üç soru
 
@@ -598,7 +624,7 @@ Bunlar doğadan gelmez, karar vermek için seçilmiştir. Değiştirilirse sonu�
 ## 12. Bilinen zayıflıklar
 
 - **Kodlayan ve sınayan Claude'dur.** İki ayrı tur bile aynı modelin alışkanlıklarını paylaşır. Yukarıdaki 0,94 gibi oranlar bu yüzden iki ayrı insanın uyuşması gibi okunmamalıdır. Uzman örneklemi bunun için gereklidir.
-- **Bağların çoğunda ikinci göz yok.** Mûsâ'nın 227, İbrâhim'in 110, Nûh'un 85, Yûsuf'un 17, Îsâ'nın 99, Âdem'in 73, Lût'un 56, Sâlih'in 53, Hûd'un 40, Şuayb'ın 24 bağı bir kez yazıldı ve bir kez denetlendi. Ayet işaretlerinde olduğu gibi ikinci bir tur yapılmalı.
+- **Bağların çoğunda ikinci göz yok.** İkinci tur yalnız 65 bölümde yapıldı. Kalan 374 bölümün bağları bir kez yargılandı ve denetlendi.
 - **"Bulunamadı" çoğu yerde "taramada görülmedi" demektir.** Arama tablosundaki 4145 "bulunamadı" kaydının 3900'den çoğunda bölümün tamamı okunmadı. Bağlardaki "yalnız şu müfessir söyler" sözü de bu sınır içinde okunmalı. Ahzâb 69'da olduğu gibi, özgün metne bakınca yeni tanık çıkabilir. Bir bağın hükmü böyle bir kayda dayanacaksa önce metin baştan sona okunur.
 - **Yeni bulunan tanıkların yalnız cümlesi okundu.** Sure başı ve sonu taraması, amaç bildiren sözcüklerle yapıldı. Başka sözle kurulan bağlar gözden kaçmış olabilir.
 - **Tam körlük yok.** Kodlayan surelerin yaygın tarihini zaten bilir.
