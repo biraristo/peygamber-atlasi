@@ -21,6 +21,15 @@ Yöntemi ve veri altyapısını kurar, kıssaların kime söylendiğini (bağlar
    - Proje sahibi, bu konuyu daha önce tartışan kitap, makale ve sitelerden sonuç çıkarılmasını istedi. Her peygamberde önce araştırmacıların vardığı sonuçları topla, sonra kendi sınamamızla karşılaştır (proje dosyası, 8. bölümdeki tablo).
    - Corpus Coranicum'un Nûh yorumu bağlara henüz katılmadı. Metinler `kaynak-taramasi/corpus-coranicum/sNNN.txt`, tanıklar `taniklar.yayin.csv` içinde (`corpus-coranicum-yorum`), açıklamalar `kaynak-taramasi/iddialar.csv` içinde. Yorum bağı olaya değil koşula kurar; sure sırası kısmen kıssalara dayandığı için bağımsız tarih kanıtı sayılmaz.
    - Yayın kolunun yeni notları (1 numaralı PR, `taniklar.yayin.csv` T-yayin-0119 ve sonrası) bağlara katılacak. Nûh: 17:3, 21:76-77, 25:37 ve 19:58. Yûsuf: 12:44'teki "karışık düşler" sözü, 21:5'te vahye yöneltilen aynı suçlamaya bakıyor olabilir (yorum "belki" der). Bizans ile Sâsânî savaşı okumaları (17:2-8, 18:83-98, 27:15-44) tek kaynak sayılır.
+   - Komşu rivayetlerin bağlara katılması: 3 numaralı PR birleşince yapılacak, çünkü T-komsu numaraları orada. Veri kolunun önerileri, henüz sınanmadı:
+     - BG-musa-0062: T-komsu-0060 ekle, güven düşük kalsın; rakip 0062.
+     - BG-nuh-0021 ve 0049: 0094, 0095 (17:73 için; Nûh'u anmaz, sonucu değiştirmez).
+     - BG-musa-0051 (3:187): 0028, 0029; rakip 0030, 0031.
+     - BG-ibrahim-0009, BG-musa-0034: 0007, 0011 (2:142 içindir, 135'in sebebi değildir).
+     - BG-ibrahim-0034: 0032 destek, 0033 farklı görüş. BG-ibrahim-0059: 0086 karşı. BG-ibrahim-0105: 0134, 0135.
+     - BG-musa-0180: 0127 karşı. 28:51: 0100, 0101 (Medine'yi düşündürür, sure tarihiyle çatışır).
+     - 9:30-31'in önündeki 28-29 için tarih tanıkları: 0080-0083 (Îsâ yazılırken bak).
+     - Sonra `resim.py nuh ibrahim musa` çalıştır.
    - Yûsuf'ta bakılmayanlar: fetihte 12:92'nin okunduğu rivayetin sıhhat hükmü (R-sistem-0019) ve Ali Akbar'ın 2022 tarihli Yûsuf makalesinin bağlara katılması.
 2. Mûsâ'da tek müfessire dayanan bağların tefsir metnini baştan sona oku (gerekçesinde "yalnız" geçenler).
 3. Derveze'nin ve yayın kolunun yeni tanıklarını bağlara kat. Mûsâ'nın 93 bölümünün hepsinde Derveze artık kayıtlı; ilk 64'ü işlendi.
