@@ -1,0 +1,140 @@
+@iseyenbedevi|Mescide işeyen bedevî|Medine dönemi, yılı bilinmiyor|belirsiz|Mescid-i Nebevî|suffe|coklu
+A Bir bedevî mescidin içinde işemeye başladı. Oradakiler üzerine yürüdü, Peygamber onları durdurdu.
+D “Bırakın, üzerine bir kova su dökün. Siz zorlaştırmak için değil, kolaylaştırmak için gönderildiniz” dedi. Adama da mescitlerin Allah'ı anmak, namaz ve Kur'an için olduğunu anlattı.
+H Buhârî 6128|bukhari:6128|Olay ve “kolaylaştırın” sözü.
+H Müslim 285|muslim:285|Bedevîye söylenen sözler.
+@cibril|Cibrîl'in iman ve İslam'ı sorması|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|iseyenbedevi|coklu
+A Peygamber insanlarla otururken biri geldi. İmanın, İslam'ın ve ihsanın ne olduğunu, kıyametin zamanını sordu.
+D İhsan için “Allah'ı görüyormuş gibi kulluk etmendir. Sen onu görmesen de o seni görür” cevabını aldı. Kıyamet için “Sorulan, sorandan çok bilmiyor” denildi. Adam gidince Peygamber onun insanlara dinlerini öğretmek için gelen Cebrâil olduğunu söyledi.
+H Buhârî 50|bukhari:50|Ebû Hüreyre'nin anlatımı.
+H Buhârî 4777|bukhari:4777|Aynı olay.
+V 31:34|Rivayette Peygamber kıyametin zamanı için bu ayeti okur.
+@ibnsayyad|İbn Sayyâd'la konuşma|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|cibril|coklu
+A Peygamber, Ömer ve birkaç kişiyle, garip sözleri duyulan İbn Sayyâd'ın yanına gitti. Çocuk arkadaşlarıyla oynuyordu.
+D “Benim Allah'ın elçisi olduğuma tanıklık eder misin?” diye sordu. Çocuk aynı soruyu ona sordu. Peygamber “Ben Allah'a ve elçilerine inandım” dedi ve ne gördüğünü sordu. “Bana doğru da yalan da geliyor” dedi.
+P İbn Sayyâd; Hz. Ömer
+H Buhârî 1354|bukhari:1354|İbn Ömer'in anlatımı.
+H Müslim 2930|muslim:2930|Aynı olay.
+@gecekorku|Medine'de gece korkusu|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|ibnsayyad|coklu
+A Medineliler bir gece büyük bir sesle korktu. Sese doğru gidenler Peygamber'i oradan dönerken buldu.
+D Ebû Talha'nın eyersiz atına binmiş, kılıcını boynuna asmıştı. “Korkmayın” dedi. At için de “Deniz gibi akıyor” dedi.
+P Ebû Talha
+H Buhârî 2908|bukhari:2908|Enes'in anlatımı.
+H Müslim 2307|muslim:2307|Aynı olay.
+@supurenkadin|Mescidi süpüren kişinin kabri|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|gecekorku|tek
+A Mescidi süpüren siyahi biri öldü. Peygamber onu göremeyince sordu, öldüğünü söylediler.
+D “Bana haber verseydiniz ya, kabrini gösterin” dedi. Gidip kabrinin başında cenaze namazını kıldı. Ravi bu kişinin kadın mı erkek mi olduğunda duraksar.
+H Buhârî 458|bukhari:458|Ebû Hüreyre'nin anlatımı.
+@yahudigenc|Hasta Yahudi genci ziyaret|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|supurenkadin|tek
+A Peygamber'e hizmet eden Yahudi bir genç hastalandı. Peygamber ziyaretine gidip başucuna oturdu.
+D Onu İslam'a çağırdı. Genç babasına baktı, babası “Ebü'l-Kāsım'ı dinle” dedi. Genç müslüman oldu. Peygamber “Onu ateşten kurtaran Allah'a hamdolsun” diyerek çıktı.
+H Buhârî 1356|bukhari:1356|Enes'in anlatımı.
+@mizrakoyunu|Bayramda şarkı ve mızrak oyunu|Medine dönemi, yılı bilinmiyor|belirsiz|Mescid-i Nebevî|yahudigenc|coklu
+A Bir bayram günü iki kız Âişe'nin yanında Buâs savaşını anlatan şarkılar söyledi. Ebû Bekir kızınca Peygamber “Bırak onları” dedi.
+D Aynı gün Habeşliler mescitte kalkan ve mızraklarla oynadı. Peygamber örtüsüyle Âişe'yi gizleyip oyunu seyrettirdi.
+P Hz. Âişe; Hz. Ebû Bekir
+H Buhârî 949|bukhari:949|Şarkı ve oyun aynı bayramda anlatılır.
+H Buhârî 454|bukhari:454|Mescitteki oyun.
+@maiz|Mâiz'in itirafı|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|mizrakoyunu|tek
+A Mâiz b. Mâlik gelip “Beni arındır” dedi. Peygamber üç kez “Dön, Allah'tan bağışlanma dile” diyerek geri çevirdi.
+D Dördüncüde neden arınmak istediğini sordu, zina ettiğini söyledi. Peygamber aklının yerinde olup olmadığını ve içkili olup olmadığını araştırttı. Mâiz ısrar edince recm cezası uygulandı. Ardından insanlara onun için bağışlanma dilemelerini söyledi.
+P Mâiz b. Mâlik
+H Müslim 1695|muslim:1695|Büreyde'nin anlatımı.
+@gamidli|Gāmidli kadının tövbesi|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|maiz|coklu
+A Gāmid'den hamile bir kadın zina ettiğini söyleyip arınmak istedi. Peygamber onu doğuma kadar geri gönderdi.
+D Bir rivayette çocuk sütten kesilene kadar da bekletildi. Ceza uygulandıktan sonra Peygamber namazını kıldı ve “Öyle bir tövbe etti ki Medine'den yetmiş kişiye paylaştırılsa yeterdi” dedi. Buna benzer Cüheyneli kadın anlatımı aynı olay olabilir.
+P Hâlid b. Velîd; Hz. Ömer
+H Müslim 1695|muslim:1695|Gāmidli kadın.
+H Müslim 1696|muslim:1696|Cüheyneli kadın ve “yetmiş kişi” sözü.
+@asilama|Hurma aşılama|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|gamidli|coklu
+A Peygamber hurma aşılayanları görünce “Bunun işe yarayacağını sanmıyorum” dedi. Onlar da bıraktı.
+D O yıl hurma kötü oldu. Bunu öğrenince “Ben yalnızca bir tahminde bulundum. İşe yarıyorsa yapsınlar” dedi. Başka bir anlatımda “Dünya işinizi siz daha iyi bilirsiniz” der.
+P Talha b. Ubeydullah
+H Müslim 2361|muslim:2361|Talha'nın anlatımı.
+H Müslim 2363|muslim:2363|Ürünün kötü olması ve “dünya işiniz” sözü.
+@zulyedeyn|Zülyedeyn'in sorusu|Medine dönemi, yılı bilinmiyor|belirsiz|Mescid-i Nebevî|asilama|coklu
+A Peygamber dört rekâtlık bir namazda ikinci rekâtta selam verdi. Ebû Bekir ile Ömer bile sormaya çekindi.
+D Elleri uzun olduğu için Zülyedeyn denilen biri “Namaz mı kısaldı, yoksa unuttun mu?” dedi. Peygamber cemaate sordu, doğruladılar. Kalan iki rekâtı kılıp iki secde yaptı.
+P Zülyedeyn; Hz. Ebû Bekir; Hz. Ömer
+H Buhârî 482|bukhari:482|Ayrıntılı anlatım.
+H Buhârî 1227|bukhari:1227|Tamamlanan rekâtlar ve iki secde.
+@berire|Berîre'nin özgürlüğü ve kararı|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|zulyedeyn|coklu
+A Âişe, köle Berîre'yi alıp özgür bıraktı. Berîre artık kocası Mugīs'ten ayrılma hakkına sahipti ve ayrıldı.
+D Mugīs ağlayarak ardından dolaşıyordu. Peygamber “Ona dönsen” dedi. Berîre “Buyuruyor musun?” diye sordu. “Hayır, yalnızca aracı oluyorum” dedi. Berîre “Öyleyse ona ihtiyacım yok” dedi.
+P Berîre; Mugīs; Hz. Âişe; Hz. Abbâs
+H Buhârî 5283|bukhari:5283|Mugīs ve Peygamber'in aracılığı.
+H Müslim 1504|muslim:1504|Âişe'nin satın alması.
+@culeybib|Cüleybîb'in aranması|Medine dönemi, yılı bilinmiyor|belirsiz|Bir sefer dönüşü|berire|tek
+A Bir savaştan sonra Peygamber “Kimi kaybettiniz?” diye sordu. Adlar sayıldı. “Ama ben Cüleybîb'i göremiyorum” dedi.
+D Onu, öldürdüğü yedi kişinin yanında ölü buldular. Peygamber “Bu bendendir, ben de ondanım” dedi, onu kollarında taşıdı ve kabrine koydu.
+P Cüleybîb
+H Müslim 2472|muslim:2472|Hangi sefer olduğu yazılmamış.
+@selmanderda|Selmân'ın Ebü'd-Derdâ'ya öğüdü|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|culeybib|tek
+A Selmân, kardeş ilan edildiği Ebü'd-Derdâ'yı ziyaret etti ve eşini bakımsız gördü. Eşi “Kardeşinin dünyayla işi yok” dedi.
+D Selmân ona orucunu bozdurdu, gece namazını da gecenin sonuna bıraktırdı. “Rabbinin, bedeninin ve ailenin sende hakkı var, her hak sahibine hakkını ver” dedi. Peygamber “Selmân doğru söyledi” dedi.
+P Selmân-ı Fârisî; Ebü'd-Derdâ; Ümmü'd-Derdâ
+H Buhârî 1968|bukhari:1968|Olayın tamamı.
+@zeydsane|Zeyd b. Sa'ne'nin sınaması|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|yahudigenc|zayif
+A Yahudi âlimi Zeyd b. Sa'ne, Peygamber'e vadeli hurma için seksen dinar verdi. Günü gelmeden yakasına yapışıp alacağını istedi.
+D Ömer kızdı. Peygamber “Bana güzel ödememi, ona da güzel istemesini söylemen daha iyiydi” dedi, borcu yirmi sâ' fazlasıyla ödetti. Zeyd, öfke karşısındaki yumuşaklığını sınadığını söyleyip müslüman oldu.
+P Zeyd b. Sa'ne; Hz. Ömer; Abdullah b. Selâm
+K fesevi 1/301|Abdullah b. Selâm'ın torunlarından gelen uzun anlatım.|Tek kanaldan gelir.
+K isabe 2/606|Aynı anlatımın özeti ve onu aktaran kitaplar.|Ayrı bir kök değildir.
+@zekathirsizi|Ebû Hüreyre'nin yakaladığı hırsız|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|selmanderda|tek
+A Ebû Hüreyre ramazan zekâtını beklerken üç gece aynı kişiyi yiyecek çalarken yakaladı. İkisinde acıyıp bıraktı.
+D Peygamber her sabah “Tutsağın ne yaptı?” diye sordu ve döneceğini söyledi. Üçüncüde adam ona yatarken Âyetü'l-kürsî'yi okumasını öğretti. Peygamber “O yalancıdır ama sana doğruyu söyledi. O bir şeytandı” dedi.
+P Ebû Hüreyre
+H Buhârî 2311|bukhari:2311|Ebû Hüreyre'nin anlatımı.
+V 2:255|Olayda okunması öğütlenen ayet budur.
+@ummusuleym|Ümmü Süleym'in ekmeği|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|zekathirsizi|tek
+A Ebû Talha, Peygamber'in sesinden aç olduğunu anladı. Ümmü Süleym birkaç arpa ekmeğini Enes'le gönderdi.
+D Peygamber yanındakilerin hepsini alıp eve geldi. Ekmek ufalandı, üzerine yağ sıkıldı, dua etti. Onar onar içeri alınan yetmiş ya da seksen kişi doydu. Hendek'teki Câbir'in yemeğine benzer ama ayrı anlatılır.
+P Ebû Talha; Ümmü Süleym; Enes b. Mâlik
+H Buhârî 3578|bukhari:3578|Enes'in anlatımı.
+@hanzalemunafik|Hanzale'nin “münafık oldum” demesi|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|ummusuleym|tek
+A Kâtip Hanzale, Peygamber'in yanındaki duygusunu evinde koruyamadığını görünce “Hanzale münafık oldu” dedi.
+D Ebû Bekir “Vallahi bize de aynısı oluyor” dedi. Birlikte Peygamber'e gittiler. Peygamber hep o hâlde kalsalar meleklerin onlarla tokalaşacağını söyledi, “Ama Hanzale, bir saat öyle bir saat böyle” dedi.
+P Hanzale el-Üseydî; Hz. Ebû Bekir
+H Müslim 2750|muslim:2750|Hanzale'nin anlatımı.
+@cessase|Temîm ed-Dârî'nin ada anlatımı|630-632|medine2|Mescid-i Nebevî|dariyyin|tek
+A Peygamber insanları mescitte topladı ve yeni müslüman olan Temîm'in anlattığı deniz yolculuğunu aktardı.
+D Temîm ile otuz kişi bir ay dalgalarla sürüklenmiş, bir adada kendine Cessâse diyen kıllı bir hayvanla ve zincire vurulmuş iri bir adamla karşılaşmış. Peygamber bunun, Deccâl hakkında kendi söylediklerine uyduğunu belirtti.
+P Temîm ed-Dârî; Fâtıma bint Kays
+H Müslim 2942|muslim:2942|Fâtıma bint Kays'ın anlatımı. Aynı hadisin birkaç kolu vardır.
+@sahbere|Tufeyl b. Sahbere'nin rüyası|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|hanzalemunafik|coklu
+A Âişe'nin ana bir kardeşi Tufeyl, rüyasında Yahudi ve Hristiyan gruplarla karşılaştı. Onu bir sözlerinden dolayı eleştirdiler.
+D “‘Allah ve Muhammed ne dilerse’ demeseniz ne iyi olurdunuz” dediler. Rüyasını anlatınca Peygamber bu sözü yasakladı. Bir anlatımda “Yalnız Allah ne dilerse”, ötekinde “Allah ne dilerse, sonra Muhammed ne dilerse deyin” buyurur.
+P Tufeyl b. Sahbere
+K usd 2/460|Ahmed b. Hanbel yoluyla uzun anlatım.
+H İbn Mâce 2118|ibnmajah:2118|Huzeyfe'nin kısa anlatımı rüyayı göreni adsız bırakır. Tufeyl'in adı ikinci yolda geçer.
+@ebuumeyr|Ebû Umeyr'in kuşu|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|ummusuleym|tek
+A Peygamber, Enes'in küçük kardeşiyle şakalaşır, ona kuşunu sorardı.
+D Çocuğa künyesiyle seslenir, “Ebû Umeyr, serçecik ne yaptı?” derdi. Enes bunu, Peygamber'in ev halkıyla ne kadar içli dışlı olduğunu anlatmak için söyler.
+P Ebû Umeyr; Enes b. Mâlik
+H Buhârî 6129|bukhari:6129|Enes'in anlatımı.
+@aksiran|Namazda konuşan Muâviye b. Hakem|Medine dönemi, yılı bilinmiyor|belirsiz|Mescid-i Nebevî|zulyedeyn|tek
+A Muâviye b. Hakem namazda aksıran birine sesli dua etti. Çevresindekiler dizlerine vurup onu susturdu.
+D Namazdan sonra Peygamber onu azarlamadı, namazda insan sözü olmayacağını anlattı. Muâviye “Ondan önce de sonra da ondan iyi öğreten görmedim” der. Kâhinleri ve uğursuzluk inancını da sordu.
+P Muâviye b. Hakem es-Sülemî
+H Müslim 537|muslim:537|Kendi anlatımı.
+@uckisi|Üç kişinin aşırı ibadet kararı|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|selmanderda|tek
+A Üç kişi Peygamber'in ibadetini sordu ve kendileri için az buldu. Biri hep namaz kılmaya, biri hep oruç tutmaya, biri evlenmemeye karar verdi.
+D Peygamber “Allah'tan en çok korkanınız benim. Ama hem oruç tutar hem yerim, hem namaz kılar hem uyurum, evlenirim. Yolumdan yüz çeviren benden değildir” dedi.
+H Buhârî 5063|bukhari:5063|Enes'in anlatımı.
+@mudarli|Yoksul Mudarlılar için yardım|Medine dönemi, yılı bilinmiyor|belirsiz|Mescid-i Nebevî|uckisi|tek
+A Mudar'dan yalın ayak, üstü başı perişan bir topluluk geldi. Peygamber'in yüzü değişti, ezan okutup konuşma yaptı.
+D Herkesi elindekinden vermeye çağırdı: “Yarım hurma bile olsa.” Ensar'dan biri zor taşıdığı bir kese getirdi, ardından yiyecek ve giysiden iki yığın oluştu. Peygamber'in yüzü altın gibi parladı. “Güzel bir yol açan, onu izleyenlerin sevabını da alır” dedi.
+P Bilâl-i Habeşî
+H Müslim 1017|muslim:1017|Cerîr b. Abdullah'ın anlatımı.
+V 4:1|Peygamber konuşmasında bu ayeti okur.
+V 59:18|Aynı konuşmada okunan ikinci ayet.
+@yenidenkil|“Dön, yeniden kıl”|Medine dönemi, yılı bilinmiyor|belirsiz|Mescid-i Nebevî|aksiran|tek
+A Biri acele namaz kıldı. Peygamber üç kez “Dön, yeniden kıl, çünkü kılmadın” dedi.
+D Adam “Bundan iyisini bilmiyorum, bana öğret” deyince namazın her bölümünü sakin sakin yapmayı anlattı.
+H Buhârî 757|bukhari:757|Ebû Hüreyre'nin anlatımı.
+@ummuhalid|Ümmü Hâlid'in giysisi|628-632|medine2|Medine|hayber|tek
+A Peygamber'e nakışlı küçük siyah bir giysi geldi. “Bunu kime giydirelim?” diye sordu ve küçük Ümmü Hâlid'i çağırttı.
+D Kendi eliyle giydirip “Eskit, yıprat” diye uzun ömür diledi. Nakşını gösterip Habeşçe “Senâ”, yani “güzel” dedi. Kız Habeşistan'dan gelmişti.
+P Ümmü Hâlid bint Hâlid
+H Buhârî 5845|bukhari:5845|Kendi anlatımı.
+H Buhârî 5823|bukhari:5823|Habeşçe söz.
