@@ -1,6 +1,6 @@
 # Siyer ve tarih eserleriyle olay karşılaştırması
 
-Atlastaki 412 olayın 403'ü için erken siyer, meğâzî, tarih, delâil, tabakat ve şehir tarihi eserlerinde ne yazdığı burada. 61 eserden 1.423 söz okunup kaydedildi.
+Atlastaki 412 olayın 403'ü için erken siyer, meğâzî, tarih, delâil, tabakat ve şehir tarihi eserlerinde ne yazdığı burada. Katalogdaki 61 eserin 59’undan 1.423 kısmi okuma kaydedildi. muvaffakiyyat ve cemhere için yalnız eşleşme var. Ayrı taramada yer alan tabhalife künyesi araclar/eserler.py dosyasında.
 
 | Dosya | İçinde ne var |
 |---|---|
@@ -16,6 +16,6 @@ Atlastaki 412 olayın 403'ü için erken siyer, meğâzî, tarih, delâil, tabak
 - `okuma` alanı `kismi` ise eserdeki ilgili parça okundu, eserin ya da bölümün tamamı okunmadı.
 - `okuma` alanı `eslesme` ise sayfa okunmadı. Bilgisayar, okunan eserle ortak cümleler buldu. Bu kayıtlar eser sayısına katılmaz ve ayrı tanık değildir.
 - Eserlerin çoğu İbn İshak ile Vâkıdî'den aktarır. On eserin aynı haberi vermesi on tanık demek değildir. `kok` alanı bunun için var, yalnız metinde bir aktarma sözüne bağlı adlar yazılır.
-- `baglar-siyer.json` bir metin taramasıdır. 255 bağın ayeti olayın anlatıldığı yerde görüldü, 216'sında en az bir eser ayeti bir iniş sözüyle bağlıyor. `indi: false` olan yer iniş kanıtı değildir, ayet orada yalnız anılıyor. Rastgele 14 yer gözle bakıldı, hepsi tuttu. Listede olmayan bağ "yok" değil, "taramada görülmedi" demektir.
+- `baglar-siyer.json` bir metin taramasıdır. 255 bağın ayeti olayın anlatıldığı yerde görüldü, 216’sında program en az bir yerde iniş kalıbı işaretledi. Bu işaret gözle doğrulanmalı. `indi: false` olan yerde program iniş kalıbı saptamadı. Örneğin yoksul kaydında İbn Ebû Şeybe 32518 için bu işaret yok, kısmi okumada ise iniş sözü kaydedilmiş. Rastgele 14 yer gözle bakıldı, hepsi tuttu. Listede olmayan bağ "yok" değil, "taramada görülmedi" demektir.
 
 Metinler OpenITI arşivinden indirildi ve depoya konmadı. Cilt ve sayfa numaraları o arşivdeki baskınındır. Betikler `ham-metin/siyer/` klasöründe çalışır ve olay listesini proje klasöründeki `tasarim/zaman-tuneli/v2/veri.json` dosyasından alır.

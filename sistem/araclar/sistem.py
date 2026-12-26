@@ -30,6 +30,7 @@ TABLOLAR = {t["tablo"]: t for t in SEMA["tablolar"]}
 KISA_AD = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 PASAJ_ID = re.compile(r"^(\d{3})-(\d{3})-(\d{3})-([a-z0-9-]+)$")
 GUVEN_SIRASI = {"bilinmiyor": 0, "dusuk": 1, "orta": 2, "yuksek": 3}
+KURAN_BASLANGICI = 610  # ilk vahyin yaklaşık yılı
 
 
 class Veri:
@@ -162,6 +163,13 @@ def kok_bul(veri):
     return kokler, donguler
 
 
+def derleme_hukmu(t):
+    # 3.4 kaynak taraması: sistem/ayetler/nispet.csv ve devam/nispet-34.md.
+    # Eski fişi değiştirmeden derleme alıntısını ayrı bir yazar oyu sayma.
+    # Gerçek köke bağlanmış bir aktarım, çözülmüş kökü üzerinden değerlendirilir.
+    return t["kaynak_id"] == "mevsuat-mesur"
+
+
 class TanikDizini:
     """Bir veri anında kökleri bir kez çöz. Veri değişirse dizini yeniden oluştur."""
 
@@ -173,7 +181,8 @@ class TanikDizini:
                       if b["derece"] in ("metin-aktarimi", "surekli-basvuru", "gorus-takibi")}
         self.gecerli = {i for i, k in self.kok.items() if i not in self.dongu and
                         (k in self.r or (k in self.t and self.t[k]["soz_kimin"] == "yazarin-kendi-sozu"
-                                        and self.t[k]["kok"] == "kendi"))}
+                                        and self.t[k]["kok"] == "kendi"
+                                        and not derleme_hukmu(self.t[k])))}
 
     def ayni(self, a, b):
         x, y = self.kok[a], self.kok[b]
@@ -502,6 +511,47 @@ def kural_aramalar(veri):
             yield "uyari", s["_yer"], "'bulundu' yazılmış ama tanık kaydı yok"
         if s["sonuc"] in ("bulunamadi", "metin-yok") and var:
             yield "hata", s["_yer"], f"'{s['sonuc']}' yazılmış ama tanık kaydı var"
+
+
+def kural_onceki_eserler(veri):
+    for s in veri["onceki_eserler"]:
+        bas, son = sayi(s["yil_bas"]), sayi(s["yil_son"])
+        if bas is not None and son is not None and bas > son:
+            yield "hata", s["_yer"], f"yıl aralığı ters: {int(bas)}-{int(son)}"
+        if s["kuran_oncesi"] == "evet" and bas is not None and bas > KURAN_BASLANGICI:
+            yield "hata", s["_yer"], f"{int(bas)} yılında yazılan eser Kur'an'dan önce gösterilemez"
+
+
+def kural_onceki_metinler(veri):
+    for s in veri["onceki_metinler"]:
+        if s["okuma"] == "acilmadi" and not s["aciklama"]:
+            yield "hata", s["_yer"], "açılmayan metnin açıklaması boş"
+        elif s["okuma"] != "acilmadi" and not s["adres"]:
+            yield "uyari", s["_yer"], "okunan metnin adresi yok"
+
+
+def kural_arka_planlar(veri):
+    ayetli = {s["arka_plan_id"] for s in veri["arka_plan_ayetleri"]}
+    metinler, eserler = veri.sozluk("onceki_metinler"), veri.sozluk("onceki_eserler")
+    dayanak = defaultdict(list)
+    for s in veri["arka_plan_metinleri"]:
+        eser = eserler.get(metinler.get(s["metin_id"], {}).get("eser"), {})
+        dayanak[s["arka_plan_id"]].append(eser.get("kuran_oncesi"))
+    for s in veri["arka_planlar"]:
+        kimlik = s["arka_plan_id"]
+        if kimlik not in ayetli:
+            yield "hata", s["_yer"], "kaydın ayeti yok"
+        if not dayanak[kimlik]:
+            yield "uyari", s["_yer"], "kaydın dayandığı metin yok"
+        elif "evet" not in dayanak[kimlik] and not s["itiraz"]:
+            yield "uyari", s["_yer"], "metinlerin hiçbiri Kur'an'dan kesin olarak önce değil; itiraz yazılmalı"
+
+
+def kural_arka_plan_ayetleri(veri):
+    sureler = veri.sozluk("sureler")
+    for s in veri["arka_plan_ayetleri"]:
+        for ileti in aralik_denetle(s, sureler):
+            yield "hata", s["_yer"], ileti
 
 
 KURALLAR = {ad[6:]: f for ad, f in list(globals().items()) if ad.startswith("kural_")}

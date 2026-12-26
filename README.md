@@ -4,6 +4,14 @@ Kur'an'daki peygamber kıssalarını iniş sırasına göre inceleyen bir araşt
 
 Depo gizli tutulmalıdır, çünkü kayıtlarda telifli eserlerden alıntılar var.
 
+## 3.5 kıssa ve siyer haritası
+
+`python3 harita/derle.py` ile tarayıcıda açılabilir harita/index.html üretilir. [Kullanım ve kaynaklar](devam/harita-35.md) · [Mekân ve ayet bağlantıları](harita/baglar.txt)
+
+## 3.4 araştırma baskısı
+
+[İçerik ve yeniden üretim](devam/atlas-34.md) · [Nûh ve yoksul inananlar](devam/nuh-06.md) · [Otuz atfın kontrolü](devam/nispet-34.md)
+
 ## Claude ve ChatGPT ile sırayla çalışma
 
 Güncel kopyada `python3 devam/devir.py` çalıştır. [Tek devir kaydı](DEVAM.md) · [Kesinti ve bağlantısız aktarım](devam/ortak-calisma.md) · [Araştırma denetimi](devam/arastirma-denetimi.md) · [Ayet ve kaynak sorguları](sistem/yontem/inceleme.md)

@@ -1,0 +1,210 @@
+# Eser künyeleri. Sütunlar: kimlik | ad | tür | gelenek | dil | tarih | en erken yıl | en geç yıl | Kur'an'dan önce mi | Corpus Coranicum'daki ad (düzenli ifade) | Sefaria adı
+# Yıllar eldeki yazılı biçimin tahmini aralığıdır, eksi sayı milattan öncedir. "tartismali": metnin aslı eski olabilir ama eldeki biçimi Kur'an'la çağdaş ya da sonradır.
+tekvin|Tekvin (Tevrat)|tevrat|yahudi|İbranice|son hâli MÖ 4. yüzyıldan önce|-700|-350|evet|Tekvin|Genesis
+cikis|Çıkış (Tevrat)|tevrat|yahudi|İbranice|son hâli MÖ 4. yüzyıldan önce|-700|-350|evet|Çıkış|Exodus
+levililer|Levililer (Tevrat)|tevrat|yahudi|İbranice|son hâli MÖ 4. yüzyıldan önce|-700|-350|evet|Levililer|Leviticus
+sayilar|Sayılar (Tevrat)|tevrat|yahudi|İbranice|son hâli MÖ 4. yüzyıldan önce|-700|-350|evet|Sayılar|Numbers
+tesniye|Tesniye (Tevrat)|tevrat|yahudi|İbranice|son hâli MÖ 4. yüzyıldan önce|-700|-350|evet|Tesniye|Deuteronomy
+yesu|Yeşu|tevrat|yahudi|İbranice|MÖ 6. yüzyıl dolayı|-650|-450|evet||Joshua
+hakimler|Hâkimler|tevrat|yahudi|İbranice|MÖ 6. yüzyıl dolayı|-650|-450|evet|Hâkimler|Judges
+samuel1|1. Samuel|tevrat|yahudi|İbranice|MÖ 6. yüzyıl dolayı|-650|-450|evet|1. Samuel|I Samuel
+samuel2|2. Samuel|tevrat|yahudi|İbranice|MÖ 6. yüzyıl dolayı|-650|-450|evet|2. Samuel|II Samuel
+krallar1|1. Krallar|tevrat|yahudi|İbranice|MÖ 6. yüzyıl dolayı|-650|-450|evet|1. Krallar|I Kings
+krallar2|2. Krallar|tevrat|yahudi|İbranice|MÖ 6. yüzyıl dolayı|-650|-450|evet|2. Krallar|II Kings
+tarihler1|1. Tarihler|tevrat|yahudi|İbranice|MÖ 4.-2. yüzyıl|-400|-150|evet|1. Tarihler|I Chronicles
+tarihler2|2. Tarihler|tevrat|yahudi|İbranice|MÖ 4.-2. yüzyıl|-400|-150|evet||II Chronicles
+nehemya|Nehemya|tevrat|yahudi|İbranice|MÖ 5.-4. yüzyıl|-450|-300|evet||Nehemiah
+ester|Ester|tevrat|yahudi|İbranice|MÖ 4.-2. yüzyıl|-400|-150|evet|Ester|Esther
+eyup-vasiyeti|Eyüp'ün Vasiyeti|apokrif|yahudi|Yunanca|MÖ 1. - MS 2. yüzyıl|-100|200|evet||
+eyup|Eyüp|tevrat|yahudi|İbranice|MÖ 6.-3. yüzyıl|-550|-250|evet|Eyüp|Job
+mezmurlar|Mezmurlar|tevrat|yahudi|İbranice|son hâli MÖ 2. yüzyıldan önce|-900|-200|evet|Mezmurlar|Psalms
+ozdeyisler|Süleyman'ın Özdeyişleri|tevrat|yahudi|İbranice|son hâli MÖ 3. yüzyıldan önce|-700|-300|evet|Süleyman.ın Özdeyişleri|Proverbs
+vaiz|Vaiz|tevrat|yahudi|İbranice|MÖ 3. yüzyıl|-300|-190|evet|Vaiz|Ecclesiastes
+yesaya|Yeşaya|tevrat|yahudi|İbranice|MÖ 8.-5. yüzyıl; en eski yazma MÖ 2. yüzyıl|-740|-400|evet|Yeşaya|Isaiah
+yeremya|Yeremya|tevrat|yahudi|İbranice|MÖ 6. yüzyıl dolayı|-620|-400|evet|Yeremya|Jeremiah
+agitlar|Ağıtlar|tevrat|yahudi|İbranice|MÖ 6. yüzyıl|-586|-500|evet|Ağıtlar.*|Lamentations
+hezekiel|Hezekiel|tevrat|yahudi|İbranice|MÖ 6.-5. yüzyıl|-590|-400|evet|Hezekiel|Ezekiel
+daniel|Danyal|tevrat|yahudi|İbranice ve Aramice|son hâli MÖ 2. yüzyıl|-300|-160|evet|Daniel|Daniel
+hosea|Hoşea|tevrat|yahudi|İbranice|MÖ 8. yüzyıl ve sonrası|-750|-300|evet|Hoşea|Hosea
+yoel|Yoel|tevrat|yahudi|İbranice|MÖ 5.-4. yüzyıl|-500|-300|evet||Joel
+amos|Amos|tevrat|yahudi|İbranice|MÖ 8. yüzyıl ve sonrası|-760|-300|evet||Amos
+yunus-kitabi|Yunus kitabı|tevrat|yahudi|İbranice|MÖ 3. yüzyıl ya da öncesi|-500|-250|evet|Yunus|Jonah
+mika|Mika|tevrat|yahudi|İbranice|MÖ 8. yüzyıl ve sonrası|-740|-300|evet||Micah
+sefanya|Sefanya|tevrat|yahudi|İbranice|son hâli MÖ 3. yüzyıldan önce|-630|-250|evet|Sefanya|Zephaniah
+zekeriya-kitabi|Zekeriya kitabı|tevrat|yahudi|İbranice|MÖ 520 ve sonrası|-520|-250|evet|Zekeriya|Zechariah
+malaki|Malaki|tevrat|yahudi|İbranice|MÖ 5. yüzyıl|-500|-400|evet||Malachi
+matta|Matta İncili|incil|hristiyan|Yunanca|80-90 dolayı|80|90|evet|Matta|
+markos|Markos İncili|incil|hristiyan|Yunanca|70 dolayı|65|75|evet|Markos|
+luka|Luka İncili|incil|hristiyan|Yunanca|90 dolayı|80|100|evet|Luka;Benedictus ve.*|
+yuhanna|Yuhanna İncili|incil|hristiyan|Yunanca|90-110 dolayı|90|110|evet|Yuhanna|
+elciler|Elçilerin İşleri|incil|hristiyan|Yunanca|1. yüzyıl sonu|80|110|evet|Elçilerin İşleri|
+romalilar|Romalılara Mektup|incil|hristiyan|Yunanca|56 dolayı|55|58|evet|Romalılar|
+korintliler1|1. Korintliler|incil|hristiyan|Yunanca|55 dolayı|53|57|evet|1. Korintliler|
+korintliler2|2. Korintliler|incil|hristiyan|Yunanca|55 dolayı|54|57|evet|2. Korintliler|
+galatyalilar|Galatyalılara Mektup|incil|hristiyan|Yunanca|55 dolayı|50|57|evet|Galatyalılar|
+filipililer|Filipililere Mektup|incil|hristiyan|Yunanca|55-60 dolayı|54|62|evet|Filipililer|
+koloseliler|Koloselilere Mektup|incil|hristiyan|Yunanca|70 dolayı|60|80|evet|Koloseliler|
+selanikliler1|1. Selanikliler|incil|hristiyan|Yunanca|50 dolayı|49|52|evet|1. Selanikliler|
+timoteos1|1. Timoteos|incil|hristiyan|Yunanca|100 dolayı|80|120|evet|1. Timoteos|
+timoteos2|2. Timoteos|incil|hristiyan|Yunanca|100 dolayı|80|120|evet||
+ibraniler|İbranilere Mektup|incil|hristiyan|Yunanca|1. yüzyıl sonu|60|96|evet|İbraniler|
+yakup-mektubu|Yakup'un Mektubu|incil|hristiyan|Yunanca|50-100|50|100|evet|Yakup|
+petrus1|1. Petrus|incil|hristiyan|Yunanca|1. yüzyıl sonu ya da 2. yüzyıl başı|70|130|evet|1. Petrus|
+petrus2|2. Petrus|incil|hristiyan|Yunanca|2. yüzyıl başı|100|140|evet|2. Petrus|
+yuhanna-vahyi|Yuhanna'nın Vahyi|incil|hristiyan|Yunanca|90-130 dolayı|90|130|evet|Yuhanna.nın Vahyi|
+jubileler|Jübileler Kitabı|apokrif|yahudi|İbranice aslından Habeşçe çeviri|MÖ 160-140 dolayı|-167|-140|evet|Jübileler Kitabı|Book of Jubilees
+hanok1|1. Hanok (Habeşçe Hanok)|apokrif|yahudi|Aramice aslından Habeşçe çeviri|MÖ 3. - MS 1. yüzyıl|-300|70|evet|Habeşçe Hanok.*|
+hanok2|2. Hanok (Slavca Hanok)|apokrif|yahudi|Eski Slavca (Yunancadan)|aslının 1. yüzyıldan olduğu düşünülür; yazmaları 14. yüzyıldan|50|1400|tartismali|Slavca Hanok.*|
+ezra4|4. Ezra|apokrif|yahudi|Latince ve Süryanice çeviriler|100 dolayı|90|110|evet|4. Ezra|
+baruh2|2. Baruh (Süryanice)|apokrif|yahudi|Süryanice|70-130|70|130|evet|Süryanice Baruh.*|
+baruh3|3. Baruh (Yunanca)|apokrif|yahudi|Yunanca|2.-4. yüzyıl|100|400|evet|Yunanca Baruh.*|
+baruh4|4. Baruh (Yeremya'nın Unutulan Sözleri)|apokrif|yahudi|Yunanca|2. yüzyıl|100|150|evet||
+sirak|Sirak (Ben Sira)|apokrif|yahudi|İbranice|MÖ 180 dolayı|-200|-175|evet|Sirak|Ben Sira
+suleyman-bilgeligi|Süleyman'ın Bilgeliği|apokrif|yahudi|Yunanca|MÖ 1. - MS 1. yüzyıl|-50|50|evet|Süleyman.ın Bilgeliği|The Wisdom of Solomon
+suleyman-mezmurlari|Süleyman'ın Mezmurları|apokrif|yahudi|Yunanca ve Süryanice|MÖ 1. yüzyıl|-70|-30|evet|Süleyman.ın Mezmurları|
+yudit|Yudit|apokrif|yahudi|Yunanca; karşılaştırılan Süryanice çeviri 5.-6. yüzyıl|MÖ 2. yüzyıl|-150|600|evet|Yudit|Book of Judith
+tobit|Tobit|apokrif|yahudi|Aramice|MÖ 3.-2. yüzyıl|-250|-170|evet||Book of Tobit
+patrikler|On İki Atanın Vasiyetleri|apokrif|yahudi|Yunanca|çekirdeği MÖ 2. yüzyıl, son hâli MS 2. yüzyıl|-200|200|evet|On İki Patrik.*|The Testaments of the Twelve Patriarchs
+adem-havva-hayati|Âdem ile Havva'nın Hayatı|apokrif|yahudi|Latince (Yunanca biçimi de var)|1.-4. yüzyıl|50|400|evet|Âdem ile Havva.nın Hayatı|
+musa-apokalipsi|Mûsâ'nın Apokalipsi (Âdem ile Havva'nın Yunanca hayatı)|apokrif|yahudi|Yunanca|1.-3. yüzyıl|50|300|evet|Musa.nın Apokalipsi|
+ibrahim-apokalipsi|İbrâhim'in Apokalipsi|apokrif|yahudi|Eski Slavca çeviri|70 sonrası; yazmaları çok daha geç|70|150|evet|İbrahim.in Apokalipsi|
+lab|Kitab-ı Mukaddes Eskileri Kitabı (Sahte Philon)|apokrif|yahudi|Latince|70-100 dolayı|70|150|evet|Liber Antiquitatum.*|
+yesaya-gogu|Yeşaya'nın Göğe Yükselişi|apokrif|hristiyan|Habeşçe çeviri|2. yüzyıl|100|250|evet|Yeşaya.nın Göğe Yükselişi|
+suleyman-vasiyeti|Süleyman'ın Vasiyeti|apokrif|hristiyan|Yunanca|1.-5. yüzyıl; tarihi tartışmalı|100|500|evet||
+yakup-incili|Yakup'un Ön-İncili|apokrif|hristiyan|Yunanca|150-200 dolayı|150|250|evet|Yakup.un İlk İncili|
+tomas-cocukluk|Tomas'ın Çocukluk İncili|apokrif|hristiyan|Yunanca, Süryanice|2. yüzyıl sonu|150|250|evet|Tomas.ın Çocukluk İncili|
+sahte-matta|Sahte Matta İncili|apokrif|hristiyan|Latince|7. yüzyıl|600|650|tartismali|Sahte-Matta İncili|
+cocukluk-arapca|Arapça Çocukluk İncili|apokrif|hristiyan|Arapça (Süryanice aslından)|Arapçası Kur'an'dan sonra; Süryanice aslı 5.-6. yüzyıl olabilir|500|900|tartismali||
+meryem-hayati|Meryem Ana'nın Hayatı (Süryanice)|suryani|hristiyan|Süryanice|5. yüzyıl|431|499|evet|Meryem Ana.nın hayatı|
+pavlus-gorumu|Pavlus'un Görümü|apokrif|hristiyan|Yunanca, Latince|3.-4. yüzyıl|200|400|evet|Visio Pauli|
+yuhanna-apokalipsi|Yuhanna Apokalipsi (apokrif)|apokrif|hristiyan|Yunanca|400-750 arası; tarihi belirsiz|400|750|tartismali|İlahiyatçı Yuhanna.nın.*|
+seth-ikinci|Büyük Şit'in İkinci Risalesi (Nag Hammadi)|apokrif|hristiyan|Kıptice|3. yüzyıl dolayı|150|350|evet||
+clemens-hayati|Aziz Clemens'in Hayatı (Süryanice)|suryani|hristiyan|Süryanice|3. yüzyıl|225|400|evet|Aziz Clemens.in hayatı.*|
+misna|Mişna|talmud|yahudi|İbranice|200 dolayı|180|250|evet|Mişna.*|Mishnah Sanhedrin
+talmud-babil|Babil Talmudu|talmud|yahudi|Aramice ve İbranice|son hâli 6.-7. yüzyıl; içindeki sözler çoğunlukla 3.-5. yüzyıl|200|650|evet|Babil Talmudu.*|@talmud
+bereshit-rabba|Bereşit Rabba|midras|yahudi|İbranice ve Aramice|5. yüzyıl|400|500|evet|Bereşit Rabba.*|Bereshit Rabbah
+vayikra-rabba|Vayikra Rabba|midras|yahudi|İbranice ve Aramice|400-500|400|500|evet|Vayikra Rabba.*|Vayikra Rabbah
+sir-rabba|Ezgiler Ezgisi Rabba|midras|yahudi|İbranice ve Aramice|6. yüzyıl|500|650|evet|Şir haŞirim Rabba.*|Shir HaShirim Rabbah
+rut-rabba|Rut Rabba|midras|yahudi|İbranice ve Aramice|500 dolayı|450|600|evet|Rut Rabba.*|Ruth Rabbah
+ester-rabba|Ester Rabba|midras|yahudi|İbranice|giriş bölümü 6. yüzyıl, son hâli 11. yüzyıl|500|1100|tartismali|Ester Rabba.*|Esther Rabbah
+devarim-rabba|Devarim Rabba|midras|yahudi|İbranice|450-800 arası|450|800|tartismali|Devarim Rabba.*|Devarim Rabbah
+semot-rabba|Şemot Rabba|midras|yahudi|İbranice|son derleme 10. yüzyıl; içinde daha eski malzeme var|500|1000|hayir|Şemot Rabba.*|Shemot Rabbah
+bamidbar-rabba|Bamidbar Rabba|midras|yahudi|İbranice|son derleme 11.-12. yüzyıl|900|1200|hayir|Bamidbar Rabba.*|Bamidbar Rabbah
+tanhuma|Midraş Tanhuma|midras|yahudi|İbranice|çekirdeği 5.-7. yüzyıl, derlemeler 9. yüzyıla kadar|400|900|tartismali|Midraş Tanhuma.*|Midrash Tanchuma
+mekhilta|Mekhilta (Rabbi Yişmael)|midras|yahudi|İbranice|3.-4. yüzyıl|200|400|evet||Mekhilta DeRabbi Yishmael
+pre|Pirke de-Rabbi Eliezer|midras|yahudi|İbranice|8.-9. yüzyıl; İslam döneminde yazıldı|700|900|hayir||Pirkei DeRabbi Eliezer
+sefer-hayasar|Sefer ha-Yaşar|midras|yahudi|İbranice|11.-16. yüzyıl|1000|1600|hayir||Sefer HaYashar (midrash)
+nissim|Nissim b. Yakub, Ferahlık Kitabı|midras|yahudi|Yahudi Arapçası|11. yüzyıl|1000|1062|hayir||
+targum-onkelos|Onkelos Targumu|targum|yahudi|Aramice|son hâli 3.-5. yüzyıl|100|500|evet|Targum Onkelos.*|@onkelos
+targum-seni|Ester'in İkinci Targumu (Targum Şeni)|targum|yahudi|Aramice|tarihi tartışmalı, çoğunlukla 7.-9. yüzyıl|600|900|tartismali||Targum Sheni on Esther
+sema-duasi|Şema duası|dua|yahudi|İbranice|3. yüzyıldan önce|-200|200|evet|Şema Yisrael.*|
+amida|On Sekiz Dua (Amida)|dua|yahudi|İbranice|2. yüzyıl ve öncesi|50|200|evet|Yahudi liturjisi, On Sekiz.*|
+josephus-eski|Josephus, Yahudi Eskileri|yahudi-yazar|yahudi|Yunanca|93 dolayı|80|94|evet|Yahudi Eski Eserleri.*|The Antiquities of the Jews
+josephus-savas|Josephus, Yahudi Savaşı|yahudi-yazar|yahudi|Yunanca|75 dolayı|75|79|evet|Yahudi Savaşı.*|The War of the Jews
+philon|İskenderiyeli Philon|yahudi-yazar|yahudi|Yunanca|50'den önce|-20|50|evet|Philon, .*|On Abraham
+artapanos|Artapanos, Yahudiler Üzerine|yahudi-yazar|yahudi|Yunanca|MÖ 3.-2. yüzyıl (Eusebios aktarır)|-250|-100|evet||
+clemens1|1. Clemens Mektubu|kilise|hristiyan|Yunanca|100 dolayı|90|110|evet|1. Clemens Mektubu|
+clemens2|2. Clemens Mektubu|kilise|hristiyan|Yunanca|2. yüzyıl ortası|120|160|evet|2. Clemens Mektubu|
+barnabas|Barnabas Mektubu|kilise|hristiyan|Yunanca|130 dolayı|70|135|evet|Barnabas Mektubu|
+theophilos|Theophilos, Autolykos'a|kilise|hristiyan|Yunanca|180 dolayı|170|185|evet|Autolykos.*|
+justinus|Justinus, Tryphon'la Diyalog|kilise|hristiyan|Yunanca|160 dolayı|155|165|evet|Yahudi Tryphon.*|
+melito|Meliton, Tekvin parçaları|kilise|hristiyan|Yunanca|165-175|165|180|evet|Tekvin üzerine katena.*|
+irenaeus|Irenaeus, Sapkınlıklara Karşı|kilise|hristiyan|Yunanca, Latince|180 dolayı|175|200|evet|İrenaeus.*|
+tertullianus|Tertullianus, Ruh Üzerine|kilise|hristiyan|Latince|3. yüzyıl başı|200|215|evet|Ruh üzerine.*|
+perpetua|Perpetua ile Felicitas'ın Şehitliği|kilise|hristiyan|Latince|3. yüzyıl|203|250|evet|Passio Sanctarum.*|
+origenes|Origenes|kilise|hristiyan|Yunanca, Latince|3. yüzyıl|230|251|evet|Commentarium in Canticum.*;Tekvin şerhi|
+lactantius|Lactantius, Tanrısal Öğretiler|kilise|hristiyan|Latince|305-311|305|311|evet|Divinae institutiones|
+iznik|İznik-İstanbul İnanç Bildirgesi|kilise|hristiyan|Yunanca|381|381|381|evet|İznik-İstanbul.*|
+basileios|Büyük Basileios'un Ayini|dua|hristiyan|Yunanca|4. yüzyıl ortası|350|400|evet|Büyük Basileios.*|
+philastrius|Philastrius, Sapkınlıklar Kitabı|kilise|hristiyan|Latince|370-390|370|390|evet|Liber de Haeresibus.*|
+epifanius|Epifanios, Panarion|kilise|hristiyan|Yunanca|375-378|374|378|evet||
+hieronymus|Hieronymus|kilise|hristiyan|Latince|382-391|382|391|evet|Vulgata.*;Tekvin üzerine İbranice.*|
+augustinus|Augustinus, Tanrı Devleti|kilise|hristiyan|Latince|413-426|413|426|evet|Augustinus.*|
+theodoretos|Theodoretos|kilise|hristiyan|Yunanca|450 dolayı|440|457|evet|Heretik uydurmalar.*;Quaestiones in libros.*|
+sozomenos|Sozomenos, Kilise Tarihi|kilise|hristiyan|Yunanca|440 dolayı|439|450|evet||
+col-babalari|Çöl Babalarının Sözleri|kilise|hristiyan|Yunanca|5. yüzyıl|400|500|evet|Apophthegmata.*|
+theodosius|Theodosius, Kutsal Topraklar Üzerine|kilise|hristiyan|Latince|520-530; en eski yazma 8. yüzyıl|518|530|evet|Kutsal Topraklar üzerine|
+gregorius-tours|Tours'lu Gregorius|kilise|hristiyan|Latince|594'ten önce|573|594|evet|Efes.in Yedi Uyurları|
+yunan-dualari|Yunan saat duası|dua|hristiyan|Yunanca|tarihi belirsiz|||tartismali|Yunan saat duasının.*|
+sophronios|Sophronios, Kudüs şiirleri|kilise|hristiyan|Yunanca|614-630|614|638|tartismali|Anacreontica|
+niketas|Bizanslı Niketas, Kur'an'ın Reddi|kilise|hristiyan|Yunanca|9.-10. yüzyıl|850|1000|hayir|Bizanslı Niketas.*|
+afrahat|Afrahat, Deliller|suryani|hristiyan|Süryanice|337-345|337|345|evet|Demonstrationes|
+efrem|Efrem|suryani|hristiyan|Süryanice|306-373|306|373|evet|Cennet İlahileri.*;Doğuş İlahileri.*;Süryani Efrem.*;Carmina Nisibena;Sermones;Tanrı korkusu.*;Tekvin ve Çıkış şerhi|
+sahte-efrem|Efrem'e ait gösterilen metinler|suryani|hristiyan|Süryanice|6. yüzyıl ya da öncesi|400|600|evet|Meryem Ana üzerine öğretici.*;Mesih.in ikinci gelişi.*|
+narsai|Narsai, Yaratılış Vaazları|suryani|hristiyan|Süryanice|500 dolayı|470|503|evet|Narsai.*|
+suruclu-yakup|Suruçlu Yakup|suryani|hristiyan|Süryanice|451-521|470|521|evet|Sarughlu Yakup.*;.*üzerine şiir;Himyerli Hristiyanlara.*;Başdiyakoz.*;Perşembe gecesi.*;Âdem.in yaratılışı.*;1. vaaz.*;Meryem Ana.nın doğumu bayramı duası.*|
+filoksenos-mektup|Philoksenos'a ait gösterilen Ebû Ya'fur mektubu|suryani|hristiyan|Süryanice|5.-6. yüzyıl, sahipliği tartışmalı|480|800|tartismali|Hîreli.*|
+filoksenos|Mabbuglu Philoksenos|suryani|hristiyan|Süryanice|450-523|480|523|evet|Mabbuglu.*|
+suryani-dualari|Süryani kilise duaları|dua|hristiyan|Süryanice|tarihi kesin değil; bugünkü dua kitaplarından|400|1500|tartismali|Cuma sabah duası;Cuma akşam duası;Meryem Ana.ya övgü;Meryem.e Mesih.*;Meryem.in tohumları.*;Yusuf.un rüyası.*;Zekeriya.ya müjde.*|
+himyer-ilahisi|Himyerli Şehitler İlahisi|suryani|hristiyan|Yunanca aslından Süryanice|520-600|520|600|evet|Kutsal Himyerli.*|
+zekeriya-hatip|Sahte Zekeriya, Kilise Tarihi|suryani|hristiyan|Süryanice|570-600 dolayı|568|600|evet|Historia Ecclesiastica|
+yedi-uyurlar-suryani|Yedi Uyurlar efsanesi (Süryanice)|suryani|hristiyan|Süryanice|5. yüzyıl sonu; yazmalar 5.-9. yüzyıl|450|600|evet|Efes.in Yedi Uyurları efsanesi .yazma.*|
+yedi-uyurlar-yunan|Yedi Uyurlar efsanesi (Yunanca)|kilise|hristiyan|Yunanca|450-500 dolayı|448|500|evet|Efes.in Yedi Uyurları efsanesi .Yunanca.*|
+yedi-uyurlar-sogd|Yedi Uyurlar efsanesi (Soğdca parça)|suryani|hristiyan|Soğdca|800-900|800|900|hayir|Efes.in Yedi Uyurları efsanesi .Soğdca.*|
+isoyahb|I. İşoyahb kanunları|suryani|hristiyan|Süryanice|585|585|585|evet|Mar İşoyahb.*|
+iskender-efsanesi|Süryanice İskender Efsanesi|suryani|hristiyan|Süryanice|629-630 dolayı|628|636|tartismali|Süryanice İskender efsanesi.*|
+iskender-siiri|Süryanice İskender Şiiri|suryani|hristiyan|Süryanice|630-635 dolayı|628|640|tartismali|Süryanice İskender şiiri.*|
+yusuf-hazzaya|Yusuf Hazzaya, İnayet Üzerine|suryani|hristiyan|Süryanice|780-790|780|790|hayir|Yusuf Hazzaya.*|
+defineler-magarasi|Defineler Mağarası|suryani|hristiyan|Süryanice|son hâli 6. yüzyıl dolayı|400|630|evet||
+ahikar|Ahikar'ın Öğütleri|yakin-dogu|yakin-dogu|Aramice; Süryanice biçimi|Aramice nüsha MÖ 5. yüzyıl; Süryanice yazmalar çok daha geç|-500|600|evet||
+kathisma|Kathisma kilisesi|kilise|hristiyan|yapı|5. yüzyıl; hurma mozaiği tartışmalı|450|750|tartismali||
+dura-europos|Dura Europos sinagogu resimleri|yazit|yahudi|duvar resmi|244-256|244|256|evet||
+umeyye|Ümeyye b. Ebi's-Salt'a ait gösterilen şiirler|arap-siiri|arap|Arapça|7. yüzyıl başı; ona aitliği tartışmalı|600|800|tartismali|Ümeyye.*|
+imruulkays|İmruülkays'ın Muallakası|arap-siiri|arap|Arapça|6. yüzyıl; 8. yüzyılda yazıya geçti|500|770|tartismali|İmruülkays.*|
+abid|Abîd b. el-Abras'ın şiiri|arap-siiri|arap|Arapça|6. yüzyıl; 8. yüzyılda yazıya geçti|500|770|tartismali|Abîd.*|
+asa|A'şâ Meymûn'un şiiri|arap-siiri|arap|Arapça|7. yüzyıl başı|590|630|tartismali|Câhiliye şiiri: “Niye.*|
+urve|Urve b. el-Verd'in şiiri|arap-siiri|arap|Arapça|6.-7. yüzyıl|550|620|tartismali|Câhiliye şiiri: “Su.*|
+cih541|Ebrehe'nin Me'rib barajı yazıtı (CIH 541)|yazit|arap|Eski Güney Arapçası|548|547|548|evet|Ebrehe.*|
+cih540|Şurahbil Ya'fur'un baraj yazıtı (CIH 540)|yazit|arap|Eski Güney Arapçası|450 dolayı|449|456|evet||
+ry506|Ebrehe'nin Müreyğân yazıtı (Ry 506)|yazit|arap|Eski Güney Arapçası|552|552|552|evet||
+mafray-kutra|Kız çocuğu öldürmeyi yasaklayan yazıt (MAFRAY-Kutra 1)|yazit|arap|Eski Güney Arapçası|MÖ 2. yüzyıl dolayı|-200|-100|evet|Güney Arap yazıtı MAFRAY.*|
+main-ved|Ved'e adak yazıtı (Karyetü'l-Fâv)|yazit|arap|Eski Güney Arapçası (Mâin)|MÖ 3.-2. yüzyıl|-300|-100|evet|Mâin adak.*|
+iryani69|Sebe yazıtı (İryânî 69)|yazit|arap|Eski Güney Arapçası|240-260 dolayı|240|260|evet|Sebe yazıtı.*|
+safa-nemare|Safâ yazıtı, Nemâre|yazit|arap|Kuzey Arapçası|4. yüzyıl dolayı|100|400|evet|Safâ yazıtı, Nemâre.*|
+safa-urdun|Safâ yazıtı, Ürdün Müzesi|yazit|arap|Kuzey Arapçası|MÖ 4. - MS 2. yüzyıl|-400|200|evet|Safâ yazıtı, Ürdün.*|
+ry520|Ya'ûk ibadet yeri yazıtı (Ry 520)|yazit|arap|Eski Güney Arapçası|459-465|459|465|evet|Güney Arap yazıtı Ry 520.*|
+yehuda-yakkuf|Yehuda Yakkuf yazıtı (Zafâr)|yazit|arap|Eski Güney Arapçası, İbranice|380-420|380|420|evet|Yehuda Yakkuf.*|
+palmira3973|Palmira yazıtı (CIS II 3973)|yazit|arap|Palmira Aramicesi|132|132|132|evet|Palmira yazıtı.*|
+hicr-nebati|Hicr'deki Nebatî mezar yazıtları|yazit|arap|Nebatî Aramicesi|1 öncesi - 75 dolayı|-1|75|evet||
+ruvafe|Ruvâfe tapınağı yazıtı|yazit|arap|Nebatî Aramicesi ve Yunanca|166-169|166|169|evet||
+rum-yazitlari|Vâdî Rum yazıtları|yazit|arap|Nebatîce ve Kuzey Arapçası|1.-4. yüzyıl|1|400|evet||
+allat-yazitlari|Allât, Uzzâ ve Menât adlarını taşıyan yazıtlar|yazit|arap|Nebatîce, Safâca, Lihyanca|MÖ 5. - MS 4. yüzyıl|-450|400|evet||
+deyr-alla|Deyr Alla duvar yazısı|yazit|yakin-dogu|Aramice benzeri|MÖ 800 dolayı|-850|-750|evet||
+fekheriye|Tell Fekheriye heykeli|yazit|yakin-dogu|Aramice ve Akadca|MÖ 9. yüzyıl|-850|-800|evet|Tell Fekheriye.*|
+ugarit|Ugarit Baal destanı|yakin-dogu|yakin-dogu|Ugaritçe|MÖ 14.-13. yüzyıl|-1400|-1200|evet||
+gilgames|Gılgamış Destanı|yakin-dogu|yakin-dogu|Akadca|ölçünlü biçimi MÖ 12. yüzyıl dolayı|-1200|-600|evet||
+atrahasis|Atrahasis Destanı|yakin-dogu|yakin-dogu|Akadca|MÖ 17. yüzyıl|-1700|-1600|evet||
+sargon-dogum|Akadlı Sargon'un doğum anlatısı|yakin-dogu|yakin-dogu|Akadca|yazılı kopyalar MÖ 7. yüzyıl|-700|-600|evet||
+sargon|II. Sargon'un yıllıkları|yakin-dogu|yakin-dogu|Akadca|MÖ 713 dolayı|-715|-705|evet||
+hammurabi|Hammurabi Yasaları|yakin-dogu|yakin-dogu|Akadca|MÖ 1750 dolayı|-1755|-1750|evet||
+iki-kardes|İki Kardeş Masalı|yakin-dogu|yakin-dogu|Mısırca|MÖ 1200 dolayı|-1210|-1190|evet||
+olum-kitabi|Mısır Ölüler Kitabı|yakin-dogu|yakin-dogu|Mısırca|MÖ 1550'den başlayarak|-1550|-50|evet||
+maklu|Maklû büyü dizisi|yakin-dogu|yakin-dogu|Akadca|MÖ 1. binyıl başı|-1000|-600|evet||
+inanna|İnanna'nın Yeraltına İnişi|yakin-dogu|yakin-dogu|Sümerce|MÖ 2. binyıl başı|-1900|-1600|evet|İnanna.*|
+yasna|Avesta, Yasna|iran|iran|Avestaca|sözlü biçimi MÖ 2. binyıl sonu; yazıya geçişi MS 500'den sonra|-1200|600|tartismali|Yasna|
+yast|Avesta, Yaşt|iran|iran|Avestaca|sözlü biçimi MÖ 6. yüzyıl dolayı; yazıya geçişi MS 500'den sonra|-600|600|tartismali|Yašt;Vīštāsp Yašt|
+vendidad|Avesta, Vendidad|iran|iran|Avestaca|sözlü biçimi MÖ 6. yüzyıl dolayı; yazıya geçişi MS 500'den sonra|-600|600|tartismali|Vīdēvdād|
+hadoht|Avesta, Hadoht Nask|iran|iran|Avestaca|sözlü biçimi eski; yazıya geçişi MS 500'den sonra|-1200|600|tartismali|Hādōxt Nask|
+arda-viraf|Ardâ Vîrâf Kitabı|iran|iran|Orta Farsça|Sâsânî dönemi malzemesi, son hâli 9.-10. yüzyıl|550|1000|tartismali|Ardā W.*|
+menog-xrad|Bilgelik Ruhunun Yargıları (Mênôg-î Xrad)|iran|iran|Orta Farsça|6. yüzyıl malzemesi, son hâli 9.-10. yüzyıl|531|1000|tartismali|Dādestān.*|
+paikuli|Paikuli yazıtı|yazit|iran|Orta Farsça, Partça|293-302|293|296|evet|Paikuli.*|
+mesginsehir|Meşginşehir yazıtı|yazit|iran|Orta Farsça|II. Şâpûr'un 27. yılı, 336 dolayı|335|336|evet|Meşginşehir.*|
+pehlevi-belge|Berlin Pehlevî belgesi 26|yazit|iran|Orta Farsça|671-672|671|672|hayir|Berlin Pehlevî.*|
+arap-sasani|Arap-Sâsânî sikkesi|yazit|iran|Orta Farsça, Arapça|651'den sonra|651|700|hayir|Arap-Sâsânî.*|
+mani|Köln Mani Kodeksi|iran|iran|Yunanca|4.-5. yüzyıl|350|500|evet|Köln Mani.*|
+homeros-apollon|Apollon'a Homeros İlahisi|yunan-roma|yunan-roma|Yunanca|MÖ 6. yüzyıl|-600|-500|evet||
+herodot|Herodotos, Tarihler|yunan-roma|yunan-roma|Yunanca|MÖ 430 dolayı|-450|-420|evet||
+platon|Platon, Devlet|yunan-roma|yunan-roma|Yunanca|MÖ 370 dolayı|-380|-365|evet|Platon.*|
+plutarkhos|Plutarkhos, İsis ve Osiris Üzerine|yunan-roma|yunan-roma|Yunanca|120'den önce|100|120|evet|Plutarkhos.*|
+strabon|Strabon, Coğrafya|yunan-roma|yunan-roma|Yunanca|MÖ 7 - MS 23 dolayı|-7|23|evet||
+ptolemaios|Batlamyus, Coğrafya|yunan-roma|yunan-roma|Yunanca|150 dolayı|140|170|evet||
+galenos|Galenos, Meni Üzerine|yunan-roma|yunan-roma|Yunanca|2. yüzyıl|160|200|evet|Galenos.*|
+periplus|Kızıldeniz Seyir Kitabı|yunan-roma|yunan-roma|Yunanca|1. yüzyıl|40|70|evet|Periplus.*|
+iskender-romani|İskender Romanı (Sahte Kallisthenes)|yunan-roma|yunan-roma|Yunanca|3. yüzyıl; beta biçimi 5. yüzyıl|200|500|evet|İskender.in tarihi.*|
+lysimakhos|Lysimakhos parası|yunan-roma|yunan-roma|Yunanca|MÖ 3. yüzyıl|-297|-250|evet|Lysimakhos.*|
+prokopios|Prokopios, Savaşlar|yunan-roma|yunan-roma|Yunanca|550 dolayı|545|554|evet||
+malalas|Malalas, Kronik|yunan-roma|yunan-roma|Yunanca|565 dolayı|530|570|evet|Chronographia|
+strategikon|Strategikon|yunan-roma|yunan-roma|Yunanca|592-610|592|610|evet|Strategikon|
+theophylaktos|Theophylaktos Simokattes, Tarih|yunan-roma|yunan-roma|Yunanca|630 dolayı|628|640|tartismali|Tacitus.*|
+paskalya-kronigi|Paskalya Kroniği|yunan-roma|yunan-roma|Yunanca|630 dolayı|628|635|tartismali|Chronicon Paschale.*|
+herakleios-sikke|Herakleios gümüş parası|yunan-roma|yunan-roma|Latince|615-638|615|638|tartismali|Bizans gümüş.*|

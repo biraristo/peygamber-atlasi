@@ -104,7 +104,7 @@ class Atlas:
     def kok_adaylari(self):
         dizin = defaultdict(list)
         for i, t in self.t.items():
-            if t["pasaj_id"] and t["soz_kimin"] in ("yazarin-kendi-sozu","rivayet"):
+            if i in self.d.gecerli and t["pasaj_id"] and t["soz_kimin"] in ("yazarin-kendi-sozu","rivayet"):
                 dizin[t["pasaj_id"][:3]].append((i, duz(t["asil_metin"])))
         for i in sorted(set(self.t) - self.d.gecerli):
             t = self.t[i]

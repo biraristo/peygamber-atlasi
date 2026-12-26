@@ -1,6 +1,6 @@
 # Vahiy zaman çizgisi kayıt şeması
 
-Sürüm 1.6. Bu belge `sema.json` dosyasından üretilir; elle değiştirilmez.
+Sürüm 1.7. Bu belge `sema.json` dosyasından üretilir; elle değiştirilmez.
 
 ## Yazım kuralları
 
@@ -33,6 +33,11 @@ Sürüm 1.6. Bu belge `sema.json` dosyasından üretilir; elle değiştirilmez.
 | `donem_resmi` | 2 | sistem | Kıssa indiğinde çevrede neler oluyordu. Bir satır = bir bölüm için bakılan tek bir koşul ya da olay. Bağ kurulamayanlar da yazılır. |
 | `motifler` | 2 | sistem | Kıssaların içindeki konuların ortak listesi. |
 | `ayet_motifleri` | 2 | sistem ve veri | Hangi ayette hangi motif var. Ağırlık kayması bundan hesaplanır. |
+| `onceki_eserler` | 2 | arka plan | Kur'an'dan önceki ya da onunla çağdaş dinî metinler, yazıtlar, şiirler ve tarih kitapları. |
+| `onceki_metinler` | 2 | arka plan | Karşılaştırılan bölümler: eserin hangi yeri, nasıl okundu, nerede açılır. Corpus Coranicum'un 713 metninin hepsi burada durur; kayda bağlanmayanlar da silinmez. |
+| `arka_planlar` | 2 | arka plan | Kur'an'daki bir kıssa, söz ya da hükmün önceki dinlerde ve toplumlarda bilinen hikâyesi. Benzerlik, 'oradan alındı' demek değildir. |
+| `arka_plan_ayetleri` | 2 | arka plan | Kaydın ilgili olduğu ayet aralıkları. |
+| `arka_plan_metinleri` | 2 | arka plan | Kaydın dayandığı metinler ve her birinin ne dediği. |
 | `uzman_kontrolu` | 3 | uzman | Bir uzmanın kayıtlar hakkındaki hükmü. Kayıt değişse de hüküm silinmez. |
 
 ## sureler
@@ -445,6 +450,107 @@ Kurallar:
 
 - Kodlama tarih bilgisine bakılmadan yapılır.
 - En az iki ayrı turda kodlanır, uyuşma ölçülür.
+
+## onceki_eserler
+
+Kur'an'dan önceki ya da onunla çağdaş dinî metinler, yazıtlar, şiirler ve tarih kitapları.
+
+Anahtar: `eser`
+
+| Sütun | Tür | Zorunlu | Açıklama |
+|---|---|---|---|
+| `eser` | küçük harf, Türkçe karaktersiz, tireli: ibn-asur | evet | Eserin kısa adı: tekvin, talmud-babil |
+| `ad` | serbest metin | evet | Türkçe adı |
+| `tur` | seçim: `apokrif`, `arap-siiri`, `dua`, `incil`, `iran`, `kilise`, `midras`, `suryani`, `talmud`, `targum`, `tevrat`, `yahudi-yazar`, `yakin-dogu`, `yazit`, `yunan-roma` | evet | Eserin türü |
+| `gelenek` | seçim: `arap`, `hristiyan`, `iran`, `yahudi`, `yakin-dogu`, `yunan-roma` | evet | Hangi topluluğun eseri |
+| `dil` | serbest metin | evet | Eldeki metnin dili |
+| `tarih` | serbest metin | evet | Tahmini tarihin okunur hali |
+| `yil_bas` | tam sayı |  | Eldeki biçimin en erken yılı; eksi sayı milattan önce |
+| `yil_son` | tam sayı |  | Eldeki biçimin en geç yılı |
+| `kuran_oncesi` | seçim: `evet`, `hayir`, `tartismali` | evet | Eldeki biçimi Kur'an'dan önce mi |
+
+Kurallar:
+
+- Tarihi tartışmalı eser kuran_oncesi sütununda 'tartismali' yazılır; çağdaş ya da sonraki metin 'evet' gösterilemez.
+
+## onceki_metinler
+
+Karşılaştırılan bölümler: eserin hangi yeri, nasıl okundu, nerede açılır. Corpus Coranicum'un 713 metninin hepsi burada durur; kayda bağlanmayanlar da silinmez.
+
+Anahtar: `metin_id`
+
+| Sütun | Tür | Zorunlu | Açıklama |
+|---|---|---|---|
+| `metin_id` | serbest metin | evet | CC-0007 (Corpus Coranicum numarası), SF-... (Sefaria), EK-... (elde açılamayan) |
+| `eser` | küçük harf, Türkçe karaktersiz, tireli: ibn-asur | evet | Eser (bağlantı: `onceki_eserler.eser`) |
+| `yer` | serbest metin | evet | Bölüm, cümle ya da sayfa |
+| `okuma` | seçim: `asil-metinle-karsilastirildi`, `asil-dilden`, `yayindaki-ceviri`, `ingilizce-ceviriden`, `acilmadi` | evet | Metin nasıl okundu |
+| `cc_no` | tam sayı |  | Corpus Coranicum metin numarası |
+| `karsilastiran` | serbest metin |  | Metni Kur'an'la karşılaştıran araştırmacı |
+| `adres` | serbest metin |  | Açık adres |
+| `aciklama` | serbest metin |  | Denetim notu |
+
+Kurallar:
+
+- Açılmadan yazılan metin 'acilmadi' diye işaretlenir ve 'aciklama' boş bırakılmaz.
+- Alıntının tamamı kopyalanmaz; adres ve kısa özet yeter.
+
+## arka_planlar
+
+Kur'an'daki bir kıssa, söz ya da hükmün önceki dinlerde ve toplumlarda bilinen hikâyesi. Benzerlik, 'oradan alındı' demek değildir.
+
+Anahtar: `arka_plan_id`
+
+| Sütun | Tür | Zorunlu | Açıklama |
+|---|---|---|---|
+| `arka_plan_id` | küçük harf, Türkçe karaktersiz, tireli: ibn-asur | evet | Kaydın kısa adı: nuh-tufan |
+| `peygamberler` | ; ile ayrılmış kısa adlar |  | İlgili peygamberler; genel konularda boş (bağlantı: `peygamberler.peygamber`) |
+| `konu` | serbest metin | evet | Kısa başlık |
+| `tur` | seçim: `ortak-hikaye`, `ortak-motif`, `ortak-soz`, `ortak-hukum`, `tarihi-cevre` | evet | Ortaklığın türü |
+| `onceki` | serbest metin | evet | Önceki metinler ne anlatıyor |
+| `kuran` | serbest metin | evet | Kur'an ne anlatıyor |
+| `ortak` | serbest metin | evet | Aynı olan |
+| `fark` | serbest metin | evet | Farklı olan |
+| `karsilastiran` | serbest metin |  | Karşılaştıran araştırmacılar |
+| `bilinirlik` | serbest metin |  | Mekke ya da Medine'de bilindiğini gösteren kanıt; yoksa boş |
+| `guven` | seçim: `yuksek`, `orta`, `dusuk` | evet | Benzerliğin güveni (alıntı iddiasının değil) |
+| `itiraz` | serbest metin |  | Zayıf yan ya da karşı görüş |
+
+Kurallar:
+
+- 'guven' yalnız benzerliğin açıklığını ölçer.
+- Bilindiğine dair kanıt bulunamadıysa 'bilinirlik' boş kalır, tahmin yazılmaz.
+- Dayandığı metinlerin hiçbiri Kur'an'dan kesin olarak önce değilse 'itiraz' doldurulur.
+
+## arka_plan_ayetleri
+
+Kaydın ilgili olduğu ayet aralıkları.
+
+Anahtar: `arka_plan_id`, `sure_no`, `ayet_bas`, `ayet_son`
+
+| Sütun | Tür | Zorunlu | Açıklama |
+|---|---|---|---|
+| `arka_plan_id` | küçük harf, Türkçe karaktersiz, tireli: ibn-asur | evet | Kayıt (bağlantı: `arka_planlar.arka_plan_id`) |
+| `sure_no` | tam sayı | evet | Sure (bağlantı: `sureler.sure_no`) |
+| `ayet_bas` | tam sayı | evet | İlk ayet |
+| `ayet_son` | tam sayı | evet | Son ayet |
+
+Kurallar:
+
+- Tabloda bulunmayan ayet 'arka planı yok' demek değildir; taramada görülmedi demektir.
+
+## arka_plan_metinleri
+
+Kaydın dayandığı metinler ve her birinin ne dediği.
+
+Anahtar: `arka_plan_id`, `metin_id`
+
+| Sütun | Tür | Zorunlu | Açıklama |
+|---|---|---|---|
+| `arka_plan_id` | küçük harf, Türkçe karaktersiz, tireli: ibn-asur | evet | Kayıt (bağlantı: `arka_planlar.arka_plan_id`) |
+| `sira` | tam sayı | evet | Gösterim sırası |
+| `metin_id` | serbest metin | evet | Metin (bağlantı: `onceki_metinler.metin_id`) |
+| `ne` | serbest metin | evet | Bu metin ne diyor, tek cümle |
 
 ## uzman_kontrolu
 

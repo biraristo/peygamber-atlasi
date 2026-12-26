@@ -5,3 +5,5 @@ __pycache__/
 sistem/atlas.sqlite
 # İndirilen kitap ve tefsir metinleri depoya konmaz (büyük ve bir kısmı telifli)
 ham-metin/
+# Bağımsız sayfa kaynaklardan üretilir
+harita/index.html

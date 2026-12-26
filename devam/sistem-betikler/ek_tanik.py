@@ -7,6 +7,8 @@ def y(*a): return ["T-yayin-%04d"%n for n in a]
 def k(*a): return ["T-komsu-%04d"%n for n in a]
 # bölüm | muhatap | koşul ya da olay | destek | karşı
 EK=[
+("005-041-043-musa",E,"O-yahudi-davasi",[],["T-okuma-1149"]),
+("005-044-045-musa",E,"O-yahudi-davasi",[],["T-okuma-1156"]),
 # Derveze. Muhatap yorumları ile iki ayrı nüzul rivayetine itirazlarını ayır.
 ("005-012-013-musa",I,"",["T-okuma-1115"],[]),
 ("005-020-026-musa",I,"",["T-okuma-1145"],[]),
@@ -49,6 +51,8 @@ olay("012-003-111-yusuf","9-9",P,"KS-habes","TR-012-9","mufessir",G,"dusuk",y(16
 TB=("Yalnız Derveze söyler, bu yüzden güven düşük.","Bağı yalnız Derveze kurar. Mücâhid hemen önceki 29. ayetin Tebük seferi buyrulunca indiğini söyler, bu onu destekler ama 30-31'i anmaz; sözün zinciri Peygamber dönemine ulaşmaz. Ebû'ş-Şeyh'in aktardığı başka bir söz 29'u Kurayza ile Nadîr'e bağlar. Güven bu yüzden düşük.")
 # bağ | eski söz (boşsa sona eklenir) | yeni söz
 GEREKCE=[
+('BG-musa-0070', "Berâ rivayeti sözü buraya kadar getirir: 'Buyruğunu ilk dirilten benim.' Kısasın anılması (45) ise cinayet anlatısına da uyar.", 'Müslim 1700a’da Berâ, 44 ve 45’in sonundaki hükümleri anar. 45’te kısasın ayrıca anılması Derveze’ye kan davasını düşündürür. Müzeynî, el-Muharrer I, 490–491’de bu yoruma karşı Berâ’yı tercih eder. 45’in başındaki hükmün müstakil iniş nedeni açık kalıyor.'),
+('BG-musa-0068', "Olayın tanığı Berâ inişi açıkça söyler; olay Buhârî ve Müslim'dedir. Ayet de hakemlik istendiğini kendisi anlatır. Olayın yılı bilinmiyor, bu yüzden bağ 'neden' sorusuna cevap verir, 'ne zaman' sorusuna vermez.", 'Berâ, Müslim 1700a’da 41’i anar. İbn Ömer’in iki kişi anlatısı (Buhârî 4556) olayı anlatır, inişi açıkça söylemez. 42 için İbn Abbas farklı bir davayı aktarır (Ebû Dâvûd 4494). 43 hakemliği anar. Derveze sonraki hükümlerden hareketle zina yorumuna itiraz eder. Orta güven pasajdaki ilişkiye aittir. Her ayetin sebebi ve yılı ayrı ayrı belirlenemiyor.'),
 ("BG-musa-0061","Yalnız İbn Âşûr söyler; yine de 7. ayetin müminlerin verdiği sözü anması bunu destekler.","İbn Âşûr 7. ayetteki söze dikkat çeker. Derveze de bağlama bakarak müminlere öğüt ihtimalini açık tutar. Taberî ile Râzî’nin 11. ayete dayanan okuması karşısında müminlere dolaylı uyarı ihtimaline düşük güven verdik."),
 ("BG-musa-0066",""," Derveze de burada Müslümanlara yönelik süregelen bir öğüt görür. Bu yorum Mikdâd rivayetinin ikinci bir yolu sayılmadı."),
 ("BG-musa-0073",""," Derveze, rivayeti güvenilir hadis kitaplarında görmediğini ve bu okumanın 59-60. ayetleri önceki bağlamdan kopardığını söyler."),

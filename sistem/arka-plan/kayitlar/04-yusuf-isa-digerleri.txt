@@ -1,0 +1,599 @@
+@yusuf-ruya|yusuf,yakub|Yûsuf'un rüyası|hikaye|yuksek|12:4-6 12:100
+O: Tevrat'ta Yusuf önce demetlerin, sonra güneş, ay ve on bir yıldızın önünde eğildiğini görür. Babası onu azarlar, kardeşleri kıskanır.
+K: Yûsuf on bir yıldızı, güneşi ve ayı secde ederken görür. Babası "Rüyanı kardeşlerine anlatma" der. Rüya kıssanın sonunda gerçekleşir.
+=: Güneş, ay ve on bir yıldız; kardeşlerin kıskançlığı.
+#: Kur'an'da demet rüyası yoktur. Baba azarlamaz, uyarır ve rüyanın anlamını bilir.
+W: c286 | İki rüya ve kardeşlerin nefreti (Tekvin 37:1-11).
+@yusuf-kuyu|yusuf,yakub|Kuyuya atılma ve kanlı gömlek|hikaye|yuksek|12:7-20
+O: Tevrat'ta kardeşleri Yusuf'u öldürmek ister, Ruben engeller, susuz bir kuyuya atarlar. Yirmi gümüşe satılır. Gömleğini oğlak kanına bularlar. Ya'kûb inanır ve yas tutar.
+K: Biri "Öldürmeyin, kuyuya atın" der. Kervan onu bulur, düşük pahaya satılır. Gömleğe yalancı kan sürülür, Ya'kûb "Nefsiniz sizi aldatmış, bana düşen güzel sabırdır" der.
+=: Plan, bir kardeşin karşı çıkması, kuyu, kervan, ucuza satış, kanlı gömlek.
+#: Kur'an'da Ya'kûb oğullarına inanmaz. Kuyuda Yûsuf'a vahyedilir.
+W: c288 | Kuyu, satış ve kanlı gömlek (Tekvin 37:12-36).
+W: c916 | Hanok'ta Yusuf, yaban eşeklerine ve kurtlara verilen koyundur.
+@yusuf-kadin|yusuf|Efendisinin karısı|hikaye|yuksek|12:21-29
+O: Tevrat'ta Potifar'ın karısı Yusuf'u ister, Yusuf kaçar, giysisi kadının elinde kalır. Kadın ona iftira eder ve Yusuf hapse atılır. Benzer bir olay, MÖ 13. yüzyıldan kalma Mısır masalı "İki Kardeş"te de anlatılır.
+K: Kadın kapıları kapatır. Yûsuf kaçarken gömleği arkadan yırtılır. Kadının ailesinden biri "Gömlek arkadan yırtılmışsa kadın yalan söylüyor" der ve Yûsuf'un haklılığı anlaşılır.
+=: İstek, red, kaçış, giysi ve iftira.
+#: Yırtık gömlekle suçsuzluğun kanıtlanması Tevrat'ta yoktur. Yûsuf "Rabbinin kanıtını görmeseydi" sözü, Talmud'da babasının görüntüsünün belirmesi olarak anlatılan ayrıntıya yakındır.
+W: c289 | Efendisinin karısı Yusuf'u ister, reddedilince ona iftira eder (Tekvin 39).
+W: s:Sotah 36b | Yusuf tam uyacakken babasının görüntüsü pencerede belirir.
+W: x:iki-kardes bütünü | Ağabeyinin karısı küçük kardeşe yaklaşır, reddedilince iftira eder.
+@yusuf-kadinlar|yusuf|Kadınların ellerini kesmesi|hikaye|orta|12:30-34 12:50-51
+O: Tevrat'ta yoktur. Bir Yahudi midraşında kadının çağırdığı hanımlar, Yusuf'a bakarken meyve soydukları bıçaklarla ellerini keser.
+K: Şehirdeki kadınlar dedikodu eder. Kadın onlara sofra kurup bıçak verir ve Yûsuf'u çıkarır. Kadınlar ellerini keser ve "Bu insan değil, yüce bir melek" der.
+=: Çağrı, bıçak ve kesilen eller.
+#: Kur'an'da kadınlar Yûsuf'a yönelik baskıya katılır, Yûsuf hapsi seçer.
+I: Sahneyi taşıyan midraş derlemesinin (Tanhuma) son hâlinin tarihi tartışmalıdır ve bir bölümü Kur'an'dan sonradır. Bu çalışmada açılan Sefaria metninde sahne bulunamadı. Hangi yöne geçtiği kesin değildir.
+W: x:tanhuma Vayeşev 5 | Hanımların Yusuf'a bakarken ellerini kestiği aktarılır.
+W: s:Sefer HaYashar (midrash) Book of Genesis, Vayeshev | Sahnenin geç ve uzun bir biçimi; Kur'an'dan yüzyıllar sonradır.
+@yusuf-zindan|yusuf|Zindandaki iki rüya|hikaye|yuksek|12:35-42
+O: Tevrat'ta hapisteki baş saki asmadan üzüm sıktığını, baş fırıncı başındaki ekmekleri kuşların yediğini görür. Yusuf birinin kurtulacağını, ötekinin asılacağını söyler. Saki Yusuf'u unutur.
+K: İki genç aynı rüyaları anlatır. Yûsuf yorumdan önce onları tek Allah'a çağırır. "Beni efendinin yanında an" der, şeytan unutturur ve birkaç yıl daha kalır.
+=: İki rüya, yorumları ve unutulma.
+#: Tevhid konuşması Kur'an'a özgüdür.
+W: c290 | Yusuf iki tutuklunun rüyasını yorumlar (Tekvin 39:20-40:23).
+W: s:Bereshit Rabbah 89.3 | Yusuf insana güvendiği için iki yıl daha hapiste kaldığı söylenir.
+W: c891 | Yusuf "doğru kişi" diye anılır; âyetteki "ey özü sözü doğru" sözüyle karşılaştırılır.
+@yusuf-kral|yusuf|Kralın rüyası ve Yûsuf'un yükselmesi|hikaye|yuksek|12:43-57
+O: Tevrat'ta Firavun yedi semiz ineği yedi cılız ineğin yediğini, yedi dolgun başağı yedi cılız başağın yuttuğunu görür. Yusuf bolluk ve kıtlık yıllarını açıklar ve ülkenin yöneticisi olur.
+K: Rüya aynıdır. Yûsuf hapisten çıkmadan önce suçsuzluğunun ortaya çıkarılmasını ister, kadın gerçeği söyler. Yûsuf "Beni ülkenin hazinelerine getir" der.
+=: Yedi inek, yedi başak, bolluk ve kıtlık yılları, ambar.
+#: Kadının itirafı Tevrat'ta yoktur. Kur'an hükümdara "kral" (melik) der, "firavun" demez; bu, firavun unvanının Mısır'da kral için sonraki dönemde kullanılmaya başlamasıyla uyumludur.
+W: c291 | Yedi inek ve yedi başak rüyasını Yusuf yorumlar (Tekvin 41).
+@yusuf-nefis|yusuf|"Nefis hep kötülüğü buyurur"|soz|orta|12:53
+O: Tevrat "İnsanın yüreğinin eğilimi gençliğinden beri kötüdür" der.
+K: "Nefis, Rabbimin acıdığı dışında, hep kötülüğü buyurur."
+=: İnsanın içindeki kötülüğe eğilim.
+#: Kur'an Allah'ın merhametiyle bir istisna koyar.
+W: c1049 | "İnsanın yüreğinin eğilimi kötüdür" (Tekvin 8:21).
+@yusuf-kardes|yusuf,yakub|Kardeşlerin gelişi ve küçük kardeş|hikaye|yuksek|12:58-66 12:69-87
+O: Tevrat'ta kardeşler tahıl almaya gelir. Yusuf onları tanır, casuslukla suçlar, Bünyamin'i getirmelerini ister ve Simeon'u tutar. Gümüş kadeh Bünyamin'in çuvalına konur.
+K: Yûsuf onları tanır, üvey kardeşlerini getirmelerini ister. Su kabı kardeşinin yüküne konur. En büyükleri babasına dönmez.
+=: Tanınmama, küçük kardeşin istenmesi, paranın geri konması, kap ve alıkoyma.
+#: Casusluk suçlaması yoktur. Kur'an, kralın yasasına göre kardeşini alıkoyamayacağını belirtir.
+W: c292 | Kardeşler tahıl almaya gelir, Yusuf'u tanımazlar (Tekvin 42).
+W: c293 | Küçük kardeşin yüküne kadeh saklanır (Tekvin 43-44).
+@yusuf-kapi|yusuf,yakub|"Tek kapıdan girmeyin"|hikaye|yuksek|12:67-68
+O: Tevrat'ta yoktur. Bereşit Rabba'da Ya'kûb "Hepiniz tek kapıdan girmeyin" der; gerekçesi kem gözdür.
+K: "Oğullarım, tek kapıdan girmeyin, ayrı ayrı kapılardan girin; ama Allah'tan geleni sizden savamam."
+=: Öğüt birebir aynıdır.
+#: Kur'an gerekçeyi söylemez ve tedbirin Allah'ın takdirini değiştirmediğini ekler.
+W: c1048 | Ya'kûb oğullarına "Hepiniz tek kapıdan girmeyin" der.
+@yusuf-kavusma|yusuf,yakub|Kavuşma|hikaye|yuksek|12:88-101
+O: Tevrat'ta Yusuf ağlayarak "Ben Yusuf'um" der, kardeşlerini bağışlar. Ya'kûb Mısır'a gelir, oğlunun boynuna sarılır. Tanrı ona "Yusuf gözlerini kendi eliyle kapayacak" der.
+K: "Bugün size kınama yok" der. Gömleği babasının yüzüne konunca Ya'kûb'un gözleri açılır. Ana babasını tahta oturtur, hepsi secde eder.
+=: Kendini tanıtma, bağışlama, ailenin Mısır'a gelişi.
+#: Ya'kûb'un kör olup gömlekle görmesi Tevrat'ta yoktur; Tevrat yalnız yaşlılıkta gözlerinin zayıfladığını söyler. Tevrat'ta anne Râhel bu sırada ölmüştür.
+W: c294 | Yusuf kendini tanıtır, babası Mısır'a gelir (Tekvin 45-46).
+W: s:Genesis 48.10 | "İsrail'in gözleri yaşlılıktan ağırlaşmıştı."
+@yusuf-sonra|yusuf|Yûsuf'un açık kanıtlarla gelmiş olması|motif|dusuk|40:34
+O: Tevrat'ta Yusuf Tanrı'nın bilgisiyle rüyaları açıklar ve Mısır'ı yönetir. Artapanos gibi Yahudi yazarlar onun Mısır'a düzen getirdiğini anlatır.
+K: İnanan adam Mısırlılara "Daha önce Yûsuf size açık kanıtlarla gelmişti" der.
+=: Yûsuf'un Mısırlılara Tanrı'yı tanıtması.
+#: Yûsuf'un Mısır'a elçi olarak gönderildiği açık biçimde Kur'an'dadır.
+Y: Eşleştirme bu çalışmaya aittir.
+W: s:Genesis 41.38-39 | Firavun, Yusuf'ta Tanrı'nın ruhunun bulunduğunu söyler.
+W: x:artapanos Yusuf bölümü | Yusuf Mısır'ın topraklarını düzene koyar.
+@davud-kral-istegi|davud,israil-peygamberi|İsrailoğullarının kral istemesi ve Tâlût|hikaye|yuksek|2:246-247
+O: Samuel kitabında halk "Bize kral ata" der. Tanrı Saul'u seçtirir. Saul halktan bir baş daha uzundur; bazıları "Bu bizi nasıl kurtaracak?" diye onu küçümser.
+K: Mûsâ'dan sonra ileri gelenler peygamberlerinden bir kral ister. Tâlût atanınca "O nasıl bize hükümdar olur, zengin de değil" derler. "Allah ona bilgi ve bedence üstünlük verdi" denir.
+=: Kral isteği, itiraz, boyca üstünlük.
+#: Samuel kitabında kral istemek Tanrı'yı reddetmek sayılır, Kur'an'da savaş görevinden kaçma eleştirilir. Tâlût adı "uzunluk" kökünü çağrıştırır, Câlût ile kafiyelidir.
+W: c298 | Halk "Bize kral ver" der, Samuel onları uyarır (1. Samuel 8).
+W: c299 | Saul'un seçilmesi ve küçümsenmesi (1. Samuel 9-10).
+@davud-sandik|davud|Tâbût ve içindeki sekîne|hikaye|yuksek|2:248 9:26 9:40 48:4 48:18 48:26
+O: Samuel kitabında Filistliler Ahit Sandığı'nı alır, felaket görünce iki ineğin çektiği arabayla geri yollar. Yahudi geleneğinde "Şekina" Tanrı'nın varlığının halk arasında bulunmasıdır. İçinde levhalar vardır.
+K: Hükümdarlığın işareti, içinde Rabbinizden bir sekîne ile Mûsâ ve Hârûn ailesinden kalıntılar bulunan sandığın gelmesidir; onu melekler taşır.
+=: Sandığın dönmesi. "Tâbût" sözü İbranice ve Aramice sandık sözüyle, "sekîne" de "Şekina" ile aynı kökten gelir.
+#: Kur'an'da sandık Tâlût'un krallığının işareti olur, taşıyanlar meleklerdir. Samuel kitabında dönüş Saul'dan öncedir.
+W: c300 | Ahit sandığını sürücüsüz inekler geri getirir (1. Samuel 6).
+W: c1078 | Çölde iki sandık taşınır: birinde Yusuf'un kemikleri, ötekinde Şekina.
+@davud-irmak|davud|Irmak sınavı|hikaye|yuksek|2:249
+O: Hâkimler kitabında ırmak sınavını Saul değil Gideon yapar: suyu eliyle alıp dilleyenler seçilir, diz çöküp içenler geri yollanır; üç yüz kişi kalır.
+K: Tâlût "Allah sizi bir ırmakla sınayacak. İçen benden değildir, bir avuç alan başka" der. Azı dışında hepsi içer.
+=: Irmak, avuçla içme ölçüsü ve az sayıda kişinin kalması.
+#: Kahraman Gideon değil Tâlût'tur.
+W: c301 | Gideon askerlerini ırmaktan su içişlerine göre seçer (Hâkimler 7).
+@davud-calut|davud|Dâvûd'un Câlût'u öldürmesi|hikaye|yuksek|2:250-251
+O: Samuel kitabında genç çoban Davud, dev savaşçı Golyat'ı sapan taşıyla öldürür.
+K: "Dâvûd Câlût'u öldürdü; Allah ona hükümdarlık ve hikmet verdi."
+=: Kişiler ve sonuç.
+#: Kur'an sapanı ve ayrıntıları anlatmaz; ders, inanan az topluluğun çoğa üstün gelmesidir.
+B: Tek cümleyle anılması, olayın bilindiğini düşündürür.
+W: c302 | Genç Davud, Golyat'ı sapanla öldürür (1. Samuel 17).
+@davud-zebur|davud|Zebûr ve dağların, kuşların tesbihi|motif|yuksek|4:163 17:55 21:79 34:10 38:17-19
+O: Yahudi ve Hristiyan geleneğinde Mezmurların yazarı Davud'dur. Mezmur 148 dağları, ağaçları, hayvanları ve kuşları Tanrı'yı övmeye çağırır.
+K: Dâvûd'a Zebûr verilir; dağlar ve kuşlar onunla birlikte tesbih eder.
+=: Mezmurların Davud'a ait sayılması; dağların ve kuşların övgüye katılması.
+#: Mezmurlarda bu bir çağrıdır, Kur'an'da gerçekleşen bir olaydır.
+W: c318 | Augustinus Mezmurların tümünü Davud'a bağlayan görüşü savunur.
+W: c322 | "Dağlar, tepeler... uçan kuşlar Rabbi övsün" (Mezmur 148).
+@davud-zebur-soz|davud|"Yeryüzüne iyi kullarım mirasçı olacak"|soz|yuksek|21:105
+O: Mezmur 37 "Doğrular yeryüzünü miras alacak ve orada sonsuza dek oturacak" der.
+K: "Zikir'den sonra Zebûr'da da yazmıştık: Yeryüzüne iyi kullarım mirasçı olacak."
+=: Söz neredeyse birebir aynıdır ve Kur'an kaynağın Zebûr olduğunu kendisi söyler.
+#: Mezmurda "yeryüzü" aynı zamanda vaat edilen ülkedir.
+Y: Geiger'den beri bilinir; Kur'an'daki en açık alıntı sayılır.
+W: s:Psalms 37.29 | "Doğrular ülkeyi miras alacak": Kur'an'ın Zebur'dan aktardığı sözün aslı.
+W: x:matta 5:5 | "Ne mutlu yumuşak huylulara, yeryüzünü miras alacaklar."
+@davud-davaci|davud|Mihraba giren iki davacı|hikaye|yuksek|38:21-26
+O: Samuel kitabında Davud, Uriya'nın karısını alır ve Uriya'yı ölüme yollar. Peygamber Natan ona, çok koyunu olan zenginin yoksulun tek kuzusunu aldığını anlatır. Davud öfkelenince "O adam sensin" der ve Davud tövbe eder.
+K: İki davacı duvarı aşıp gelir. "Kardeşimin doksan dokuz koyunu, benim bir koyunum var, onu da istedi" der. Dâvûd sınandığını anlar, secde edip bağışlanma diler.
+=: Çok koyun, tek koyun, haksız istek ve Davud'un pişmanlığı.
+#: Kur'an'da olay bir öykü değil gerçek bir davadır. Uriya'nın karısı ve öldürme anlatılmaz; pek çok müfessir bunları reddeder.
+W: c313 | Natan, zenginin yoksulun tek kuzusunu aldığı öyküyle Davud'u uyarır (2. Samuel 12).
+W: c1080 | Midraş, Davud'un adaletli yargısının Tapınak'tan değerli olduğunu söyler.
+@davud-zirh|davud|Demirin yumuşatılması ve zırh|motif|orta|21:80 34:10-11
+O: Kitab-ı Mukaddes'te Davud zırh yapmaz; Golyat'a karşı zırhsız çıkar. İslam öncesi Arap şiirinde ise iyi zırhlar "Dâvûd'un dokuması" diye anılır.
+K: "Ona demiri yumuşattık: geniş zırhlar yap, halkaları ölçülü tut."
+=: Arap şiirindeki Dâvûd ile zırh bağı.
+#: Bu bilgi Kitab-ı Mukaddes'ten değil Arap geleneğinden gelir.
+B: Şiirler, Dâvûd'un zırh ustası olarak Arabistan'da bilindiğini gösterir.
+I: Bu şiirlerin bir bölümünün sonradan Kur'an'a bakılarak yazıldığı düşünülür; hangisinin eski olduğu kesin değildir.
+W: c796 | Ümeyye'ye ait gösterilen şiirde Dâvûd demiri zırh yapar; şiirin ona aitliği tartışmalıdır.
+@davud-ekin|davud,suleyman|Ekin tarlasına giren koyunlar|hikaye|dusuk|21:78-79
+O: Bu dava Kitab-ı Mukaddes'te yoktur. Krallar kitabı Süleyman'ın genç yaşta iki annenin çocuk davasını çözdüğünü anlatır. Tevrat'ta başkasının tarlasını hayvana otlatanın zararı ödeme kuralı vardır.
+K: Bir topluluğun koyunları tarlaya girer; Dâvûd ile Süleyman hüküm verir. "Onu Süleyman'a kavrattık."
+=: Süleyman'ın yargıdaki üstünlüğü ve otlatma zararı konusu.
+#: Aynı davayı anlatan eski bir metin bulunamadı. Speyer'in önerdiği midraş yalnız Davud'un sürüyü özenle güttüğünü anlatır; bağ zayıftır.
+W: c1081 | Davud'un sürüyü özenle gütmesi, başkasının tarlasından uzak tutması.
+W: s:Exodus 22.4 | Hayvanını başkasının tarlasına salan zararı öder.
+W: s:I Kings 3.16-28 | Süleyman'ın bilge yargısı: bir çocuğu isteyen iki kadının davası.
+@davud-lanet|davud,isa|Dâvûd'un ve Îsâ'nın diliyle lanet|motif|orta|5:78-79
+O: Mezmur 69 ve 109 düşmanlara lanet okur. Luka'da İsa Ferisilere "Vay hâlinize" der. Hristiyan yazarlar Mezmur 69'u Yahudilere uygular.
+K: "İsrailoğullarından inkâr edenler Dâvûd'un ve Meryem oğlu Îsâ'nın diliyle lanetlendi."
+=: Lanetin aynı iki kişinin ağzından gelmesi.
+#: Kur'an gerekçeyi açıkça söyler: birbirlerini kötülükten alıkoymuyorlardı. Bütün bir halkı hedef almaz.
+W: c319 | Davud'a bağlanan mezmurda düşmana lanet okunur (Mezmur 109).
+W: c705 | Davud'a bağlanan bir başka lanet mezmuru (Mezmur 69).
+W: c320 | Îsâ din bilginlerine "Vay hâlinize" der (Luka 11).
+W: c706 | Augustinus Mezmur'daki lanetleri böyle yorumlar.
+W: c704 | Pavlus "Davud der ki" diyerek Mezmur 69'daki laneti alıntılar (Romalılar 11).
+@suleyman-ilim|suleyman,davud|Süleyman'ın bilgisi ve kuş dili|motif|yuksek|21:79 27:15-16
+O: Krallar kitabında Tanrı Süleyman'a büyük bilgelik verir; Süleyman hayvanlardan, kuşlardan ve balıklardan söz eder. Midraş bunu, kuşların ne dediğini anlaması diye açıklar.
+K: "Bize kuşların dili öğretildi." Bilgi Dâvûd'a da Süleyman'a da verilir.
+=: Verilen bilgelik ve kuşların dilini anlama.
+#: Kur'an Dâvûd'un bilgisini de vurgular.
+W: c324 | "Kuşlardan ve balıklardan söz etti" (1. Krallar 5).
+W: c1087 | Kuş öttüğünde, eşek anırdığında ne dediğini anlardı.
+W: c1086 | Süleyman'ın yüreği bilgelikle doluydu; üç kitabı yazınca herkes bunu gördü.
+W: c1085 | Josephus, Tanrı'nın Süleyman'a verdiği bilgeliği anlatır.
+W: c1084 | "Süleyman'ın bilgeliğini dinlemeye geldi" (Matta 12).
+W: c1082 | Davud ile Süleyman birlikte en değerli atalar sayılır.
+@suleyman-karinca|suleyman|Karınca vadisi|hikaye|dusuk|27:18-19
+O: Kur'an'dan önceki bir metinde bu sahne bulunamadı. Süleyman'ın Özdeyişleri tembele "Karıncaya git, yollarına bak da bilge ol" der.
+K: Bir karınca ötekilere "Yuvanıza girin, Süleyman ve ordusu sizi ezmesin" der. Süleyman gülümser ve şükreder.
+=: Süleyman adıyla karıncanın bir arada anılması.
+#: Konuşan karınca sahnesinin eski bir karşılığı gösterilemedi. Sonraki Yahudi masallarındaki biçimi Kur'an'dan sonradır.
+Y: Speyer ve başkaları.
+W: s:Proverbs 6.6-8 | Süleyman'a bağlanan "Ey tembel, karıncaya git" sözü; karınca konuşmaz.
+@suleyman-cin|suleyman|Cinlerin ve şeytanların Süleyman'a çalışması|motif|yuksek|21:82 27:17 27:39 34:12-13 38:37-38
+O: Kitab-ı Mukaddes'te cin yoktur, ama 1. yüzyıldan beri Süleyman'ın cinlere hükmettiği anlatılır. "Süleyman'ın Vasiyeti"nde cinler Tapınak'ın yapımında çalışır; Talmud'da cinlerin başı Aşmeday zincirle getirilir.
+K: Cinler onun için yapılar, heykeller, havuz gibi çanaklar yapar; dalgıçlık ederler. Kimileri zincire vurulur.
+=: Cinlerin yapı işinde çalışması ve zincir.
+#: Kur'an bunun Rabbinin izniyle olduğunu vurgular, yüzükten söz etmez.
+W: s:The Antiquities of the Jews 8.2.5 | Tanrı Süleyman'a cin kovma bilgisini verir.
+W: s:Gittin 68a | Aşmeday zincirle bağlanıp getirilir.
+W: x:suleyman-vasiyeti bütünü | Cinler tek tek çağrılıp Tapınak'ta çalıştırılır.
+W: c1468 | Avesta'da Yima insanlara ve cinlere hükmeder; uzak bir benzerlik.
+@suleyman-ruzgar|suleyman|Rüzgârın buyruğuna verilmesi|motif|orta|21:81 34:12 38:36
+O: Vaiz kitabındaki rüzgâr sözleri ve "bütün rüzgârlara hükmetti" anlatımı sonraki midraşlarda Süleyman'a bağlanır. Süleyman'ın Vasiyeti'nde bir rüzgâr cini onun için ağır bir taşı kaldırır.
+K: "Sabah gidişi bir aylık, akşam dönüşü bir aylık yol olan rüzgârı Süleyman'a verdik."
+=: Rüzgârın Süleyman için çalışması.
+#: Uçan halı ne Kur'an'da ne de bu eski metinlerde vardır; sonraki halk anlatılarındadır.
+W: x:suleyman-vasiyeti 22-24. bölümler | Arabistan'daki rüzgâr cini tulumla yakalanır ve taşı kaldırır.
+@suleyman-bakir|suleyman|Erimiş bakır ve büyük yapılar|motif|orta|34:12-13
+O: Krallar kitabında Hiram Tapınak için tunçtan sütunlar, "deniz" denen büyük havuz ve kazanlar döker.
+K: "Onun için bakır kaynağını akıttık... havuz gibi çanaklar, yerinden kalkmaz kazanlar."
+=: Dökme bakır, havuz ve kazanlar.
+#: Yapanlar Krallar'da insan ustalar, Kur'an'da cinlerdir.
+Y: Yaygın bir karşılaştırmadır.
+W: s:I Kings 7.13-46 | Tunç sütunlar, havuz ve kazanlar.
+@suleyman-sebe|suleyman|Hüdhüd ve Sebe melikesi|hikaye|yuksek|27:20-44
+O: Krallar kitabında Sebe kraliçesi Süleyman'ı zor sorularla sınamaya gelir, armağanlar getirir ve bilgeliğine hayran kalır. Kuşun mektup götürmesi, güneşe tapma ve cam zemini su sanma sahneleri Ester'in Aramice ikinci çevirisinde (Targum Şeni) vardır.
+K: Hüdhüd Sebe halkının güneşe taptığını haber verir ve mektup götürür. Melike danışır, armağan yollar, tahtı göz açıp kapayana kadar getirilir. Cam zemini su sanır ve "Süleyman'la birlikte Allah'a teslim oldum" der.
+=: Ziyaret ve armağanlar Krallar'da; kuş, mektup, güneş ve cam zemin Targum Şeni'de.
+#: Tahtın getirilmesi ve melikenin iman etmesi Kur'an'ın odağındadır.
+B: Sebe Yemen'de tarihî bir krallıktır, Kur'an 34:15'te ayrıca anılır.
+I: Targum Şeni'nin son hâli genellikle 7.-9. yüzyıla konur. Kuş ve mektup sahnesinin Kur'an'dan önce yazılı olduğunu gösteren kesin bir kanıt yoktur.
+W: s:I Kings 10.1-13 | Sebe kraliçesi Süleyman'ı bilmecelerle sınar ve bilgeliğine hayran kalır.
+W: c1089 | "Güney kraliçesi" yargı gününde tanık olacak (Matta 12:42).
+W: c1441 | Theodoretos Sebe'yi Himyerlilerin ülkesiyle açıklar.
+W: c1442 | Origenes kraliçeyi iman eden halkların simgesi sayar.
+W: s:Targum Sheni on Esther 1.2.9 | Sabah güneşe tapmaya çıkan kraliçeye yaban horozu kanadında mektup getirir; kraliçe armağanlar gönderir.
+W: a:Targum Sheni on Esther 1.2.10 | Süleyman cam evde oturur; kraliçe onu su içinde oturuyor sanıp giysisini toplar.
+@suleyman-at|suleyman|Atlar|hikaye|orta|38:31-33
+O: Tesniye, kralın çok at edinmesini yasaklar. Krallar kitabı Süleyman'ın binlerce atı olduğunu yazar.
+K: Akşamüstü koşu atları gösterilir. Süleyman "Mal sevgisi beni Rabbimi anmaktan alıkoydu" der.
+=: Süleyman'ın atları ve bunun bir kusur sayılması.
+#: Sahnenin kendisi Kitab-ı Mukaddes'te yoktur. Son âyette atları okşadığı mı kestiği mi tartışılır.
+W: c341 | Kral çok at edinmesin (Tesniye 17).
+W: c392 | Süleyman'ın atlarının ve ahırlarının çokluğu (1. Krallar 5).
+@suleyman-taht|suleyman|Tahtına bir ceset bırakılması|hikaye|orta|38:34-35
+O: Talmud'da cinlerin başı Aşmeday Süleyman'ın yüzüğünü alır, onu uzağa atar ve tahtına oturur. Süleyman kapı kapı dolaşıp "Ben Kudüs'te kraldım" der. Rut Rabba'da tahta oturan bir melektir.
+K: "Süleyman'ı sınadık, tahtının üstüne bir ceset bıraktık, sonra yöneldi." Bağışlanma ve kimseye verilmeyecek bir hükümdarlık ister.
+=: Sınav, tahtta başka bir varlık ve sonra dönüş.
+#: Kur'an kim olduğunu, nedenini ve yüzüğü söylemez. Müfessirlerin bir bölümü Talmud'dakine benzer anlatıyı reddeder.
+W: c1090 | Aşmeday Süleyman'ın tahtına oturur.
+W: c1091 | Bir melek Süleyman'ın görünüşünde tahta oturur.
+W: c323 | Tanrı Süleyman'a tahtının sürekliliğini koşullu olarak vaat eder (1. Krallar 9).
+@suleyman-olum|suleyman|Asâsına dayalı ölümü|hikaye|dusuk|34:14
+O: Talmud'da Süleyman'ın Tapınak'ı bitirmek için cinleri çalıştırdığı anlatılır, ama ölümünün gizli kalması bilinen eski metinlerde yoktur.
+K: Süleyman ölür, cinler bunu ancak bir kurt asâsını kemirince anlar. "Gaybı bilselerdi aşağılayıcı azapta kalmazlardı."
+=: Yalnız cinlerin yapıda çalışması ortaktır.
+#: Ölüm sahnesinin eski bir karşılığı bu taramada görülmedi.
+W: s:Gittin 68a | Yalnız cinlerin tapınak yapımında çalıştırılması karşılaştırılır; ölüm sahnesi burada yoktur.
+@suleyman-buyu|suleyman|Büyünün Süleyman'a yakıştırılması; Hârût ve Mârût|hikaye|orta|2:102
+O: Geç antik çağda Süleyman adına büyü kitapları ve muskalar dolaşırdı. Hanok kitabında gökten inen melekler insanlara büyüyü ve kök kesmeyi öğretir. Hârût ve Mârût adları, Zerdüştî gelenekteki Haurvatat ve Ameretat (bütünlük ve ölümsüzlük) adlarına benzer.
+K: "Süleyman inkâr etmedi, şeytanlar inkâr etti; insanlara büyüyü öğretiyorlardı." Babil'de iki melek "Biz sınavız, inkâr etme" demeden kimseye öğretmez.
+=: Süleyman ile büyü arasında kurulan bağ ve büyü öğreten melekler.
+#: Kur'an Süleyman'ı açıkça savunur. Meleklerin kadınlara düşüp günah işlemesi Kur'an'da yoktur, tefsirlerdeki rivayetlerdedir.
+B: Âyet, Süleyman'ı büyücü sayan Medine'deki söylentiye cevap verir gibidir.
+W: c769 | Melekler insanlara büyü öğretir (1. Hanok 6-9).
+W: c1440 | Gökten inen gözcüler insanlara yıldız falını öğretir (Jübileler).
+W: s:The Antiquities of the Jews 8.2.5 | Süleyman'ın cin kovma sözleri ve yüzükle yapılan bir uygulama.
+W: s:Pesachim 110a | Cinler, büyücü kadınlar ve korunma sözleri anlatılır.
+@sebe-seddi|suleyman|Sebe halkı ve Arim seli|tarih|yuksek|34:15-19
+O: Yemen'deki Me'rib barajı gerçek bir yapıdır. Yazıtlar MS 5. ve 6. yüzyıllarda yıkıldığını ve onarıldığını, Ebrehe'nin 548 dolayında onu onarttığını yazar. Güney Arabistan dilinde "ʿrm" baraj demektir.
+K: Sebe'nin iki yanında bahçeler vardı. Yüz çevirdiler, "Arim seli"ni gönderdik; bahçeleri buruk yemişli ağaçlara döndü.
+=: Me'rib, baraj ve sel. "Arim" sözü yazıtlardaki sözcükle aynıdır.
+#: Kur'an olayı nankörlüğün sonucu sayar. Yazıtlar tek bir son yıkımı değil art arda yıkılma ve onarımları gösterir.
+B: Son onarım kaydı, Hz. Peygamber'in doğumundan hemen önceki kuşağa aittir.
+W: c1259 | Ebrehe'nin Me'rib barajındaki yazıtı (548).
+W: x:cih540 Şurahbil Ya'fur yazıtı | 450 dolayında barajın yıkılması ve onarımı.
+@eyyub|eyyub|Eyyûb'un hastalığı, duası ve iyileşmesi|hikaye|yuksek|21:83-84 38:41-44
+O: Eyüp kitabında Şeytan izin alıp Eyüp'ün malını, çocuklarını ve sağlığını alır. Eyüp dayanır ama uzun konuşmalarda Tanrı'ya sitem de eder. Sonunda malı iki katına çıkar, yeniden çocukları olur. Yeni Ahit onu sabır örneği sayar. Eyüp'ün Vasiyeti adlı Yunanca eserde sitem kalkar, sabır ana konu olur.
+K: "Bana zarar dokundu, sen merhametlilerin en merhametlisisin" diye dua eder. "Ayağını yere vur" denir, serin su çıkar. Ailesi bir katıyla geri verilir. "Onu sabırlı bulduk."
+=: Hastalık, sabır ve kaybının fazlasıyla geri verilmesi.
+#: Kur'an'da sitem ve uzun tartışma yoktur. Eyyûb sıkıntıyı şeytana bağlar. Su ve bir demet sapla yeminini yerine getirme Eyüp kitabında yoktur.
+I: Eyüp'ün Vasiyeti'nin Arabistan'da bilindiğini gösteren kanıt bu taramada görülmedi. Eser açılıp okunmadı.
+Y: S. Vicchio sonraki İslam anlatılarının bu eserden yararlandığını savunur, ayrıntı vermez.
+W: c1092 | Şeytan'ın izin alması ve Eyüp'ün kaybı (Eyüp 1-2).
+W: c399 | Malının iki katına çıkması (Eyüp 42).
+W: c1093 | "Eyüp'ün sabrını duydunuz" (Yakup'un Mektubu 5).
+W: s:Bava Batra 15b | Eyüp'ün kim olduğu ve ne zaman yaşadığı tartışılır.
+W: x:eyup-vasiyeti bütün eser | İkincil: Eyüp sıkıntıya dayanır ve sitem etmez; sabır eserin ana konusudur.
+@yunus|yunus|Yûnus, balık ve tövbe eden şehir|hikaye|yuksek|10:98 21:87-88 37:139-148 68:48-50 6:86
+O: Yunus kitabında Yunus Ninova'ya gitmek istemez, gemiyle kaçar. Fırtınada kura ona çıkar, denize atılır. Büyük bir balık onu yutar, üç gün sonra karaya bırakır. Şehir tövbe eder, Tanrı cezadan vazgeçer. Üstüne gölge olan bitki kuruyunca Yunus üzülür.
+K: Kızarak gider, dolu gemiye kaçar, kurada kaybeder, balık yutar. Karanlıklar içinde "Senden başka ilâh yoktur, ben zalimlerden oldum" der. Kıyıya atılır, üstüne geniş yapraklı bitki bitirilir. Yüz bin kişi inanır.
+=: Gemi, kura, balık, dua, bitki ve tövbe eden kalabalık. Yunus kitabı yüz yirmi binden çok kişi der.
+#: Kur'an'da bitki azarlamak için değil korumak içindir. Yûnus'un halkın bağışlanmasına kızması açıkça anlatılmaz. Yûnus adının biçimi İbranice değil, Hristiyan Aramicesindeki ya da Yunancadaki biçime yakındır.
+B: Kısa anışlar, dinleyenlerin kıssayı ana çizgileriyle bildiğini düşündürür.
+W: c397 | Kaçış, kura, balık, dua, bitki ve tövbe eden şehir (Yunus 1-4).
+W: c1089 | "Ninovalılar Yunus'un çağrısıyla tövbe etti" (Matta 12:41).
+@ilyas|ilyas|İlyâs ve Ba'l'e tapanlar|hikaye|yuksek|37:123-132 6:85
+O: Krallar kitabında kral Ahav döneminde İlya, Baal peygamberleriyle Karmel dağında karşılaşır. Tanrı'nın ateşi iner, halk "Rab Tanrı'dır" der. Baal eski Suriye ve Kenan'ın fırtına tanrısıdır; Ugarit tabletlerinde (MÖ 14.-13. yüzyıl) destanları vardır.
+K: İlyâs "Ba'l'e yalvarıp yaratanların en güzelini, sizin de Rabbiniz olan Allah'ı mı bırakıyorsunuz?" der. Onu yalanlarlar.
+=: İlyâs, Ba'l ve "Rabbiniz Allah'tır" vurgusu.
+#: Karmel sahnesi, ateş ve göğe çıkış Kur'an'da yoktur.
+B: Çok kısa anılması, kıssanın bilindiğini düşündürür.
+W: c395 | İlya, Ba'l'in peygamberlerine karşı Karmel dağında halkı tek Tanrı'ya çağırır (1. Krallar 18).
+W: x:ugarit Baal destanı | Fırtına tanrısı Baal'ın öteki tanrılarla savaşı.
+@elyesa|elyesa|Elyesa'|motif|orta|6:86 38:48
+O: Krallar kitabında Elişa İlya'nın öğrencisi ve ardılıdır; birçok mucize gösterir.
+K: Elyesa' yalnız adıyla, seçkinler arasında anılır.
+=: Ad ve peygamberler arasında sayılması.
+#: Kur'an onunla ilgili olay anlatmaz.
+Y: Klasik tefsirler.
+W: s:I Kings 19.16-21 | İlya, Elişa'yı kendi yerine seçer.
+@zulkifl|zulkifl|Zülkifl|motif|dusuk|21:85 38:48
+O: Kim olduğu bilinmez. Hezekiel, Obadya, Zekeriya, İlyas ya da Buda olduğu öne sürülmüştür. Irak'taki "Kifl" adlı yerde Hezekiel'e bağlanan bir mezar vardır.
+K: Yalnız sabredenler ve seçkinler arasında adı geçer.
+=: Kesin bir karşılık gösterilemez.
+#: Kur'an hiçbir olay anlatmaz.
+I: Bütün eşleştirmeler tahmindir.
+Y: Tefsirler ve modern araştırmacılar.
+W: s:Ezekiel 1.1-3 | Hezekiel'in çağrılması; bir adayın metni olarak verilir.
+@uzeyr-oglu|uzeyr|"Üzeyir Allah'ın oğludur" sözü|motif|orta|9:30
+O: Yahudi metinlerinde Ezra'nın Tanrı'nın oğlu olduğu öğretilmez. Ama Ezra çok yüceltilir: 4. Ezra'da ölmeden yanına alınacağı ve Tanrı'nın "oğluyla" birlikte yaşayacağı söylenir; Talmud "Tevrat Mûsâ'ya verilmeseydi Ezra'ya layıktı" der.
+K: "Yahudiler Üzeyir Allah'ın oğludur dediler."
+=: Ezra'nın olağanüstü yüceltilmesi.
+#: Hiçbir bilinen Yahudi metninde bu inanç açık olarak yoktur.
+I: Müfessirler bunu Medine'de ya da Yemen'de bir grubun sözü sayar. Bazı araştırmacılar "uzeyr" sözünü Ezra dışında adlarla (Azael gibi) açıklar. Bütün Yahudilere mal edilemez.
+Y: Newby, Horovitz ve başkaları; yazıları bu çalışmada açılmadı.
+W: s:Sanhedrin 21b | "Mûsâ ondan önce gelmeseydi Tevrat Ezra eliyle verilmeye değerdi."
+W: x:ezra4 14:9 | Ezra insanlar arasından alınacak ve "oğlum"la birlikte yaşayacaktır.
+@uzeyr-yuz-yil|adsiz,uzeyr|Yüz yıl ölü kalan adam, eşek ve bozulmayan yiyecek|hikaye|yuksek|2:259
+O: 4. Baruh kitabında Abimelek sepetindeki incirlerle uyur, 66 yıl sonra uyanır; incirler tazedir, Kudüs yıkılmıştır. Talmud'da Honi yetmiş yıl uyur, uyanınca eşeğinin yavruladığını görür. Nehemya yıkık Kudüs'ü eşeğiyle dolaşır.
+K: Yıkık bir şehre uğrayan kişi "Allah burayı nasıl diriltecek?" der. Allah onu yüz yıl ölü bırakıp diriltir. Yiyeceği bozulmamıştır; eşeğinin kemiklerine et giydirilir.
+=: Yıkık şehir, uzun uyku, taze yiyecek ve eşek ayrı ayrı bulunur.
+#: Kur'an'da uyku değil ölüm ve diriliş vardır. Kişinin adı verilmez, Üzeyir tefsirlerdeki bir görüştür.
+Y: Speyer ve sonraki araştırmacılar; sayfaları bu çalışmada denetlenmedi.
+W: s:Taanit 23a | Honi yetmiş yıl uyur, uyanınca torununu bulur; uzun uyku karşılaştırılır.
+W: x:baruh4 5. bölüm | Abimelek 66 yıl uyur, incirleri taze kalır.
+W: s:Nehemiah 2.12-15 | Nehemya yıkık surları geceleyin dolaşır.
+W: s:Ezekiel 37.1-10 | Kuru kemiklere sinir, et ve deri giydirilir.
+@bin-kisi|adsiz,israil-peygamberi|Ölüm korkusuyla yurtlarından çıkanların diriltilmesi|hikaye|orta|2:243
+O: Hezekiel bir ovada kuru kemiklerin dirildiğini görür. Talmud'da bunun gerçekten yaşanmış bir olay olduğu, dirilenlerin zamanından önce Mısır'dan çıkan Efrayimliler olduğu söylenir.
+K: Binlerce kişi ölüm korkusuyla yurdundan çıkar. Allah "Ölün" der, sonra onları diriltir.
+=: Topluca ölme ve dirilme; Talmud'daki yurttan çıkış ayrıntısı.
+#: Kur'an adları ve yeri vermez, savaş buyruğuna hazırlık olarak anlatır.
+W: c428 | Kuru kemikler dirilip büyük bir ordu olur (Hezekiel 37).
+W: s:Sanhedrin 92b | Dirilenlerin Efrayimliler olduğu söylenir.
+@zekeriyya|zekeriyya,yahya|Zekeriyyâ'nın duası ve oğul müjdesi|hikaye|yuksek|3:38-41 19:2-11 21:89-90
+O: Luka'da yaşlı kâhin Zekeriya Tapınak'ta buhur yakarken melek görünür: karısı Elizabet bir oğul doğuracak, adı Yahya olacak. İnanmadığı için çocuk doğana dek dili tutulur.
+K: Zekeriyyâ gizlice dua eder; mihrapta namaz kılarken melekler müjdeler. İşaret ister, üç gün (üç gece) insanlarla konuşamaz ve "Sabah akşam tesbih edin" diye işaret eder.
+=: Yaşlılık, kısır eş, Tapınak, müjde, ad ve konuşamama.
+#: Kur'an'da konuşamama ceza değil işarettir ve üç gün sürer. Luka'da aylarca sürer.
+W: c225 | Melek yaşlı Zekeriya'ya oğul müjdeler, Zekeriya dilsiz kalır (Luka 1).
+W: c61 | Süryani duasında melek müjdeyi tapınakta verir.
+W: c67 | "Tanrı için güç işler kolaydır" vurgusu; 19:9'daki "bana kolaydır" ile karşılaştırılır.
+W: c75 | Efrem, Meryem'in gebeliği için de "senin için kolaydır" der.
+W: c988 | Luka'daki Zekeriya ve Meryem ilahileri; sûrenin havası karşılaştırılır.
+@yahya-ad|yahya|"Bu adı daha önce kimseye vermedik"|hikaye|yuksek|19:7 19:12-15 3:39
+O: Luka'da akrabaları "Ailende bu adı taşıyan yok" diye şaşar. Yahya çölde yaşar, ruhça güçlenir.
+K: "Daha önce kimseyi ona adaş yapmadık." Ona çocukken hikmet verilir; ana babasına iyi davranan, arınmış biridir.
+=: Adın yeni olması ve çocukluktan seçilmişlik.
+#: Luka'da ad yalnız ailede yenidir. Vaftiz ve öldürülmesi Kur'an'da anlatılmaz.
+W: c225 | "Akrabaların arasında bu adı taşıyan yok" (Luka 1:61).
+@meryem-adak|isa,zekeriyya|İmrân'ın karısının adağı ve Meryem'in Tapınak'ta büyümesi|hikaye|yuksek|3:33-37
+O: Dört İncil'de yoktur. 2. yüzyıldan Yakup'un Ön-İncili'nde Anna, doğacak çocuğunu Tanrı'ya adar. Meryem üç yaşında Tapınak'a verilir ve bir meleğin elinden yiyecek alır.
+K: İmrân'ın karısı karnındakini adar, kız doğurur ve adını Meryem koyar. Ona Zekeriyyâ bakar; mihraba her girişinde yanında yiyecek bulur.
+=: Adak, kız doğması, Tapınak ve olağanüstü yiyecek.
+#: Baba Yakup'un Ön-İncili'nde Yoakim, Kur'an'da İmrân'dır. İmrân (Amram) Tevrat'ta Mûsâ'nın babasıdır.
+B: Bu anlatı Süryani kiliselerinde dua ve ilahilerle yaygındı.
+W: c422 | Anna'nın adağı ve Meryem'in Tapınak'ta beslenmesi.
+W: c34 | Süryanice Meryem'in Hayatı: Meryem tapınağa verilir.
+W: c58 | Süryani duasında anne ve baba, doğacak çocuğu Tanrı'ya adar.
+W: c64 | Kısır anneden doğan Meryem söz verildiği gibi Tanrı'nın evine bırakılır.
+W: c44 | Meryem'in Tapınak'ta gökten yiyecek alması.
+@meryem-kura|isa,zekeriyya|Kalemlerle kura çekilmesi|hikaye|yuksek|3:44
+O: Yakup'un Ön-İncili'nde Meryem on iki yaşına gelince dul erkeklerden değnekler toplanır. Yusuf'un değneğinden güvercin çıkar ve Meryem ona emanet edilir.
+K: "Meryem'e hangisi bakacak diye kalemlerini atarken sen yanlarında değildin."
+=: Çubuklarla kura ve amacı.
+#: Kur'an'da bakımı Zekeriyyâ üstlenir (3:37), Yusuf hiç anılmaz.
+B: Kur'an "Bunlar gayb haberleridir" der, ayrıntı vermeden geçer.
+W: c498 | Dulların değnekleri toplanır, işaret Yusuf'unkinde görülür.
+W: c38 | Süryanice metinde kâhinler on iki yaşındaki Meryem'i kime vereceklerini danışır.
+@meryem-mujde|isa|Meryem'e müjde|hikaye|yuksek|3:42-47 19:16-21 21:91 66:12 23:50
+O: Luka'da Cebrâil Nasıra'da Meryem'e gelir: "Tanrı katında lütuf buldun, bir oğul doğuracaksın." Meryem "Ben erkek tanımadım, bu nasıl olur?" der. "Tanrı için olanaksız şey yoktur."
+K: Ruh ona kusursuz bir insan olarak görünür. Meryem "Senden Rahmân'a sığınırım" der. "Bana erkek eli değmedi" deyince "Rabbin bana kolay dedi" cevabını alır.
+=: Melek, müjde, soru ve cevap.
+#: "Tanrı'nın Oğlu" sözü yoktur, yerine "Meryem oğlu" denir. Meryem'in korkup sığınması, Süryani ilahilerindeki uzun konuşmaya daha yakındır.
+W: c227 | Cebrâil müjde verir, Meryem "Bu nasıl olur?" der (Luka 1:26-38).
+W: c35 | Süryanice Meryem'in Hayatı'nda müjde.
+W: c48 | Efrem'e ait gösterilen ilahide meleğin görünüşü.
+W: c74 | Efrem'in ilahisinde Cebrâil'in görünüşü.
+W: c68 | Meryem, ateşten bir varlık olan melekten korkar.
+W: c52 | Meryem "Nasıl olur?" diye sorar.
+W: c831 | Meleklerin topluca Meryem'le konuşması.
+W: c1638 | Bakireden doğum ve "işaret" (Matta 1; Yeşaya 7:14).
+@meryem-hurma|isa|Doğum, hurma ağacı ve su|hikaye|orta|19:22-26 23:50
+O: Luka'da doğum Beytlehem'de, ahırdadır. Latince Sahte Matta İncili'nde Mısır'a kaçarken hurma ağacı bebek İsa'nın sözüyle eğilir ve kökünden su çıkar. Kudüs ile Beytlehem arasındaki Kathisma kilisesinde (5. yüzyıl) hem doğum hem hurma geleneği anılırdı. Yunan anlatısında da Leto hurma ağacına tutunarak doğurur.
+K: Doğum sancısı Meryem'i bir hurma ağacına götürür. "Keşke bundan önce ölseydim" der. Altından bir ses "Rabbin altında bir su akıttı, hurma dalını salla" der.
+=: Hurma, su ve Meryem'in dinlenmesi.
+#: Kur'an'da olay doğum anındadır, Mısır yolunda değil. Yusuf ve ahır yoktur.
+I: Sahte Matta'nın elimizdeki biçimi 7. yüzyıla konur, ama hurma anlatısının Süryanice ve Yunanca daha eski biçimleri (5.-6. yüzyıl) vardır.
+W: c459 | Bebek İsa'nın sözüyle hurma eğilir, kökünden su çıkar.
+W: c231 | Doğum Beytlehem'dedir, hurma ağacı geçmez (Luka 2).
+W: x:kathisma Kathisma kilisesi | Meryem'in dinlendiği yer ve hurma geleneği.
+W: x:homeros-apollon 115-119. dizeler | Leto hurma ağacına sarılarak Apollon'u doğurur.
+@meryem-harun|isa,harun|"Ey Hârûn'un kız kardeşi"|soz|yuksek|19:28
+O: Süryani ilahileri Meryem'i susuz filizlenen Hârûn'un değneğine benzetir. Luka, Meryem'in akrabası Elizabet'in Hârûn soyundan olduğunu söyler.
+K: Halkı Meryem'e "Ey Hârûn'un kız kardeşi, baban kötü bir adam değildi" der.
+=: Meryem ile Hârûn arasında kurulan bağ.
+#: Kur'an'daki söz bir sesleniştir, değnek benzetmesi yoktur.
+I: Bunun Mûsâ'nın kız kardeşi Miryam'la karıştırma olduğu ileri sürülmüştür. Karşı görüş, Kur'an'ın iki dönemi ayrı anlattığını ve sözün soy bağı ya da benzetme olduğunu söyler. Müslim'deki bir hadis de "önceki iyi kişilerin adını koyarlardı" diye açıklar.
+W: c51 | Efrem'e ait gösterilen şiirde Meryem, Hârûn'un filizlenen değneğini örnek verir.
+W: c66 | Süryani duası Meryem'i ekilmeden çiçek açan değneğe benzetir.
+W: c70 | "Susuz filizlenen Hârûn'un değneği seni anlatır."
+W: c71 | Meryem övgüsünde Hârûn'un değneği benzetmesi.
+W: c72 | Sandık, şamdan ve Hârûn'un değneği Meryem'i gösterir.
+W: c73 | Efrem: Hârûn'un değneğinin anlamı Meryem'in rahminde açıklandı.
+@meryem-suclama|isa|Meryem'in suçlanması|hikaye|yuksek|19:27-29 4:156
+O: Yakup'un Ön-İncili'nde Yusuf ve kâhinler hamile Meryem'i suçlar; "acı su" sınavından ikisi de suçsuz çıkar.
+K: Çocuğunu taşıyarak halkına gelir. "Görülmemiş bir şey yaptın" derler. Meryem çocuğu gösterir.
+=: Halkın iftirası ve suçsuzluğun ortaya çıkması.
+#: Kur'an'da suçlama doğumdan sonradır, onu bebeğin konuşması aklar. Sınav suyu yoktur.
+W: c497 | Meryem gebe görülünce Yusuf ve kâhinler onu suçlar.
+W: c37 | Aynı suçlamanın Süryanice anlatımı.
+@isa-besik|isa|Beşikte konuşma|hikaye|orta|3:46 5:110 19:29-33
+O: Dört İncil'de yoktur. Süryanice ve Arapça "Çocukluk İncili"nin başında İsa beşikte annesine kim olduğunu söyler.
+K: Bebek "Ben Allah'ın kuluyum, bana kitap verdi" der.
+=: Beşikte konuşup kendini tanıtma.
+#: Çocukluk İncili'nde "Ben Tanrı'nın Oğlu İsa'yım" der, Kur'an'da "Allah'ın kuluyum" der; sözler birbirinin karşıtıdır.
+I: Arapça Çocukluk İncili Kur'an'dan sonra yazılmıştır. Dayandığı Süryanice metnin 5.-6. yüzyıldan olduğu düşünülür, ama bu cümlenin o tarihte bulunduğu kesin değildir.
+W: x:cocukluk-arapca 1. bölüm | İsa beşikteyken annesine konuşur.
+@isa-kus|isa|Çamurdan kuş|hikaye|yuksek|3:49 5:110
+O: Tomas'ın Çocukluk İncili'nde beş yaşındaki İsa cumartesi günü çamurdan on iki serçe yapar. Azarlanınca ellerini çırpar, serçeler uçar.
+K: "Size çamurdan kuş biçimi yapar, üflerim; Allah'ın izniyle kuş olur."
+=: Çamurdan kuşların canlanması.
+#: Kur'an'da üfleme ve her seferinde "Allah'ın izniyle" vardır; çocukluk olayı değil elçiliğin kanıtıdır.
+W: c458 | Beş yaşındaki İsa çamurdan on iki serçe yapar, serçeler uçar.
+@isa-mucize|isa|Körü, cüzamlıyı iyileştirme ve ölüyü diriltme|hikaye|yuksek|3:49 5:110 2:87 2:253 43:63
+O: İncillerde İsa körleri, cüzamlıları iyileştirir; Lazar'ı, Yairus'un kızını ve dul kadının oğlunu diriltir.
+K: Aynı mucizeler kısaca sayılır, her birine "Allah'ın izniyle" eklenir.
+=: Mucize türleri aynıdır.
+#: Kur'an kişileri ve olayları anlatmaz, gücün Allah'tan olduğunu yineler.
+W: c205 | "Körler görüyor, cüzamlılar arınıyor, ölüler diriliyor" (Matta 11).
+W: c206 | Dul kadının ölmüş oğlunun diriltilmesi (Luka 7).
+W: c198 | Cüzamlının iyileşmesi (Matta 8).
+W: c207 | Yöneticinin ölmüş kızının diriltilmesi (Matta 9).
+W: c1156 | Lazar'ın dirilmesi (Yuhanna 11).
+@isa-havari|isa|Havâriler|hikaye|yuksek|3:52-53 5:111 61:14 57:27
+O: İncillerde İsa on iki öğrenci seçer. "Havârî" sözü Habeşçede İncil elçileri için kullanılan sözle aynıdır.
+K: Îsâ "Allah yolunda yardımcılarım kim?" der, havâriler "Biz Allah'ın yardımcılarıyız" der.
+=: Seçilmiş öğrenciler ve adları için aynı sözcük.
+#: Sayıları ve adları verilmez. "Yardımcı" (ensâr) sözü Medine'deki ensârla ve "nasârâ" sözüyle ses bağı kurar.
+Y: Nöldeke ve Jeffery, sözcüğün Habeşçeden geldiğini söyler; sayfaları bu çalışmada denetlenmedi.
+W: x:matta 10:1-4 | On iki öğrencinin seçilmesi.
+@isa-sofra|isa|Gökten inen sofra|hikaye|orta|5:112-115
+O: İncillerde İsa binlerce kişiyi az ekmekle doyurur ve Son Akşam Yemeği'nde ekmeği öğrencilerine verir. Yuhanna'da halk "Atalarımız çölde man yedi, sen ne işaret vereceksin?" der. Elçilerin İşleri'nde Petrus gökten inen bir örtüde yiyecekler görür.
+K: Havâriler gökten sofra ister. Îsâ "Öncemize ve sonramıza bayram olsun" diye dua eder. İnkâr edene ağır azap bildirilir.
+=: Gökten yiyecek isteme, işaret ve bayram olarak anılma.
+#: Kur'an tek bir olayla bire bir örtüşmez. Mezmur 78'deki "Tanrı çölde sofra kurabilir mi?" sözü de yakındır.
+I: Hangi olaya bağlandığı tartışılır; "mâide" sözü Habeşçede kilise sunağı için de kullanılır.
+Y: Cuypers ve başkaları; sayfaları bu çalışmada denetlenmedi.
+W: x:yuhanna 6:30-35 | "Gökten ekmek" isteği ve cevabı.
+W: x:elciler 10:9-16 | Gökten inen örtüde yiyecekler.
+W: x:korintliler1 11:23-29 | Son Akşam Yemeği ve değersizce yiyene uyarı.
+W: s:Psalms 78.19 | "Tanrı çölde sofra kurabilir mi?"
+@isa-adem|isa,adem|Îsâ'nın Âdem'e benzemesi|motif|yuksek|3:59
+O: Pavlus Mesih'e "son Âdem" der. Süryani yazarlar ikisinin de babasız oluşunu karşılaştırır. Bir 5. yüzyıl tartışmasında "Âdem gibi yaratıldı" sözü, Mesih'in insan olduğunu söyleyenlere yakıştırılır.
+K: "Allah katında Îsâ'nın durumu Âdem'in durumu gibidir. Onu topraktan yarattı, ol dedi."
+=: Babasız yaratılış karşılaştırması.
+#: Hristiyan yazarlar bundan Mesih'in üstünlüğünü çıkarır, Kur'an yaratılmış olduğunu.
+B: Gelenek âyeti Necran heyetiyle yapılan görüşmeye bağlar; Mektup gerçekse bu tartışma Hîre'ye kadar ulaşmıştı.
+I: Ebû Ya'fur'a mektubun Philoksenos'a ait olduğu tartışmalıdır. Tixeront reddetti, Vaschalde savundu. Ulaşan metin sonradan eklemeler taşıyor olabilir.
+W: c221 | Philoksenos'a ait gösterilen mektup, Theodoros'un Mesih'i Âdem'e benzettiğini aktarır.
+W: c894 | Suruçlu Yakup Âdem ile Mesih'i karşılaştırır.
+W: x:korintliler1 15:45 | "Son Âdem yaşam veren ruh oldu."
+@isa-kelime|isa|"Allah'ın kelimesi ve ondan bir ruh"|soz|orta|3:39 3:45 4:171 19:34
+O: Yuhanna İncili "Başlangıçta Söz vardı... Söz insan oldu" der.
+K: Îsâ "Allah'ın Meryem'e ulaştırdığı kelimesi ve ondan bir ruhtur."
+=: İsa için "söz/kelime" denmesi.
+#: Yuhanna'da Söz Tanrı'dır ve sonsuzdan beri vardır. Kur'an'da kelime "ol" buyruğudur ve âyet "Üç demeyin" diye sürer.
+B: Âyet "Ey Kitap ehli, dininizde aşırı gitmeyin" diye Hristiyanlara seslenir.
+Y: Yaygın bir karşılaştırmadır.
+W: x:yuhanna 1:1-14 | "Söz insan oldu, aramızda yaşadı."
+@isa-carmih|isa|Çarmıh ve göğe yükseltilme|hikaye|orta|4:157-158 3:54-55 5:117
+O: Dört İncil İsa'nın çarmıhta öldüğünü ve dirildiğini anlatır. 2.-3. yüzyıldan bazı gruplar buna karşı çıktı: Basilides'e göre çarmıha Kireneli Simon gerildi; bazı Nag Hammadi metinleri gerçek Mesih'in acı çekmediğini söyler.
+K: "Onu öldürmediler, çarmıha germediler, onlara öyle gösterildi... Allah onu kendine yükseltti."
+=: Göğe yükseltilme bütün geleneklerde vardır; ölümün görünüşte olduğu düşüncesi bazı eski gruplarda vardır.
+#: Bu gruplar İsa'nın gerçek bir bedeni olmadığını düşünüyordu, Kur'an onu insan sayar. Bu yüzden benzerlik sonuçtadır, gerekçede değildir.
+I: "Onlara öyle gösterildi" sözünün anlamı tefsirlerde de tartışılır. Bu grupların 7. yüzyıl Arabistan'ında bulunduğu gösterilememiştir.
+Y: Gnostik metinlerle karşılaştırma yaygındır; Lawson'ın incelemesi bu çalışmada açılmadı.
+W: x:irenaeus I.24.4 | Basilides: İsa yerine Simon çarmıha gerildi.
+W: x:seth-ikinci Nag Hammadi VII,2 | "Acı safrayı içen ben değildim."
+W: x:markos 15:21-39 | Çarmıh anlatısı; Simon haçı taşır.
+@isa-tanik|isa|Îsâ'nın kıyamet günü tanıklığı|motif|orta|4:159 5:116-118 43:61
+O: Yeni Ahit İsa'nın sona yakın döneceğini söyler ve ona "güvenilir tanık" der.
+K: Îsâ kıyamet günü onlara tanık olur; "O, kıyametin bilgisidir" denir. Allah'ın sorusuna "Hakkım olmayanı söylemem" der.
+=: Son günle ilgisi ve tanıklığı.
+#: Kur'an'da Îsâ yargılayan değil, sorulan ve tanıklık edendir.
+W: c121 | "Güvenilir tanık İsa Mesih" (Vahiy 1:4-8).
+@isa-uc|isa|Üçleme ve Meryem'in ilâh edinilmesi|motif|orta|5:72-75 5:116 4:171 5:17 9:30-31 19:35-36 19:88-92 23:91 43:57-59 43:81
+O: İznik-İstanbul bildirgesi (381) tek Tanrı'yı Baba, Oğul ve Kutsal Ruh olarak anlatır. 4. yüzyılda Epifanios, Arabistan'da Meryem'e ekmek sunan kadınları sapkın sayar. Meryem'e "Tanrı doğuran" denmesi 5. yüzyılda yaygınlaştı.
+K: "Allah üçün üçüncüsüdür diyenler inkâr etmiştir." Îsâ'ya "Beni ve annemi iki ilâh edinin dedin mi?" diye sorulur.
+=: Üçleme ve Meryem'in yüceltilmesi üzerine tartışma.
+#: Resmî kilise öğretisi Meryem'i üçlünün içine koymaz. Âyet bir öğretiyi tanımlamaktan çok, ona yönelen tapınmayı reddeder.
+I: Epifanios'un anlattığı grubun 7. yüzyılda sürdüğüne kanıt yoktur.
+W: c47 | İznik-İstanbul inanç bildirgesi (381) Baba, Oğul ve Kutsal Ruh'u birlikte sayar.
+W: x:epifanius Panarion 79 | Arabistan'da Meryem'e ekmek sunan kadınlar.
+@isa-ahmed|isa|"Benden sonra Ahmed adında bir elçi"|soz|dusuk|61:6
+O: Yuhanna İncili'nde İsa öğrencilerine bir "Parakletos" (yardımcı, savunucu) geleceğini söyler. Hristiyanlar bunu Kutsal Ruh diye anlar.
+K: Meryem oğlu Îsâ "Benden sonra gelecek, adı Ahmed olan bir elçiyi müjdeliyorum" der.
+=: İsa'nın kendisinden sonra gelecek birini haber vermesi.
+#: Yuhanna'da gelen kişi "Gerçeğin Ruhu"dur ve adı Ahmed değildir.
+I: "Aslı periklütos (övülmüş) idi, değiştirildi" savını destekleyen bir İncil yazması yoktur. İbn İshak'ın aktardığı Süryanice "Münahhemânâ" sözü Filistin Aramicesindeki İncil çevirisinden gelir.
+Y: Klasik İslam yazarları; modern araştırmada tartışmalıdır.
+W: x:yuhanna 14:16-17, 26 | "Size başka bir yardımcı verecek."
+@isa-tasdik|isa|Tevrat'ı doğrulaması ve bazı yasakları kaldırması|motif|orta|3:50 5:46 61:6 43:63 57:27 5:47
+O: Matta'da İsa "Yasayı kaldırmaya değil tamamlamaya geldim" der. Öte yandan yiyecek ve cumartesi kurallarında kolaylık getirir.
+K: "Önümdeki Tevrat'ı doğrulayıcı ve size haram kılınanların bir kısmını helal kılmak için geldim."
+=: Hem doğrulama hem hafifletme.
+#: Kur'an ikisini tek cümlede birleştirir.
+Y: Yaygın bir karşılaştırmadır.
+W: x:matta 5:17-18 | "Yasayı kaldırmaya geldiğimi sanmayın."
+W: x:markos 7:14-19 | Ağızdan giren insanı kirletmez.
+@lokman|lokman|Lokmân'ın oğluna öğütleri|motif|orta|31:12-19
+O: Eski Yakın Doğu'da bilge birinin oğluna öğüt vermesi yaygın bir türdür. En ünlüsü Ahikar'dır (Aramice nüshası MÖ 5. yüzyıl). Ahikar da "Oğlum, sesini yükseltme; yüksek sesle ev yapılsaydı eşek günde iki ev yapardı" der. İslam öncesi şiirde Lokmân Âd kavminden uzun ömürlü, bilge biri olarak geçer.
+K: Lokmân "Oğulcuğum, Allah'a ortak koşma" diye başlar. Alçakgönüllü yürümeyi ve "Sesini kıs, seslerin en çirkini eşeğin sesidir" sözünü ekler.
+=: "Oğlum" diye başlayan öğütler, ses ve eşek sözü.
+#: Kur'an'da öğütlerin başı tevhid ve namazdır.
+B: Lokmân adı Arap şiirinde bilge kişi olarak biliniyordu.
+I: Eşek sözü Ahikar'ın eski Aramice nüshasında değil, sonraki Süryanice biçimindedir. Lokmân ile Ahikar'ın aynı kişi olduğu kanıtlanmamıştır.
+Y: Rendel Harris ve Horovitz; sayfaları bu çalışmada denetlenmedi.
+W: x:ahikar Süryanice öğütler | "Oğlum, başını eğ, sesini alçalt..." ve eşek sözü.
+W: s:Book of Tobit 4 | Tobit'in oğluna "Tanrı'yı unutma, sadaka ver" öğütleri.
+@kehf|adsiz|Mağara arkadaşları|hikaye|yuksek|18:9-26
+O: Efes'in Yedi Uyurları anlatısında putlara kurban kesmeyi reddeden gençler bir mağarada uyur, yaklaşık iki yüz yıl sonra uyanır. Biri eski parayla ekmek almaya gidince olay anlaşılır. Kral gelir ve bu, bedenlerin dirileceğine kanıt sayılır. En eski yazmalar 5.-6. yüzyıldandır.
+K: Gençler putperest kavimden kaçıp mağaraya sığınır, yıllarca uyur, "Bir gün kaldık" derler. Birini gümüş parayla yiyecek almaya yollarlar. Bulununca üzerlerine bir ibadet yeri yapılır.
+=: Kaçış, uyku, para, dirilişe kanıt olması ve üzerine yapı yapılması. Köpek de 6. yüzyıl başından bir gezi notunda geçer.
+#: Kur'an yer, ad ve imparator vermez; sayılarını ve süreyi "Rabbim daha iyi bilir" diye açık bırakır. Dinleyenlerin sayı tartışmasını (üç, beş, yedi) aktarır.
+B: Kur'an sayıyla ilgili süren tartışmayı kendisi aktarır (18:22). Süryani yazar Suruçlu Yakup bu konuda bir vaaz yazmıştı.
+W: c1545 | 5.-6. yüzyıldan Süryanice yazma: en eski tanıklardan.
+W: c1546 | Yunanca anlatı; mağaraya konan kurşun levhalar "er-rakîm" için önerilen açıklamadır.
+W: c1548 | Uyuyanlardan biri eski parayla ekmek almaya gider.
+W: c1549 | Bedenlerin dirilişi tartışması ve yeniden uyuma.
+W: c1544 | Kralın mağaraya gelişi ve üzerine yapı yapılması.
+W: c146 | Theodosius'un gezi notunda ayak uçlarında bir köpek yavrusu.
+W: c415 | Tours'lu Gregorius'un Latince özeti.
+W: c1543 | Soğdca parça; Kur'an'dan sonra yazılmıştır ama Hristiyan metnidir.
+@zulkarneyn-ad|zulkarneyn|"İki boynuzlu" hükümdar|motif|yuksek|18:83-84
+O: İskender, paralarda tanrı Ammon'un koç boynuzlarıyla gösterilir (MÖ 3. yüzyıl). Danyal kitabında boynuzlar krallıkları anlatır. Süryanice İskender Efsanesi'nde (629-630 dolayı) İskender "Başıma boynuzlar koydun" diye dua eder.
+K: Zülkarneyn'e yeryüzünde güç ve her şeye bir yol verilir.
+=: "İki boynuzlu" adı ve gücün Tanrı'dan verilmesi.
+#: Kur'an İskender adını vermez.
+I: Çoğu araştırmacı ve birçok müfessir İskender der. Tarihî İskender çok tanrılı olduğu için Koreş (Kyros) ya da Himyerli bir kral olduğunu savunanlar da vardır.
+W: c1402 | İskender dua ederken Tanrı'ya "Başıma boynuzlar koydun" der.
+W: c1478 | Boynuzlu İskender başı taşıyan para.
+W: c1469 | İskender'in Ammon'un oğlu sayılması.
+W: c1471 | İskender'in doğumu koç biçimli tanrı Ammon'la ilişkilendirilir.
+W: c1401 | Afrahat, Danyal'daki boynuzlu hayvanları krallarla açıklar.
+W: c1426 | Latince Tevrat'ta Mûsâ "boynuzlu" diye çevrilir; ayrı bir öneridir.
+@zulkarneyn-yolculuk|zulkarneyn|Güneşin battığı ve doğduğu yere yolculuk|hikaye|yuksek|18:85-91
+O: Süryanice İskender Efsanesi'nde İskender önce kötü kokulu denize varır ve ölüm cezası almış suçluları orada dener. Sonra güneşin doğduğu yere gider; halk güneşin yakıcılığından suya ve mağaralara kaçar.
+K: Batıda güneşi "balçıklı bir pınarda" batar bulur; zulmedeni cezalandıracağını söyler. Doğuda güneşe karşı örtüsü olmayan bir halk bulur.
+=: Batı, doğu sırası; kötü su; suçluların cezası; güneşten korunamayan halk. Benzerlik çok yakındır.
+#: Kur'an'da cezanın ölçüsü zulümdür ve iyilere iyilik bildirilir.
+I: Efsanenin tarihi genellikle 629-630 sayılır. Tefsir geleneği Kehf sûresini Mekke dönemine koyar; bu yüzden efsaneyi doğrudan kaynak saymak tartışmalıdır. İkisinin ortak, daha eski bir anlatıdan gelmesi de savunulur.
+W: c1415 | Batı ucundaki kötü kokulu deniz ve ona gönderilen suçlular.
+W: c1403 | Güneşin doğduğu yer ve güneşten kaçan halk.
+@zulkarneyn-set|zulkarneyn|Ye'cûc ve Me'cûc'e karşı set|hikaye|yuksek|18:92-101 21:96-97
+O: Hezekiel'de Magog ülkesinden Gog son günlerde saldırır; Vahiy kitabında Gog ve Magog dünyanın dört köşesinden gelir. Josephus İskender'in bir geçidi demir kapıyla kapattığını yazar. Süryanice efsanede İskender iki dağ arasına demir ve tunçtan bir kapı yapar ve sonda açılacağını yazar.
+K: İki dağ arasında demir kütleler yığar, körükletir, üzerine erimiş bakır döker. Rabbinin sözü gelince onu yerle bir edecektir. Ye'cûc ve Me'cûc serbest kalınca tepelerden akın ederler.
+=: İki dağ, demir ve bakır, dışarıda tutulan halk ve sonda açılma.
+#: Kur'an'da set için ücret alınmaz ve "Rabbimden bir rahmet" denir.
+I: Efsanenin tarihi için bir önceki kayda bakın. Set gerçek bir yapıyla (Derbent, Daryal, Çin Seddi) kesin olarak eşleştirilemez.
+W: c116 | Magog ülkesinden Gog (Hezekiel 38-39).
+W: c471 | Gog ve Magog'un son saldırısı (Vahiy 20).
+W: c771 | Josephus: İskender'in demir kapıyla kapattığı geçit.
+W: c1416 | İskender'in halkları ayıran dağ geçidine varması.
+W: c1417 | İskender'in geçide demir ve tunçtan kapı yapması.
+W: c1475 | Kapıya, ardındaki halkların bir gün çıkacağı yazılır.
+W: c1472 | Süryanice şiirde yaşlılar dağın ardındaki Yecüc ve Mecüc'ü anlatır.
+@yasin-elciler|yasin-elcileri|Şehre gelen elçiler|hikaye|dusuk|36:13-29
+O: Elçilerin İşleri'nde Barnaba ile Pavlus Antakya'da görev yapar, başka bir kentte taşlanırlar.
+K: Bir şehre iki elçi gelir, üçüncüsüyle desteklenir. Halk taşlamakla korkutur. Şehrin öbür ucundan koşan adam elçilere uymayı öğütler, öldürülür ve "Keşke kavmim bilseydi" der.
+=: Birden çok elçi ve taşlama tehdidi.
+#: Antakya'nın bir çığlıkla yok olması tarihe uymaz. Kur'an şehrin adını vermez.
+I: Antakya ve Îsâ'nın elçileri tefsirlerdeki bir görüştür; İbn Kesîr buna karşı çıkmıştır.
+Y: Klasik tefsirler.
+W: x:elciler 11:19-30; 14:19 | Antakya'daki çağrı ve Pavlus'un Listra'da taşlanması.
+W: c112 | Yıkılan şehrin gelip geçene ibret olması (1. Krallar 9).
+@fil|adsiz|Fil sahipleri|tarih|orta|105:1-5
+O: Himyer kralı Ebrehe tarihî bir kişidir. 552 tarihli yazıtı Orta Arabistan'a bir seferi anlatır. Prokopios da onun Perslere karşı sefere çıkıp geri döndüğünü yazar.
+K: Fil sahiplerinin tuzağı boşa çıkarılır; sürü sürü kuşlar pişmiş çamurdan taşlar atar.
+=: Yemen'den Arabistan'a sefer yapan bir hükümdar.
+#: Yazıtta fil, Mekke ve yenilgi yoktur. Kur'an da Ebrehe ve Mekke adını vermez.
+B: Sûre "Görmedin mi?" diye bilinen bir olaya seslenir.
+I: 552 seferinin Fil olayı olup olmadığı tartışılır. Makkabiler kitaplarındaki fil anlatısıyla ilişkilendirenler de vardır.
+W: x:ry506 Müreyğân yazıtı, 552 | Ebrehe'nin Meadd kabilesine seferi.
+W: x:prokopios Savaşlar I.20 | Ebrehe'nin Himyer'e egemen olması ve yarım kalan seferi.
+W: c580 | Ümeyye'ye ait gösterilen dizede "ebâbîl" sözü.
+@uhdud|adsiz|Hendek sahipleri|tarih|orta|85:4-10
+O: 523 dolayında Yahudi inancındaki Himyer kralı Yûsuf Es'ar (Zû Nuvâs) Necran Hristiyanlarını öldürttü. Süryanice mektuplar ve ilahiler, bir kilisenin içindekilerle yakıldığını anlatır. Danyal kitabında da inananlar ateşli fırına atılır.
+K: "Hendek sahipleri kahrolsun; tutuşturulmuş ateş..." İnananlara yalnız Allah'a inandıkları için işkence ederler.
+=: İnancı yüzünden ateşle öldürülen inananlar.
+#: Kur'an yer ve ad vermez, belirli bir dini de anmaz.
+B: Necran olayı sûreden yaklaşık doksan yıl öncedir; Süryani ve Güney Arabistan kaynaklarında geniş yer tutar.
+I: Klasik müfessirlerin çoğu Necran der. Bazı araştırmacılar sûrenin cehennemdeki cezayı anlattığını savunur.
+W: c846 | Suruçlu Yakup'un Himyerli Hristiyanlara mektubu.
+W: c848 | Mektupta zalimlerin göreceği ceza.
+W: c149 | "Ateş gölü" anlatımı (Vahiy 19).
+W: s:Daniel 3.19-23 | Üç gencin ateşli fırına atılması.
+W: c859 | İlahi, Necranlıların Mesih'i bırakmaya zorlandığını anlatır.
+W: c847 | Yakup'un mektubu Himyerli Hristiyanları dayanmaya çağırır.
+W: x:ry506 bütün yazıt | Aynı yüzyılda Himyer'den Arabistan içine sefer; Necran'ı anlatmaz.
+@kuyu-ress|adsiz|Ress halkı ve Tübba' kavmi|tarih|dusuk|25:38 44:37 50:12-14
+O: Tübba', Himyer krallarının Arapça unvanıdır. Himyer kralları 4. yüzyıl sonunda çok tanrılı yazıtları bırakıp tek "göğün Rabbi"ni anmaya başladı.
+K: Tübba' kavmi ve Ress halkı yıkılan kavimler arasında anılır.
+=: Himyer krallığının tarihî varlığı.
+#: Kur'an olay anlatmaz. Ress'in neresi olduğu bilinmez.
+Y: Tarihçiler; Kur'an'la bağın ayrıntısı bilinmiyor.
+W: c1038 | Himyer başkentinde 380-420 dolayından Yahudi inancını gösteren yazıt.
+@bostan|adsiz|Bostan sahipleri ve yoksulun payı|hikaye|dusuk|68:17-33
+O: Tevrat hasatta tarlanın kenarını ve düşen başakları yoksula bırakmayı buyurur.
+K: Bahçe sahipleri yoksul gelmesin diye erkenden toplamaya karar verir. Gece bahçe kararır. Ortancaları "Allah'ı anmalı değil miydiniz?" der.
+=: Hasatta yoksulun payı.
+#: Kıssanın kendisi için eski bir metin bulunamadı.
+Y: Eşleştirme bu çalışmaya aittir.
+W: s:Leviticus 19.9-10 | "Tarlanın kenarlarını yoksula ve yabancıya bırak."
+@iki-bahce|adsiz|İki bahçeli adam|hikaye|yuksek|18:32-44
+O: Luka'da ürünü bol zengin "Daha büyük ambarlar yapacağım, ye iç keyfine bak" der. Tanrı "Bu gece canın alınacak" der.
+K: İki bahçe sahibi "Bunun yok olacağını sanmam, kıyametin kopacağını da sanmam" der. Arkadaşı uyarır, bahçe yok olur.
+=: Malına güvenen zengin ve ansızın gelen son.
+#: Luka'da kişi ölür, Kur'an'da bahçe yok olur ve adam pişman olur.
+W: c193 | Zengin akılsız benzetmesi (Luka 12).

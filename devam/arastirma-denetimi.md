@@ -4,25 +4,25 @@
 
 ## Hangi bağlar tek bir esere duyarlı?
 
-Ayakta ve orta güvenli 385 müfessir bağından 184 tanesinde tam iki bağımsız küme bulunuyor.
-186 bağ en az bir eser çıkarılınca iki küme eşiğini kaybediyor. Bu bir yeniden okuma önceliğidir.
+Ayakta ve orta güvenli 385 müfessir bağından 186 tanesinde tam iki bağımsız küme bulunuyor.
+188 bağ en az bir eser çıkarılınca iki küme eşiğini kaybediyor. Bu bir yeniden okuma önceliğidir.
 
 | Dışarıda bırakılan eser | Eşiğin altında kalan bağ |
 |---|---:|
-| et-Tefsîru'l-hadîs | 108 |
+| et-Tefsîru'l-hadîs | 110 |
 | et-Tahrîr ve't-tenvîr | 104 |
 | Nazmü'd-dürer | 33 |
+| Câmiu'l-beyân | 20 |
 | Mefâtîhu'l-gayb | 19 |
-| Câmiu'l-beyân | 19 |
 | el-Bahrü'l-muhît | 18 |
 | el-Muharrerü'l-vecîz | 15 |
+| el-Keşşâf | 9 |
 | Fethu'l-kadîr | 8 |
-| el-Keşşâf | 8 |
 | İrşâdü'l-akli's-selîm | 7 |
 
 Bir bağ birden fazla satırda yer alabilir. Eserin sayısı, doğruluğuna veya üstünlüğüne ilişkin bir ölçü vermez.
 
-Kökü çözülmemiş 265 tanık var. Bunların 97 tanesi ayakta kalan bağların destek listelerinde geçiyor. Bağımsız küme sayısına katılmadılar.
+Kökü çözülmemiş 295 tanık var. Bunların 114 tanesi ayakta kalan bağların destek listelerinde geçiyor. Bağımsız küme sayısına katılmadılar.
 
 ## Aynı ayet ve hedef, farklı değerlendirme
 

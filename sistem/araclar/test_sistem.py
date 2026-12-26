@@ -42,13 +42,22 @@ TABAN = {
     "baglar": [dict(bag_id="BG-x-0001", pasaj_id="020-009-098-musa", duzey="donem", muhatap="peygamber", iddia="i", dayanak="mufessir",
                     taniklar="T-x-0001;T-x-0002", tarih_id="TR-020-1", kosul_id="KS-boykot", baska_donemler="yok", ayirt_edici_oge="öge",
                     yanlis_olur="y", rakip_aciklama="r", on_kayit="2026-12-27", sonuc="ayakta", guven="orta", gerekce="g")],
+    "onceki_eserler": [dict(eser="cikis", ad="Çıkış", tur="tevrat", gelenek="yahudi", dil="İbranice", tarih="MÖ 6.-5. yüzyıl", yil_bas=-600,
+                            yil_son=-400, kuran_oncesi="evet")],
+    "onceki_metinler": [dict(metin_id="CC-0226", eser="cikis", yer="3:1-6", okuma="yayindaki-ceviri", adres="https://ornek")],
+    "arka_planlar": [dict(arka_plan_id="musa-ates", peygamberler="musa", konu="Ateş", tur="ortak-hikaye", onceki="ö", kuran="k", ortak="o",
+                          fark="f", guven="yuksek")],
+    "arka_plan_ayetleri": [dict(arka_plan_id="musa-ates", sure_no=20, ayet_bas=9, ayet_son=16)],
+    "arka_plan_metinleri": [dict(arka_plan_id="musa-ates", sira=1, metin_id="CC-0226", ne="Yanan çalı")],
 }
 
 
 def veri_kur(**degisen):
     """Taban veriyi, verilen tabloları değiştirerek geçici klasöre yazar ve yükler."""
     tablolar = {**TABAN, **degisen}
-    klasor = Path(tempfile.mkdtemp())
+    gecici = tempfile.TemporaryDirectory()
+    unittest.addModuleCleanup(gecici.cleanup)
+    klasor = Path(gecici.name)
     for ad, satirlar in tablolar.items():
         with (klasor / f"{ad}.test.csv").open("w", encoding="utf-8", newline="") as f:
             w = csv.DictWriter(f, [s["ad"] for s in sistem.TABLOLAR[ad]["sutunlar"]])
@@ -78,6 +87,16 @@ class Denetim(unittest.TestCase):
         self.beklenir("suresi 100 ayet", **degistir("pasajlar", ayet_son=200, pasaj_id="020-009-200-musa"))
         self.beklenir("şunlardan biri olmalı", **degistir("pasajlar", hacim="kocaman"))
         self.beklenir("iki kez var", pasajlar=TABAN["pasajlar"] * 2)
+
+    def test_arka_plan(self):
+        self.beklenir("Kur'an'dan önce gösterilemez", **degistir("onceki_eserler", yil_bas=700, yil_son=800))
+        self.beklenir("yıl aralığı ters", **degistir("onceki_eserler", yil_bas=-400, yil_son=-600))
+        self.beklenir("açılmayan metnin açıklaması boş", **degistir("onceki_metinler", okuma="acilmadi"))
+        self.beklenir("onceki_eserler tablosunda yok", **degistir("onceki_metinler", eser="hayali"))
+        self.beklenir("kaydın ayeti yok", arka_plan_ayetleri=[])
+        self.beklenir("suresi 100 ayet", **degistir("arka_plan_ayetleri", ayet_son=101))
+        uyarilar = [i for tur, _, i in sistem.denetle(veri_kur(**degistir("onceki_eserler", kuran_oncesi="tartismali"))) if tur == "uyari"]
+        self.assertTrue(any("itiraz yazılmalı" in u for u in uyarilar), uyarilar)
 
     def test_dongu_engellenir(self):
         self.beklenir("döngü: tarih kıssanın içeriğinden", **degistir("tarihler", kissa_icerigi_kullanildi="evet", guven="dusuk"))

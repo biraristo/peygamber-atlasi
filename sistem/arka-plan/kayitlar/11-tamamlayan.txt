@@ -1,0 +1,190 @@
+@emanet||Emanetin göklere ve dağlara sunulması|motif|orta|33:72 59:21
+O: Talmud, Tanrı'nın Tevrat'ı bütün uluslara sunduğunu, yalnız İsrail'in kabul ettiğini anlatır. Hâkimler kitabında dağlar Tanrı'nın önünde sarsılır.
+K: "Emaneti göklere, yere ve dağlara sunduk; yüklenmek istemediler. Onu insan yüklendi." "Bu Kur'an'ı bir dağa indirseydik, parçalandığını görürdün."
+=: Ağır bir yükün önce başkasına sunulması ve reddedilmesi; dağın sarsılması.
+#: Talmud'da sunulan uluslardır, Kur'an'da gökler ve dağlardır. Yüklenen İsrail değil, bütün insandır.
+W: s:Avodah Zarah 2b | Uluslar kendilerine sunulan Tevrat'ı almamıştır.
+W: s:Judges 5.5 | Dağlar Rabbin önünde sarsıldı.
+@serap||Serap ve boşa çıkan umut|motif|orta|24:39
+O: Eyüp dostlarını yazın kuruyan dereye benzetir; susuz kervanlar gelir, umutları boşa çıkar.
+K: "İnkâr edenlerin işleri çöldeki serap gibidir. Susayan onu su sanır, varınca bir şey bulamaz."
+=: Çölde susuz yolcunun su umudunun boşa çıkması.
+#: Eyüp'te kuruyan dere ve güvenilmez dost, Kur'an'da serap ve boş işler anlatılır.
+W: s:Job 6.15-20 | Teyma ve Seba kervanları suyu bulamaz.
+@sivrisinek||Sivrisinek örneği|motif|dusuk|2:26
+O: Talmud sivrisineğin bile bir işe yaraması için yaratıldığını söyler.
+K: "Allah bir sivrisineği, hatta daha üstününü örnek vermekten çekinmez."
+=: En küçük canlının da anlamlı sayılması.
+#: Talmud ilaç olarak yararını, Kur'an örnek verilmesini anlatır.
+W: s:Shabbat 77b | Sivrisinek yılan sokmasına karşı yaratıldı.
+@bal||Balda şifa|motif|dusuk|16:68-69
+O: Özdeyişler "Bal ye, iyidir" der ve bilgeliği bala benzetir.
+K: "Rabbin arıya vahyetti. Karınlarından çıkan içecekte insanlar için şifa vardır."
+=: Balın yararı ve öğüt örneği oluşu.
+#: Arıya yol gösterilmesi Özdeyişler'de yoktur.
+W: s:Proverbs 24.13-14 | "Bal ye"; bilgelik de can için böyledir.
+@gozler-gormez||"Gözler O'nu kavrayamaz"|soz|yuksek|6:103
+O: Tevrat'ta Tanrı "İnsan beni görüp yaşayamaz" der. Yuhanna İncili "Tanrı'yı hiçbir zaman hiç kimse görmedi" diye yazar.
+K: "Gözler O'nu kavrayamaz, O ise gözleri kavrar."
+=: Tanrı'nın gözle görülmemesi.
+#: Yuhanna, O'nu Oğul'un tanıttığını ekler. Kur'an Allah'ın gözleri kavradığını ekler.
+W: s:Exodus 33.20 | "Beni görüp yaşayacak insan yoktur."
+W: x:yuhanna 1:18 | "Tanrı'yı hiç kimse görmedi."
+@cebrail||Vahyi getiren melek ve Cebrâil|motif|yuksek|2:97-98 16:102 26:192-195 53:5-10 66:4 81:19-21
+O: Daniel'de Cebrâil peygambere görüsünü açıklar. Aynı kitapta Mikâil de İsrail'in önderi olarak geçer. Luka'da müjdeyi Cebrâil getirir.
+K: "Cebrâil onu Allah'ın izniyle senin kalbine indirdi." "Cebrâil'e ve Mikâil'e düşman olana Allah da düşmandır."
+=: İki meleğin adı ve Cebrâil'in peygambere anlatması.
+#: Daniel'de melek görüyü açıklar, Kur'an'da kitabı indirir.
+B: Bakara 97-98 bu adları muhataplarının bildiğini varsayar; gelenek âyeti Medine Yahudileriyle ilişkilendirir.
+W: s:Daniel 8.16 | "Cebrâil, bu adama görüyü anlat."
+W: s:Daniel 9.21-22 | Cebrâil Daniel'e anlayış vermeye gelir.
+W: s:Daniel 10.21 | Mikâil "önderiniz" diye anılır.
+@saat-yaklasti||Büyük günün yaklaşması ve ayın belirtisi|motif|orta|21:1 47:18 53:57 54:1
+O: Sefanya "Rabbin büyük günü yakın" der. Yoel'de o günden önce güneş kararır, ay kana döner.
+K: "İnsanların hesabı yaklaştı." "Saat yaklaştı ve ay yarıldı."
+=: Günün yakınlığı ve ayda bir belirti.
+#: Yoel'de ay yarılmaz, kana döner.
+W: s:Zephaniah 1.14 | Rabbin büyük günü yakındır, hızla gelir.
+W: s:Joel 3.3-4 | Kan, ateş, duman; güneş ve ay değişir.
+@duman||Göğün getireceği duman|motif|orta|44:10-12
+O: Yoel son günden önceki belirtileri "kan, ateş ve duman direkleri" diye sayar.
+K: "Göğün açık bir duman getireceği günü bekle. O, insanları bürür."
+=: Dumanın belirti olması.
+#: Kur'an'da insanlar azabın kaldırılmasını ister. Bir tefsir görüşü dumanı Mekke'deki kıtlıkla açıklar.
+W: s:Joel 3.3-4 | Kan, ateş ve duman direkleri.
+@bulutlarla-gelis||Allah'ın bulut gölgeleri içinde gelmesi|motif|yuksek|2:210 6:158 25:25
+O: Tevrat'ta Tanrı "Sana koyu bulut içinde geleceğim" der. Daniel göğün bulutlarıyla gelen birini görür.
+K: "Onlar, Allah'ın ve meleklerin bulut gölgeleri içinde gelmesini mi bekliyorlar?"
+=: Bulutla gelme.
+#: Kur'an bunu inanmayanların beklediği son an olarak sorar.
+W: s:Exodus 19.9 | "Sana koyu bulut içinde geleceğim."
+W: s:Daniel 7.13 | Göğün bulutlarıyla gelen, insana benzer biri.
+@iyilik-kat-kat||İyiliğin karşılığının kat kat oluşu|motif|orta|4:40 6:160 10:26-27 27:89 28:84
+O: Talmud'da bir bilge iyiliğin karşılığının yapılandan fazla olabileceğini söyler.
+K: "İyilikle gelene on katı vardır; kötülükle gelen yalnız dengiyle karşılık görür."
+=: İyiliğe fazlasıyla, kötülüğe ölçüsünce karşılık.
+#: On sayısı Talmud'daki yerde geçmez.
+W: s:Sotah 11a | İyiliğin karşılığı yapılandan fazla olabilir.
+@insan-zahmet||İnsanın zahmet, acele ve zayıflık içinde yaratılması|motif|orta|4:28 17:11 21:37 70:19-21 90:4
+O: Eyüp kitabı "İnsan sıkıntı için doğar" der. Mezmur 103 Tanrı'nın insanın toprak olduğunu bildiğini söyler.
+K: "İnsanı zahmet içinde yarattık." "İnsan zayıf yaratıldı."
+=: Zahmetin ve zayıflığın insanın yapısında olması.
+#: Kur'an aceleciliği ve hırsı da sayar.
+W: s:Job 5.7 | "İnsan sıkıntı için doğar."
+W: s:Psalms 103.14-16 | Toprak olduğumuzu bilir; ömür ot gibidir.
+@bolluk-unutma||Bolluk görünce azma ve unutma|motif|yuksek|10:12 17:83 39:8 39:49 41:51 96:6-7 100:6-8
+O: Tevrat "Yiyip doyunca, altının ve gümüşün çoğalınca yüreğin büyüklenip Tanrı'yı unutmasın" der.
+K: "İnsan kendini yeterli görünce azar." "Ona iyilik verince yüz çevirir."
+=: Zenginliğin insana Tanrı'yı unutturması.
+#: Tevrat İsrail'e, Kur'an bütün insanlara seslenir.
+W: s:Deuteronomy 8.12-14 | Doyunca yüreğin büyüklenip unutma.
+@takva-elbisesi||Takvâ elbisesi|motif|yuksek|7:26
+O: Yeşaya "Bana kurtuluş giysisi giydirdi" der. Eyüp "Doğruluğu giysi gibi giyindim" diye konuşur.
+K: "Takvâ elbisesi daha hayırlıdır."
+=: Erdemin giysi olması.
+#: Kur'an bunu Âdem'in çıplak kalmasından hemen sonra söyler.
+W: s:Isaiah 61.10 | Kurtuluş giysisi ve doğruluk kaftanı.
+W: s:Job 29.14 | "Doğruluğu giyindim."
+@iyiligi-buyurma||İyiliği buyurup kötülükten alıkoyma|hukum|yuksek|3:104 3:110 5:79 9:71 22:41
+O: Tevrat "Komşunu uyar, onun yüzünden günaha girme" der. Talmud engelleyebileceği halde ses çıkarmayanı sorumlu tutar.
+K: "Aranızda iyiliği buyuran, kötülükten alıkoyan bir topluluk bulunsun."
+=: Topluluğun birbirini uyarma görevi.
+#: Kur'an bunu inanan topluluğun ayırt edici özelliği yapar.
+W: s:Leviticus 19.17 | Komşunu uyar, onun yüzünden suç yüklenme.
+W: s:Shabbat 54b | Komşusunu uyarmayan, onun suçuyla anılır.
+@canini-satma||Canları karşılığında cennet|motif|yuksek|2:207 4:74 9:111 61:10-12
+O: Tevrat Tanrı'yı bütün canla sevmeyi ister. İncil'de gök egemenliğini bulan, her şeyini satıp onu alan tüccara benzetilir.
+K: "Allah inananlardan canlarını ve mallarını cennet karşılığında satın aldı. Bu, Tevrat'ta, İncil'de ve Kur'an'da verilmiş bir sözdür."
+=: Kur'an bu sözü önceki kitaplara kendisi bağlar. Her şeyini verip karşılığını alma alışveriş diliyle anlatılır.
+#: Tevrat'ta ve İncil'de âyetteki sözün aynısı görülmedi.
+W: s:Deuteronomy 6.5 | Tanrı'yı bütün canınla sev.
+W: x:matta 13:44-46 | Her şeyini satıp inciyi alan tüccar.
+W: x:markos 8:35 | "Canını benim uğruma yitiren onu kurtaracak."
+@ibadet-yerleri||Manastır, kilise ve havraların korunması|tarih|orta|2:114 22:40 72:18
+O: Mezmur 74 düşmanların ülkedeki bütün ibadet yerlerini yaktığını anlatır. Yeşaya tapınağa "bütün halklar için dua evi" der.
+K: "Allah insanları birbiriyle savmasaydı, içinde Allah'ın adı çokça anılan manastırlar, kiliseler, havralar ve mescitler yıkılırdı."
+=: İbadet yerlerinin saldırıdan korunması ve orada Tanrı'nın anılması.
+#: Kur'an dört topluluğun ibadet yerini birlikte sayar.
+W: s:Psalms 74.8 | Tanrı'nın bütün buluşma yerlerini yaktılar.
+W: s:Isaiah 56.7 | "Evim bütün halklar için dua evi."
+@eli-bagli||"Allah'ın eli bağlıdır" sözü|soz|yuksek|5:64
+O: Tevrat'ta Tanrı "Rabbin eli kısa mı?" diye sorar, Yeşaya "Eli kurtaramayacak kadar kısa değil" der. Ağıtlar kitabı düşman karşısında sağ elini geri çektiğini söyler.
+K: "Yahudiler 'Allah'ın eli bağlıdır' dediler. Hayır, O'nun iki eli açıktır, dilediği gibi verir."
+=: Tanrı'nın yardımının "el" ile anlatılması ve elin açık olduğunun savunulması.
+#: Âyetteki "bağlı" sözünün aynısı bu metinlerde geçmez.
+W: s:Numbers 11.23 | "Rabbin eli kısa mı?"
+W: s:Isaiah 59.1 | Rabbin eli kısa değildir.
+W: s:Lamentations 2.3 | Düşmanın önünde sağ elini geri çekti.
+@bakis||Bakışı sakınma|hukum|yuksek|24:30-31 40:19
+O: Eyüp "Gözlerimle antlaşma yaptım" der, genç kıza bakmayacağını söyler. İncil şehvetle bakmayı yürekte zina sayar.
+K: "İnanan erkeklere söyle, bakışlarını sakınsınlar. İnanan kadınlara da söyle."
+=: Bakışın ahlak konusu olması.
+#: Kur'an kadınlara da aynı sözü söyler.
+W: s:Job 31.1 | "Gözlerimle antlaşma yaptım."
+W: x:matta 5:28 | Şehvetle bakan yüreğinde zina etmiştir.
+@ortunme||Kadınların dış örtüsü|hukum|orta|24:31 24:60 33:53 33:59
+O: Rebeka nişanlısını görünce örtüsünü alıp örtünür. Pavlus dua eden kadının başını örtmesini ister. Tertullianus Arap kadınlarının yüzlerini de örttüğünü yazar.
+K: "Dış örtülerini üzerlerine alsınlar; bu, tanınıp incitilmemeleri için daha uygundur." Başörtülerini yakalarının üstüne salsınlar.
+=: Dışarıda örtünmenin saygınlık göstergesi olması.
+#: Kur'an gerekçe olarak incitilmemeyi söyler, Pavlus kadın ile erkeğin sırasını.
+B: Tertullianus örtünmenin İslam'dan önce Araplarda bulunduğunu söyler; bilgi 3. yüzyıldandır.
+W: s:Genesis 24.65 | Rebeka örtüsünü alıp örtündü.
+W: x:korintliler1 11:5-10 | Dua eden kadının başını örtmesi.
+W: x:tertullianus Bâkirelerin Örtünmesi 17 | Arap kadınları yüzlerini de örter.
+@evlatlik||Evlatlık ve eski eşiyle evlenme|hukum|orta|33:4-5 33:37-40
+O: Tevrat oğlunun karısıyla ilişkiyi yasaklar. Roma hukukunda evlatlık, öz oğul gibi sayılırdı.
+K: "Allah evlatlıklarınızı öz oğullarınız kılmadı. Onları babalarının adıyla çağırın."
+=: Gelinle evlenme yasağının sınırı sorusu.
+#: Kur'an öz oğulun eşini yasak sayar (4:23), evlatlığınkini saymaz.
+W: s:Leviticus 18.15 | Gelininle ilişki yasağı.
+@cuma||Toplu ibadet günü ve alışverişi bırakma|hukum|orta|62:9-11
+O: Nehemya cumartesi günü Kudüs'te mal satanları azarlar. Amos cumartesi bitse de satsak diyenleri kınar.
+K: "Cuma günü namaza çağrılınca Allah'ı anmaya koşun, alışverişi bırakın. Namaz bitince dağılın, Allah'ın bolluğundan arayın."
+=: İbadet günü alışverişin ibadetin önüne geçmesine karşı uyarı.
+#: Kur'an bütün gün iş yasağı koymaz, namazdan sonra çalışmaya izin verir.
+W: s:Nehemiah 13.15-19 | Cumartesi günü satış yapanlar azarlanır.
+W: s:Amos 8.5 | "Cumartesi ne zaman bitecek de satalım?"
+@melek-kizlar||Allah'a kız ve cin yakıştırma|motif|orta|6:100 16:57 17:40 34:40-41 37:149-158 43:16-20 52:39 53:27
+O: Tekvin ve Eyüp göksel varlıklara "Tanrı oğulları" der. Tesniye başka tanrılara tapanların cinlere kurban sunduğunu söyler. Ugarit metinlerinde tanrı Ba'l'in kızları vardır.
+K: "Melekleri Allah'ın kızları saydılar." "Cinleri Allah'a ortak koştular." Melekler "Onlar cinlere tapıyordu" der.
+=: Göksel varlıkları Tanrı'nın çocuğu sayan dil ve putların ardında cin görme.
+#: Kutsal Kitap'ta oğul denir, Kur'an'daki muhataplar kız der. Kur'an iki sözü de reddeder.
+W: s:Genesis 6.2 | "Tanrı oğulları" insan kızlarını alır.
+W: s:Job 1.6 | "Tanrı oğulları" Rabbin önünde toplanır.
+W: s:Deuteronomy 32.17 | Tanrı olmayan cinlere kurban sundular.
+W: x:ugarit Ba'l destanı | Ba'l'in kızları anılır.
+@kendinde-isaret||Yeryüzünde ve kendi içinde işaretler|motif|orta|10:101 12:105 41:53 51:20-21
+O: Eyüp "Hayvanlara sor, öğretsinler; yere söyle, bildirsin" der.
+K: "Ufuklarda ve kendi içlerinde onlara işaretlerimizi göstereceğiz."
+=: Yaratılmış varlıkların Tanrı'yı öğretmesi.
+#: Kur'an insanın kendisini de işaret sayar.
+W: s:Job 12.7-9 | Hayvanlar, kuşlar, yer ve balıklar öğretir.
+@ezelde-yazili||Başa gelenin ve ömrün yazılı oluşu|motif|yuksek|3:145 3:154 9:51 35:11 57:22
+O: Mezmur 139 "Günlerim senin kitabında yazılıydı" anlamına gelen bir söz içerir.
+K: "Allah'ın bizim için yazdığından başkası başımıza gelmez." Ömrün uzaması da kısalması da bir kitaptadır.
+=: Yaşamın baştan bir kitapta yazılı olması.
+#: Kur'an bunu özellikle kayıp ve ölüm karşısında teselli için söyler.
+W: s:Psalms 139.16 | Hepsi kitabında yazılıydı.
+@ilk-sayfalar||İbrâhim'in ve Mûsâ'nın sayfaları|motif|orta|20:133 53:36-41 87:18-19
+O: Tevrat Mûsâ'ya bağlanır. İbrâhim adına da kitaplar yazılmıştır; İbrâhim'in Apokalipsi bunlardandır.
+K: "Bunlar ilk sayfalarda, İbrâhim'in ve Mûsâ'nın sayfalarında vardır."
+=: İki peygambere bağlanan yazılar.
+#: Kur'an'ın andığı sayfaların bu kitaplar olduğu gösterilemez. "Kimse başkasının yükünü taşımaz" sözü Hezekiel 18'e yakındır, İbrâhim'e bağlanan kitaplarda bu çalışmada görülmedi.
+W: s:Deuteronomy 31.9 | Mûsâ yasayı yazıp kâhinlere verir.
+W: x:ibrahim-apokalipsi bütün eser | İbrâhim'in ağzından anlatılan görüler.
+W: s:Ezekiel 18.20 | Oğul babanın suçunu taşımaz.
+@hayat-sinav||Yaşamın sınav oluşu|motif|orta|2:155 18:7 21:35 29:2-3 47:31 67:2
+O: Tevrat çöldeki kırk yılı "yüreğindekini öğrenmek için sınama" diye anlatır. Eyüp Tanrı'nın insanı her an sınadığını söyler.
+K: "Hanginiz daha iyi iş yapacak diye sizi sınamak için ölümü ve hayatı yarattı."
+=: Zorluğun sınav olması.
+#: Tevrat bir dönemi, Kur'an bütün yaşamı sınav sayar.
+W: s:Deuteronomy 8.2 | Kırk yıl seni sınamak için yürüttü.
+W: s:Job 7.17-18 | Her sabah yoklar, her an sınarsın.
+@incir-zeytin||İncir, zeytin ve Sînâ dağı|motif|dusuk|95:1-3
+O: Tevrat, Mûsâ'nın son sözünde Tanrı'nın Sina'dan geldiğini, Seir'den doğduğunu, Paran dağından parladığını söyler. İncir ve zeytin de söz verilen ülkenin ürünleri arasında sayılır.
+K: "İncire, zeytine, Sînâ dağına ve bu güvenli beldeye and olsun."
+=: Sînâ ile başka kutsal yerlerin yan yana sayılması.
+#: İncir ile zeytinin yer adı mı, meyve mi olduğu tefsirlerde tartışmalıdır.
+I: Bu üç yeri Tesniye 33 ile eşleştirmek bir yorumdur, metin bunu söylemez.
+W: s:Deuteronomy 33.2 | Sina, Seir ve Paran birlikte anılır.
+W: s:Deuteronomy 8.8 | İncir, nar ve zeytin ülkesi.
