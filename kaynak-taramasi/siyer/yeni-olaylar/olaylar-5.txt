@@ -255,3 +255,34 @@ A Bir rivayete göre Hemdan'dan Kays b. Mâlik Mekke'de Peygamber'e geldi ve ona
 D Kavmine gidip onları İslam'a çağırdı, kabul ettiler. Geri dönüp haber verince Peygamber “Sözünü tuttun, Allah da sana karşılığını versin” dedi.
 P Kays b. Mâlik
 K ibnsad 1/256|Kabilenin kendi anlatımı.|Hemdan'ın müslüman oluşunu Hz. Ali'nin Yemen görevine bağlayan yaygın bilgiyle uyuşmaz.
+@esariler|Eş'arîlerin gemiyle gelişi|628|medine2|Habeşistan ve Hayber|hayber|coklu
+A Yemen'den Ebû Mûsâ ile elliden fazla kişi gemiyle yola çıktı. Rüzgâr onları Habeşistan'a götürdü, orada Ca'fer'e katıldılar.
+D Birlikte Medine'ye döndüler ve Hayber alındığında Peygamber'e ulaştılar. İbn Sa'd'ın anlatımında yaklaşırken “Yarın sevdiklerimize kavuşuyoruz, Muhammed'e ve arkadaşlarına” derler.
+P Ebû Mûsâ el-Eş'arî; Ca'fer b. Ebû Tâlib
+K ibnsad 1/262|Elli kişi ve yoldaki sözleri. Habeşistan'dan söz etmez, Cidde'de karaya çıktıklarını yazar.
+H Buhârî 4230|bukhari:4230|Ebû Mûsâ'nın kendi anlatımı.
+@kilabseferi|Dahhâk'ın Kilâb seferi|Haziran-Temmuz 630|medine2|Necid, Züccülâve|<kilabheyet|tek
+A Dahhâk b. Süfyân, Kilâb'ın Kuratâ koluna gönderildi. Onları İslam'a çağırdı, kabul etmeyince çarpışıp yendi.
+D Birlikteki Asyed, karşı safta babası Seleme'yle karşılaştı. Ona güvence verip İslam'a çağırdı, babası sövdü. Asyed babasının atını durdurdu, ama onu kendisi öldürmedi, bir başkası öldürdü.
+P Dahhâk b. Süfyân; Asyed b. Seleme
+K ibnsad 2/123|Dokuzuncu yıl, rebîülevvel.|
+@ruas|Amr b. Mâlik'in pişmanlığı|630-632|medine2|Medine|kilabheyet|tek|heyet
+A Ruâs'tan Amr b. Mâlik müslüman oldu ve kavmini çağırdı. Kavmi önce Ukayl'den öç almak istedi, o da katılıp birini öldürdü.
+D Müslümanken adam öldürdüğü için pişman oldu, ellerini boynuna bağlayıp yola çıktı. Peygamber ondan üç kez yüz çevirdi. Amr “Rab bile razı edilince razı olur, benden razı ol” deyince “Senden razı oldum” dedi.
+P Amr b. Mâlik er-Ruâsî
+K ibnsad 1/229|Kabileden Târık b. Alkame'nin anlatımı.|
+@sadif|Sadif heyeti ve selam|631-632|medine2|Medine|kinde|tek|heyet
+A Sadif'ten on küsur kişi mescitte Peygamber'in yanına oturdu, ama selam vermedi.
+D “Müslüman mısınız?” diye sordu. “Evet” dediler. “Öyleyse neden selam vermediniz?” dedi. Kalkıp selam verdiler, o da oturmalarını söyledi. Namaz vakitlerini öğrendiler.
+K ibnsad 1/248|Heyet ve konuşma. Yılı yazılmamış.|
+@ceysan|Ceyşân heyetinin içki sorusu|Medine dönemi, yılı bilinmiyor|belirsiz|Medine|eslemheyet|tek
+A Yemen'in Ceyşân kabilesinden Ebû Vehb bir grupla geldi ve bal ile arpadan yapılan içkileri sordu.
+D Peygamber “Sarhoş ediyor mu?” diye sordu. “Çok içersek ediyor” dediler. “Çoğu sarhoş edenin azı da haramdır” dedi.
+P Ebû Vehb el-Ceyşânî
+K ibnsad 1/269|Vâkıdî'nin Amr b. Şuayb'dan aktardığı kısa anlatım.|
+@bilalarazi|Bilâl b. Hâris'e verilen arazi|Medine dönemi, yılı bilinmiyor|belirsiz|Medine çevresi, Akīk|cuheyneheyet|coklu
+A Peygamber Müzeyneli Bilâl b. Hâris'e içinde dağ ve maden bulunan bir arazi verdi.
+D Yıllar sonra torunları arazinin bir kısmını Ömer b. Abdülazîz'e sattı. Toprakta maden çıkınca “Biz sana ekin toprağı sattık” diyerek Peygamber'in hurma dalına yazılı belgesini getirdiler. Ömer belgeyi öpüp gözüne sürdü ve madenin gelirini geri verdi.
+P Bilâl b. Hâris; Ömer b. Abdülazîz
+K buldan 1/23|Belge ve satış olayı.
+K isabe 1/326|Akīk'in ona verildiğini yazar.

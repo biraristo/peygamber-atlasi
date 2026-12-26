@@ -24,12 +24,15 @@
   "Amr b. Hâris",
   "Amr b. Hâris el-Cürhümî",
   "Amr b. Luhay",
+  "Amr b. Mâlik er-Ruâsî",
   "Amr b. Mürre",
   "Amr b. Su'dâ",
   "As'as b. Zahr",
   "Aska' b. Şüreyh",
+  "Asyed b. Seleme",
   "Ayyâş b. Ebû Rebîa",
   "Berâ b. Ma'rûr",
+  "Berîre",
   "Beşîr b. Hasâsıyye",
   "Beşîr b. Sa'd",
   "Bilâl b. Hâris",
@@ -39,6 +42,7 @@
   "Cerîr b. Abdullah",
   "Ceyfer b. Cülendâ",
   "Cüheyş (Erkam)",
+  "Cüleybîb",
   "Cüleyha b. Şeccâr",
   "Cündeb b. Mekîs",
   "Dahhâk b. Süfyân",
@@ -57,12 +61,15 @@
   "Ebû Mahzûre",
   "Ebû Sa'lebe el-Huşenî",
   "Ebû Uhayha",
+  "Ebû Umeyr",
+  "Ebû Vehb el-Ceyşânî",
   "Ebû Vâkıd el-Leysî",
   "Ebû Yâsir b. Ahtab",
   "Ebû Âmir el-Eş'arî",
   "Ebû Üzeyhir",
   "Ebû Şürayh",
   "Ebü'd-Dabâb",
+  "Ebü'd-Derdâ",
   "Eksem b. Cevn",
   "Enes b. Müdrik",
   "Ertât b. Şerâhîl",
@@ -70,6 +77,7 @@
   "Evs b. Hucr",
   "Fâtıma bint Esed",
   "Fâtıma bint Esved el-Mahzûmiyye",
+  "Fâtıma bint Kays",
   "Fücey' b. Abdullah",
   "Habîb b. Amr",
   "Hadramî b. Âmir",
@@ -77,6 +85,7 @@
   "Halîme el-Müzeniyye",
   "Hamza b. Nu'mân",
   "Hanzale b. Ebû Âmir",
+  "Hanzale el-Üseydî",
   "Hevze b. Ali",
   "Hevze b. Amr",
   "Hişâm b. Velîd",
@@ -86,8 +95,11 @@
   "Huveyyisa b. Mes'ûd",
   "Huzeyme b. Sevâ",
   "Huzâî b. Abdünühm",
+  "Hz. Abbâs",
   "Hz. Ebû Bekir",
   "Hz. Osman",
+  "Hz. Âişe",
+  "Hz. Ömer",
   "Hâlid b. Saîd",
   "Hârice b. Hısn",
   "Hâris b. Abdülmuttalib",
@@ -126,15 +138,18 @@
   "Mikdâd b. Amr",
   "Mikrez b. Hafs",
   "Mugīre b. Şu'be",
+  "Mugīs",
   "Muhammed b. Ebû Bekir",
   "Muhayrîk",
   "Mutarrif b. Abdullah",
   "Mutarrif b. Kâhin",
   "Muttalib b. Abdümenâf",
   "Muâviye b. Ebû Süfyân",
+  "Muâviye b. Hakem es-Sülemî",
   "Muâviye b. Sevr",
   "Muâz b. Afrâ",
   "Muâz b. Amr b. Cemûh",
+  "Mâiz b. Mâlik",
   "Mâlik b. Avf",
   "Mücezzer b. Ziyâd",
   "Müdrik b. Hût",
@@ -167,6 +182,7 @@
   "Seleme b. Yezîd",
   "Seleme b. İyâz",
   "Selmâ bint Amr",
+  "Selmân-ı Fârisî",
   "Selâme b. Selâme",
   "Selît b. Amr",
   "Semüre b. Cündüb",
@@ -183,6 +199,7 @@
   "Talha b. Ubeydullah",
   "Temîm ed-Dârî",
   "Tufeyl b. Amr",
+  "Tufeyl b. Sahbere",
   "Tuleyha b. Huveylid",
   "Tücîbli genç",
   "Ulbe b. Zeyd",
@@ -202,20 +219,26 @@
   "Zebîr b. Bâtâ",
   "Zeyd b. Amr",
   "Zeyd b. Lusayt",
+  "Zeyd b. Sa'ne",
   "Zeyd b. Sâbit",
   "Ziyâd b. Hâris es-Sudâî",
   "Zûnüvâs",
   "Zübâb",
+  "Zülyedeyn",
   "Âmir b. Ekva'",
   "Âtike bint Abdülmuttalib",
+  "Ömer b. Abdülazîz",
   "Ümmü Eymen",
   "Ümmü Eyyûb",
   "Ümmü Gaylân",
+  "Ümmü Hâlid bint Hâlid",
   "Ümmü Süleym",
+  "Ümmü'd-Derdâ",
   "Ümmü'l-Alâ",
   "Ümmü'l-Hayr",
   "İbn Ebû Hadred",
   "İbn Ebü'l-Avcâ",
+  "İbn Sayyâd",
   "İbnü'l-Heyyebân",
   "İbnü'l-Lütbiyye",
   "İmrân b. Husayn",
@@ -441,12 +464,38 @@
   "rume",
   "absheyet",
   "cuheyneheyet",
+  "bilalarazi",
   "ansheyet",
+  "iseyenbedevi",
+  "cibril",
+  "ibnsayyad",
+  "gecekorku",
+  "supurenkadin",
+  "yahudigenc",
+  "mizrakoyunu",
+  "zeydsane",
+  "maiz",
+  "gamidli",
+  "asilama",
+  "zulyedeyn",
+  "berire",
+  "aksiran",
+  "yenidenkil",
+  "culeybib",
+  "selmanderda",
+  "zekathirsizi",
+  "uckisi",
+  "mudarli",
+  "ummusuleym",
+  "hanzalemunafik",
+  "ebuumeyr",
+  "sahbere",
   "firaz",
   "kelbheyet",
   "kayshemdan",
   "eslemheyet",
   "abdadi",
+  "ceysan",
   "abdullahzubeyr",
   "sozlesme",
   "humma",
@@ -628,6 +677,8 @@
   "ummuhabibe",
   "hayber",
   "ebuhureyregelis",
+  "esariler",
+  "ummuhalid",
   "amirekva",
   "siyahcoban",
   "merhab",
@@ -730,6 +781,7 @@
   "tay",
   "kinde",
   "vailhucr",
+  "sadif",
   "himyer",
   "fervecuzami",
   "temim",
@@ -744,8 +796,11 @@
   "fezareheyet",
   "murreheyet",
   "dariyyin",
+  "kilabseferi",
   "kilabheyet",
+  "cessase",
   "bekka",
+  "ruas",
   "tucib",
   "behra",
   "hudeym",
@@ -6750,7 +6805,7 @@
    ],
    "zi": [
     "hayber",
-    "amirekva",
+    "esariler",
     ""
    ],
    "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
@@ -6789,7 +6844,7 @@
     ]
    ],
    "zi": [
-    "ebuhureyregelis",
+    "ummuhalid",
     "siyahcoban",
     ""
    ],
@@ -8505,12 +8560,6 @@
     }
    ],
    "ust": "tebuk",
-   "ayet_baglari": [
-    {
-     "ayet": "7:188",
-     "aciklama": "Ayet Peygamber'in gaybı kendiliğinden bilmediğini söyler. Bağ konu benzerliğidir, kaynak ayeti anmaz."
-    }
-   ],
    "dn": "İbn Hişâm"
   },
   {
@@ -8694,7 +8743,7 @@
    "ayet_baglari": [
     {
      "ayet": "9:74",
-     "aciklama": "Ayetteki “başaramadıkları işe giriştiler” sözünü tefsirler bu girişime de bağlar."
+     "aciklama": "İbn İshak ayetteki “başaramadıkları işe giriştiler” sözünü bu olaya bağlar. Ayeti Cülâs'ın sözüne bağlayan rivayet de vardır."
     }
    ],
    "dn": "Müslim"
@@ -9428,7 +9477,7 @@
    "h": [],
    "zi": [
     "absheyet",
-    "ansheyet",
+    "bilalarazi",
     ""
    ],
    "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
@@ -10012,7 +10061,7 @@
    "h": [],
    "zi": [
     "murreheyet",
-    "kilabheyet",
+    "kilabseferi",
     ""
    ],
    "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
@@ -10057,8 +10106,8 @@
    "yok": [],
    "h": [],
    "zi": [
-    "dariyyin",
-    "bekka",
+    "kilabseferi",
+    "cessase",
     ""
    ],
    "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
@@ -10102,8 +10151,8 @@
    "yok": [],
    "h": [],
    "zi": [
-    "kilabheyet",
-    "tucib",
+    "cessase",
+    "ruas",
     ""
    ],
    "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
@@ -10190,7 +10239,7 @@
    "yok": [],
    "h": [],
    "zi": [
-    "bekka",
+    "ruas",
     "behra",
     ""
    ],
@@ -11005,7 +11054,7 @@
    "h": [],
    "zi": [
     "kinde",
-    "himyer",
+    "sadif",
     ""
    ],
    "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
@@ -11152,8 +11201,8 @@
    "yok": [],
    "h": [],
    "zi": [
-    "cuheyneheyet",
-    "firaz",
+    "bilalarazi",
+    "iseyenbedevi",
     ""
    ],
    "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
@@ -11192,7 +11241,7 @@
    "yok": [],
    "h": [],
    "zi": [
-    "ansheyet",
+    "sahbere",
     "kelbheyet",
     ""
    ],
@@ -11332,7 +11381,7 @@
    "h": [],
    "zi": [
     "eslemheyet",
-    "abdullahzubeyr",
+    "ceysan",
     ""
    ],
    "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
@@ -11446,6 +11495,1394 @@
     }
    ],
    "dn": "İbn Sa'd"
+  },
+  {
+   "id": "esariler",
+   "tur": "Y",
+   "ad": "Eş'arîlerin gemiyle gelişi",
+   "yil": "628",
+   "evre": "medine2",
+   "yer": "Habeşistan ve Hayber",
+   "anl": "Yemen'den Ebû Mûsâ ile elliden fazla kişi gemiyle yola çıktı. Rüzgâr onları Habeşistan'a götürdü, orada Ca'fer'e katıldılar.",
+   "dt": "Birlikte Medine'ye döndüler ve Hayber alındığında Peygamber'e ulaştılar. İbn Sa'd'ın anlatımında yaklaşırken “Yarın sevdiklerimize kavuşuyoruz, Muhammed'e ve arkadaşlarına” derler.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Ebû Mûsâ el-Eş'arî",
+    "Ca'fer b. Ebû Tâlib"
+   ],
+   "yn": [],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 4230",
+     "bukhari:4230",
+     "Ebû Mûsâ'nın kendi anlatımı."
+    ]
+   ],
+   "zi": [
+    "ebuhureyregelis",
+    "ummuhalid",
+    ""
+   ],
+   "nb": "Yılı siyer eserlerindeki sıraya göre verildi.",
+   "sonra": "hayber",
+   "belge": "coklu",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/262",
+     "ne": "Elli kişi ve yoldaki sözleri. Habeşistan'dan söz etmez, Cidde'de karaya çıktıklarını yazar.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "dn": "Buhârî"
+  },
+  {
+   "id": "kilabseferi",
+   "tur": "Y",
+   "ad": "Dahhâk'ın Kilâb seferi",
+   "yil": "Haziran-Temmuz 630",
+   "evre": "medine2",
+   "yer": "Necid, Züccülâve",
+   "anl": "Dahhâk b. Süfyân, Kilâb'ın Kuratâ koluna gönderildi. Onları İslam'a çağırdı, kabul etmeyince çarpışıp yendi.",
+   "dt": "Birlikteki Asyed, karşı safta babası Seleme'yle karşılaştı. Ona güvence verip İslam'a çağırdı, babası sövdü. Asyed babasının atını durdurdu, ama onu kendisi öldürmedi, bir başkası öldürdü.",
+   "kay": [
+    "İbn Sa'd, 2. cilt"
+   ],
+   "ki": [
+    "Dahhâk b. Süfyân",
+    "Asyed b. Seleme"
+   ],
+   "yn": [
+    "Necid"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "dariyyin",
+    "kilabheyet",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "<kilabheyet",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "2/123",
+     "ne": "Dokuzuncu yıl, rebîülevvel.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "ruas",
+   "tur": "Y",
+   "ad": "Amr b. Mâlik'in pişmanlığı",
+   "yil": "630-632",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Ruâs'tan Amr b. Mâlik müslüman oldu ve kavmini çağırdı. Kavmi önce Ukayl'den öç almak istedi, o da katılıp birini öldürdü.",
+   "dt": "Müslümanken adam öldürdüğü için pişman oldu, ellerini boynuna bağlayıp yola çıktı. Peygamber ondan üç kez yüz çevirdi. Amr “Rab bile razı edilince razı olur, benden razı ol” deyince “Senden razı oldum” dedi.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Amr b. Mâlik er-Ruâsî"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "bekka",
+    "tucib",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "kilabheyet",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/229",
+     "ne": "Kabileden Târık b. Alkame'nin anlatımı.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "sadif",
+   "tur": "Y",
+   "ad": "Sadif heyeti ve selam",
+   "yil": "631-632",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Sadif'ten on küsur kişi mescitte Peygamber'in yanına oturdu, ama selam vermedi.",
+   "dt": "“Müslüman mısınız?” diye sordu. “Evet” dediler. “Öyleyse neden selam vermediniz?” dedi. Kalkıp selam verdiler, o da oturmalarını söyledi. Namaz vakitlerini öğrendiler.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "vailhucr",
+    "himyer",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "kinde",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/248",
+     "ne": "Heyet ve konuşma. Yılı yazılmamış.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "ust": "heyet",
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "ceysan",
+   "tur": "Y",
+   "ad": "Ceyşân heyetinin içki sorusu",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Yemen'in Ceyşân kabilesinden Ebû Vehb bir grupla geldi ve bal ile arpadan yapılan içkileri sordu.",
+   "dt": "Peygamber “Sarhoş ediyor mu?” diye sordu. “Çok içersek ediyor” dediler. “Çoğu sarhoş edenin azı da haramdır” dedi.",
+   "kay": [
+    "İbn Sa'd, 1. cilt"
+   ],
+   "ki": [
+    "Ebû Vehb el-Ceyşânî"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "abdadi",
+    "abdullahzubeyr",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "eslemheyet",
+   "belge": "tek",
+   "kaynak": [
+    {
+     "eser": "ibnsad",
+     "yer": "1/269",
+     "ne": "Vâkıdî'nin Amr b. Şuayb'dan aktardığı kısa anlatım.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Sa'd"
+    }
+   ],
+   "dn": "İbn Sa'd"
+  },
+  {
+   "id": "bilalarazi",
+   "tur": "Y",
+   "ad": "Bilâl b. Hâris'e verilen arazi",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine çevresi, Akīk",
+   "anl": "Peygamber Müzeyneli Bilâl b. Hâris'e içinde dağ ve maden bulunan bir arazi verdi.",
+   "dt": "Yıllar sonra torunları arazinin bir kısmını Ömer b. Abdülazîz'e sattı. Toprakta maden çıkınca “Biz sana ekin toprağı sattık” diyerek Peygamber'in hurma dalına yazılı belgesini getirdiler. Ömer belgeyi öpüp gözüne sürdü ve madenin gelirini geri verdi.",
+   "kay": [
+    "Belâzürî, 1. cilt",
+    "İbn Hacer, 1. cilt"
+   ],
+   "ki": [
+    "Bilâl b. Hâris",
+    "Ömer b. Abdülazîz"
+   ],
+   "yn": [
+    "Medine çevresi"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "cuheyneheyet",
+    "ansheyet",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "cuheyneheyet",
+   "belge": "coklu",
+   "kaynak": [
+    {
+     "eser": "buldan",
+     "yer": "1/23",
+     "ne": "Belge ve satış olayı.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "Belâzürî"
+    },
+    {
+     "eser": "isabe",
+     "yer": "1/326",
+     "ne": "Akīk'in ona verildiğini yazar.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbn Hacer"
+    }
+   ],
+   "dn": "Belâzürî"
+  },
+  {
+   "id": "iseyenbedevi",
+   "tur": "Y",
+   "ad": "Mescide işeyen bedevî",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Mescid-i Nebevî",
+   "anl": "Bir bedevî mescidin içinde işemeye başladı. Oradakiler üzerine yürüdü, Peygamber onları durdurdu.",
+   "dt": "“Bırakın, üzerine bir kova su dökün. Siz zorlaştırmak için değil, kolaylaştırmak için gönderildiniz” dedi. Adama da mescitlerin Allah'ı anmak, namaz ve Kur'an için olduğunu anlattı.",
+   "kay": [
+    "Buhârî 6128",
+    "Müslim 285"
+   ],
+   "ki": [],
+   "yn": [
+    "Mescid-i Nebevî"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 6128",
+     "bukhari:6128",
+     "Olay ve “kolaylaştırın” sözü."
+    ],
+    [
+     "Müslim 285",
+     "muslim:285",
+     "Bedevîye söylenen sözler."
+    ]
+   ],
+   "zi": [
+    "ansheyet",
+    "cibril",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "suffe",
+   "belge": "coklu",
+   "kaynak": [],
+   "dn": "Buhârî ve Müslim"
+  },
+  {
+   "id": "cibril",
+   "tur": "Y",
+   "ad": "Cibrîl'in iman ve İslam'ı sorması",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Peygamber insanlarla otururken biri geldi. İmanın, İslam'ın ve ihsanın ne olduğunu, kıyametin zamanını sordu.",
+   "dt": "İhsan için “Allah'ı görüyormuş gibi kulluk etmendir. Sen onu görmesen de o seni görür” cevabını aldı. Kıyamet için “Sorulan, sorandan çok bilmiyor” denildi. Adam gidince Peygamber onun insanlara dinlerini öğretmek için gelen Cebrâil olduğunu söyledi.",
+   "kay": [
+    "Buhârî 50",
+    "Buhârî 4777"
+   ],
+   "ki": [],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 50",
+     "bukhari:50",
+     "Ebû Hüreyre'nin anlatımı."
+    ],
+    [
+     "Buhârî 4777",
+     "bukhari:4777",
+     "Aynı olay."
+    ]
+   ],
+   "zi": [
+    "iseyenbedevi",
+    "ibnsayyad",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "iseyenbedevi",
+   "belge": "coklu",
+   "kaynak": [],
+   "ayet_baglari": [
+    {
+     "ayet": "31:34",
+     "aciklama": "Rivayette Peygamber kıyametin zamanı için bu ayeti okur."
+    }
+   ],
+   "dn": "Buhârî"
+  },
+  {
+   "id": "ibnsayyad",
+   "tur": "Y",
+   "ad": "İbn Sayyâd'la konuşma",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Peygamber, Ömer ve birkaç kişiyle, garip sözleri duyulan İbn Sayyâd'ın yanına gitti. Çocuk arkadaşlarıyla oynuyordu.",
+   "dt": "“Benim Allah'ın elçisi olduğuma tanıklık eder misin?” diye sordu. Çocuk aynı soruyu ona sordu. Peygamber “Ben Allah'a ve elçilerine inandım” dedi ve ne gördüğünü sordu. “Bana doğru da yalan da geliyor” dedi.",
+   "kay": [
+    "Buhârî 1354",
+    "Müslim 2930"
+   ],
+   "ki": [
+    "İbn Sayyâd",
+    "Hz. Ömer"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 1354",
+     "bukhari:1354",
+     "İbn Ömer'in anlatımı."
+    ],
+    [
+     "Müslim 2930",
+     "muslim:2930",
+     "Aynı olay."
+    ]
+   ],
+   "zi": [
+    "cibril",
+    "gecekorku",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "cibril",
+   "belge": "coklu",
+   "kaynak": [],
+   "dn": "Buhârî ve Müslim"
+  },
+  {
+   "id": "gecekorku",
+   "tur": "Y",
+   "ad": "Medine'de gece korkusu",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Medineliler bir gece büyük bir sesle korktu. Sese doğru gidenler Peygamber'i oradan dönerken buldu.",
+   "dt": "Ebû Talha'nın eyersiz atına binmiş, kılıcını boynuna asmıştı. “Korkmayın” dedi. At için de “Deniz gibi akıyor” dedi.",
+   "kay": [
+    "Buhârî 2908",
+    "Müslim 2307"
+   ],
+   "ki": [
+    "Ebû Talha"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 2908",
+     "bukhari:2908",
+     "Enes'in anlatımı."
+    ],
+    [
+     "Müslim 2307",
+     "muslim:2307",
+     "Aynı olay."
+    ]
+   ],
+   "zi": [
+    "ibnsayyad",
+    "supurenkadin",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "ibnsayyad",
+   "belge": "coklu",
+   "kaynak": [],
+   "dn": "Buhârî ve Müslim"
+  },
+  {
+   "id": "supurenkadin",
+   "tur": "Y",
+   "ad": "Mescidi süpüren kişinin kabri",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Mescidi süpüren siyahi biri öldü. Peygamber onu göremeyince sordu, öldüğünü söylediler.",
+   "dt": "“Bana haber verseydiniz ya, kabrini gösterin” dedi. Gidip kabrinin başında cenaze namazını kıldı. Ravi bu kişinin kadın mı erkek mi olduğunda duraksar.",
+   "kay": [
+    "Buhârî 458"
+   ],
+   "ki": [],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 458",
+     "bukhari:458",
+     "Ebû Hüreyre'nin anlatımı."
+    ]
+   ],
+   "zi": [
+    "gecekorku",
+    "yahudigenc",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "gecekorku",
+   "belge": "tek",
+   "kaynak": [],
+   "dn": "Buhârî"
+  },
+  {
+   "id": "yahudigenc",
+   "tur": "Y",
+   "ad": "Hasta Yahudi genci ziyaret",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Peygamber'e hizmet eden Yahudi bir genç hastalandı. Peygamber ziyaretine gidip başucuna oturdu.",
+   "dt": "Onu İslam'a çağırdı. Genç babasına baktı, babası “Ebü'l-Kāsım'ı dinle” dedi. Genç müslüman oldu. Peygamber “Onu ateşten kurtaran Allah'a hamdolsun” diyerek çıktı.",
+   "kay": [
+    "Buhârî 1356"
+   ],
+   "ki": [],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 1356",
+     "bukhari:1356",
+     "Enes'in anlatımı."
+    ]
+   ],
+   "zi": [
+    "supurenkadin",
+    "mizrakoyunu",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "supurenkadin",
+   "belge": "tek",
+   "kaynak": [],
+   "dn": "Buhârî"
+  },
+  {
+   "id": "mizrakoyunu",
+   "tur": "Y",
+   "ad": "Bayramda şarkı ve mızrak oyunu",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Mescid-i Nebevî",
+   "anl": "Bir bayram günü iki kız Âişe'nin yanında Buâs savaşını anlatan şarkılar söyledi. Ebû Bekir kızınca Peygamber “Bırak onları” dedi.",
+   "dt": "Aynı gün Habeşliler mescitte kalkan ve mızraklarla oynadı. Peygamber örtüsüyle Âişe'yi gizleyip oyunu seyrettirdi.",
+   "kay": [
+    "Buhârî 949",
+    "Buhârî 454"
+   ],
+   "ki": [
+    "Hz. Âişe",
+    "Hz. Ebû Bekir"
+   ],
+   "yn": [
+    "Mescid-i Nebevî"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 949",
+     "bukhari:949",
+     "Şarkı ve oyun aynı bayramda anlatılır."
+    ],
+    [
+     "Buhârî 454",
+     "bukhari:454",
+     "Mescitteki oyun."
+    ]
+   ],
+   "zi": [
+    "yahudigenc",
+    "zeydsane",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "yahudigenc",
+   "belge": "coklu",
+   "kaynak": [],
+   "dn": "Buhârî"
+  },
+  {
+   "id": "maiz",
+   "tur": "Y",
+   "ad": "Mâiz'in itirafı",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Mâiz b. Mâlik gelip “Beni arındır” dedi. Peygamber üç kez “Dön, Allah'tan bağışlanma dile” diyerek geri çevirdi.",
+   "dt": "Dördüncüde neden arınmak istediğini sordu, zina ettiğini söyledi. Peygamber aklının yerinde olup olmadığını ve içkili olup olmadığını araştırttı. Mâiz ısrar edince recm cezası uygulandı. Ardından insanlara onun için bağışlanma dilemelerini söyledi.",
+   "kay": [
+    "Müslim 1695"
+   ],
+   "ki": [
+    "Mâiz b. Mâlik"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Müslim 1695",
+     "muslim:1695",
+     "Büreyde'nin anlatımı."
+    ]
+   ],
+   "zi": [
+    "zeydsane",
+    "gamidli",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "mizrakoyunu",
+   "belge": "tek",
+   "kaynak": [],
+   "dn": "Müslim"
+  },
+  {
+   "id": "gamidli",
+   "tur": "Y",
+   "ad": "Gāmidli kadının tövbesi",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Gāmid'den hamile bir kadın zina ettiğini söyleyip arınmak istedi. Peygamber onu doğuma kadar geri gönderdi.",
+   "dt": "Bir rivayette çocuk sütten kesilene kadar da bekletildi. Ceza uygulandıktan sonra Peygamber namazını kıldı ve “Öyle bir tövbe etti ki Medine'den yetmiş kişiye paylaştırılsa yeterdi” dedi. Buna benzer Cüheyneli kadın anlatımı aynı olay olabilir.",
+   "kay": [
+    "Müslim 1695",
+    "Müslim 1696"
+   ],
+   "ki": [
+    "Hâlid b. Velîd",
+    "Hz. Ömer"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Müslim 1695",
+     "muslim:1695",
+     "Gāmidli kadın."
+    ],
+    [
+     "Müslim 1696",
+     "muslim:1696",
+     "Cüheyneli kadın ve “yetmiş kişi” sözü."
+    ]
+   ],
+   "zi": [
+    "maiz",
+    "asilama",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "maiz",
+   "belge": "coklu",
+   "kaynak": [],
+   "dn": "Müslim"
+  },
+  {
+   "id": "asilama",
+   "tur": "Y",
+   "ad": "Hurma aşılama",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Peygamber hurma aşılayanları görünce “Bunun işe yarayacağını sanmıyorum” dedi. Onlar da bıraktı.",
+   "dt": "O yıl hurma kötü oldu. Bunu öğrenince “Ben yalnızca bir tahminde bulundum. İşe yarıyorsa yapsınlar” dedi. Başka bir anlatımda “Dünya işinizi siz daha iyi bilirsiniz” der.",
+   "kay": [
+    "Müslim 2361",
+    "Müslim 2363"
+   ],
+   "ki": [
+    "Talha b. Ubeydullah"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Müslim 2361",
+     "muslim:2361",
+     "Talha'nın anlatımı."
+    ],
+    [
+     "Müslim 2363",
+     "muslim:2363",
+     "Ürünün kötü olması ve “dünya işiniz” sözü."
+    ]
+   ],
+   "zi": [
+    "gamidli",
+    "zulyedeyn",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "gamidli",
+   "belge": "coklu",
+   "kaynak": [],
+   "dn": "Müslim"
+  },
+  {
+   "id": "zulyedeyn",
+   "tur": "Y",
+   "ad": "Zülyedeyn'in sorusu",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Mescid-i Nebevî",
+   "anl": "Peygamber dört rekâtlık bir namazda ikinci rekâtta selam verdi. Ebû Bekir ile Ömer bile sormaya çekindi.",
+   "dt": "Elleri uzun olduğu için Zülyedeyn denilen biri “Namaz mı kısaldı, yoksa unuttun mu?” dedi. Peygamber cemaate sordu, doğruladılar. Kalan iki rekâtı kılıp iki secde yaptı.",
+   "kay": [
+    "Buhârî 482",
+    "Buhârî 1227"
+   ],
+   "ki": [
+    "Zülyedeyn",
+    "Hz. Ebû Bekir",
+    "Hz. Ömer"
+   ],
+   "yn": [
+    "Mescid-i Nebevî"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 482",
+     "bukhari:482",
+     "Ayrıntılı anlatım."
+    ],
+    [
+     "Buhârî 1227",
+     "bukhari:1227",
+     "Tamamlanan rekâtlar ve iki secde."
+    ]
+   ],
+   "zi": [
+    "asilama",
+    "berire",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "asilama",
+   "belge": "coklu",
+   "kaynak": [],
+   "dn": "Buhârî"
+  },
+  {
+   "id": "berire",
+   "tur": "Y",
+   "ad": "Berîre'nin özgürlüğü ve kararı",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Âişe, köle Berîre'yi alıp özgür bıraktı. Berîre artık kocası Mugīs'ten ayrılma hakkına sahipti ve ayrıldı.",
+   "dt": "Mugīs ağlayarak ardından dolaşıyordu. Peygamber “Ona dönsen” dedi. Berîre “Buyuruyor musun?” diye sordu. “Hayır, yalnızca aracı oluyorum” dedi. Berîre “Öyleyse ona ihtiyacım yok” dedi.",
+   "kay": [
+    "Buhârî 5283",
+    "Müslim 1504"
+   ],
+   "ki": [
+    "Berîre",
+    "Mugīs",
+    "Hz. Âişe",
+    "Hz. Abbâs"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 5283",
+     "bukhari:5283",
+     "Mugīs ve Peygamber'in aracılığı."
+    ],
+    [
+     "Müslim 1504",
+     "muslim:1504",
+     "Âişe'nin satın alması."
+    ]
+   ],
+   "zi": [
+    "zulyedeyn",
+    "aksiran",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "zulyedeyn",
+   "belge": "coklu",
+   "kaynak": [],
+   "dn": "Buhârî ve Müslim"
+  },
+  {
+   "id": "culeybib",
+   "tur": "Y",
+   "ad": "Cüleybîb'in aranması",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Bir sefer dönüşü",
+   "anl": "Bir savaştan sonra Peygamber “Kimi kaybettiniz?” diye sordu. Adlar sayıldı. “Ama ben Cüleybîb'i göremiyorum” dedi.",
+   "dt": "Onu, öldürdüğü yedi kişinin yanında ölü buldular. Peygamber “Bu bendendir, ben de ondanım” dedi, onu kollarında taşıdı ve kabrine koydu.",
+   "kay": [
+    "Müslim 2472"
+   ],
+   "ki": [
+    "Cüleybîb"
+   ],
+   "yn": [],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Müslim 2472",
+     "muslim:2472",
+     "Hangi sefer olduğu yazılmamış."
+    ]
+   ],
+   "zi": [
+    "yenidenkil",
+    "selmanderda",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "berire",
+   "belge": "tek",
+   "kaynak": [],
+   "dn": "Müslim"
+  },
+  {
+   "id": "selmanderda",
+   "tur": "Y",
+   "ad": "Selmân'ın Ebü'd-Derdâ'ya öğüdü",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Selmân, kardeş ilan edildiği Ebü'd-Derdâ'yı ziyaret etti ve eşini bakımsız gördü. Eşi “Kardeşinin dünyayla işi yok” dedi.",
+   "dt": "Selmân ona orucunu bozdurdu, gece namazını da gecenin sonuna bıraktırdı. “Rabbinin, bedeninin ve ailenin sende hakkı var, her hak sahibine hakkını ver” dedi. Peygamber “Selmân doğru söyledi” dedi.",
+   "kay": [
+    "Buhârî 1968"
+   ],
+   "ki": [
+    "Selmân-ı Fârisî",
+    "Ebü'd-Derdâ",
+    "Ümmü'd-Derdâ"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 1968",
+     "bukhari:1968",
+     "Olayın tamamı."
+    ]
+   ],
+   "zi": [
+    "culeybib",
+    "zekathirsizi",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "culeybib",
+   "belge": "tek",
+   "kaynak": [],
+   "dn": "Buhârî"
+  },
+  {
+   "id": "zeydsane",
+   "tur": "Y",
+   "ad": "Zeyd b. Sa'ne'nin sınaması",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Yahudi âlimi Zeyd b. Sa'ne, Peygamber'e vadeli hurma için seksen dinar verdi. Günü gelmeden yakasına yapışıp alacağını istedi.",
+   "dt": "Ömer kızdı. Peygamber “Bana güzel ödememi, ona da güzel istemesini söylemen daha iyiydi” dedi, borcu yirmi sâ' fazlasıyla ödetti. Zeyd, öfke karşısındaki yumuşaklığını sınadığını söyleyip müslüman oldu.",
+   "kay": [
+    "Fesevî, 1. cilt",
+    "İbn Hacer, 2. cilt"
+   ],
+   "ki": [
+    "Zeyd b. Sa'ne",
+    "Hz. Ömer",
+    "Abdullah b. Selâm"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [],
+   "zi": [
+    "mizrakoyunu",
+    "maiz",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "yahudigenc",
+   "belge": "zayif",
+   "kaynak": [
+    {
+     "eser": "fesevi",
+     "yer": "1/301",
+     "ne": "Abdullah b. Selâm'ın torunlarından gelen uzun anlatım.",
+     "ayrilik": "Tek kanaldan gelir.",
+     "okuma": "kismi",
+     "ad": "Fesevî"
+    },
+    {
+     "eser": "isabe",
+     "yer": "2/606",
+     "ne": "Aynı anlatımın özeti ve onu aktaran kitaplar.",
+     "ayrilik": "Ayrı bir kök değildir.",
+     "okuma": "kismi",
+     "ad": "İbn Hacer"
+    }
+   ],
+   "dn": "Fesevî"
+  },
+  {
+   "id": "zekathirsizi",
+   "tur": "Y",
+   "ad": "Ebû Hüreyre'nin yakaladığı hırsız",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Ebû Hüreyre ramazan zekâtını beklerken üç gece aynı kişiyi yiyecek çalarken yakaladı. İkisinde acıyıp bıraktı.",
+   "dt": "Peygamber her sabah “Tutsağın ne yaptı?” diye sordu ve döneceğini söyledi. Üçüncüde adam ona yatarken Âyetü'l-kürsî'yi okumasını öğretti. Peygamber “O yalancıdır ama sana doğruyu söyledi. O bir şeytandı” dedi.",
+   "kay": [
+    "Buhârî 2311"
+   ],
+   "ki": [
+    "Ebû Hüreyre"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 2311",
+     "bukhari:2311",
+     "Ebû Hüreyre'nin anlatımı."
+    ]
+   ],
+   "zi": [
+    "selmanderda",
+    "uckisi",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "selmanderda",
+   "belge": "tek",
+   "kaynak": [],
+   "ayet_baglari": [
+    {
+     "ayet": "2:255",
+     "aciklama": "Olayda okunması öğütlenen ayet budur."
+    }
+   ],
+   "dn": "Buhârî"
+  },
+  {
+   "id": "ummusuleym",
+   "tur": "Y",
+   "ad": "Ümmü Süleym'in ekmeği",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Ebû Talha, Peygamber'in sesinden aç olduğunu anladı. Ümmü Süleym birkaç arpa ekmeğini Enes'le gönderdi.",
+   "dt": "Peygamber yanındakilerin hepsini alıp eve geldi. Ekmek ufalandı, üzerine yağ sıkıldı, dua etti. Onar onar içeri alınan yetmiş ya da seksen kişi doydu. Hendek'teki Câbir'in yemeğine benzer ama ayrı anlatılır.",
+   "kay": [
+    "Buhârî 3578"
+   ],
+   "ki": [
+    "Ebû Talha",
+    "Ümmü Süleym",
+    "Enes b. Mâlik"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 3578",
+     "bukhari:3578",
+     "Enes'in anlatımı."
+    ]
+   ],
+   "zi": [
+    "mudarli",
+    "hanzalemunafik",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "zekathirsizi",
+   "belge": "tek",
+   "kaynak": [],
+   "dn": "Buhârî"
+  },
+  {
+   "id": "hanzalemunafik",
+   "tur": "Y",
+   "ad": "Hanzale'nin “münafık oldum” demesi",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Kâtip Hanzale, Peygamber'in yanındaki duygusunu evinde koruyamadığını görünce “Hanzale münafık oldu” dedi.",
+   "dt": "Ebû Bekir “Vallahi bize de aynısı oluyor” dedi. Birlikte Peygamber'e gittiler. Peygamber hep o hâlde kalsalar meleklerin onlarla tokalaşacağını söyledi, “Ama Hanzale, bir saat öyle bir saat böyle” dedi.",
+   "kay": [
+    "Müslim 2750"
+   ],
+   "ki": [
+    "Hanzale el-Üseydî",
+    "Hz. Ebû Bekir"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Müslim 2750",
+     "muslim:2750",
+     "Hanzale'nin anlatımı."
+    ]
+   ],
+   "zi": [
+    "ummusuleym",
+    "ebuumeyr",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "ummusuleym",
+   "belge": "tek",
+   "kaynak": [],
+   "dn": "Müslim"
+  },
+  {
+   "id": "cessase",
+   "tur": "Y",
+   "ad": "Temîm ed-Dârî'nin ada anlatımı",
+   "yil": "630-632",
+   "evre": "medine2",
+   "yer": "Mescid-i Nebevî",
+   "anl": "Peygamber insanları mescitte topladı ve yeni müslüman olan Temîm'in anlattığı deniz yolculuğunu aktardı.",
+   "dt": "Temîm ile otuz kişi bir ay dalgalarla sürüklenmiş, bir adada kendine Cessâse diyen kıllı bir hayvanla ve zincire vurulmuş iri bir adamla karşılaşmış. Peygamber bunun, Deccâl hakkında kendi söylediklerine uyduğunu belirtti.",
+   "kay": [
+    "Müslim 2942"
+   ],
+   "ki": [
+    "Temîm ed-Dârî",
+    "Fâtıma bint Kays"
+   ],
+   "yn": [
+    "Mescid-i Nebevî"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Müslim 2942",
+     "muslim:2942",
+     "Fâtıma bint Kays'ın anlatımı. Aynı hadisin birkaç kolu vardır."
+    ]
+   ],
+   "zi": [
+    "kilabheyet",
+    "bekka",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "dariyyin",
+   "belge": "tek",
+   "kaynak": [],
+   "dn": "Müslim"
+  },
+  {
+   "id": "sahbere",
+   "tur": "Y",
+   "ad": "Tufeyl b. Sahbere'nin rüyası",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Âişe'nin ana bir kardeşi Tufeyl, rüyasında Yahudi ve Hristiyan gruplarla karşılaştı. Onu bir sözlerinden dolayı eleştirdiler.",
+   "dt": "“‘Allah ve Muhammed ne dilerse’ demeseniz ne iyi olurdunuz” dediler. Rüyasını anlatınca Peygamber bu sözü yasakladı. Bir anlatımda “Yalnız Allah ne dilerse”, ötekinde “Allah ne dilerse, sonra Muhammed ne dilerse deyin” buyurur.",
+   "kay": [
+    "İbnü'l-Esîr, 2. cilt"
+   ],
+   "ki": [
+    "Tufeyl b. Sahbere"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "İbn Mâce 2118",
+     "ibnmajah:2118",
+     "Huzeyfe'nin kısa anlatımı rüyayı göreni adsız bırakır. Tufeyl'in adı ikinci yolda geçer."
+    ]
+   ],
+   "zi": [
+    "ebuumeyr",
+    "firaz",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "hanzalemunafik",
+   "belge": "coklu",
+   "kaynak": [
+    {
+     "eser": "usd",
+     "yer": "2/460",
+     "ne": "Ahmed b. Hanbel yoluyla uzun anlatım.",
+     "ayrilik": "",
+     "okuma": "kismi",
+     "ad": "İbnü'l-Esîr"
+    }
+   ],
+   "dn": "İbn Mâce"
+  },
+  {
+   "id": "ebuumeyr",
+   "tur": "Y",
+   "ad": "Ebû Umeyr'in kuşu",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Peygamber, Enes'in küçük kardeşiyle şakalaşır, ona kuşunu sorardı.",
+   "dt": "Çocuğa künyesiyle seslenir, “Ebû Umeyr, serçecik ne yaptı?” derdi. Enes bunu, Peygamber'in ev halkıyla ne kadar içli dışlı olduğunu anlatmak için söyler.",
+   "kay": [
+    "Buhârî 6129"
+   ],
+   "ki": [
+    "Ebû Umeyr",
+    "Enes b. Mâlik"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 6129",
+     "bukhari:6129",
+     "Enes'in anlatımı."
+    ]
+   ],
+   "zi": [
+    "hanzalemunafik",
+    "sahbere",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "ummusuleym",
+   "belge": "tek",
+   "kaynak": [],
+   "dn": "Buhârî"
+  },
+  {
+   "id": "aksiran",
+   "tur": "Y",
+   "ad": "Namazda konuşan Muâviye b. Hakem",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Mescid-i Nebevî",
+   "anl": "Muâviye b. Hakem namazda aksıran birine sesli dua etti. Çevresindekiler dizlerine vurup onu susturdu.",
+   "dt": "Namazdan sonra Peygamber onu azarlamadı, namazda insan sözü olmayacağını anlattı. Muâviye “Ondan önce de sonra da ondan iyi öğreten görmedim” der. Kâhinleri ve uğursuzluk inancını da sordu.",
+   "kay": [
+    "Müslim 537"
+   ],
+   "ki": [
+    "Muâviye b. Hakem es-Sülemî"
+   ],
+   "yn": [
+    "Mescid-i Nebevî"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Müslim 537",
+     "muslim:537",
+     "Kendi anlatımı."
+    ]
+   ],
+   "zi": [
+    "berire",
+    "yenidenkil",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "zulyedeyn",
+   "belge": "tek",
+   "kaynak": [],
+   "dn": "Müslim"
+  },
+  {
+   "id": "uckisi",
+   "tur": "Y",
+   "ad": "Üç kişinin aşırı ibadet kararı",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Medine",
+   "anl": "Üç kişi Peygamber'in ibadetini sordu ve kendileri için az buldu. Biri hep namaz kılmaya, biri hep oruç tutmaya, biri evlenmemeye karar verdi.",
+   "dt": "Peygamber “Allah'tan en çok korkanınız benim. Ama hem oruç tutar hem yerim, hem namaz kılar hem uyurum, evlenirim. Yolumdan yüz çeviren benden değildir” dedi.",
+   "kay": [
+    "Buhârî 5063"
+   ],
+   "ki": [],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 5063",
+     "bukhari:5063",
+     "Enes'in anlatımı."
+    ]
+   ],
+   "zi": [
+    "zekathirsizi",
+    "mudarli",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "selmanderda",
+   "belge": "tek",
+   "kaynak": [],
+   "dn": "Buhârî"
+  },
+  {
+   "id": "mudarli",
+   "tur": "Y",
+   "ad": "Yoksul Mudarlılar için yardım",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Mescid-i Nebevî",
+   "anl": "Mudar'dan yalın ayak, üstü başı perişan bir topluluk geldi. Peygamber'in yüzü değişti, ezan okutup konuşma yaptı.",
+   "dt": "Herkesi elindekinden vermeye çağırdı: “Yarım hurma bile olsa.” Ensar'dan biri zor taşıdığı bir kese getirdi, ardından yiyecek ve giysiden iki yığın oluştu. Peygamber'in yüzü altın gibi parladı. “Güzel bir yol açan, onu izleyenlerin sevabını da alır” dedi.",
+   "kay": [
+    "Müslim 1017"
+   ],
+   "ki": [
+    "Bilâl-i Habeşî"
+   ],
+   "yn": [
+    "Mescid-i Nebevî"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Müslim 1017",
+     "muslim:1017",
+     "Cerîr b. Abdullah'ın anlatımı."
+    ]
+   ],
+   "zi": [
+    "uckisi",
+    "ummusuleym",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "uckisi",
+   "belge": "tek",
+   "kaynak": [],
+   "ayet_baglari": [
+    {
+     "ayet": "4:1",
+     "aciklama": "Peygamber konuşmasında bu ayeti okur."
+    },
+    {
+     "ayet": "59:18",
+     "aciklama": "Aynı konuşmada okunan ikinci ayet."
+    }
+   ],
+   "dn": "Müslim"
+  },
+  {
+   "id": "yenidenkil",
+   "tur": "Y",
+   "ad": "“Dön, yeniden kıl”",
+   "yil": "Medine dönemi, yılı bilinmiyor",
+   "evre": "belirsiz",
+   "yer": "Mescid-i Nebevî",
+   "anl": "Biri acele namaz kıldı. Peygamber üç kez “Dön, yeniden kıl, çünkü kılmadın” dedi.",
+   "dt": "Adam “Bundan iyisini bilmiyorum, bana öğret” deyince namazın her bölümünü sakin sakin yapmayı anlattı.",
+   "kay": [
+    "Buhârî 757"
+   ],
+   "ki": [],
+   "yn": [
+    "Mescid-i Nebevî"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 757",
+     "bukhari:757",
+     "Ebû Hüreyre'nin anlatımı."
+    ]
+   ],
+   "zi": [
+    "aksiran",
+    "culeybib",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "aksiran",
+   "belge": "tek",
+   "kaynak": [],
+   "dn": "Buhârî"
+  },
+  {
+   "id": "ummuhalid",
+   "tur": "Y",
+   "ad": "Ümmü Hâlid'in giysisi",
+   "yil": "628-632",
+   "evre": "medine2",
+   "yer": "Medine",
+   "anl": "Peygamber'e nakışlı küçük siyah bir giysi geldi. “Bunu kime giydirelim?” diye sordu ve küçük Ümmü Hâlid'i çağırttı.",
+   "dt": "Kendi eliyle giydirip “Eskit, yıprat” diye uzun ömür diledi. Nakşını gösterip Habeşçe “Senâ”, yani “güzel” dedi. Kız Habeşistan'dan gelmişti.",
+   "kay": [
+    "Buhârî 5845",
+    "Buhârî 5823"
+   ],
+   "ki": [
+    "Ümmü Hâlid bint Hâlid"
+   ],
+   "yn": [
+    "Medine"
+   ],
+   "ay": [],
+   "var": [],
+   "yok": [],
+   "h": [
+    [
+     "Buhârî 5845",
+     "bukhari:5845",
+     "Kendi anlatımı."
+    ],
+    [
+     "Buhârî 5823",
+     "bukhari:5823",
+     "Habeşçe söz."
+    ]
+   ],
+   "zi": [
+    "esariler",
+    "amirekva",
+    ""
+   ],
+   "nb": "Kesin tarihi yok. Yılı yaklaşık, konusu yakın olan olayların yanına kondu.",
+   "sonra": "hayber",
+   "belge": "tek",
+   "kaynak": [],
+   "dn": "Buhârî"
   }
  ]
 }

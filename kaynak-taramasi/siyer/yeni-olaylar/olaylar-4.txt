@@ -238,7 +238,6 @@ A Devesi kaybolunca ikiyüzlü Zeyd b. Lusayt alay etti. Peygamber gayb konusund
 D Zeyd “Gökten haber verdiğini söylüyor, devesinin yerini bilmiyor” demişti. Peygamber devenin bir vadide yularından ağaca takıldığını söyledi, gidip buldular. Umâre b. Hazm, sözün kendi çadırında söylendiğini öğrenince Zeyd'i kovdu. Zeyd'in sonradan tövbe ettiği de söylenir.
 P Zeyd b. Lusayt; Umâre b. Hazm
 K ibnhisam 2/522|Olayı Mahmûd b. Lebîd'den aktarır.|
-V 7:188|Ayet Peygamber'in gaybı kendiliğinden bilmediğini söyler. Bağ konu benzerliğidir, kaynak ayeti anmaz.
 @eyle|Eyle halkına verilen yazı|630|medine2|Tebük|<ekidir|tek|tebuk
 A Tebük'te Eyle yöneticisi Yuhanna gelip barış yaptı. Ona gemilerini ve kervanlarını koruyan bir yazı verildi.
 D Yazı, karada ve denizde Eylelilere ve yanlarındaki Suriye, Yemen ve deniz halkına güvence verir. Geldikleri sudan ve yoldan alıkonmayacaklardı. Suç işleyeni malı korumayacaktı. Cerbâ ve Ezruh halkı da cizye verip yazı aldı.
@@ -260,7 +259,7 @@ D Peygamber geçide kimsenin girmemesini istemişti. Huzeyfe binitlerinin yüzü
 P Huzeyfe; Ammâr
 K bidaye 7/183|Beyhakî'den aktarır. İbn İshak'ın, adları yalnız Huzeyfe'ye söylediğini yazmasını daha doğru bulur.|Adları bilenler: Huzeyfe ile Ammâr ya da yalnız Huzeyfe.
 H Müslim 2779|muslim:2779|On iki ikiyüzlüden söz eden rivayetler.
-V 9:74|Ayetteki “başaramadıkları işe giriştiler” sözünü tefsirler bu girişime de bağlar.
+V 9:74|İbn İshak ayetteki “başaramadıkları işe giriştiler” sözünü bu olaya bağlar. Ayeti Cülâs'ın sözüne bağlayan rivayet de vardır.
 @tebukkarsilama|Tebük dönüşünde karşılama|630|medine2|Seniyyetülvedâ|suikast|tek|tebuk
 A Medineliler ve çocuklar, Tebük'ten dönen Peygamber'i Seniyyetülvedâ'da karşıladı.
 D Sâib b. Yezîd o gün çocuktu, ötekilerle birlikte yola çıktıklarını hatırlardı. “Ay doğdu üzerimize” şiirinin hicrette mi, bu dönüşte mi söylendiği tartışılır.
