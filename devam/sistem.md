@@ -1,6 +1,6 @@
 # Devam notu: yöntem ve sistem kolu
 
-Son güncelleme: 26 Aralık 2026, 08.21 (UTC). Bu notu okuyan yeni oturum işe buradan devam edebilir.
+Son güncelleme: 26 Aralık 2026, 08.33 (UTC). Bu notu okuyan yeni oturum işe buradan devam edebilir.
 
 ## Bu kol ne yapar?
 
@@ -16,7 +16,14 @@ Yöntemi ve veri altyapısını kurar, kıssaların kime söylendiğini (bağlar
 
 ## Sıradaki adımlar
 
-1. **Nûh** (34 bölüm), sonra Yûsuf, Îsâ (38 bölüm) ve ötekiler, birer birer.
+1. **Nûh'un bağları yazıldı ve veriye işlendi, belgelere henüz işlenmedi.** 34 bölüm, 85 bağ, 52 yeni tanık (T-sistem-0091…0143; 0102 boş), R-sistem-0018, yeni olay `O-yoksullari-kovma`, yeni koşul `KS-yoksullar` (613-622).
+   - Sonuç: 34 bölümün hepsinde muhatap bağı ayakta (en güçlüsü: 18 yüksek, 15 orta, 1 düşük). 23 dönem/olay iddiası: 6 ayakta, 17 gösterilemedi, 0 çürüdü. Mekke 2/14, Medine 3/3, tartışmalı (Hac) 1/0 (ayakta/gösterilemedi).
+   - En dikkat çekici sonuç: Hûd 27-31 ile Şuarâ 111-115'teki "İnananları kovacak değilim" sözü, Kureyş önderlerinin yoksul müminleri kovma isteğinin karşılığıdır (orta). Hûd 29-31 ile En'âm 50-52 beş ortak öge taşır. Bağ yıl vermez; "bu ayetler o olay üzerine indi" iddiası gösterilemedi.
+   - Kayma ölçüldü: `elci-kavmi`, `elci-hasim`, `elci-allah` üçünde de gösterilemedi (0/5 soy).
+   - **Kalan iş:** `sistem/yontem/yontem.md` §9'a Nûh bölümü ve kayma satırı; `vahiy-zaman-cizgisi-proje.md` §7 ve §13 ("Sırada Yûsuf var"). Proje dosyası `sistem-betikler/proje_sablon.md` şablonundan `proje.py` ile üretilir.
+   - Denetimde 18 hata var, hepsi `aramalar.veri.csv` içinde: Nûh için "bulunamadi" yazılmış, ama yeni okumada tanık bulundu. Bu satırlar "bulundu" yapılmalı (veri kolunun dosyası).
+   - Corpus Coranicum'un Nûh yorumu bağlara henüz katılmadı (yayın kolu kaydediyor; liste `kaynak-taramasi/projeler.md`).
+   - Sonra Yûsuf, Îsâ (38 bölüm) ve ötekiler, birer birer. Boş kimlikler: T-sistem-0144, R-sistem-0019.
 2. Mûsâ'da tek müfessire dayanan bağların tefsir metnini baştan sona oku (gerekçesinde "yalnız" geçenler).
 3. Derveze'nin ve yayın kolunun yeni tanıklarını bağlara kat. Mûsâ'nın 93 bölümünün hepsinde Derveze artık kayıtlı; ilk 64'ü işlendi.
 4. Sonra: ikinci kodlama turu, uzman kontrolü.
@@ -30,7 +37,7 @@ Yöntemi ve veri altyapısını kurar, kıssaların kime söylendiğini (bağlar
 5. `<peygamber>_tanik.py` ve `<peygamber>_bag.py` yaz, `pyaz.py <veri> <peygamber>` ile tabloya geçir.
 6. `sistem.py denetle`, `ozet.py <peygamber>` ile say, belgeleri güncelle, `sistem.py kur`.
 
-Dikkat: `pyaz.py veri ibrahim` yeniden çalıştırılırsa ardından `derveze_ekle.py` ve `zincir_duzelt.py` de çalıştırılmalı. Sonraki boş numaralar: T-sistem-0091, R-sistem-0018, BG-musa-0228.
+Dikkat: `pyaz.py veri ibrahim` yeniden çalıştırılırsa ardından `derveze_ekle.py` ve `zincir_duzelt.py` de çalıştırılmalı. Sonraki boş numaralar: T-sistem-0144, R-sistem-0019, BG-musa-0228. 21:76 için İbn Atıyye'nin genel sözü (T-sistem-0114) Enbiyâ suresindeki bütün peygamberler için ikinci küme sayılır.
 
 "Genel söz" olduğu için güveni düşük tutulacak yerler: 21:72-73 (İshak, Yakub), 21:74-75 (Lût), 21:85-86 (İdrîs, Zülkifl), 21:89-90 (Zekeriyyâ, Yahyâ), 38:45-47 (İshak, Yakub).
 

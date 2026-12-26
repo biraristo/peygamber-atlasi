@@ -1,6 +1,6 @@
 # Devam notu: kıssa verisi (veri kolu)
 
-Son güncelleme: 26 Aralık 2026, 08.35 (UTC). Bu notu okuyan yeni oturum işe buradan devam edebilir.
+Son güncelleme: 26 Aralık 2026, 08.33 (UTC), hesap değişmeden önceki son kayıt. Bu notu okuyan yeni oturum işe buradan devam edebilir.
 
 ## Bu kol ne yapar?
 
@@ -8,17 +8,15 @@ Kur'an'daki bütün peygamber kıssalarının ve göndermelerinin tam dökümün
 
 ## Bitenler
 
-- 439 parça, 3.009 tanık, 139 rivayet, 6.962 "arandı" kaydı. Dosyalar: `sistem/veri/*.veri.csv`, ek listeler `veri/*.csv`.
-- **Derveze'nin tefsiri** (*et-Tefsîrü'l-hadîs*, kaynak `derveze-hadis`, kısa kod `DZ`): kıssa geçen bölümler okundu ve işlendi. Mûsâ'nın 93 parçasının 93'ü, öbür peygamberlerin de neredeyse tümü bitti. İki istisna aşağıda.
+- 439 parça, 3.081 tanık, 139 rivayet, 7.002 "arandı" kaydı. Dosyalar: `sistem/veri/*.veri.csv`, ek listeler `veri/*.csv`.
+- **Derveze'nin tefsiri** (*et-Tefsîrü'l-hadîs*, kaynak `derveze-hadis`, kısa kod `DZ`): kıssa geçen bölümler okundu ve işlendi. 439 parçanın hepsinde Derveze'den ya tanık ya da "bulunamadı" satırı var. Mukaddimenin kıssa ve sıralama bulguları da kayda geçti. Baştan sona okunmayan iki bölüm aşağıda.
 - 23 rivayetin sahihlik hükmü Mevsûa'nın dipnotlarından tamamlandı. Rivayet hükümleri: 30 sahih, 8 hasen, 16 zayıf, 19 ihtilaflı, 66 hüküm bulunamadı.
 
 ## Yarım kalan
 
 1. **Baştan sona okunmayan iki Derveze bölümü:** 7:138-162 (s. 464-517, Tevrat ile İncil üzerine uzun ara yazı) ve 9:29-35 (s. 403-415, cizye hükümleri). Kıssayla ilgili kısımları okundu, ama bu yüzden "bölüm okundu" işareti taşımazlar.
-2. **Derveze'den kaydı olmayan 25 parça** (bölümleri okundu, satırı yazılmadı): 2:87 Îsâ, 4:54 İbrâhim, 4:156 Îsâ, 6:84-90'daki 14 peygamber, 6:155 Îsâ, 7:111 Hârûn, 14:39 İshak, 21:71-73 (Lût, İshak, Yakub), 29:31 İbrâhim. Bağ yoksa "bulunamadı" satırı yazılmalı.
-3. **Mukaddimenin üç bulgusu kayda geçmedi:** (a) S. 146: Mûsâ ve İsrâiloğulları kıssalarının uzunluğunun hikmeti Hicaz'daki büyük Yahudi toplulukları olabilir. (b) S. 162-178: Kıssaları dinleyenler zaten biliyordu, kıssalar öğüt için geldi. (c) S. 13, 19-20: Bütün surelerin doğru iniş sırasını belirlemek mümkün değildir.
-4. **206 komşu rivayet okunmadı:** kıssaların 2 ayet öncesi ile 3 ayet sonrasında Mevsûa'nın iniş rivayeti verdiği yerler. Liste: `veri/calisma/veri/komsu_nuzul_206.txt`. Bir ayet için okuma: `python3 betik/mvnuz.py "2 76 Arapça-anahtar"`.
-5. **İsteğe bağlı:** Süyûtî, *el-İtkān* 6/2336'da İbn İshak ile Muhammed b. Ebû Muhammed yolunu bütünüyle "iyi yol, isnadı hasen" sayar (Mevsûa dipnotları: 2:99, 2:100, 5:18, 5:19, 9:74). Bu yoldan gelen yaklaşık dokuz rivayetin `hukmu_veren` alanına eklenebilir. Bu bilgi yöntem kolundan geldi, burada doğrulanmadı.
+2. **206 komşu rivayet okunmadı:** kıssaların 2 ayet öncesi ile 3 ayet sonrasında Mevsûa'nın iniş rivayeti verdiği yerler. Liste: `veri/calisma/veri/komsu_nuzul_206.txt`. Bir ayet için okuma: `python3 betik/mvnuz.py "2 76 Arapça-anahtar"`.
+3. **İsteğe bağlı:** Süyûtî, *el-İtkān* 6/2336'da İbn İshak ile Muhammed b. Ebû Muhammed yolunu bütünüyle "iyi yol, isnadı hasen" sayar (Mevsûa dipnotları: 2:99, 2:100, 5:18, 5:19, 9:74). Bu yoldan gelen yaklaşık dokuz rivayetin `hukmu_veren` alanına eklenebilir. Bu bilgi yöntem kolundan geldi, burada doğrulanmadı.
 
 ## Derveze'den öne çıkanlar
 
@@ -39,10 +37,10 @@ Hepsi `taniklar.veri.csv` içinde, alıntısıyla. "Döngüsel" sözü, tarihi y
 
 ## Sıradaki adım
 
-1. 25 parçanın satırlarını yaz, mukaddimeyi kaydet.
-2. Kalan iki bölümü bitir.
-3. 206 komşu rivayeti oku, ilgili olanları kaydet.
-4. `cikti/bul_onbellek.json` içindeki `DZ|` anahtarlarını yalnız bölüm sınırları değişirse sil. `kayit.py`, `yaz_pasaj.py`, `durum.py` ve denetimi çalıştır, bu notu güncelle, yöntem koluna haber ver.
+1. 206 komşu rivayeti oku, ilgili olanları kaydet (hiç başlanmadı).
+2. İstenirse 7:138-162 ile 9:29-35'in kalan sayfalarını bitir. Kalan sayfalar kıssayla doğrudan ilgili görünmüyor.
+3. `kayit.py`, `yaz_pasaj.py`, `durum.py` ve denetimi çalıştır, bu notu güncelle.
+4. Yöntem koluna Derveze'nin bittiğini ve "Derveze'den öne çıkanlar" listesini bildir (henüz bildirilmedi).
 
 ## Yeniden kurma
 
@@ -75,7 +73,7 @@ Kayıt satırları:
 - `A|parça|KIT|katman|bulunamadi|not`
 - `O|KIT sure bölümün-ilk-ayeti`: yalnız baştan sona okunan bölüm için yazılır.
 - Alıntı harekesiz yazılır ve metinde aynen bulunmalıdır. "ALINTI YOK" uyarısı çıkarsa alıntı ya da ayet düzeltilir.
-- Sure girişi `sure:0`, mukaddime `0:0` diye gösterilir (mukaddime henüz denenmedi).
+- Sure girişi `sure:0`, mukaddime `0:0` diye gösterilir.
 - Bölüm sınırları değişirse `cikti/bul_onbellek.json` içindeki `DZ|` kayıtları silinip `kayit.py` yeniden çalıştırılır.
 
 ## Kurallar

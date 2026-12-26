@@ -1,0 +1,406 @@
+
+#### 0 003-033-033-nuh [ad/liste-icinde] Seçilenler: Âdem, Nûh, İbrâhîm ailesi, İmrân ailesi
+  ÇERÇEVE: Önünde Peygamber'e "Allah'ı seviyorsanız bana uyun, Allah'a ve elçiye boyun eğin de" emri vardır (31-32). Ardında İmrân'ın karısının adağı ve Meryem'in doğumu gelir (35-37).
+  NOT: Üst bölüm: 3:33-34
+  TARİH: TR-003-9 esas 624-629 orta  BİRİM B-003
+  ARAMA: {'bag:bulundu': 1, 'sebep:bulundu': 1}
+  - T-kissa-0471 [bag] ebussuud-tefsir 3:33 tefsiri | Elçiye uymayı şart koşunca, onun elçiliğini ve eski bir peygamber ailesinden olduğunu göstermeye başladı | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-kissa-0474 [sebep] bikai-nazm 3:34 tefsiri | Bütün bu ayetler Îsâ hakkındaki tartışma için indi; söz onun kıssasına döndü | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | Necran heyeti
+
+#### 1 004-163-165-nuh [ad/liste-icinde] Nûh'a ve sonraki nebîlere vahyedildiği gibi vahiy
+  ÇERÇEVE: Önünde faiz yiyen Yahudiler ile sana indirilene inanan bilginler vardır (160-162). Ardında "Allah sana indirdiğine tanıklık eder" sözü gelir (166).
+  NOT: 
+  TARİH: TR-004-9 esas 624-632 orta  BİRİM B-004
+  ARAMA: {'sebep:bulundu': 1, 'bag:bulundu': 3, 'bag:bulunamadi': 17, 'bag:metin-yok': 1}
+  - T-kissa-0073 [sebep] taberi-tefsir 4:163 tefsiri | Ayetler bazı Yahudilerin ayıbını ortaya çıkarınca "Allah Mûsâ'dan sonra kimseye bir şey indirmedi" dediler; onları yalanlayarak indi | rivayet kök=R-kissa-0011 bilgi-verir cumle-okundu | 
+      >> R-kissa-0011: Bazı Yahudiler (Sükeyn, Adî b. Zeyd) "Mûsâ'dan sonra Allah'ın bir insana bir şey indirdiğini bilmiyoruz" dedi; 4:163 indi | İbn Abbas (İbn İshak yoluyla) tanik-olmayan-sahabi isnad=bilinmiyor sıhhat=ihtilafli İyi ya da hasen: İbn Hacer (Fethu'l-bârî 7/332, el-Ucâb 1/351). Zayıf: Elbânî (Zaîfu Süneni Ebî Dâvûd 524), râvi Muhammed b. Ebû Muhammed tanınmıyor olay-uzerine-indi siyak=uyumlu çel=yok | 4:153 ile aynı tartışma
+  - T-kissa-0085 [bag] ibn-asur-tahrir 4:163-165 tefsiri | Bu ayetler, Yahudilerin gökten kitap istemesine verilen cevabın devamıdır: Muhammed'e vahiy yeni bir şey değildir | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-okuma-0119 [bag] kurtubi-tefsir 4:163 tefsiri | Bu, kitap ehlinin gökten kitap istemesine bağlıdır: Muhammed'in durumu önceki peygamberlerinki gibidir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0925 [bag] derveze-hadis 4:163-166 tefsiri (s. 284, Şâmile sayfası 4039) | (Ayetler) gökten kitap istemelerinin gereksiz bir zorlama olduğunu bildirir; çünkü Allah öbür peygamberlere vahyettiği gibi Peygamber'e de vahyetmiştir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | Yahudilerin inandığı peygamberlerin sayılmasını buna bağlıyor
+
+#### 2 006-084-090-nuh [ad/liste-icinde] On sekiz nebî ve "onların yoluna uy"
+  ÇERÇEVE: Önünde İbrâhim'in kavmiyle tartışması ve "Bu, İbrâhim'e verdiğimiz delildir" sözü vardır (74-83). Ardında "Allah hiçbir insana bir şey indirmedi" diyenler gelir (91).
+  NOT: 
+  TARİH: TR-006-9 esas 610-622 orta  BİRİM B-006
+  ARAMA: {'bag:bulundu': 2, 'metin:bulundu': 1}
+  - T-kissa-0124 [bag] ibn-asur-tahrir 6:84-87 tefsiri | Bunda ortak koşmayı çürütme, Kureyş'i ve Arap müşriklerini susturma da var | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | "Ortak koşsalardı yaptıkları boşa giderdi" (88) için
+  - T-kissa-0141 [bag] bikai-nazm 6:89 tefsiri | Dil uzatanların ve yüz çevirenlerin verdiği acıya karşı teselli olarak söyledi | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 89 için
+  - T-kissa-0158 [metin] suyuti-durr 6:89 tefsiri | "Bunlar inkâr ederse" (89): Mekkeliler, Kureyş'in inkârcıları | rivayet kök=R-kissa-0015 bilgi-verir cumle-okundu | Katâde
+      >> R-kissa-0015: Katâde: 6:89'daki "bunlar" Mekkeli Kureyş'tir, "inkâr etmeyen topluluk" kıssası anlatılan on sekiz peygamberdir | Katâde tabii isnad=kesik sıhhat=hukum-bulunamadi  hakkinda-indi siyak=uyumlu çel=yok | Sebep değil, muhatap açıklaması. Başka görüş "topluluk"u Medineliler sayar
+
+#### 3 007-059-064-nuh [ad/sahne] Çağrı, "sapıklık" suçlaması, gemi
+  ÇERÇEVE: Önünde yağmurla dirilen toprak ve "Ölüleri de böyle çıkarırız" sözü vardır (57-58). Ardında Âd kavmine gönderilen Hûd'un kıssası gelir (65-72).
+  NOT: 
+  TARİH: TR-007-9 esas 610-622 orta  BİRİM B-007
+  ARAMA: {'bag:bulundu': 4, 'tarih:bulundu': 1, 'sebep:bulundu': 1, 'kosul:bulundu': 1, 'bag:bulunamadi': 19, 'bag:metin-yok': 1}
+  - T-kissa-0531 [bag] ibn-asur-tahrir 7:59 tefsiri | Bu haberlerin amacı, elçilerini yalanlayan toplulukları Arap müşriklerine benzetmektir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-kissa-0532 [bag] ebu-hayyan-bahr 7:59-63 tefsiri | Kavmi ona olumlu karşılık vermeyince Allah önceki elçilerin durumunu teselli olsun diye anlattı | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-kissa-0533 [bag] ibn-asur-tahrir 7:59 tefsiri | Bu öğüdü başka amaçlar izler: elçiyi teselli, ümmetine geçmişi öğretme | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0149 [bag] ibn-asur-tahrir 7:59 tefsiri | Kitap ehli ve başkaları, Muhammed'in kavminden gördüğünün elçilere hep yapılan şey olduğunu bilsin diye anlatıldı | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0486 [bag] bikai-nazm 7:1-2 tefsiri | İbnü'z-Zübeyr: "Söyledikleri seni üzüyor" (6:33) diyerek verilen teselli, önceki toplulukların haberlerinin ve elçilerin sabrının burada açılmasını gerektirdi | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | Genel söz: suredeki kıssalar için
+  - T-okuma-0647 [tarih] derveze-hadis 7. sure girişi (s. 361, Şâmile sayfası 918) | Buradaki kıssa dizisi öbür surelerdeki dizilerin en uzunudur; bunda vahyin hikmetinin gerektirdiği gelişmenin bir görünümü vardır. Surenin önceki sureden (Sâd) sonra indiğine de bir ipucu olabilir | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Döngüsel: sırayı kıssanın uzunluğundan çıkarıyor
+  - T-okuma-0652 [sebep] derveze-hadis 7:59-64 tefsiri (s. 417, Şâmile sayfası 974) | (Sâd suresindeki kısa değinmeden sonra kıssaların burada uzaması) ya uyarıyı, örneği ve hatırlatmayı pekiştirmek içindir ya da dinleyenlerin meydan okuması veya daha fazlasını istemesi üzerinedir | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Tahmin; rivayet göstermiyor. Döngüsel: aynı cümlenin ardından bunu sıranın doğruluğuna kanıt sayıyor
+  - T-okuma-0658 [bag] derveze-hadis 7:85-93 tefsiri (s. 427, Şâmile sayfası 984) | (Kıssa dizisinin amaçlarından biri) Arap inkârcılarıyla eski ümmetlerin inkârcılarının ortak yolunu göstermektir: çoğunluk, özellikle önderler ve zenginler, inkâr tavrı almıştır | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0663 [kosul] derveze-hadis 7:85-93 tefsiri (s. 427, Şâmile sayfası 984) | İnkârcıların çağrıyı engellemesi, ona uyanları sıkıştırıp onlara eziyet etmesi, kovmakla ve çıkarmakla tehdit etmesi de ortaktır; sanki bununla Peygamber'e ve müminlere güven ve teselli verilmek istenmiştir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | Kıssadaki "sizi çıkarırız" tehdidini Mekke'deki baskıya bağlıyor
+
+#### 4 007-069-069-nuh [ad/kisa-isaret] Âd, "beyinsizlik" suçlaması, helak
+  ÇERÇEVE: Önünde Nûh'u yalanlayanların boğulması vardır (64). Ardında Semûd'a gönderilen Sâlih'in kıssası gelir (73-79).
+  NOT: Üst bölüm: 7:65-72
+  TARİH: TR-007-9 esas 610-622 orta  BİRİM B-007
+  ARAMA: {'bag:bulunamadi': 1, 'bag:bulundu': 2}
+  - T-okuma-0071 [bag] bikai-nazm 7:69 tefsiri | Arapların bu toplumlar hakkında epey bilgisi vardı; bu yüzden onların durumu ayrıntılı anlatıldı | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | Nûh'un kavmi ile Âd'ı birlikte anar; bilmediklerini hemen yalanlamasınlar diye ötekiler kısa geçildi
+  - T-okuma-0670 [bag] derveze-hadis 7:65-72 tefsiri (s. 419, Şâmile sayfası 976) | Bir yandan da Kur'an'ı dinleyenlere, kendilerinden öncekiler içinde daha iri yapılı ve daha güçlü olanların bulunduğunu, Allah'ın onları inkârları yüzünden yakaladığını bildirir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | Söz 7:69'daki "yaratılışta sizi üstün kıldı" cümlesi için; Nûh kavmine değinme aynı ayette
+
+#### 5 009-070-070-nuh [ad/liste-icinde] Helak edilen kavimlerin haberi
+  ÇERÇEVE: Önünde ikiyüzlülere "Siz, sizden önce daha güçlü ve daha varlıklı olanlar gibisiniz" denir (69). Ardında mümin erkeklerle kadınların birbirine dost olduğu söylenir (71).
+  NOT: 
+  TARİH: TR-009-1 esas 630-632 yuksek  BİRİM B-009
+  ARAMA: {'bag:bulundu': 2, 'bag:bulunamadi': 19, 'bag:metin-yok': 2}
+  - T-kissa-0553 [bag] vahidi-basit 9:70 tefsiri | Allah, inkârcılara ve ikiyüzlülere geçmiş inkârcıları kanıt gösterdi: bunlar onların başına gelenden nasıl güvende olur? | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-kissa-0559 [bag] sevkani-feth 9:67-70 tefsiri | Onlar, Peygamber'in çağdaşı olan bu ikiyüzlü ve inkârcılardan daha güçlüydü | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 69 için
+
+#### 6 010-071-073-nuh [ad/sahne] Kavmine meydan okuması, gemi
+  ÇERÇEVE: Önünde "Allah çocuk edindi" diyenlere "Bir kanıtınız yok" denir ve kısa bir geçinmeden sonra azap duyurulur (68-70). Ardında Nûh'tan sonra gelen elçiler ve Mûsâ kıssası gelir (74-75).
+  NOT: 
+  TARİH: TR-010-9 esas 610-622 orta  BİRİM B-010
+  ARAMA: {'bag:bulundu': 3, 'metin:bulundu': 1, 'tarih:bulundu': 1, 'bag:bulunamadi': 13, 'bag:metin-yok': 2}
+  - T-kissa-0569 [bag] ibn-asur-tahrir 10:71 tefsiri | Bu sure indiğinde Peygamber Mekkelileri yıllardır çağırıyor, onlarla tartışıyordu; Nûh'un son sözü de uzun çağrıdan sonradır | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | Sureyi çağrının geç yıllarına koyan ipucu
+  - T-kissa-0570 [bag] ebu-hayyan-bahr 10:71-74 tefsiri | Elçiye teselli olsun, kendilerine bu kıssa okunanlar da yalanlayanların sonunu bilsin diye | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-kissa-0571 [metin] ebu-hayyan-bahr 10:71-74 tefsiri | "Onlara oku" sözündeki "onlar", önce anılan Mekkelilerdir | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-okuma-0155 [bag] ibn-asur-tahrir 10:73 tefsiri | "Bak" sözü Muhammed'e seslenebilir: Seni yalanlayanlara da Nûh kavminin başına gelen yakındır; bu, gördüğü eziyete karşı tesellidir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0451 [bag] ibn-asur-tahrir 10:99 tefsiri | Kureyş'in Peygamber'e karşı durumu Nûh, Mûsâ ve Yûnus kavimlerinin durumuna benzetilmiştir; ayet Peygamber'e teselli verir | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-okuma-0453 [bag] ibn-asur-tahrir 10:94-95 tefsiri | Bu kıssalar Mekkelilere örnek ve öğüt kılınmıştır; benzerlerinin başına gelen anlatılır | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-1360 [bag] derveze-hadis 10:71-73 tefsiri (s. 487, Şâmile sayfası 1606) | (Kıssa dizisi,) Kur'an'ın alışılmış yoluyla, Peygamber ile inkârcılar arasındaki tartışma ve meydan okumaların ardından gelir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | Benzerlerinin sonunu hatırlatmak için; Peygamber'e ve müminlere güven, inkârcılara uyarı
+  - T-okuma-1363 [tarih] derveze-hadis 10. sure girişi (s. 442, Şâmile sayfası 1562) | (Bir rivayet, ilk kırk ayet dışında surenin Medenî olduğunu söyler;) ayetler öncesi ve sonrasıyla uyumludur; bu yüzden rivayetlerden kuşku duyuyor, bütün surenin Mekkî olduğunu düşünüyoruz | yazarin-kendi-sozu kök=kendi karsi-cikar bolum-okundu | Döngüsel: rivayete içerikten karşı çıkıyor
+
+#### 7 011-025-049-nuh [ad/uzun-kissa] Tartışma, gemi, tufan, oğlu, iniş
+  ÇERÇEVE: Önünde iki topluluk, kör ve sağır ile gören ve işitene benzetilir (24). Ardında Âd'a gönderilen Hûd'un kıssası gelir (50-60). Kıssanın içinde "Yoksa onu uydurdu mu diyorlar?" (35) sözüyle bir an Muhammed'e dönülür.
+  NOT: 
+  TARİH: TR-011-9 esas 610-622 orta  BİRİM B-011
+  ARAMA: {'bag:bulundu': 6, 'sebep:bulundu': 1, 'kosul:bulundu': 1, 'tarih:bulundu': 1, 'bag:bulunamadi': 15, 'bag:metin-yok': 1}
+  - T-kissa-0574 [bag] ibn-atiyye-muharrer 11:25-27 tefsiri | Bu kıssa Kureyş ve Arap inkârcıları için örnektir; Muhammed'in ilk elçi olmadığını bildirir | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-kissa-0575 [sebep] ibn-atiyye-muharrer 11:33-35 tefsiri | Taberî ve başkalarına göre Kureyş "Kur'an'ı da Nûh kıssasını da uydurdu" dedi, 35. ayet bunun üzerine indi | adsiz-aktarim kök=kendi destekler cumle-okundu | Yalnız 35 için; İbn Atıyye bunun Nûh kavminin sözü de olabileceğini söyler
+  - T-kissa-0576 [bag] mevsuat-mesur 11:49 tefsiri | Mukātil: Mekke inkârcılarının yalanlamasına ve eziyetine sabret | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 49 için
+  - T-kissa-0577 [bag] bikai-nazm 11:25 tefsiri | Buyrulanı duyururken göğsü daralmasın diye Peygamber'e teselli ve destek | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | Surenin 12. ayetine bağlar
+  - T-okuma-0435 [bag] ibn-asur-tahrir 11. sure girişi | Müşriklerin benzeri olan yok olmuş topluluklar (Nûh kavmi, Âd, Semûd, İbrâhim, Lût kavmi, Medyen) sakınılacak sonu dolaylı olarak göstermek için anılır | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | Sure girişi; kıssaları adıyla sayar
+  - T-okuma-0441 [bag] ebussuud-tefsir 11:24 tefsiri | Kıssalar anlatılır ki Peygamber, önceki elçilerin kavimlerinden çektiklerini görüp teselli bulsun | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | Genel söz: Hûd suresindeki kıssaların başında
+  - T-okuma-1365 [bag] derveze-hadis 11:25-49 tefsiri (s. 525, Şâmile sayfası 1642) | Nûh ile kavmi arasında zayıf ve yoksul müminler üzerine geçen konuşma, Peygamber ile inkârcı önderler arasında geçenlerin bir görüntüsüdür | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | En'âm 52-53 ve Kehf 28'i örnek veriyor
+  - T-okuma-1366 [kosul] derveze-hadis 11:25-49 tefsiri (s. 525, Şâmile sayfası 1642) | Kureyş önderleri, Peygamber'e inanan yoksullara küçümseyerek bakıyor ve onları kovmasını istiyordu | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | 
+  - T-okuma-1367 [bag] derveze-hadis 11:25-49 tefsiri (s. 526, Şâmile sayfası 1643) | (35. ayetin, "onu uydurdu" diyen Arap müşriklerine cevap veren bir ara söz olduğu da, Nûh ile kavminin konuşmasından olduğu da söylenir;) ikisi de olabilir, ama ilkini daha uygun buluyoruz | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 35 için
+  - T-okuma-1368 [kosul] derveze-hadis 11:25-49 tefsiri (s. 523, Şâmile sayfası 1640) | (49. ayet "bunu ne sen bilirdin ne kavmin" der;) ama kitap ehliyle ilişkileri varken, dinleyen Araplar arasında Nûh kıssasını bilen kimse bulunmadığını varsaymak zordur | yazarin-kendi-sozu kök=kendi karsi-cikar bolum-okundu | Ayetin açık sözüyle kendi varsayımı arasındaki güçlüğü kendisi "sorun" diye adlandırıyor; Hâzin ile Beyzâvî'nin "ayrıntısını bilmiyorlardı" açıklamasına katılıyor. Cümledeki çift olumsuz yazım kaymasıdır
+  - T-okuma-1369 [bag] derveze-hadis 11:25-49 tefsiri (s. 525, Şâmile sayfası 1642) | (Nûh'un "gaybı bilmem, Allah'ın hazineleri bende değil, melek değilim" sözü,) Peygamber'e de inkârcılara söylemesi buyurulan sözdür | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | En'âm 50'yi örnek veriyor
+  - T-okuma-1383 [tarih] derveze-hadis 11. sure girişi (s. 501, Şâmile sayfası 1619) | Bu sure ile önceki sure (Yûnus) arasındaki benzerlik, ikisinin ardı ardına indiğine ipucu olabilir | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Döngüsel: sırayı içerik benzerliğinden destekliyor
+  - T-yayin-0053 [bag] erdogan-nuh s. 52 | Gemi yapmak yola çıkma hazırlığı için bir zihni hazırlık manasında mecazi olarak kullanılmış olabilir. | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | Gemi ile hicret arasındaki bağ yazarın kendi önerisidir; literatürde daha önce kurulmadığını söyler (s. 44)
+  - T-yayin-0054 [bag] erdogan-nuh s. 52 | Hicretin en zor yönü sadece yaşanılan yerden ayrılmak değildir, fikir ayrılığı yaşadığın yakınlarından da uzaklaşmaktır. | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | Nuh'un oğlu sahnesi aile içi inanç ayrılığına bağlanır. Derveze aynı sahneyi 'kimse başkasının yükünü taşımaz' ilkesiyle açıklar
+  - T-yayin-0055 [tarih] erdogan-nuh s. 50 | Mekke’nin son döneminde inen sûrelerin anlaşılmasına yardımcı olan bir diğer durum olarak o sûrelerin Mekke'den hicret etmeye dair gizli-açık imalar taşıdığını söyler. | adiyla-aktarim kök=kendi bilgi-verir bolum-okundu | Asıl söz: Mevdûdî, Tefhîmü'l-Kur'ân, Hûd girişi. Ölçüt içeriktir; bağ kanıtı olarak kullanılamaz
+  - T-yayin-0069 [kosul] kotan-siret s. 132 | burada anlatılan geçmiş kavimlere ait olan bu haberlerin Kur’an’ın inzaline kadar Hz. Peygamber ve kavmi tarafından bilinmediğini, Cebrâil’in vahiy getirmesiyle bilgi sahip kılındıklarını söylemektedir. | adiyla-aktarim kök=kendi bilgi-verir bolum-okundu | Asıl söz: İbn Abbâs, Hûd 11:49 tefsiri. Dinleyicinin kıssayı önceden bilip bilmediği sorusu için; Kotan sonunda 'ana hatlarıyla biliniyordu, ayrıntı bilinmiyordu' der
+
+#### 8 011-089-089-nuh [ad/kisa-isaret] Medyen, ölçü ve tartı, taşlama tehdidi, çığlık
+  ÇERÇEVE: Önünde Lût kavmine yağan taşlar için "Bunlar zalimlerden uzak değildir" denir (83). Ardında Mûsâ'nın Firavun'a gönderilişi kısaca anılır (96-99).
+  NOT: Üst bölüm: 11:84-95
+  TARİH: TR-011-9 esas 610-622 orta  BİRİM B-011
+  ARAMA: {'bag:bulunamadi': 2, 'bag:bulundu': 1}
+  - T-okuma-1379 [bag] derveze-hadis 11:84-95 tefsiri (s. 534, Şâmile sayfası 1651) | Şuayb ile kavmi arasındaki konuşma, Peygamber ile Arap inkârcılar arasında geçip birçok ayette anlatılan bazı olaylara benzer | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+
+#### 9 014-009-017-nuh [ad/sahne] Elçilerle kavimlerin ortak tartışması, yurttan çıkarma tehdidi
+  ÇERÇEVE: Önünde Mûsâ'nın "Şükrederseniz artırırım; hepiniz nankörlük etseniz de Allah'ın kimseye gereksinimi yok" sözü vardır (7-8). Ardında inkârcıların işleri fırtınada savrulan küle benzetilir (18).
+  NOT: 
+  TARİH: TR-014-9 esas 610-622 orta  BİRİM B-014
+  ARAMA: {'metin:bulundu': 2, 'bag:bulundu': 2, 'tarih:bulundu': 1, 'bag:bulunamadi': 16, 'bag:metin-yok': 2}
+  - T-kissa-0605 [metin] ibn-asur-tahrir 14:9 tefsiri | Söz burada yeniden Arap müşriklerine döner | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | "Size haber gelmedi mi?" (9)
+  - T-kissa-0608 [bag] taberi-tefsir 14:12-14 tefsiri | Bütün bunlar kavminin müşriklerine tehdit, Muhammed'e de sabır ve destek içindir | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 13 için: "Sizi yurdumuzdan çıkarırız"
+  - T-kissa-0611 [metin] ebussuud-tefsir 14:9 tefsiri | Sözün Peygamber çağındaki inkârcılara olması uzak bir yorumdur | yazarin-kendi-sozu kök=kendi karsi-cikar cumle-okundu | Ebüssuûd, sözü Mûsâ'nın kavmine sayar
+  - T-okuma-0160 [bag] ibn-asur-tahrir 14:13 tefsiri | Bana göre burada "inkâr edenler" Kureyş inkârcıları, "elçileri" de Muhammed'dir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | İbn Âşûr, eski toplulukların kastedilmesini de olası sayar
+  - T-okuma-1049 [tarih] derveze-hadis 14. sure girişi (s. 213, Şâmile sayfası 2456) | Surenin bölümleri birbirine bağlıdır; bu, bir defada ya da ardı ardına bölümler hâlinde indiğini söylemeyi haklı kılar | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Döngüsel: içeriğin bütünlüğünden çıkarım
+
+#### 10 017-003-003-nuh [ad/kisa-isaret] Mûsâ'ya kitap, Nûh'la taşınanların soyu
+  ÇERÇEVE: Önünde tek ayette Peygamber'in gece Mescid-i Aksâ'ya götürülüşü vardır (1). Ardında "Bu Kur'an en doğru yola iletir" sözü ve ahirete inanmayanlara azap haberi gelir (9-10). 8. ayetin sonunda söz doğrudan muhataplara döner: "Siz dönerseniz biz de döneriz."
+  NOT: Üst bölüm: 17:2-8
+  TARİH: TR-017-9 esas 610-622 orta  BİRİM B-017
+  ARAMA: {'bag:bulundu': 3}
+  - T-okuma-0037 [bag] bikai-nazm 17:3 tefsiri | Şükürde bu iki büyük ataya, Nûh ile İbrâhim'e uyun; inkârda başkalarını izlemeyin | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Muhatap Nûh'un soyudur; döneme açıkça bağlanmaz
+  - T-okuma-0038 [bag] ebussuud-tefsir 17:3 tefsiri | Nûh'un soyunu ona uymaya özendirir, ortak koşmaktan sakındırır | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Hangi topluluk olduğu söylenmez
+  - T-okuma-0842 [bag] derveze-hadis 17:2-8 tefsiri (s. 361, Şâmile sayfası 1481) | Ayetler tarih olaylarını olayın kendisi için anlatmaz; İsrâiloğulları'nın başına gelenin nedenini ve toplum yasalarını bildirerek bütün insanlara ibret ve örnek olmasını ister | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | Belli bir güncel olaya bağlamıyor, genel ibret
+
+#### 11 017-017-017-nuh [ad/kisa-isaret] Nûh'tan sonra helak edilen nesiller
+  ÇERÇEVE: Önünde "Bir kenti yok etmek istersek varlıklılarına buyururuz, onlar da yoldan çıkar" sözü vardır (16). Ardında dünyayı isteyenle ahireti isteyenin karşılığı gelir (18-19).
+  NOT: 
+  TARİH: TR-017-9 esas 610-622 orta  BİRİM B-017
+  ARAMA: {'bag:bulundu': 3, 'kosul:bulundu': 1, 'tarih:bulundu': 1, 'bag:bulunamadi': 17, 'bag:metin-yok': 3}
+  - T-kissa-0639 [bag] taberi-tefsir 17:17 tefsiri | Bu, elçisi Muhammed'i yalanlayan Kureyş müşriklerine Allah'ın tehdididir | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-kissa-0640 [bag] ibn-kesir-tefsir 17:17 tefsiri | Kureyş inkârcılarını, elçisini yalanladıkları için uyarıyor | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-1338 [bag] derveze-hadis 17:16-17 tefsiri (s. 370, Şâmile sayfası 1490) | Ayetlerin, sözün konusu olan inkârcılara, özellikle önderlerine bir uyarı içerdiği kanısındayız | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | Önderlerin mal ve güçlerine güvenip çağrıya karşı çıktığını ekliyor
+  - T-okuma-1339 [kosul] derveze-hadis 17:16-17 tefsiri (s. 370, Şâmile sayfası 1490) | Dinleyen inkârcılar, Allah'ın önceki topluluklara verdiği cezaların haberini biliyordu | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | 
+  - T-okuma-1353 [tarih] derveze-hadis 17. sure girişi (s. 351, Şâmile sayfası 1471) | Surenin bölümleri bağlantılı, ayetleri dengelidir; bu, tamamlanıncaya kadar ardı ardına indiğini sezdirebilir | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Döngüsel: içerikten çıkarım; bazı ayetlerin (57 de içinde) Medenî sayılmasından kuşku duyuyor
+
+#### 12 019-058-059-nuh [ad/liste-icinde] Nimet verilen nebîlerin soyu ve sonraki kötü nesil
+  ÇERÇEVE: Önünde Zekeriyyâ'dan İdrîs'e kadar peygamberler anılır (2-57). Ardında tövbe edenler için cennet sözü gelir (60-63), sonra "Biz ancak Rabbinin buyruğuyla ineriz" (64).
+  NOT: 
+  TARİH: TR-019-9 esas 610-622 orta  BİRİM B-019
+  ARAMA: {'metin:bulundu': 3, 'bag:bulundu': 3, 'tarih:bulundu': 1, 'sebep:bulundu': 1}
+  - T-kissa-0678 [metin] ebu-hayyan-bahr 19:59-65 tefsiri | Ayetler İbrâhim soyundan gelen Muhammed'i de içerir; sonraki kötü nesil, kitapları olan Yahudi ve Hristiyanlardır | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-kissa-0682 [metin] sinkiti-edva 19:59 tefsiri | Görünen, bunların ayetin inişinden önce peygamberlerinin ardından gelen Yahudi, Hristiyan ve öteki inkârcılar olduğudur | yazarin-kendi-sozu kök=kendi bilgi-verir cumle-okundu | 59 için
+  - T-kissa-0686 [bag] ebu-hayyan-bahr 19:59-65 tefsiri | Kureyş'in Yahudilere danışıp soru sorması olayına işaret; o işin başı bu kötü nesildir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 59 ile 64'ü Kehf sorularına bağlar
+  - T-okuma-0168 [bag] ibn-atiyye-muharrer 19:59-63 tefsiri | Kurazî, Mücâhid ve Atâ: "Kötü ardıllar", Muhammed ümmetinden son zamanlarda gelecek bir topluluktur | adiyla-aktarim kök=kendi farkli-gorus bolum-okundu | İbn Atıyye bunu "ümmette de böyleleri olur" diye anlar; ayetin asıl kastının İsrâiloğulları olduğunu söyler
+  - T-okuma-0789 [bag] derveze-hadis 19:41-58 tefsiri (s. 161, Şâmile sayfası 1285) | Anladığımız kadarıyla bu dizinin amaçlarından biri Îsâ'yı, kendisinden önce Allah'ın gözetimine erişmiş öbür peygamberlerin sırasına koymaktır | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | Dizinin önceki Îsâ bölümüne bağlı olduğunu söylüyor; belli bir olaya bağlamıyor
+  - T-okuma-0800 [tarih] derveze-hadis 19:41-58 tefsiri (s. 162, Şâmile sayfası 1286) | Esas aldığımız mushaf son ayetin (58) Medenî olduğunu yazar. Ayet söyleyiş ve konu bakımından bağlama tam bağlıdır; bu yüzden rivayetten kuşku duyuyoruz | yazarin-kendi-sozu kök=kendi karsi-cikar bolum-okundu | Döngüsel: rivayeti ayetin bağlamına ve üslubuna bakarak geri çeviriyor
+  - T-okuma-1292 [metin] derveze-hadis 19:59-63 tefsiri (s. 165, Şâmile sayfası 1289) | Ayetlerde, peygamberlerden sonra gelip onların yolundan ayrılan ve doğru yoldan sapanlar azarlanır | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | 59 için
+  - T-okuma-1296 [bag] derveze-hadis 19:59-63 tefsiri (s. 166, Şâmile sayfası 1290) | (59. ayetle Yahudilerin, namazı geciktirenlerin ya da son zamanlarda gelecek bir topluluğun kastedildiği sözleri) yorum ve uygulamadır; ayet herkesi kapsar | yazarin-kendi-sozu kök=kendi farkli-gorus bolum-okundu | 
+  - T-okuma-1300 [sebep] derveze-hadis 19:59-63 tefsiri (s. 166, Şâmile sayfası 1290) | (63. ayetin, "cennet gerçek olsaydı bu yoksullardan çok ben hak ederdim" diyen müşrik öndere cevap olarak indiği rivayet edilir;) ayetlerin hepsi öncesine bağlıdır, ama o sözün söylenmiş olması da mümkündür | yazarin-kendi-sozu kök=kendi karsi-cikar bolum-okundu | Yalnız 63 için
+
+#### 13 021-076-077-nuh [ad/kisa-isaret] Dua ve kurtuluş
+  ÇERÇEVE: Önünde Lût'un kurtuluşu vardır (74-75). Ardında Dâvûd ile Süleymân'ın ekin davası gelir (78-79).
+  NOT: 
+  TARİH: TR-021-9 esas 610-622 orta  BİRİM B-021
+  ARAMA: {'bag:bulundu': 2, 'bag:bulunamadi': 16, 'bag:metin-yok': 3}
+  - T-kissa-0697 [bag] ibn-asur-tahrir 21:76-77 tefsiri | Allah'ın dostlarına yardımı onun yasasıdır; direnen müşriklere üstü kapalı tehdit | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0172 [bag] ibn-asur-tahrir 21:76-77 tefsiri | Nûh'un oğlunun da boğulması, Muhammed'le akrabalığına güvenmesin diye Kureyş'e gözdağıdır | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0421 [bag] bikai-nazm 21:1 tefsiri | İbnü'z-Zübeyr: Elçilerin kurtarılıp desteklendiğini anlatan son yarı, Kureyş'in inadı karşısında Peygamber'in gönlünü alma amacını tamamlar | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | Genel söz: 21:51'den sonraki kıssalar için
+  - T-yayin-0060 [tarih] erdogan-nuh s. 54 | Ona göre bu sûre Hz. Peygamber’in Arap kabilelerle görüştüğü, birinci Akabe Biatinin yapıldığı hac mevsimidir ve bu bağlamda Mekke’de inen son sûrelerden biridir. | adiyla-aktarim kök=kendi farkli-gorus bolum-okundu | Asıl söz: Câbirî, Fehmu'l-Kur'ân
+
+#### 14 022-042-044-nuh [ad/liste-icinde] Yalanlanan elçiler listesi, terk edilmiş kuyular
+  ÇERÇEVE: Önünde savaş açılanlara, "Rabbimiz Allah'tır" dedikleri için yurtlarından çıkarılanlara izin verilir (39-41). Ardında "Senden azabı çabuk istiyorlar" denir (47) ve "Ey insanlar, ben size yalnız açık bir uyarıcıyım" emri gelir (49).
+  NOT: Üst bölüm: 22:42-46
+  TARİH: TR-022-9 esas 613-629 dusuk  BİRİM B-022
+  ARAMA: {'bag:bulundu': 4, 'tarih:bulundu': 1, 'bag:bulunamadi': 17, 'bag:metin-yok': 2}
+  - T-kissa-0245 [bag] razi-tefsir 22:42-44 tefsiri | Müminlerin yurtlarından çıkarılışını ve savaş iznini anlattıktan sonra, elçiyi sabırda teselli edecek sözü ekledi | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | Hicret bağlamına doğrudan bağlıyor
+  - T-kissa-0253 [bag] ibn-asur-tahrir 22:42-44 tefsiri | Amaç elçiyi teselli etmek ve onları Allah'ın yok ettiği topluluklara benzetmektir | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-kissa-0261 [bag] zemahseri-kessaf 22:42-44 tefsiri | Elçisine teselli için "Yalanlanan yalnız sen değilsin" diyor | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0716 [bag] derveze-hadis 22:42-46 tefsiri (s. 61, Şâmile sayfası 2858) | Ayetler sözü inkârcılara çevirip onları kınar ve onlara hatırlatma yapar; tutumları ve yalanlamaları karşısında Peygamber'i de teselli eder | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0724 [tarih] derveze-hadis 22:42-46 tefsiri (s. 61, Şâmile sayfası 2858) | Ayetler için özel bir iniş vesilesine rastlamadık; ayrı bir konu da içermezler | yazarin-kendi-sozu kök=kendi farkli-gorus bolum-okundu | Hemen ardından "Mekkî hava belirgindir" diyor (döngüsel). Sureyi, esas aldığı mushafın Medenî notuna karşı Mekkî sayıyor
+
+#### 15 023-023-030-nuh [ad/sahne] Çağrı, "delilik" suçlaması, gemi
+  ÇERÇEVE: Önünde hayvanlardaki yararlar ve gemilerde taşınma vardır (21-22). Ardında adı verilmeyen başka bir kuşak ve elçisi gelir (31-41).
+  NOT: 
+  TARİH: TR-023-9 esas 610-622 orta  BİRİM B-023
+  ARAMA: {'bag:bulundu': 4, 'tarih:bulundu': 1, 'bag:bulunamadi': 16, 'bag:metin-yok': 2}
+  - T-kissa-0719 [bag] ibn-atiyye-muharrer 23:23-26 tefsiri | Kureyş inkârcılarına, peygamberlerini inkâr edip yok edilen topluluklarla örnek vermeye başlıyor | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-kissa-0720 [bag] taberi-tefsir 23:28-30 tefsiri | Nûh kavmine yaptığımızda, Kureyş müşriği olan kavmin için dersler vardır | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 30 için
+  - T-kissa-0721 [bag] ibn-asur-tahrir 23:30 tefsiri | "Biz sınarız" sözü Peygamber'e teselli, müşriklere üstü kapalı tehdittir | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 30 için
+  - T-okuma-1088 [bag] derveze-hadis 23. sure girişi (s. 300, Şâmile sayfası 2543) | Surede, inkârcılara örnek ve uyarı olmak, Peygamber'i ve müminleri sağlamlaştırıp yatıştırmak üzere bazı peygamberlerin ve kavimlerinin kıssaları dizilmiştir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-1092 [tarih] derveze-hadis 23. sure girişi (s. 300, Şâmile sayfası 2543) | Surenin bölümleri birbirine bağlı, ayetleri dengelidir; bu, ardı ardına indiğini söylemeyi haklı kılar | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Döngüsel: içerik ve ses uyumundan çıkarım
+  - T-yayin-0058 [tarih] erdogan-nuh s. 55 | Nûh kıssasının ayrıntılarına bakıldığında Câbirî’nin tercihi daha isabetli gözükmektedir. | yazarin-kendi-sozu kök=kendi farkli-gorus bolum-okundu | Tarih doğrudan kıssa içeriğiyle seçiliyor; açık döngü
+  - T-yayin-0059 [tarih] erdogan-nuh s. 55 | Hz. Peygamberle Mekkeli kafirler arasında çetin bir mücadelenin başlamış olduğunu ama henüz işkencelerin vahşet boyutuna ulaşmadığını ifade etmiştir. | adiyla-aktarim kök=kendi farkli-gorus bolum-okundu | Asıl söz: Mevdûdî, Tefhîmü'l-Kur'ân, Mü'minûn girişi
+
+#### 16 025-037-037-nuh [ad/liste-icinde] Nûh kavmi
+  ÇERÇEVE: Önünde inkârcıların "Kur'an ona bir kerede indirilseydi ya!" itirazı ve "Kalbini onunla güçlendirmek için böyle yaptık" cevabı vardır (32-34). Ardında "Seni görünce alaya alıyorlar: Allah bunu mu elçi gönderdi?" sözü gelir (41-42).
+  NOT: Üst bölüm: 25:35-40
+  TARİH: TR-025-9 esas 610-622 orta  BİRİM B-025
+  ARAMA: {'bag:bulundu': 3, 'tarih:bulundu': 1}
+  - T-kissa-0274 [bag] ibn-asur-tahrir 25:35-36 tefsiri | Tehdit ve teselliden sonra onları elçilerini yalanlayan topluluklara benzetti; onlara öğüt, elçiye daha çok teselli olsun diye | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0184 [bag] ibn-atiyye-muharrer 25:35-39 tefsiri | Toplulukların anıldığı bu ayetler, müşrikleri onlara benzetir ve aynı sonla korkutur | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0189 [bag] ibn-asur-tahrir 25:40 tefsiri | Nûh, Âd, Semûd ve Ress halkının haberi, Kureyş onların sonundan ders alsın diye getirildi | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0679 [bag] derveze-hadis 25:35-40 tefsiri (s. 84, Şâmile sayfası 1208) | (Kur'an'ın diziliş üslubu gereği) Arap inkârcılarının tutumu anlatıldıktan sonra, vazgeçmeleri, ibret ve öğüt almaları ve uyarılmaları için eski ümmetlerin haberleri hatırlatılır | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0687 [tarih] derveze-hadis 25. sure girişi (s. 47, Şâmile sayfası 1172) | Surenin konularıyla önceki surenin (Yâsîn) konuları arasında epey benzerlik ve uyum vardır; bu, ondan sonra indiğine ipucu olabilir | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Döngüsel: sırayı konu benzerliğinden çıkarıyor
+
+#### 17 026-105-122-nuh [ad/uzun-kissa] "Aşağı tabaka" itirazı, taşlama tehdidi, gemi
+  ÇERÇEVE: Önünde İbrâhim kıssası "Çoğu inanmadı" sözüyle biter (103-104). Ardında Âd'ın Hûd'u yalanlaması gelir (123-140).
+  NOT: 
+  TARİH: TR-026-9 esas 610-622 orta  BİRİM B-026
+  ARAMA: {'bag:bulundu': 3, 'kosul:bulundu': 1, 'tarih:bulundu': 1, 'bag:bulunamadi': 15, 'bag:metin-yok': 1}
+  - T-kissa-0730 [bag] ebu-hayyan-bahr 26:105-115 tefsiri | Nûh'tan güçsüz müminleri kovmasını istediler; Kureyş önderleri de elçiden aynısını istemişti | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 6:52'nin iniş olayına bağlar
+  - T-kissa-0731 [bag] ibn-asur-tahrir 26:105-110 tefsiri | Nûh'un "güvenilir elçiyim" demesi, önce "el-Emîn" dedikleri Muhammed'i yalanlayanlara dokundurmadır | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 107 için
+  - T-kissa-0732 [bag] ibn-asur-tahrir 26:105-110 tefsiri | Elçiye teselli: seni yalanladılarsa Nûh kavmi de elçileri yalanlamıştı | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-kissa-0733 [bag] ebu-hayyan-bahr 26:105-115 tefsiri | Kureyş önderlerinin güçsüz müminleri kovmasını istemesi gibi | rivayet kök=R-kissa-0059 destekler cumle-okundu | Nûh'un "Müminleri kovacak değilim" sözü için
+      >> R-kissa-0059: Kureyş önderleri Peygamber'in yanında Suheyb, Ammâr, Bilâl ve Habbâb'ı gördü, "Bunları kov, belki sana uyarız" dedi; 6:52 indi | Abdullah b. Mes'ûd olayin-tanigi-sahabi isnad=kesintisiz sıhhat=hasen Ahmed; benzeri Sa'd b. Ebû Vakkās'tan Müslim'de olay-uzerine-indi siyak=uyumlu çel=yok | Nûh kıssasındaki "Müminleri kovacak değilim" sözünün Mekke'deki karşılığı; Olay: güçsüzlerin kovulmasını isteme
+  - T-okuma-0458 [bag] ibn-asur-tahrir 26. sure girişi | Peygamber'e teselli ve güç verilir: kavminden gördüğü, önceki elçilerin (Mûsâ, İbrâhim, Nûh, Hûd, Sâlih, Lût, Şuayb) kendi kavimlerinden gördüğüdür | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | Sure girişi; peygamberleri adıyla sayar
+  - T-okuma-0464 [kosul] ibn-asur-tahrir 26. sure girişi | İbn Âşûr'a göre sure, müşrikler elçiden olağanüstü işler istedikten sonra inmiş olmalıdır | yazarin-kendi-sozu kök=kendi bilgi-verir cumle-okundu | 
+  - T-okuma-0527 [bag] ibn-asur-tahrir 26:105-110 tefsiri | Nûh'un onca tutumundan bu sahne seçildi; çünkü elçiyi, kavmiyle yaşadığının benzerini anlatarak teselli etme amacına en uygunu budur | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | Neden özellikle bu sahne?
+  - T-okuma-1309 [bag] derveze-hadis 26:105-122 tefsiri (s. 253, Şâmile sayfası 1375) | (İbret, Nûh'un söyledikleriyle Peygamber'e söylemesi buyurulanlar arasındaki ve) Nûh kavminin müminler hakkında söyledikleriyle Arap inkârcıların Peygamber'e inananlar hakkında söyledikleri arasındaki benzerliktedir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | En'âm 52-53'ü örnek veriyor; bunun Peygamber'i ve müminleri rahatlattığını ekliyor
+  - T-okuma-1316 [bag] derveze-hadis 26:176-191 tefsiri (s. 258, Şâmile sayfası 1380) | Önceki toplulukların gücünün ve malının Araplara tekrar tekrar hatırlatılması, güçleri ve mallarıyla övündükleri birçok ayette anlatılan Arap inkârcılara yönelik uyarıyı pekiştirir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | Dizinin tümü için; Sebe' 35 ve Hümeze 1-3'ü örnek veriyor
+  - T-okuma-1322 [tarih] derveze-hadis 26. sure girişi (s. 241, Şâmile sayfası 1363) | Surenin bölümleri, tamamlanıncaya kadar ardı ardına indiğini söylemeye elverir | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Döngüsel: içerikten çıkarım; 224-226'nın Medenî sayılmasından da aynı nedenle kuşku duyuyor
+  - T-yayin-0056 [bag] erdogan-nuh s. 50 | ifadesi de Hz. Peygamber’in Taif yolculuğunu akla getirmektedir. | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | Şuarâ 116'daki taşlama tehdidi. Aynı yazı sureyi Habeşistan ve boykot dönemine koyar, Taif ise daha sonradır; zaman bakımından tutarsız
+
+#### 18 029-014-015-nuh [ad/kisa-isaret] Dokuz yüz elli yıl ve tufan
+  ÇERÇEVE: Önünde müminlere "Bizim yolumuza uyun, günahınızı biz yükleniriz" diyen inkârcılar vardır (12-13); surenin başı "İnandık demekle sınanmadan bırakılacaklarını mı sandılar?" sorusudur (2). Ardında İbrâhim'in kavmine çağrısı gelir (16-17).
+  NOT: 
+  TARİH: TR-029-9 esas 610-622 orta  BİRİM B-029
+  ARAMA: {'bag:bulundu': 3, 'kosul:bulundu': 1, 'bag:bulunamadi': 17, 'bag:metin-yok': 1}
+  - T-kissa-0753 [bag] zemahseri-kessaf 29:14-15 tefsiri | Kıssa, Nûh'un uzun sabrını anlatarak elçiyi teselli edip sağlamlaştırmak içindir | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | "Bin yıldan elli eksik" sözünün gerekçesi
+  - T-kissa-0754 [bag] ebussuud-tefsir 29:14 tefsiri | Sınanmadan bırakılacaklarını sananların görüşünün zayıflığını gösterir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 2. ayete, eziyet gören müminlere bağlar
+  - T-kissa-0755 [bag] bikai-nazm 29:14 tefsiri | Elçiyi ve ona uyanları teselli edip sağlamlaştırır, Kureyş'i tehdit eder | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-okuma-0476 [bag] bikai-nazm 29:2 tefsiri | İbnü'z-Zübeyr: Eziyet gören inananlara örnek olsun diye kavimlerinden çok çeken Nûh, İbrâhim, Lût ve Şuayb anlatılır | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-okuma-0480 [kosul] ibn-asur-tahrir 29. sure girişi | Surenin ilk amacı, müşriklerin eziyet edip dinden ya da hicretten alıkoyduğu Müslümanları güçlendirmektir | yazarin-kendi-sozu kök=kendi bilgi-verir cumle-okundu | 
+  - T-yayin-0061 [tarih] erdogan-nuh s. 55 | İkinci Akabe Biatinden sonra, Medine’ye hicretten birkaç hafta önce indirildiğine dair görüşü benimsediğini ifade etmektedir. | adiyla-aktarim kök=kendi farkli-gorus bolum-okundu | Asıl söz: Câbirî, Fehmu'l-Kur'ân
+  - T-yayin-0062 [tarih] erdogan-nuh s. 56 | kendisi sûrenin ele aldığı konular itibariyle Habeşistan’a hicretten çok kısa bir süre önce nâzil olduğunu söylemektedir. | adiyla-aktarim kök=kendi farkli-gorus bolum-okundu | Asıl söz: Mevdûdî, Tefhîmü'l-Kur'ân, Ankebût girişi. Câbirî ile aralarında yaklaşık yedi yıl fark var; ikisi de hicret temasına dayanıyor
+
+#### 19 033-007-008-nuh [ad/liste-icinde] Nebîlerden alınan ağır söz
+  ÇERÇEVE: Önünde evlatlıkların öz oğul sayılmaması ve Peygamber'in müminlere yakınlığı hükümleri vardır (4-6); sure "İnkârcılara ve ikiyüzlülere uyma, Allah'a dayan" diye başlar (1-3). Ardında Hendek savaşının anlatımı gelir: "Üzerinize ordular gelmişti" (9-11).
+  NOT: 
+  TARİH: TR-033-9 esas 622-632 orta  BİRİM B-033
+  ARAMA: {'bag:bulundu': 3, 'sebep:bulundu': 2, 'bag:bulunamadi': 19, 'bag:metin-yok': 2}
+  - T-kissa-0311 [bag] ibn-asur-tahrir 33:7-8 tefsiri | Elçiye Allah'tan sakınma, inkârcılara ve ikiyüzlülere uymama ve vahye uymada direnme buyruğunun ardından getirildi | yazarin-kendi-sozu kök=kendi bilgi-verir cumle-okundu | Peygamberlerden alınan söz bu buyruğu pekiştiriyor
+  - T-kissa-0315 [sebep] ibn-atiyye-muharrer 33:7-9 tefsiri | 9-28. ayetler Hendek savaşı ve ona bağlı Kurayza olayı hakkında indi | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Hemen ardındaki bölüm için, 7-8 için değil
+  - T-okuma-0204 [bag] ibn-atiyye-muharrer 33:7-9 tefsiri | Muhammed'le birlikte bu beş peygamber, tek tanrı uğruna belirleyici savaşlar yapmış kararlı elçilerdir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | Hemen ardından Hendek savaşını anlatan ayetler gelir
+  - T-okuma-0906 [bag] derveze-hadis 33:7-8 tefsiri (s. 358, Şâmile sayfası 3676) | Allah, önceki peygamberlerden aldığı gibi ondan da görevini hiç gevşemeden, hiçbir kaygının etkisinde kalmadan yerine getireceğine söz almıştır | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | Surenin başındaki "inkârcılara ve münafıklara uyma" buyruğuna bağlıyor
+  - T-okuma-0910 [sebep] derveze-hadis 33:7-8 tefsiri (s. 358, Şâmile sayfası 3676) | İki ayetin münasebeti hakkında bir rivayete de, buraya konmalarının açıklamasına da rastlamadık | yazarin-kendi-sozu kök=kendi farkli-gorus bolum-okundu | 
+
+#### 20 036-041-044-nuh [yalniz-kavmi-ya-da-hasmi/kisa-isaret] Soylarının dolu gemide taşınması
+  ÇERÇEVE: Önünde Güneş ile Ay'ın yörüngeleri anlatılır (38-40). Ardında "Önünüzdekinden sakının" ve "Allah'ın verdiğinden harcayın" denince yüz çevirenler gelir (45-47).
+  NOT: Bu peygambere işaret ettiği tefsirlerde tartışmalı
+  TARİH: TR-036-9 esas 610-622 orta  BİRİM B-036
+  ARAMA: {'metin:bulundu': 3, 'bag:bulundu': 2, 'tarih:bulundu': 1, 'bag:bulunamadi': 18, 'bag:metin-yok': 2}
+  - T-kissa-0782 [metin] ibn-asur-tahrir 36:41-44 tefsiri | "Onların soyları" sözü, insanlığın parçası olarak Mekke müşriklerine döner; soyları Nûh'un gemisinde taşındı | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-kissa-0783 [metin] mevsuat-mesur 36:41 tefsiri | Mukātil: Mekke inkârcıları için bir kanıt | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0205 [bag] mevsuat-mesur 36:41 tefsiri | Mukātil: Atalarının gemide taşınması Mekke inkârcıları için bir kanıttır | adiyla-aktarim kök=kendi destekler bolum-okundu | 
+  - T-okuma-1268 [metin] derveze-hadis 36:33-44 tefsiri (s. 29, Şâmile sayfası 1154) | Müfessirler, bununla Nûh'un gemisine ve ona binen insanlığın atalarına işaret edildiğini söyledi | adsiz-aktarim kök=kendi bilgi-verir bolum-okundu | "Yüklü gemi" sözü için
+  - T-okuma-1269 [bag] derveze-hadis 36:33-44 tefsiri (s. 29, Şâmile sayfası 1154) | (Ayetler) şükretmeyenleri, inat ve inkârdan vazgeçmeyenleri kınar, Allah'ın dilese onları yok edeceğini bildirip uyarır | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-1272 [tarih] derveze-hadis 36. sure girişi (s. 20, Şâmile sayfası 1145) | Surenin bölümleri uyumlu ve bağlantılıdır; bir defada ya da ardı ardına indiği söylenebilir | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Döngüsel: içerikten çıkarım; 45. ayetin Medenî olduğu rivayetinden de aynı nedenle kuşku duyuyor
+
+#### 21 037-075-082-nuh [ad/kisa-isaret] Yakarış, kurtuluş, "Nûh'a selam"
+  ÇERÇEVE: Önünde "Atalarını sapmış buldular, önceki uyarılanların sonuna bak" sözü vardır (69-74). Ardında Nûh'un yolundan giden İbrâhim'in kıssası gelir (83).
+  NOT: 
+  TARİH: TR-037-9 esas 610-622 orta  BİRİM B-037
+  ARAMA: {'bag:bulundu': 3, 'bag:bulunamadi': 18, 'bag:metin-yok': 2}
+  - T-kissa-0788 [bag] ibn-asur-tahrir 37:75-87 tefsiri | Müşriklere ders, Peygamber'e tesellidir; Nûh'a yardım edildiği gibi ona da yardım edileceğini sezdirir | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-kissa-0789 [bag] ibn-asur-tahrir 37:75-87 tefsiri | Kıssa Nûh'un yakarışıyla başlar ki müşrikler, elçinin de onlara karşı Allah'a yakarmasından korksunlar | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-okuma-0520 [bag] bikai-nazm 37:75 tefsiri | Söz yeminle pekiştirilir; çünkü Araplar, elçilere yardım edildiğini yalanlayan biri gibi davranıyordu | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0521 [bag] razi-tefsir 37:62-75 tefsiri | Söz görünüşte elçiye, gerçekte inkârcılaradır; Nûh kavminin başına gelenleri duymuşlardı | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 73. ayet için; Nûh kıssası bu ayetin açıklamasıdır
+
+#### 22 038-012-015-nuh [ad/liste-icinde] Yalanlayan topluluklar
+  ÇERÇEVE: Önünde Mekke ileri gelenlerinin "Aramızdan ona mı indirildi?" itirazı ve "Bozguna uğrayacak bir ordudur" sözü vardır (8-11). Ardında "Rabbimiz, payımızı çabuk ver" alayı ve Peygamber'e "Söylediklerine sabret, kulumuz Dâvûd'u an" emri gelir (16-17).
+  NOT: 
+  TARİH: TR-038-9 esas 610-622 orta  BİRİM B-038
+  ARAMA: {'bag:bulundu': 3, 'metin:bulundu': 1, 'bag:bulunamadi': 19, 'bag:metin-yok': 3}
+  - T-kissa-0326 [bag] kurtubi-tefsir 38:12-14 tefsiri | Peygamber'i avutmak için andı: kavminden bunlar, peygamberlerine karşı birleşen öncekilerin ordusundandır | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-kissa-0332 [bag] ibn-asur-tahrir 38:12-14 tefsiri | Peygamber'e teselli, yardım vaadi ve onu yalanlayanlara dokundurma yoluyla tehdit | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 11. ayet için; 12-14 bunun açıklaması
+  - T-kissa-0338 [metin] ibn-asur-tahrir 38:15 tefsiri | "Bunlar" (15) Kureyş inkârcılarıdır | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0220 [bag] ibn-asur-tahrir 38:15 tefsiri | Önceki toplulukların azabı anlatıldıktan sonra, onlar gibi yalanlayan Kureyş müşrikleri azapla korkutulur | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0226 [bag] ibn-asur-tahrir 38:15 tefsiri | "Tek bir çığlık", Bedir günü kopan savaş çığlığına işaret sayılabilir | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Ayet Mekke'de indiği için bu, ileriye dönük bir haber yorumudur
+  - T-okuma-0872 [bag] derveze-hadis 38:12-16 tefsiri (s. 302, Şâmile sayfası 859) | (Ayetler) geçmişte yalanlayan herkesin Allah'ın azabını hak ettiğini, Peygamber'i yalanlayanları da çok geçmeden çığlığın yakalayacağını bildirir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+
+#### 23 040-005-006-nuh [ad/kisa-isaret] Nûh kavmi ve sonraki grupların elçilerini yakalamak istemesi
+  ÇERÇEVE: Önünde "Allah'ın ayetlerini ancak inkârcılar tartışır, ülkede gezip dolaşmaları seni aldatmasın" sözü vardır (4). Ardında Arş'ı taşıyanların müminler için bağışlanma dilemesi gelir (7-9).
+  NOT: 
+  TARİH: TR-040-9 esas 610-622 orta  BİRİM B-040
+  ARAMA: {'bag:bulundu': 2, 'metin:bulundu': 1, 'tarih:bulundu': 1, 'bag:bulunamadi': 19, 'bag:metin-yok': 3}
+  - T-kissa-0823 [bag] ibn-asur-tahrir 40:5 tefsiri | Önceki toplulukların suçlarının (yalanlama, elçiyi öldürmeye kalkma, boş tartışma) sayılması, müşrikleri onlara benzetmek içindir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | "Her topluluk elçisini yakalamaya kalktı" sözü Peygamber'e yönelik tehdide uyar
+  - T-kissa-0824 [metin] ibn-asur-tahrir 40:6 tefsiri | Nûh kavmine olduğu gibi kavminin inkârcılarına da Rabbinin sözü kesinleşti | yazarin-kendi-sozu kök=kendi bilgi-verir cumle-okundu | 6 için
+  - T-okuma-0231 [bag] ibn-asur-tahrir 40:5 tefsiri | Topluluklar elçilerini öldürmeye kalkmıştı; Kureyş de Dârünnedve gecesi Peygamber'i öldürmek için sözleşti | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | Dârünnedve olayı hicretten hemen öncedir, Mü'min suresi ise daha önce inmiş sayılır; bu, olayın benzerliğini gösterir, iniş anını göstermez
+  - T-okuma-0232 [bag] ibn-asur-tahrir 40:5 tefsiri | Müşriklere uyarıdır: Elçiyi öldürmeye kalkmaları, onlara tanınan sürenin sonu olur | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0959 [tarih] derveze-hadis 40. sure girişi (s. 350, Şâmile sayfası 2024) | Surenin bölümleri birbirine bağlıdır; bu, bir defada ya da ardı ardına indiğini söylemeye elverir | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Döngüsel: içeriğin bütünlüğünden çıkarım
+  - T-okuma-0961 [bag] derveze-hadis 40:23-44 tefsiri (s. 367, Şâmile sayfası 2040) | İnanan adamın kavmini Nûh kavmi, Âd ve Semûd gibi yalanlayan toplulukların sonuyla uyarması da (Arap inkârcılara söylenenlere benzeyen) sözlerdendir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+
+#### 24 040-031-031-nuh [ad/kisa-isaret] İmanını gizleyen adamın savunması ve uyarısı
+  ÇERÇEVE: Önünde "Yeryüzünde gezip öncekilerin sonunu görmediler mi?" sorusu vardır (21-22); surenin başında Allah'ın ayetleri üzerinde tartışanlar ve elçisini yakalamaya kalkışan her topluluk anılır (4-5). Ardında ateşte güçsüzlerle büyüklenenlerin çekişmesi (47-50) ve "Elçilerimize yardım ederiz" vaadi gelir (51).
+  NOT: Üst bölüm: 40:23-46
+  TARİH: TR-040-9 esas 610-622 orta  BİRİM B-040
+  ARAMA: {'bag:bulunamadi': 2, 'bag:bulundu': 2}
+  - T-okuma-0516 [bag] ibn-asur-tahrir 40. sure girişi | Bu toplulukları anan mümin kişinin öğütleri, Muhammed'in kavmini çağırmasına benzer | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | Söz konuşmanın bütünü içindir
+  - T-okuma-0962 [bag] derveze-hadis 40:23-44 tefsiri (s. 367, Şâmile sayfası 2040) | İnanan adamın kavmini Nûh kavmi, Âd ve Semûd gibi yalanlayan toplulukların sonuyla uyarması da (Arap inkârcılara söylenenlere benzeyen) sözlerdendir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+
+#### 25 042-013-013-nuh [ad/liste-icinde] Ortak din, ayrılığa düşmeme
+  ÇERÇEVE: Önünde "Ayrılığa düştüğünüz her şeyin hükmü Allah'ındır" sözü vardır (10-12). 15. ayet Peygamber'e "Çağır, dosdoğru ol, onların isteklerine uyma" der. Ardında kabul edildikten sonra Allah hakkında tartışanların kanıtının boş olduğu söylenir (16).
+  NOT: Üst bölüm: 42:13-15
+  TARİH: TR-042-9 esas 610-622 orta  BİRİM B-042
+  ARAMA: {'bag:bulundu': 3, 'metin:bulundu': 1, 'kosul:bulundu': 1, 'tarih:bulundu': 1, 'bag:bulunamadi': 13, 'bag:metin-yok': 3}
+  - T-kissa-0355 [bag] ibn-asur-tahrir 42:13 tefsiri | İslam dinini yüceltmek ve ondan yüz çeviren inkârcılara dokundurmak için | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-kissa-0359 [metin] mevsuat-mesur 42:13 tefsiri | Çağırdığın şey Mekke müşriklerine ağır geldi | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 13 için; Mukātil
+  - T-kissa-0363 [bag] ibn-asur-tahrir 42:14 tefsiri | Çünkü amaçlanan, ayetin indiği zamandaki Kitap ehlidir | yazarin-kendi-sozu kök=kendi farkli-gorus cumle-okundu | 14 için; muhatap yalnız müşrikler değil
+  - T-okuma-0240 [bag] kurtubi-tefsir 42:13-14 tefsiri | Anlam şudur: Ey Muhammed, sana da Nûh'a da tek bir din buyurduk; temel ilkeler peygamberden peygambere değişmez | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0244 [bag] kurtubi-tefsir 42:13-14 tefsiri | Katâde: "Allah'tan başka tanrı yoktur" sözü müşriklere ağır geldi | adiyla-aktarim kök=kendi destekler bolum-okundu | 
+  - T-okuma-0976 [bag] derveze-hadis 42:13 tefsiri (s. 443, Şâmile sayfası 2116) | Ayet ayrıca Arapları, Muhammed'in elçiliğinin yeni bir icat değil, önceki peygamberlerin yaptığı çağrının ta kendisi olduğuna inandırmayı amaçlar | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0980 [kosul] derveze-hadis 42:13 tefsiri (s. 443, Şâmile sayfası 2116) | Anılan (dört peygamber), Kur'an'ı dinleyenlerin en çok bildiği ve en çok konuştuğu peygamberlerdir | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Yalnız dört peygamberin neden sayıldığını açıklıyor
+  - T-okuma-0987 [kosul] derveze-hadis 42:13 tefsiri (s. 444, Şâmile sayfası 2117) | Nûh, Tekvin'e göre tufandan sonra insanlığın atasıdır; soylar oğulları Sâm, Hâm ve Yâfes'ten yayılmıştır | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Arapların Tekvin'deki haberleri Yahudi ve Hristiyanlardan bildiğini ekliyor
+  - T-okuma-0989 [tarih] derveze-hadis 42. sure girişi (s. 435, Şâmile sayfası 2108) | Surenin sonu başına bağlıdır, bölümleri de birbirine bağlıdır; bu, bir defada ya da ardı ardına indiğini söylemeye elverir | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Döngüsel: içeriğin bütünlüğünden çıkarım
+
+#### 26 050-012-012-nuh [ad/liste-icinde] Yalanlayan topluluklar
+  ÇERÇEVE: Önünde Mekkelilerin "Aramızdan bir uyarıcı mı? Ölüp toprak olunca mı?" şaşkınlığı (2-5), ardından gök, yer ve yağmurla ölü toprağın dirilişi anlatılır (6-11). Ardında "İlk yaratışta yorulduk mu?" sorusu gelir (15).
+  NOT: Üst bölüm: 50:12-14
+  TARİH: TR-050-9 esas 610-622 orta  BİRİM B-050
+  ARAMA: {'bag:bulundu': 5, 'kosul:bulundu': 1, 'tarih:bulundu': 1}
+  - T-kissa-0391 [bag] ibn-asur-tahrir 50:12-14 tefsiri | Amaç Allah'ın elçisini teselli ve yalanlayan kavmini onların başına gelenle tehdittir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-kissa-0398 [bag] taberi-tefsir 50:12-14 tefsiri | Kureyş müşriklerini korkutmak ve yalanlamaktan dönmezlerse aynı azabın geleceğini bildirmek için | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-kissa-0405 [bag] alusi-ruh 50:12-13 tefsiri | Dirilişin gerçek olduğunu, bütün elçilerin bunda birleştiğini göstererek pekiştirmek için geldi | yazarin-kendi-sozu kök=kendi farkli-gorus cumle-okundu | Tesellinin yanında ikinci amaç
+  - T-okuma-0499 [bag] bikai-nazm 50:15 tefsiri | Kureyş'in yalanlaması anıldıktan sonra bu toplulukların yalanlaması Peygamber'e teselli olarak anlatılmıştır | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-okuma-0590 [bag] derveze-hadis 50:12-14 tefsiri (s. 226, Şâmile sayfası 783) | (Ayetler, önceki ayetlerde şaşkınlığı ve yalanlaması anlatılan) bu kişilere kendileri gibi eski yalanlayıcıların sonunu hatırlatmayı ve onları uyarmayı amaçlar; belki Peygamber'i teselli amacı da vardır | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0597 [kosul] derveze-hadis 50:12-14 tefsiri (s. 230, Şâmile sayfası 787) | Onları hatırlatmak, Kur'an'ı dinleyenlerin işiterek ve görerek bildiği şeyleri hatırlatmaktır | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Yurtları Arabistan'da, ona bitişik ya da Hicaz kervanlarının yolunda
+  - T-okuma-0604 [bag] derveze-hadis 50. sure girişi (s. 220, Şâmile sayfası 777) | Surenin konusu geneldir; içinde belli kişilere ve olaylara ait sahne yoktur | yazarin-kendi-sozu kök=kendi farkli-gorus bolum-okundu | Belli bir olaya bağlanmasına karşı
+  - T-okuma-1103 [tarih] derveze-hadis 50. sure girişi (s. 220, Şâmile sayfası 777) | Bölümlerinin uyumu, bağlılığı ve ses düzeni, surenin bir defada ya da ardı ardına bölümler hâlinde indiğini söylemeye elverir | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Döngüsel: içerik ve ses uyumundan çıkarım
+
+#### 27 051-046-046-nuh [ad/kisa-isaret] Nûh kavmi
+  ÇERÇEVE: Önünde Semûd'a gelen yıldırım vardır (43-45). Ardında göğün güçle kurulması ve yerin döşenmesi gelir (47-48).
+  NOT: 
+  TARİH: TR-051-9 esas 610-622 orta  BİRİM B-051
+  ARAMA: {'bag:bulunamadi': 14, 'bag:bulundu': 4, 'tarih:bulundu': 1, 'bag:metin-yok': 4}
+  - T-kissa-0853 [bag] sevkani-feth 51:38-60 tefsiri | Önceki toplulukların da böyle davrandığını göstererek elçiyi teselli eder | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 52 için
+  - T-okuma-0257 [bag] razi-tefsir 51:40-41 tefsiri | Son üç kıssa (Âd, Semûd, Nûh kavmi) Peygamber'i düşmanın yok edilmesiyle teselli eder | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | Bu yüzden bunlarda peygamberlerin adı anılmaz
+  - T-okuma-0506 [bag] ibn-asur-tahrir 51. sure girişi | Yalanlayan toplulukların sonu müşrikler için dolaylı bir uyarıdır; ikisi arasındaki tam benzerlik gösterilir | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | Genel söz: sure girişinde
+  - T-okuma-1032 [bag] derveze-hadis 51:24-46 tefsiri (s. 40, Şâmile sayfası 2283) | Bölüm, inkârcıları kınayıp tehdit eden ayetlerin ardından geldi; amacı, öteki kıssa bölümleri gibi hatırlatıp caydırarak dinleyenleri yola getirmek ve öğüt aldırmaktır | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-1038 [bag] derveze-hadis 51. sure girişi (s. 33, Şâmile sayfası 2276) | Surede bazı peygamberler ve topluluklar hakkında kısa bir kıssa bölümü vardır; bununla Peygamber'in ve inkârcıların durumu benzeşir; surede Peygamber'i yatıştırma ve sağlamlaştırma da vardır | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-1044 [tarih] derveze-hadis 51. sure girişi (s. 33, Şâmile sayfası 2276) | Ayetleri uyumlu ve dengelidir; bu, surenin bir defada ya da ardı ardına indiğini söylemeye elverir | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Döngüsel: içerik ve ses uyumundan çıkarım
+
+#### 28 053-052-052-nuh [ad/kisa-isaret] Âd, Semûd, Nûh kavmi, altüst edilen kent
+  ÇERÇEVE: Önünde Âd ile Semûd'un yok edilmesi vardır (50-51). Ardında alt üst olan kent ve "Rabbinin hangi nimetinden kuşku duyarsın?" sorusu gelir (53-55).
+  NOT: Üst bölüm: 53:36-54
+  TARİH: TR-053-1 esas 610-622 orta  BİRİM B-053
+  ARAMA: {'bag:bulundu': 4, 'kosul:bulundu': 1}
+  - T-musa-0090 [bag] mukatil-tefsir 53:56 tefsiri | Bu, geçmiş ümmetlerin (Nûh kavmi, Âd, Semûd, Lût kavmi) yok oluşunu haber verip Mekke inkârcılarını korkutmak içindir | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-musa-0091 [bag] ibn-asur-tahrir 53:50-52 tefsiri | Söz, o ümmetlerin başına gelenin onların da başına gelmesiyle korkutmaya geçti; Arapların en iyi bildiklerini andı | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-musa-0092 [bag] ibn-asur-tahrir 53:50-52 tefsiri | Peygamber'e teselli olur: önceki elçiler ümmetlerinden onun gördüğünden ağırını gördü | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | "Daha zalim ve azgındılar" sözünün bir okunuşu
+  - T-musa-0093 [bag] bikai-nazm 53:56 tefsiri | O elçilere gereken ona da gerekir, siz de önceki uyarılanlar gibisiniz; yalanlayanların başına gelenden sakının | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-okuma-0634 [bag] derveze-hadis 53:33-55 tefsiri (s. 111, Şâmile sayfası 668) | Âd, Semûd ve Lût kavmi gibi geçmiş azgınlara Allah'ın verdiği ceza, O'nun gücünün her şeyi kapsadığını göstermek için hatırlatılır | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0636 [kosul] derveze-hadis 53:33-55 tefsiri (s. 118, Şâmile sayfası 675) | Akla ilk gelen, Kur'an'ı dinleyenlerin bu kıssayı da Kitap ehlinden bildiğidir | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Cümle Lût için; aynı bölümde Nûh kıssası için de "dinleyenler biliyordu" diyor
+
+#### 29 054-009-017-nuh [ad/sahne] "Deli" denmesi, "yenildim" duası, tufan
+  ÇERÇEVE: Önünde ayın yarılması, "süregelen büyü" diyenler ve "Onlardan yüz çevir" buyruğu vardır (1-8). Ardında Âd kavminin yalanlaması gelir (18-22).
+  NOT: 
+  TARİH: TR-054-1 esas 610-622 yuksek | TR-054-2 rakip 616-618 dusuk  BİRİM B-054
+  ARAMA: {'bag:bulundu': 4, 'kosul:bulundu': 1, 'yenilik:bulundu': 1, 'bag:bulunamadi': 15, 'bag:metin-yok': 2}
+  - T-kissa-0856 [bag] ibn-asur-tahrir 54:9 tefsiri | Nûh'un kavmi ile müşriklerin yalanlaması aynıdır: ikisi de elçisine "deli" dedi, ikisi de onu kovalayıp incitti | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 9 için
+  - T-kissa-0857 [bag] taberi-tefsir 54:9-10 tefsiri | Mekke müşriklerine tehdittir; Peygamber ile inananlar ise kurtarılacaktır | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-kissa-0858 [bag] semerkandi-bahr 54:5-14 tefsiri | Kavminin eziyetine sabretsin diye Peygamber'i avuttu | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-okuma-0507 [bag] ibn-asur-tahrir 54:43 tefsiri | "Sizin inkârcılarınız onlardan iyi mi?" sorusu, Nûh kavmi ve sonra anılanların kıssalarının sonucudur; dolaylı söz burada müşriklere açıkça söylenir | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-okuma-0611 [bag] derveze-hadis 54:9-42 tefsiri (s. 283, Şâmile sayfası 840) | Kavmi onu yalanlayıp deli, yalancı ve büyücü dediyse, onu azarlayıp ona meydan okuduysa, önceki kavimler de peygamberlerine aynısını yapmıştı | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | Kıssaların bir yandan Peygamber'i teselli, bir yandan inkârcıları uyarı olduğunu söylüyor
+  - T-okuma-0616 [kosul] derveze-hadis 54:9-42 tefsiri (s. 282, Şâmile sayfası 839) | (Kıssalar dizisi) Arap inkârcılarının Peygamber'e karşı tutumu, onu ve Allah'ın ayetlerini yalanlamaları anlatılıp kınanıp uyarıldıktan hemen sonra geldi | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0620 [yenilik] derveze-hadis 54:9-42 tefsiri (s. 283, Şâmile sayfası 840) | Firavun kıssası dışında öbür kıssalar biraz ayrıntılı geldi, bu ilk kez oluyor. Bu, siyerin şartlarının ve vahyin hikmetinin, önceki kısa değinmelerden sonra kıssaların burada biraz geniş gelmesini gerektirdiğini gösterebilir | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Döngüsel: siyerin şartlarını ayetlerin uzunluğundan çıkarıyor, hangi şart olduğunu söylemiyor
+  - T-yayin-0057 [tarih] erdogan-nuh s. 49 | Nûh kıssasın nüzul sırasına göre ilk geçtiği yer Kamer sûresidir. | yazarin-kendi-sozu kök=kendi farkli-gorus bolum-okundu | Mevdûdî'nin listesinde Nûh suresi ilk döneme konduğu için o sıraya göre ilk yer Nûh suresidir; geleneksel listelerde Necm 52 de Kamer'den öncedir
+
+#### 30 057-026-026-nuh [ad/kisa-isaret] Soylarına nebîlik, Îsâ'ya İncil, ruhbanlık
+  ÇERÇEVE: Önünde elçilerin belgelerle gönderilmesi ve demirin indirilmesi vardır (25). Ardında müminlere iki kat rahmet sözü ve kitap ehline "Lütuf Allah'ın elindedir" uyarısı gelir (28-29).
+  NOT: Üst bölüm: 57:26-27
+  TARİH: TR-057-9 esas 624-629 orta  BİRİM B-057
+  ARAMA: {'bag:bulundu': 1, 'tarih:bulundu': 1, 'bag:bulunamadi': 13, 'bag:metin-yok': 2}
+  - T-kissa-0863 [bag] ibn-asur-tahrir 57:26 tefsiri | Arapların müşrikleri ile Yahudilerin sapanlarının iki atalarının, Nûh ile İbrâhim'in yolundan ayrıldığını ortaya koyar | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-1176 [tarih] derveze-hadis 57. sure girişi (s. 296, Şâmile sayfası 4668) | (Rivayetler sureyi Zilzâl'den sonra, Muhammed'den önce sıralar,) oysa surede, çoğunluğun Mekke'nin fethi saydığı fetihten sonra indiğini açıkça bildiren bir ayet vardır | yazarin-kendi-sozu kök=kendi farkli-gorus bolum-okundu | Döngüsel: 10. ayete dayanıp sureyi Mümtehine'den sonraya taşıyor
+
+#### 31 066-010-010-nuh [ad/kisa-isaret] Nûh'un ve Lût'un karıları
+  ÇERÇEVE: Önünde "İnkârcılar ve münafıklarla savaş, onlara sert davran" buyruğu vardır (9); surenin başında Peygamber'in iki eşi uyarılır (1-5). Ardında Firavun'un karısı ile Meryem örnek verilir (11-12).
+  NOT: 
+  TARİH: TR-066-9 esas 624-632 orta  BİRİM B-066
+  ARAMA: {'bag:bulundu': 4, 'sebep:bulundu': 1, 'bag:bulunamadi': 17, 'bag:metin-yok': 2}
+  - T-kissa-0873 [bag] ibn-asur-tahrir 66:10 tefsiri | Peygamber'e karşı birlik olan iki eşine ince bir dokunuş: Ona yakın olmak tek başına kurtarmaz | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | İbn Âşûr; Hafsa ile Âişe
+  - T-kissa-0874 [bag] razi-tefsir 66:10-11 tefsiri | İki örnekte Hafsa ile Âişe'ye dokunma ve sert uyarı vardır | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | Râzî, Zemahşerî'nin sözünü yineler; İbn Atıyye buna karşı çıkar
+  - T-okuma-0269 [bag] semerkandi-bahr 66:9-12 tefsiri | Mekke inkârcıları alay edip "Muhammed bize şefaat eder" dedi; Nûh ile Lût'un karıları onlara örnek verildi | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0271 [bag] semerkandi-bahr 66:9-12 tefsiri | Bir görüşe göre bunda Peygamber'in eşlerine uyarı vardır | adsiz-aktarim kök=kendi farkli-gorus bolum-okundu | 
+  - T-okuma-0938 [bag] derveze-hadis 66:10-12 tefsiri (s. 540, Şâmile sayfası 4295) | (Ayetler) surenin konusuna, özellikle ilk bölümüne, Peygamber'in bazı eşlerinden çıkan davranış dolayısıyla onlara örnek ve hatırlatma olarak bağlıdır | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | Kadın örneklerinin neden seçildiğini açıklıyor
+  - T-okuma-0942 [sebep] derveze-hadis 66:10-12 tefsiri (s. 540, Şâmile sayfası 4295) | Bu ayetlerin inişi hakkında da özel bir rivayete rastlamadık | yazarin-kendi-sozu kök=kendi farkli-gorus bolum-okundu | 
+
+#### 32 069-011-012-nuh [yalniz-kavmi-ya-da-hasmi/kisa-isaret] Sizi gemide taşıdık
+  ÇERÇEVE: Önünde Firavun ile altı üstüne gelen kentlerin suçu ve yakalanışı vardır (9-10). Ardında sura üfürülmesi ve kıyamet anlatılır (13-15).
+  NOT: 
+  TARİH: TR-069-9 esas 610-622 orta  BİRİM B-069
+  ARAMA: {'bag:bulundu': 2, 'sebep:bulundu': 1, 'kosul:bulundu': 1, 'bag:bulunamadi': 13, 'bag:metin-yok': 2}
+  - T-kissa-0884 [bag] ibn-asur-tahrir 69:11-12 tefsiri | Tufan haberinden ders almayan, onu eğlenceli masal gibi dinleyen müşriklere dokunur | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-kissa-0885 [sebep] sevkani-feth 69:4-18 tefsiri | Peygamber Ali'ye "Seni yaklaştırıp öğretmem buyruldu" dedi, "kavrayan kulak" sözü indi | rivayet kök=R-kissa-0071 farkli-gorus bolum-okundu | Kıssanın değil, 12. ayetin son sözünün sebebi
+      >> R-kissa-0071: Peygamber'in Ali'ye "Allah seni öğretmemi buyurdu" demesi üzerine 69:12 (kavrayan kulak) indi | Büreyde olayin-tanigi-sahabi isnad=bilinmiyor sıhhat=zayif İbn Kesîr: Bu yönden sahih olmaz olay-uzerine-indi siyak=uyumsuz çel=var | Mekkî surede; Büreyde ise hicret sırasında Müslüman oldu
+  - T-okuma-0696 [bag] derveze-hadis 69:1-12 tefsiri (s. 386, Şâmile sayfası 2629) | Ayetler, Arap inkârcılarına eski kavimlerin elçilerini yalanlamasını, işledikleri günahları ve Allah'ın onların başına yağdırdığı türlü belaları hatırlatmayı amaçlar | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0701 [kosul] derveze-hadis 69:1-12 tefsiri (s. 386, Şâmile sayfası 2629) | Bunun türlü üsluplarla tekrar tekrar hatırlatılması, Kur'an kıssalarının uyarı amacına ve uyarıyı gerektiren durumların yenilenip çeşitlenmesine bağlıdır | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | Kıssaların neden tekrarlandığı üzerine genel açıklaması
+  - T-okuma-0702 [kosul] derveze-hadis 69:1-12 tefsiri (s. 386, Şâmile sayfası 2629) | "Sizi taşıdık" sözündeki "siz" zamiri, dinleyenlerin olayı ve Nûh ile oğullarına uzanan bağlarını bildiğine ipucu olabilir | yazarin-kendi-sozu kök=kendi bilgi-verir bolum-okundu | 
+
+#### 33 071-001-028-nuh [ad/uzun-kissa] Nûh'un çağrısı, yakınması ve bedduası
+  ÇERÇEVE: Sure baştan sona Nûh'un kıssasıdır. Önceki sure "Güzelce sabret" (70:5) ve "Bırak onları, dalıp oynasınlar" (70:42) der; sonraki sure Kur'an'ı dinleyip inanan cinlerle başlar.
+  NOT: 
+  TARİH: TR-071-9 esas 610-622 orta  BİRİM B-071
+  ARAMA: {'bag:bulundu': 3, 'metin:bulundu': 1, 'kosul:bulundu': 1, 'bag:bulunamadi': 15, 'bag:metin-yok': 2}
+  - T-kissa-0886 [bag] ibn-asur-tahrir 71. sure girişi | Surenin en büyük amacı, müşriklere Nûh kavmini örnek vermektir; Peygamber'in kavmiyle hâli onların hâline benzetilir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-kissa-0887 [bag] bikai-nazm 71:1 tefsiri | İbnü'z-Zübeyr: "Güzelce sabret" buyruğunun ardından Nûh'un bitmeyen çağrısı, Peygamber'i avutmak için anlatıldı | adiyla-aktarim kök=kendi destekler bolum-okundu | 
+  - T-kissa-0888 [bag] ebu-hayyan-bahr 71:1-14 tefsiri | Nûh'un kavmi de Mekkeliler gibi puta tapıyordu; Kureyş kökünü kazıyacak azapla uyarıldı | yazarin-kendi-sozu kök=kendi destekler cumle-okundu | 
+  - T-kissa-0889 [bag] ibn-asur-tahrir 71:25 tefsiri | 25. ayetin araya girmesi, Nûh'unkine benzer sıkıntıları çeken Peygamber'i bir an önce avutmak içindir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-kissa-0890 [metin] ibn-asur-tahrir 71:21-23 tefsiri | Kimi müfessir "Tanrılarınızı bırakmayın" diyenleri Arap müşrikleri sayar; İbn Âşûr bunu zorlama bulur | yazarin-kendi-sozu kök=kendi farkli-gorus cumle-okundu | 23 için
+  - T-kissa-0891 [kosul] mevsuat-mesur 71:23 tefsiri | Nûh kavminin taptığı bu putlara sonra Araplar da taptı | yazarin-kendi-sozu kök=kendi bilgi-verir cumle-okundu | 23 için; kıssayı dinleyenlerin putlarına bağlar
+  - T-okuma-0550 [bag] bikai-nazm 71:1 tefsiri | Nûh'un kavmi de puta tapar, onunla alay ederdi; Kureyş'ten daha azgın, daha güçlü ve daha kalabalıktı, yine de kurtulamadılar | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 
+  - T-okuma-0551 [bag] ibn-asur-tahrir 71:2-3 tefsiri | Nûh kavmi de müşrikti; bu yüzden Arap müşriklerinin onlara benzetilmesi tam bir benzetmedir | yazarin-kendi-sozu kök=kendi destekler bolum-okundu | 3 için
+  - T-yayin-0063 [tarih] erdogan-nuh s. 57 | Nûh sûresinin içerik ve üslup açısından muhasara sonrasında indirilen ilk sûre olabileceğini söyler ve altıncı döneme yerleştirir. | adiyla-aktarim kök=kendi farkli-gorus bolum-okundu | Asıl söz: Câbirî, Fehmu'l-Kur'ân
+  - T-yayin-0064 [tarih] erdogan-nuh s. 56 | Mevdûdî, sûreyi Allah Resulüne karşı yapılan muhalefetin şiddetlendiği zamana denk gelen Mekkî sûrelerin ilk dönemine yerleştirmiştir. | adiyla-aktarim kök=kendi farkli-gorus bolum-okundu | Asıl söz: Mevdûdî, Tefhîmü'l-Kur'ân, Nûh girişi. Aynı sure için iki uç tarih: Mevdûdî ilk dönem, Câbirî altıncı dönem
+  - T-yayin-0065 [yenilik] erdogan-nuh s. 57 | bu dua ayetlerin akışına bakılırsa Hz. Nûh’un sözü değil, Rabbani bir açıklamadır. | adiyla-aktarim kök=kendi farkli-gorus bolum-okundu | Asıl söz: Derveze, et-Tefsîrü'l-hadîs, Nûh 26-28
