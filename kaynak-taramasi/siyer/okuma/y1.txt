@@ -1,0 +1,174 @@
+@sutanne
+ibnishak|İbn İshak|Halîme'nin kıtlık yılında süt çocuğu aramak için Mekke'ye gelişini kendi ağzından anlatır.|Haber zincirinde adı verilmeyen bir aktarıcı var.
+ibnsad||Halîme'nin çocuğu alıp kocasıyla yola çıktığını anlatır.|
+maarif||Çocuğun Sa'doğulları'nda beş yıl kaldığını söyler, süt kardeşlerinin adlarını verir.|Süreyi beş yıl olarak verir.
+mesudi!||Doğumun ilk yılında Halîme'ye verildiğini yazar.|
+ebunuaymm||Halîme'yi sahabi sayar ve kıtlık anlatısını onun maddesinde aktarır.|
+@suriye
+ibnishak|İbn İshak|Ayrılmak istemeyince Ebû Tâlib onu yanına aldı, kervan Busrâ'da rahip Bahîrâ ile karşılaştı.|
+ibnsad||Yolculukta on iki yaşında olduğunu söyler.|Yaş verir: 12.
+belazuri||Ebû Tâlib'in önce onu götürmek istemediğini, ağlayınca aldığını yazar.|
+bed||Bahîrâ'nın kervanı yemeğe çağırdığını, onun ise eşyanın başında bırakıldığını anlatır.|
+ebunuaym|İbn Abbas|Amca ve halaların “böyle bir çocuk salgınlı yerlere götürülmez” diye karşı çıktığını ekler.|Aile itirazı öteki anlatılarda yok.
+kivam||Bahîrâ'nın kutsal kitapları okuduğunu ve kervanı uzaktan tanıdığını anlatır.|
+imta||Yolculuğu Fil'in on üçüncü yılı, rebîülevvelin onuna koyar.|Gün ve ay veren geç bir kaynak.
+@ficar
+ibnhisam|İbn İshak|O sırada yirmi yaşında olduğunu, savaşa Kinâne ile Kays'ın yasak ayları çiğnemesi yüzünden bu adın verildiğini söyler.|Yaş 20.
+ibnsad|Vâkıdî|Savaşın Utbe b. Rebîa'nın barış çağrısıyla bittiğini anlatır, onun “amcalarımla katıldım” sözünü aktarır.|
+munemmak!||Savaşı Fil'den yirmi yıl sonraya koyar.|Yaş 20.
+yakubi||İki sözü yan yana verir: “Çocukken amcam Ebû Tâlib'le bulundum” ve yirmi yaşında katıldığı.|Tek bir yaşta karar kılmaz.
+fakihi|İbn İshak|Son Ficâr'ı Fil'den yirmi yıl sonraya koyar.|
+kamil||Savaşı Fil'den yirmi yıl, Abdülmuttalib'in ölümünden on iki yıl sonraya koyar.|
+@hilf
+ibnhisam|İbn İshak|“Abdullah b. Cüd'ân'ın evinde öyle bir sözleşmede bulundum ki kızıl develere değişmem” sözünü aktarır.|
+ibnsad|Vâkıdî|Sözleşmeyi Ficâr dönüşüne, zilkade ayına koyar ve yaşını yirmi olarak verir.|Ay veren haber bu.
+munemmak||Adın nereden geldiğine dair farklı açıklamaları sıralar.|
+ezraki||Sözleşmenin yapıldığı evin Mekke'deki yerini tarif eder.|
+belazuri||Sözleşmeyi hazırlayan alacak kavgalarını anlatır, adın kökeni için birkaç görüş verir.|
+muhabber||Katılan kolları sayar: Hâşim, Muttalib, Zühre ve Teym.|Hâris b. Fihr'in katıldığında birlik olmadığını yazar.
+@kasim
+ibnsad|İbn Abbas|Çocukları sırayla sayar, ilk doğan ve ilk ölenin Kāsım olduğunu söyler.|
+bed|Katâde|Kāsım'ın yürüyecek yaşa gelip öldüğünü söyler.|Kāsım'ı İslam döneminde doğmuş sayan sözü de aktarır.
+bidaye||Kāsım'ın yürüyene kadar yaşadığını aktarır.|
+mevahib||Çocukların sayısındaki ayrılığı toplar, üç oğul görüşünü doğru bulur.|Tayyib ile Tâhir'in ayrı çocuklar olup olmadığı tartışmalı.
+@aliyanina
+ibnhisam|İbn İshak|Kıtlık yılında Ebû Tâlib'in yükünü hafifletmek için Ali'yi kendisinin, Ca'fer'i Abbas'ın aldığını anlatır.|Haber Mücâhid'e dayanır.
+bed|İbn İshak|Aynı kıtlık haberini kısaltarak verir, Akīl ile Tâlib'in babalarında kaldığını ekler.|
+@hira
+ibnhisam|İbn İshak|Her yıl bir ay Hira'da kaldığını, bunun Kureyş'in eski âdeti olduğunu söyler.|
+fakihi|İbn İshak|Orada gelen yoksulları doyurduğunu, dönüşte önce Kâbe'yi tavaf ettiğini yazar.|
+belazuri|Vâkıdî|Cebrâil'in cumartesi ve pazar geceleri göründüğünü, vahyi pazartesi getirdiğini yazar.|Günü 17 ramazan olarak verir.
+fusul||Bu inzivayı o çağın ibadet edenlerinin yaptığı bir şey olarak anlatır.|
+@hanifler
+ibnhisam|İbn İshak|Kureyş'in bir put bayramında dört kişinin ayrılıp İbrâhim'in dinini aramaya karar verdiğini anlatır.|
+munemmak!||Dört kişiyi soylarıyla sayar: Osman b. Huveyris, Varaka, Zeyd b. Amr ve Ubeydullah b. Cahş.|
+zehebi|İbn İshak|Aynı dört kişinin put başındaki kurban töreninde bulunduğunu yazar.|
+hasais|Urve|Bu kişilerin bir gece putu yüzüstü devrilmiş bulduklarını anlatır.|Mucize yönü ağır basan ayrı bir anlatı.
+mevahib!||Varaka ile Osman'ı Hristiyanlığa geçenler, Zeyd'i hiçbir dine girmeyenler arasında sayar.|
+@vahiy
+ibnishak|İbn İshak|Meleğin uykudayken geldiğini ve “Oku” dediğini anlatır.|İlk karşılaşma uykuda.
+ibnhisam!|İbn İshak|Meleğin uykuda, içinde yazı olan ipek bir örtüyle geldiğini anlatır.|Yazılı örtü ayrıntısı.
+abdurrezzak|Âişe, Urve, Zührî|Meleğin Hira'da geldiğini, üç kez sıkıp “Oku” dediğini, onun “Ben okuma bilmem” yanıtını anlatır.|İlk karşılaşma uyanıkken.
+mesudi!||Meleğin cumartesi ve pazar geceleri geldiğini, elçiliği pazartesi Hira'da bildirdiğini yazar.|
+muktefa!||Meleğin örtü içinde bir yazı getirdiğini, sonra ona abdesti öğrettiğini yazar.|Abdest ayrıntısını ilk vahye bağlar.
+@ilkler
+belazuri|Vâkıdî|İlk inananın Hatice olduğunda birlik bulunduğunu, ardından Ali, Ebû Bekir ve Zeyd arasında ayrılık olduğunu söyler.|
+yakubi||İlk Müslümanları sırayla sayar, Amr b. Abese'nin gelişini anlatır.|
+bed|İbn Abbas|Hatice, Ali ve Zeyd için ayrı ayrı “ilk” diyen haberleri sıralar.|
+nuveyri|İbn İshak|İbn İshak'ın sırasını verir: Ali, Zeyd, Ebû Bekir.|
+imta||Ali'nin önce inandığını ama gizlediğini, Ebû Bekir'in ilk açıklayan olduğunu aktarır.|İki görüşü birleştirir.
+ibnhibbans!||Sırayı Hatice, Ali, Ebû Bekir olarak verir ve haberlerin çelişmediğini söyler.|
+@ebuzer
+ibnsad||Ebû Zer'in Müslüman olup kardeşi Üneys'e döndüğünü, onun da inandığını anlatır.|
+ibnebuseybe|Abdullah b. Sâmit|Ebû Zer'in kardeşi ve annesiyle Gıfâr'dan ayrılıp Mekke'ye gelişini kendi ağzından verir.|
+@gece
+abdurrezzak|Âişe|Gece namazının Müzzemmil'in başıyla zorunlu olduğunu, bir yıl sonra hafifletildiğini anlatır.|Süre bir yıl.
+ibnebuseybe|İbn Abbas|Surenin başı ile sonu arasında bir yıl olduğunu söyler.|
+harkusi||Ayakları şişene kadar on yıl gece namazı kıldığını, bunun üzerine Tâhâ'nın başının indiğini yazar.|Süreyi on yıl verir.
+mevahib||Âişe'nin bir yıl haberini İbn Abbas'ın haberiyle destekler, sonra gelen hafifletmeyi anlatır.|
+@ezber
+ibnsad|İbn Abbas|Vahiy gelirken unutmamak için dudaklarını oynattığını, Kıyâme 16-19'un bunun üzerine indiğini anlatır.|
+menakib|İbn Abbas|Aynı haberi İbn Abbas'tan verir.|
+sami|İbn Abbas|Dilini ve dudaklarını vahye olan sevgisinden oynattığını ekler.|Nedeni unutma korkusu değil sevgi sayar.
+@erkam
+ibnsad|Vâkıdî|İslam'ın başında insanları burada çağırdığını, Ömer'in de burada Müslüman olduğunu anlatır.|
+ezraki||Evin Safâ yanındaki yerini tarif eder.|
+fakihi||Evi Safâ'daki komşu evlerle birlikte tarif eder.|
+belazuri||Ammâr ile Suheyb'in bu evin kapısında karşılaşıp birlikte Müslüman olduğunu anlatır.|
+bed!||Ömer'in bu eve gelip kapıyı çaldığını, içeridekilerin korktuğunu anlatır.|
+sami||Evin sonradan Hayzürân'ın evi diye bilindiğini yazar.|
+@velid
+ibnishak|İbn İshak|Velîd'in “En yakın söz, büyücü demenizdir” dediğini aktarır.|
+beyhaki|İkrime|Velîd'in Kur'an'ı övdüğünü, kavmi zorlayınca “Bu aktarılan bir büyü” dediğini ve ayetlerin onun için indiğini anlatır.|
+@yakinlar
+ibnishak|İbn İshak|Ali'ye kırk kişilik yemek hazırlatıp Abdülmuttaliboğulları'nı topladığını anlatır.|
+taberit|İbn İshak|Bu işten sıkıntı duyup beklediğini, Cebrâil'in uyardığını Ali'nin ağzından verir.|
+irsad||Yemeğin Ebû Tâlib'in evinde verildiğini söyler.|Yer Ebû Tâlib'in evi.
+@leheb
+ibnsad|İbn Abbas|Safâ'da “Dağın ardında atlılar var desem inanır mısınız?” diye sorduğunu, ardından uyardığını anlatır.|
+beyhaki|İbn Abbas|Ebû Leheb'in “Yazık sana, bizi bunun için mi topladın?” dediğini aktarır.|
+sami|İbn Abbas|Gelemeyenlerin yerine birini gönderdiğini ekler.|
+@kizlar
+neseb||Rukıyye ile Ümmü Külsûm'ün Ebû Leheb'in oğullarıyla nikâhlı olduğunu, Tebbet inince ayrıldıklarını yazar.|
+bed||Boşanmayı Kureyş'in “İstediğiniz kızı verelim” önerisine bağlar.|Nedeni sure değil Kureyş'in baskısı.
+beyhaki|Katâde|Ebû Leheb'in oğullarına “Boşamazsanız yüzünüze bakmam” dediğini aktarır.|
+ebunuaymm||Ayrılığın evlilik gerçekleşmeden olduğunu belirtir.|
+mesudi!||Boşanmayı uzun bir habere bağlar ama anlatmaz.|
+@acikdavet
+taberit|İbn İshak, Vâkıdî|Üç yıl gizli çağrıdan sonra Hicr 94 ile açık çağrının buyrulduğunu söyler.|
+bed||Gizli çağrıyı Erkam'ın evinden önceki döneme koyar, yaklaşık otuz kişiden sonra açığa çıktığını yazar.|
+muntazam|Vâkıdî|Üç yılı ve açık çağrı buyruğunu İbn Sa'd yoluyla aktarır.|
+zad||Üç yıl gizli çağrıdan sonra Hicr 94'ün indiğini söyler.|
+@alay
+ibnishak|İbn İshak|Kureyş'in büyücü, kâhin, şair ve deli demesini Nadr'ın tek tek çürüttüğünü aktarır.|
+belazuri||Velîd'in hac öncesi “Birbirinizi yalanlamayın” dediğini ve sözleri tarttığını anlatır.|
+menakib|İbn Abbas|Sözleri kişilere dağıtır: Ebû Cehil deli, Ebû Leheb şair, Ukbe kâhin, Velîd büyücü der.|Kimin ne dediğini adla verir.
+@alaycilar
+ibnishak|Urve|Alaycıların önde gelenlerini Urve'den sayar.|
+ibnhisam|İbn İshak, Urve|Alaycıları kabilelerine göre sıralar.|
+ibnabdilber|İbn Abbas, İkrime|Adları sayar, Cebrâil'in her birinin sonunu gösterdiğini anlatır.|
+ibnhazm!||Kureyş'in azılı karşıtlarını kabile kabile sayar, listesi daha uzundur.|
+mevahib||Beş kişi sayar: Velîd, Âs, Hâris b. Kays, Esved b. Abdüyegūs, Esved b. Muttalib.|Sayı ve adlar listeden listeye değişir.
+@ahnes2
+isabe|Süddî|Ahnes'in Müslüman göründüğünü, dönerken ekin yakıp eşek öldürdüğünü, ayetin bunun için indiğini aktarır.|
+halebi!||Aynı haberin yanında İbn Atıyye'nin “Ahnes'in Müslüman olduğu hiç kesinleşmedi” itirazını verir.|Olayın temeline itiraz var.
+@gizlisoz
+fakihi|İbn Mes'ûd|Kâbe yanında üç kişinin “Allah dediğimizi duyar mı?” diye konuştuğunu, Fussilet 22'nin indiğini anlatır.|
+@tekasur
+munemmak|Kelbî|İki Kureyş kolunun ölülerini saydığını, surenin bunun için indiğini aktarır.|İbn Harrebûz'a göre bu övünme vahiyden önceydi.
+@ebter
+ibnishak||Sözü oğlu Kāsım'ın ölümüne bağlar.|
+ibnhisam|İbn İshak|Âs b. Vâil'in “Bırakın onu, soyu kesik biri” dediğini aktarır.|
+ibnsad|İbn Abbas, Kelbî|Sözü Kāsım'dan sonra Abdullah'ın ölümüne bağlar, söyleyeni Âs b. Vâil sayar.|Ölen çocuk Abdullah.
+maarif||Âs b. Vâil'i alaycılardan sayar ve ayetin onun için indiğini yazar.|
+@namaz
+ibnishak||Ebû Cehil'in secdede boynuna bastığını ve Alak'ın son bölümünün onun için indiğini söyler.|Bastığını söyler.
+beyhaki|Ebû Hüreyre|Ebû Cehil'in boynuna basmaya gidip geri kaçtığını anlatır.|Yaklaşamadığını söyler.
+ebunuaym!|Ebû Hüreyre|Kaçma nedenini arada ateşten bir hendek ve kanatlı melekler görmesi olarak aktarır.|
+cunainfi||Aynı haberi hendek ayrıntısıyla verir.|
+menakib|Ebû Hüreyre|Aynı haberi verir.|
+@kemik
+ibnhisam|İbn İshak|Übey b. Halef'in çürük kemiği ufalayıp yüzüne doğru üflediğini anlatır.|
+belazuri!||Kemiği getirenin Nadr b. Hâris olduğunu söyler, Übey diyen görüşü de ekler.|Kişi farklı: Nadr.
+ebunuaym||Kemiği getirenin Übey olduğunu ve Yâsîn 79'un yanıt olarak indiğini söyler.|
+menakib||Übey'in sorusunu ve ayeti aynı biçimde aktarır.|
+@irasi
+ibnishak|İbn İshak|İrâşlı adamın alacağı için Ebû Cehil'in kapısına gidişini ve parayı aldığını anlatır.|
+belazuri|Vâkıdî|Benzer bir işi başka bir adamla ilgili olarak anlatır.|Vâkıdî'nin anlatımında ayrı bir Hüzeylî de var.
+seyyidunnas||Ebû Cehil'in kapıyı yüzü solmuş açtığını yazar.|
+@iskembe
+ibnebuseybe|İbn Mes'ûd|Fâtıma'nın işkembeyi kaldırdığını, onun üç kez “Allahım, Kureyş'i sana bırakıyorum” dediğini aktarır.|
+belazuri||İşi yapanın Ukbe b. Ebû Muayt olduğunu söyler.|
+ibnabdilber!||Bedir'de Ukbe'ye bu olayı hatırlattığını aktarır.|
+ilam|İbn Mes'ûd|Yalnız o gün onlara beddua ettiğini söyler.|
+muntazam|İbn Mes'ûd|Secdede kaldığını, Fâtıma'nın gelip temizlediğini anlatır.|
+@boguldu
+ibnishak|İbn İshak|Ebû Bekir'in ağlayarak araya girdiğini ve “Rabbim Allah'tır dediği için mi?” dediğini anlatır.|
+ibnebuseybe|Amr b. Âs|Ukbe'nin elbisesini boynuna dolayıp dizleri üstüne düşürdüğünü, öldü sandıklarını anlatır.|
+beyhaki|Urve|Ukbe'nin elbiseyi boynuna dolayıp sıktığını, Ebû Bekir'in ittiğini aktarır.|
+mevahib||Saçının sakalının çekildiğini de ekler.|
+@ukbe
+abdurrezzak|İbn Abbas, Zührî|Ukbe'nin arkadaşının isteğiyle yüzüne tükürmeye gittiğini ama başaramadığını söyler.|Tükürmedi.
+ibnhisam|İbn İshak|Übey'in Ukbe'yi “Onunla oturursan seninle konuşmam” diye zorladığını, onun da istenen şeyi yaptığını anlatır.|Yaptığını söyler.
+belazuri||Ukbe'nin onu yemeğe çağırdığını, sonra tükürdüğünü ve tükürüğün kendi yüzüne döndüğünü yazar.|
+ebunuaym|İbn Abbas|Ukbe'nin konuğu yesin diye tanıklık sözünü söylediğini, Übey'in bunu kınadığını anlatır.|
+@habbab
+ibnhisam|İbn İshak|Habbâb'ın yaptığı kılıçların parasını istediğini, Âs'ın “Cennette öderim” diye alay ettiğini anlatır.|
+ibnsad|Habbâb|Habbâb'ın kendi ağzından “Demirciydim, Âs'ta alacağım vardı” diye anlatır.|
+@sadanne
+ibnsad|Vâkıdî|Annesinin, Sa'd'ın kardeşi Âmir Müslüman olunca açlık yemini ettiğini anlatır.|Yemin Sa'd için değil Âmir için.
+belazuri!|Sa'd b. Ebû Vakkās|Annesinin Sa'd'a “Sen inkâr edene kadar yemem” dediğini oğlu Mus'ab yoluyla aktarır.|
+sami||Sa'd'ın “Yüz canın olsa dinimden dönmem” dediğini ve ayetin indiğini yazar.|
+halebi||Annesinin bir gün bir gece yemediğini, Sa'd'ın yine dönmediğini anlatır.|
+@ummi
+ibnishak||İbn Ümmü Mektûm “Bana Kur'an öğret” deyince yüz çevirdiğini, o sırada Utbe'yle konuştuğunu söyler.|Konuştuğu kişi Utbe.
+ibnhisam|İbn İshak|Bir Kureyş önderinin Müslüman olmasını umduğu sırada sözünün kesilmesine sıkıldığını anlatır.|
+ibnsad||Utbe ve arkadaşlarıyla konuşurken yüz çevirdiğini, Abese'nin indiğini yazar.|
+belazuri||Konuştuğu kişi için Utbe, Velîd ve Ümeyye b. Halef diyen haberleri sıralar.|Kişi konusunda üç görüş.
+@yoksul
+ibnebuseybe|Habbâb|Akra' b. Hâbis ile Uyeyne'nin yoksulların uzaklaştırılmasını istediğini, En'âm 52'nin indiğini anlatır.|İsteyenler Medine döneminde gelen önderler, bu yüzden Mekke tarihiyle uyuşmaz.
+belazuri|Urve|Kureyş'in “Allah bunları mı seçti?” diye alay ettiğini, En'âm 53-54'ün bunun için indiğini anlatır.|
+@ahnes
+ibnishak|İbn İshak|Ahnes sorunca Ebû Cehil'in bunu Abdümenâfoğulları'yla şeref yarışına bağladığını aktarır.|
+@utbe
+beyhaki|Câbir|Utbe'nin dönüp “Bu ne büyü ne şiir ne kehanet” dediğini ve Fussilet'in başını dinlediğini aktarır.|

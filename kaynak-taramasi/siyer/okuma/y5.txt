@@ -1,0 +1,182 @@
+@fil
+ibnhisam|İbn İshak|Ebû Rigāl'in yol gösterirken Muğammes'te öldüğünü, Ebrehe'nin öncüsünün Abdülmuttalib'in iki yüz devesini aldığını anlatır.|
+ibnhibbans||Develerin Arafat yakınındaki Erâk'ta otladığını, Ebrehe'nin elçisinin “Savaşmaya değil, bu evi yıkmaya geldim” dediğini yazar.|
+sifa||Fil sayısı için bin diyenler ve bir diyenler olduğunu, kuşların renginde de üç ayrı söz bulunduğunu yazar.|Fil sayısı ve kuşlar tartışmalı.
+@dogum
+ibnsad||Rebîülevvel'in onunu verir, Ebû Ma'şer'in “ikisi” dediğini ekler. Fil olayını elli beş gün önceye koyar.|Gün: 10 ya da 2 Rebîülevvel.
+muhabber||İkisi ile sekizi arasında kalır.|Gün: 2 ya da 8 Rebîülevvel.
+taberit|İbn İshak|Fil yılında, Rebîülevvel'in on ikisinde, pazartesi günü.|Gün: 12 Rebîülevvel.
+yakubi||Fil ile doğum arasını elli gün sayar, salı diyenleri de anar.|Gün: 2 ya da 8. Hafta günü de tartışmalı.
+imta||2, 3, 8, 10 ve 12 Rebîülevvel diyenleri sıralar, Zübeyr b. Bekkâr'ın 12 Ramazan sözünü yalnız kalmış sayar.|Beş ayrı gün, bir de Ramazan.
+@gogus
+ibnsad||Çocuk dört yaşındaydı. İki melek karnını açtı, siyah bir pıhtı attı, altın leğende kar suyuyla yıkadı.|Yaş: 4.
+mesudi||Doğumun dördüncü yılına koyar, beşinci yılda annesine verildiğini yazar.|Yaş: 4.
+beyhaki|Enes|Zemzemle yıkandığını, çocukların “Muhammed öldürüldü” diye koştuğunu aktarır.|Su kar değil zemzemdir.
+bidaye|Enes|Bu olayı Müslim'in sahih kitabından verir, uzun rivayetleri de yanına koyar.|
+@oksuz
+ibnishak|İbn İshak|Annesinin onu Medine'deki dayılarına götürdüğünü, dönüşte Ebvâ'da öldüğünü yazar. Çocuk altı yaşındaydı.|Yaş: 6.
+belazuri||Yolculuğun nedenini kocasının mezarını ziyaret sayar, Abdülmuttalib'in de onlarla olduğunu söyler.|Neden: mezar ziyareti. Yolcular değişir.
+istiab||Altı ya da yedi yaş diyenleri verir.|Yaş: 6 ya da 7.
+imta||Altı yıl üç ay on günü doğru bulur, dört ve sekiz diyenleri de sayar.|Yaş: 4, 6 ya da 8.
+muhabber@1/9||Annesinin, kendisi sekiz yaşındayken öldüğünü yazar.|Yaş: 8.
+@ebutalib
+taberit||Abdülmuttalib'in onu Ebû Tâlib'e emanet ettiğini, çünkü Ebû Tâlib ile babası Abdullah'ın anne bir kardeş olduğunu yazar.|
+imta||Dedesi öldüğünde sekiz yaşındaydı. Ümmü Eymen de ona bakıyordu.|Yaş: 8.
+kivam||Sekiz yaşında vasiyetle Ebû Tâlib'e geçtiğini yazar.|Yaş: 8.
+@coban
+ibnsad||Mekke'de Ecyâd'da ailesinin koyunlarını güttüğünü yazar.|Sürü ailesinindir.
+beyhaki||“Mekkelilerin koyunlarını kırat karşılığında güttüm” sözünü Buhârî'den verir.|Sürü başkalarınındır, ücret alır.
+fakihi||Ammâr'ın “Ben ailemin, o ailesinin koyununu güderdik” dediğini aktarır.|Sürü ailesinindir.
+@hatice
+imta||Hatice için iki yolculuğa çıktığını, ikincisinin Fil'in yirmi beşinci yılının Zilhicce ayında başladığını yazar. Busrâ'da Rahip Nastûr'u gördüler.|Tarihi gününe kadar verir.
+usd|İbn İshak|Hatice'nin malının iki kat kazandığını, Meysere'nin rahibin sözünü anlatması üzerine evlenme isteğini kendisinin gönderdiğini yazar.|
+@zeydogul
+ibnhisam|İbn Hişâm|Zeyd'i Hakîm b. Hizâm'ın Şam'dan getirdiği köleler arasında Hatice'ye verdiğini anlatır.|Satıldığı yer Şam yolu.
+ibnsad||Annesiyle akraba ziyaretindeyken kaçırıldığını, Ukâz panayırında dört yüz dirheme satıldığını yazar.|Satıldığı yer Ukâz.
+ebunuaymm||Peygamber'in onu Bathâ'da satılırken görüp Hatice'ye söylediğini yazar, Hakîm rivayetini de ekler.|Satıldığı yer Mekke.
+ilam||Evlatlığının “Onları babalarının adıyla çağırın” ayetine kadar sürdüğünü yazar.|
+@kabe
+ibnishak||Kapıdan ilk girenin hakem olmasına karar verdiler. Taşı yaygıya koydu, her kabile bir ucundan tuttu, yerine kendisi yerleştirdi.|
+ibnsad||İlk girişin Benî Şeybe kapısından olduğunu, kendi ridasını yaydığını yazar.|Örtü kendi ridasıdır.
+belazuri|Vâkıdî|Örtünün Velîd b. Mugīre'nin olduğunu ya da Şam işi beyaz bir kumaş olduğunu söyleyenleri aktarır. Hakem önerisini Ebû Huzeyfe b. Mugīre'ye verir.|Örtünün sahibi ve öneriyi yapan değişir.
+@hums
+ezraki||Kureyş'in Harem dışı saydığı için Arafat'a çıkmadığını, Nemire yönünde durup Müzdelife'ye döndüğünü, bunun öteki yasaklarını da anlatır.|En geniş anlatım.
+ibnishak|Âişe|“İnsanların döndüğü yerden dönün” ayetinin bunun üzerine geldiğini yazar.|
+halebi||Peygamber'in vahiyden önce de Arafat'ta durduğunu, bunda Kureyş'ten ayrıldığını yazar.|
+@varaka
+ibnishak||Varaka'ya Hatice tek başına gider ve haberi Peygamber'e getirir.|Hatice yalnız gider.
+abdurrezzak||Hatice Peygamber'i yanında götürür. Varaka yaşlı ve kördür, İncil'den Arapça yazar.|İkisi birlikte gider.
+usd|Âişe|Varaka'nın İbranice yazdığını aktarır.|Yazı dili İbranice.
+isabe||Varaka'nın Müslüman sayılıp sayılmayacağını tartışır, bu konuda gelen İbn Abbas haberini zayıf bulur.|
+fusul||Varaka'yı ilk inananlar arasında sayar, rüyada beyaz giysiler içinde görüldüğünü ekler.|Varaka'yı mümin sayar.
+@fetret
+taberit|Zührî|Dağ başlarına çıktığını, Cebrâil'in her seferinde “Sen Allah'ın elçisisin” dediğini, sonra Müddessir'in geldiğini anlatır.|
+suheyli||Dağ başına çıkma haberinin isnadının kopuk olduğunu, Câbir'in rivayetinin ise sağlam olduğunu belirtir.|İki parçayı ayırır.
+fusul||Aranın iki yıl ya da daha uzun sürdüğü sözünü aktarır.|Süre: 2 yıldan çok.
+imta||İki yıl, iki buçuk yıl, kırk gün, on beş gün ve üç gün diyenleri sıralar.|Süre üç gün ile iki buçuk yıl arasında değişir.
+@duha
+ibnhisam|İbn İshak|Aranın Peygamber'i üzdüğünü, Duhâ suresinin bunu giderdiğini yazar. Sözü birine yüklemez.|
+ibnebuseybe|Urve|Sözü Hatice'nin, kaygısından söylediğini aktarır.|Söyleyen Hatice.
+belazuri||Alak'ın ardından vahiy gecikince sözü Kureyş'in söylediğini yazar.|Söyleyen Kureyş.
+halebi||Sözü Ebû Leheb'in eşine verir. Gecikmeyi mağara gençleri sorusuna bağlar ve on beş, üç ya da dört gün sayar.|Söyleyen Ümmü Cemîl. Gecikmenin nedeni ve süresi de değişir.
+@sihab
+ibnhisam||Peygamberliğe yakın cinlerin gökten haber dinlemesinin engellendiğini, bunu yeni bir olaya yorduklarını yazar.|Zaman: vahyin başı.
+sami||Cinlerin Tâif dönüşünde geldiği sözünü tartışır, bunun ilk geliş olmadığını söyler.|Cin suresinin tarihi için ayrı bir not.
+@iskence
+ibnhisam|İbn İshak|Bilâl'in Ümeyye b. Halef'in elinde kızgın kumda taş altında tutulduğunu yazar. Bedir'de Ümeyye'yi görünce bunu hatırlatır.|
+belazuri||Boynuna ip takılıp çocuklara çektirildiğini, Ebû Bekir'in Ümeyye'yi uyardığını ekler.|
+kamil||Varaka'nın oradan geçip Bilâl'e “Bir, bir” diye karşılık verdiğini yazar.|Varaka'nın o yıllarda yaşadığını varsayar.
+@ammar
+ibnsad||Sümeyye'nin Ebû Cehil'in mızrağıyla öldüğünü ve İslam'ın ilk şehidi olduğunu yazar.|
+belazuri|Kelbî|Ailede dört kişi sayar. Babası Yâsir işkencede öldü.|Yâsir de ölür.
+maarif||Sümeyye'nin Yâsir'den sonra Ezrak adlı bir Rum köleyle evlendiğini yazar.|Yâsir'in işkencede öldüğü haberiyle uyuşmaz.
+istiab||“Sabredin ey Yâsir ailesi” sözünün yanına bir dua rivayeti koyar.|
+@bilal
+ibnhisam|İbn İshak|Ebû Bekir'in Bilâl'i kendi kölesiyle değiştirdiğini, hicretten önce yedi kişiyi azat ettiğini yazar.|Karşılık: bir köle.
+ibnabdilber||Bilâl'in annesi Hamâme'yi de aldığını ekler. Babası Ebû Kuhâfe'nin sözünü ve Leyl suresinin sonunu bu olaya bağlar.|Annesi de listede.
+maarif||Yedi kişilik listeyi adlarıyla verir.|
+belazuri||Zinnîre'nin efendisinin kim olduğunun tartışıldığını yazar.|
+@gizlidinle
+ibnhisam|Zührî|Ebû Süfyân, Ebû Cehil ve Ahnes'in birbirinden habersiz gece dinlemeye geldiğini, yolda karşılaşıp birbirini kınadığını anlatır.|Taranan eserlerin hepsinde anlatım buradan gelir.
+@habes1
+bed||On bir erkek ile dört kadın gitti. Başlarında Osman b. Affân vardı. Yıl beşti.|Başkan: Osman b. Affân.
+nuveyri|Vâkıdî|Gizlice Şuaybe kıyısına indiler, yarım dinara iki ticaret gemisine bindiler. Ay Recep, yıl beşti.|
+mevahib||Başkanın Osman b. Maz'ûn olduğu sözünü ve Zührî'nin “Başkanları yoktu” itirazını aktarır. Sayılar da değişir.|Başkan: Osman b. Maz'ûn ya da hiç kimse.
+@hamza
+ibnishak|İbn İshak|Ebû Cehil'in Safâ'da sövdüğünü, bunu İbn Cüd'ân'ın azatlısı bir kadının gördüğünü, avdan dönen Hamza'nın yayıyla ona vurduğunu anlatır.|
+belazuri|Vâkıdî|Sövenlerin üç kişi olduğunu söyleyen Vâkıdî'yi ekler. Haber veren kadının Safiyye'nin azatlısı Selmâ olduğu sözünü de verir.|Sövenler ve haber veren değişir.
+@omer
+ibnishak||Peygamber'in “İslam'ı Ömer ya da Ebû Cehil ile güçlendir” duasını olayın önüne koyar.|
+ibnhisam||Kılıcıyla yola çıkan Ömer'i Nuaym b. Abdullah'ın kız kardeşinin evine yönlendirdiğini, orada Tâhâ okunduğunu anlatır.|
+belazuri||Nuaym'ın bu haberi verdiğine sonradan pişman olduğunu söyler.|
+@habes2
+ibnhisam|İbn İshak|Çocuklar dışında seksen üç erkek sayar, Ammâr'ın gidip gitmediğinden emin değildir.|Sayı: 83 erkek.
+ibnsad||Seksen üç erkek, on bir Kureyşli kadın ve yedi yabancı kadın sayar. Osman'ın “Sen yanımızda değilsin” sözüne Peygamber'in yanıtını verir.|Kadınları da sayar: 18.
+nuveyri||İbn Abdülberr'in eklemeleriyle erkek sayısını doksan ikiye çıkarır.|Sayı: 92 erkek.
+@ibndugunne
+abdurrezzak||İbnü'd-Dugunne'nin Ebû Bekir'e verdiği korumayı Kureyş'in, evinde sessizce ibadet etmesi şartıyla kabul ettiğini anlatır.|
+ibnhisam|Zührî|Ebû Bekir'in Mekke'den bir iki gün uzaklaştıktan sonra Ehâbîş'in başıyla karşılaştığını yazar.|Yer: Mekke'den bir iki günlük yol.
+bed||Karşılaşmayı Berkü'l-Gımâd'a koyar.|Yer: Berkü'l-Gımâd.
+@boykot
+ibnsad||Metni Mansûr b. İkrime'nin yazdığını, belgenin Kâbe'de değil Ebû Cehil'in teyzesinde durduğu sözünü de verir. Başlangıç yedinci yılın Muharrem ayıdır.|Belgenin yeri tartışmalı.
+yakubi||Belgeye seksen mühür basıldığını, kuşatmanın üç yıl sürdüğünü yazar.|Süre: 3 yıl.
+mevahib||Yazanın Bağîz b. Âmir olduğu sözünü de verir, süreyi iki ya da üç yıl sayar.|Yazan ve süre tartışmalı.
+ebunuaym||Güveyi yalnız haksız maddeleri yer, sonra Hâşimoğulları mahalleden çıkar.|
+bed||Güvenin Allah'ın adlarını bıraktığını, haberi dokuzuncu yılda Ebû Tâlib'e verdiğini yazar.|
+@haticeolum
+ibnsad||Peygamberliğin onuncu yılı, Ramazan'ın onu, hicretten üç yıl önce, altmış beş yaşında.|Hicretten 3 yıl önce.
+belazuri|Urve|Hicretten iki yıl kadar önce diyen Urve'yi ve üç yıl diyen Vâkıdî'yi yan yana koyar. Hacûn'a gömüldüğünü ekler.|Hicretten 2 ya da 3 yıl önce.
+isabe|Âişe|Namaz farz kılınmadan, yani Mi'râc'dan önce öldüğünü aktarır. Dört ve beş yıl önce diyenleri de sayar.|Hicretten 3, 4 ya da 5 yıl önce.
+istiab||Ebû Tâlib'le arasını üç gün, yedi gün ya da bir ay beş gün sayanları verir.|Ebû Tâlib'in ölümüyle arası değişir.
+@buas
+ibnhisam||Evs'in kazandığını, iki tarafın da başkanının öldüğünü yazar. Uzun anlatmayı kitabın konusu dışında bulur.|
+kamil||Kurayza ile Nadîr'in Evs'in, Eşca' ile Cüheyne'nin Hazrec'in yanında olduğunu yazar. Abdullah b. Übeyy savaşa katılmadı.|
+semhudi||“Bu savaş yüz yirmi yıl sürdü” sözünü, bütün Evs ve Hazrec savaşları için söylenmiş sayar.|
+@isra
+belazuri||Hicretten bir yıl önce ya da on sekiz ay önce diyenleri verir. Vâkıdî yolundan Hicr'de uyurken Cebrâil'in geldiğini aktarır.|Tarih: hicretten 12 ya da 18 ay önce.
+@akabe1
+ibnhisam|İbn İshak|Ubâde b. Sâmit on iki kişi olduklarını ve savaş farz kılınmadan önce söz verdiklerini söyler.|Sayı: 12.
+muntazam||On iki kişinin adlarını sayar.|
+@akabe2
+zad||Yetmiş üç erkek ile iki kadının gecenin ilk üçte birinde geldiğini, ilk sözü Berâ b. Ma'rûr'un verdiğini, on iki temsilci seçildiğini yazar.|İlk söz veren Berâ b. Ma'rûr.
+@suheyb
+ibnhisam||Süheyb'in bütün malını bırakıp yola çıktığını anlatır. Bu metinde ayet geçmez.|Ayet anılmaz.
+ibnsebbe|Saîd b. Müseyyeb|Süheyb'in okuyla kendini savunup malının yerini söylediğini, Bakara 207'nin bunun üzerine geldiğini yazar.|Ayete bağlar.
+ibnabdilber||Süheyb'in Medine'de Hubeyb b. İsâf'ın evine indiğini ekler.|
+@ayyas
+ibnhisam|İbn İshak|Ebû Cehil ile Hâris'in annesinin yeminini söyleyip onu kandırdığını, Ömer'in uyardığını anlatır.|Yemin: taranmamak, gölgeye girmemek.
+usd|İbn İshak|Aynı anneyi Müslümanlar arasında sayanlara karşı bu olayı kanıt gösterir.|
+neseb||Peygamber'in ona adıyla dua ettiğini yazar.|
+ibnhazm||Hişâm b. Âs'ın da aynı günlerde alıkonduğunu, Ömer'in yirmi kişiyle yola çıktığını ekler.|
+@magara
+muktefa||Mağara ağzındaki örümcek ağı ile güvercin yuvasını gören izcilerin döndüğünü, üç gece kaldıklarını yazar.|
+@suraka
+belazuri||Atın bacakları kuma gömülünce güvenlik istediğini, yazının deriye yazıldığını, Sürâka'nın onu Tâif ile Cirâne arasında gösterdiğini yazar.|Yazı deride.
+bed||Yazıyı Ebû Bekir'in bir parça bez ya da kemik üzerine yazdığını aktarır.|Yazan Ebû Bekir.
+bidaye|İbn İshak|Yazıyı Âmir b. Füheyre'nin yazdığını aktarır. İbn İshak'ta Sürâka fal okuna dört kez başvurur.|Yazan Âmir b. Füheyre.
+@medine
+ilam||Kubâ'dan cuma günü çıkıp Sâlim oğullarının yanında öğle vaktine yetiştiğini yazar.|
+kamil||Bunun İslam'da ilk cuma ve ilk hutbe olduğunu, devenin iki yetimin arsasında çöktüğünü yazar.|
+fusul||Devenin önce çöktüğünü, kalkıp yürüdüğünü, sonra ilk yerine döndüğünü anlatır.|
+bed||Ebû Eyyûb'un evinde yedi ay kaldığını yazar.|Kalış: 7 ay.
+@mescit
+harkusi||Arsanın Sehl ile Süheyl adlı iki yetime ait olduğunu, bağışlamak isteseler de parasının ödendiğini yazar.|
+bidaye|Mûsâ b. Ukbe|Es'ad b. Zürâre'nin yetimlere karşılık olarak bir hurmalık verdiği sözünü, satın alma rivayetinin yanına koyar.|Ödeyen kişi tartışmalı.
+@kardeslik
+belazuri||Çiftleri adlarıyla sayar, Bedir'den sonra bu yolla mirasın bittiğini ve kardeşleştirmenin yapılmadığını yazar.|Çift adları eserden esere değişir.
+ibnhazm||Ca'fer ile Muâz'ı da sayar, Ca'fer'in o sırada Habeşistan'da olduğunu belirtir.|
+zad||İki ayrı kardeşleştirme olduğunu söyler: biri Mekke'de muhacirler arasında, öteki Medine'de Enes'in evinde.|İki kez yapıldığını savunur.
+usd|Enes|Sa'd b. Rebî'in malının yarısını önerdiğini, Abdurrahman b. Avf'ın “Bana çarşıyı gösterin” dediğini aktarır.|
+@humma
+ibnhibbans|Âişe|Ebû Bekir, Âmir b. Füheyre ve Bilâl'in hastalıkta söylediği dizeleri verir.|
+vefa|Âişe|Peygamber'in “Bize Medine'yi sevdir, sıtmasını Cuhfe'ye taşı” duasını verir.|
+@ezan
+ibnhisam|İbn İshak|Önce boru sonra çan düşünüldüğünü, ezanı Abdullah b. Zeyd'in rüyada gördüğünü anlatır.|
+ibnsad|Zührî|Aynı gece Ömer'in de gördüğünü, ama ensarlının ondan önce haber verdiğini yazar.|İki rüya.
+belazuri||Peygamber'in Ömer'e “Vahiy senden önce davrandı” dediğini aktarır.|Kaynak rüya değil vahiydir.
+mevahib||Cebrâil'in ezanı sekiz gün önce getirdiği sözünü de verir, Ömer rivayetini daha sağlam bulur.|
+@nebtel
+ibnhisam|İbn İshak|Nebtel b. Hâris'in Peygamber'i dinleyip söylediklerini münafıklara taşıdığını yazar.|
+halebi||Cebrâil'in gelip onu görünüşüyle tarif ettiğini ekler.|
+@finhas
+ibnhisam|İbn İshak|Ebû Bekir'in Yahudilerin okul evine girip bilginleri Finhâs'la tartıştığını anlatır.|
+seyyidunnas||Ebû Bekir'in ona vurduğunu, Finhâs'ın sözünü inkâr ettiğini ve ikisi için iki ayrı ayet geldiğini yazar.|
+@ebva
+ibnhisam|İbn İshak|Amacı Kureyş ve Damre oğulları sayar. Hicretten on iki ay sonra, Safer ayında.|
+ibnsad||Kureyş kervanının arandığını, yalnız muhacirlerin katıldığını yazar ve Damre ile yapılan antlaşmanın maddelerini verir.|Amaç: kervan.
+halife|İbn İshak|Çıkışı ikinci yılın 12 Safer gününe koyar, dönüşü Rebîülevvel başı sayar.|Gün verir.
+@buvat
+halife|İbn İshak|Buvât Rebîülâhir'de, Uşeyre Cemâziyelevvel'de, Safevân ise Kürz'ün baskınından sonra oldu.|Sıra: Buvât, Uşeyre, Safevân.
+muntazam||Kürz'ün takibini Uşeyre'den önce anlatır.|Sıra: Buvât, Safevân, Uşeyre.
+menakib||Uşeyre'yi Rebîülâhir'e koyar.|Uşeyre'nin ayı değişir.
+@nahlebatn
+taberit|Süddî|Yedi kişiydiler. Mektup Melel vadisinde açıldı.|Sayı: 7.
+muntazam||On iki muhacir sayar. Hicretten on yedi ay sonra, Recep ayında.|Sayı: 12.
+ilam||Mektupta savaş değil haber toplama buyruğu olduğunu yazar.|
+istiab|İbn Abbas|Vâkıd b. Abdullah'ın öldürdüğü Amr b. Hadramî'yi, Müslümanların öldürdüğü ilk müşrik sayar.|Günü Recep'in ilki.
+@kible
+halife|Enes|Dokuz ya da on ay sonra diyen Enes'i, on altı diyen İbn Abbas'ı, on yedi diyen İbn İshak'ı ve iki yıl diyen Hasan'ı alt alta verir.|Süre 9 ay ile 2 yıl arasında değişir.
+belazuri||İkinci yılın 15 Şaban salı günü, öğle namazında, Berâ b. Ma'rûr'un evinde.|Gün: 15 Şaban.
+ibnhibbans||15 Şaban salı. Medine'de on yedi ay üç gün Kudüs'e dönüldüğünü hesaplar.|Gün: 15 Şaban.
+muntazam|Vâkıdî|15 Recep pazartesi, on yedinci ayın başı. Namazın içinde dönülen yer İki Kıbleli Mescit'tir.|Gün: 15 Recep.
+bidaye|İbn Abbas|Mekke'de Kâbe'yi araya alarak Kudüs'e dönüldüğünü, Medine'de bunun mümkün olmadığını açıklar.|

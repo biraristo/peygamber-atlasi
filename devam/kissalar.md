@@ -48,6 +48,10 @@ Hepsi `taniklar.veri.csv` içinde, alıntısıyla. "Döngüsel" sözü, tarihi y
 - **Mûsâ:** 7:163-171'i Medenî sayar. Mâide'nin Yahudilerle ilgili bölümlerini Hendek'ten önceye koyar. Hadîd 16'yı fetihten sonraya koyar, bu İbn Mes'ûd'un verdiği erken tarihle çelişir. Kehf 60-82'nin bağını zayıf bulur. Mûsâ'nın çokluğunu Hicaz'daki Yahudi topluluklarıyla açıklar.
 - Sure sırası kısmen içeriğe dayanır. Bu yüzden sıralaması bağımsız tarih kanıtı sayılmamalıdır.
 
+## 3.2 aktarım düzeltmeleri
+
+T-kissa-0424, T-kissa-0425 ve T-okuma-0266 için hem CSV hem 02-kissa.txt ve 04-okuma.txt içindeki kaynak işaretleri düzeltildi. Eksik ham metinler yüzünden eski kayit.py yeniden çalıştırılmadı. Eşleşme ve sınırlar [yöntem notunda](../sistem/yontem/inceleme.md).
+
 ## Sıradaki adım
 
 Son denetim 26 Aralık, 0 hata: yöntem kolu yeni Nûh tanıkları ekledikçe `kayit.py` yeniden çalıştırılmalı, yoksa "bulunamadı" satırları hata verir.

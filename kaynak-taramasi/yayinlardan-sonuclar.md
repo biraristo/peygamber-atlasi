@@ -55,6 +55,8 @@ Bu soru yeni değil. Klasik müfessirler ve modern araştırmacılar yüzyıllar
 
 ### Îsâ ve Meryem
 
+Zellentin’in karşılaştırmasında Zuhruf 63-65 ile Âl-i İmrân 49 ve Mâide 110 arasındaki fark, belirtilen mucizelerin ayrıntısıdır. Yazar Meryem 29-33’teki beşikte konuşmayı da mucize olarak ele alır (s. 40). [İki görüşün veriyle karşılaştırması](../devam/karsilastirma-01.md).
+
 | | Ne diyorlar? | Neye dayanıyorlar? |
 |---|---|---|
 | **Zuhruf 57-65** | Kureyş, Îsâ'yı kendi tanrılarıyla karşılaştırdı. Ayetler onlara cevaptır (Taberî, Mâverdî; Zellentin, s. 23) | Ayetin kendisi itirazı aktarır. Klasik ile modern birleşir |

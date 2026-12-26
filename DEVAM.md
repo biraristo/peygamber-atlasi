@@ -1,6 +1,24 @@
 # Devam notu
 
-26 Aralık 2026. Çalışma önceki Claude hesabında haftalık kota dolduğu için burada bırakıldı. O hesaptaki sohbetler bu depodan görünmez; bilinmesi gereken her şey bu dosyada ve `devam/` klasöründedir. Kota dolana kadar iş kolları çalışmayı sürdürdü. Bu dosya ile `devam/` altındaki bir not çelişirse `devam/` altındaki daha günceldir.
+## Claude ve ChatGPT için güncel devir
+
+<!-- atlas-devir -->
+- Sıra = 3
+- Durum = açık
+- Yazan = Claude
+- İş = MUSA-05
+- Son kayıt = ChatGPT'nin 3.2 paketi denetlendi ve ana dala eklendi. MUSA-05 araştırmasına henüz başlanmadı. Derlemeden gelen 30 kaydın söz sahibi ayrıca kontrol edilmeli.
+- Sıradaki adım = Mâide 41–45 için BG-musa-0068 ve BG-musa-0070 dosyalarını aç. T-okuma-1150 ile 1156’yı T-kissa-0107…0113 ile karşılaştır. Zina ve kan davası rivayetlerini ayır. İçerikten çıkarımı bağımsız tarih kanıtı sayma.
+- Dayanak = devam/devir-3-2-kontrol.md
+<!-- atlas-devir -->
+
+[Devir kuralı](devam/ortak-calisma.md) · [Güncel tarama](devam/arastirma-denetimi.md) · [Güven geçmişi](devam/guven-gecmisi.csv)
+
+İş sırası için yukarıdaki kayıt, sayılar için güncel CSV ve denetim esas alınır. Bundan sonraki açık işler, Burûc 17–18 için Vâhidî’nin İbn Abbas nispetini araştırmak, 3:46’nın motifini kontrol etmek ve ikinci turda geri kalanları incelemektir. İşin bir kısmı tamamlandıysa sıra numarasıyla yeni ara kayıt bırak.
+
+## Önceki oturumun özeti
+
+26 Aralık 2026. Aşağıdaki özet önceki sürüme aittir. Ayrıntılar her iş kolunun notundadır.
 
 ## Kısaca durum
 
@@ -46,6 +64,10 @@ Makale bir tefsiri aktarıyorsa önce `taniklar.veri.csv` içinde aynı ayet ve 
 - **Mekke'de 116 dönem ve olay iddiasının 20'si, Medine'de 103'ün 62'si ayakta kaldı.** Hüzün Yılı, öldürme planı ve hicret hiçbir kıssa için sağlam biçimde gösterilemedi; hicretle ilgili tek ayakta kalan bağ düşük güvenli.
 - **Yoksul inananların küçümsenmesi** Mekke'nin en çok yinelenen koşulu: Nûh, Âdem ve Sâlih'te dört ayrı yer.
 - **"İlk işaret edilen peygamber Yûnus'tur" sonucunu** yalnız rivayet listeleri veriyor.
+
+## Siyer ve tarih eserleri
+
+`kaynak-taramasi/siyer/` klasöründe 403 olay için 61 eserden okunmuş 1.423 söz var. Eserlerin ayrıldığı yerler ve ayet bağlarının bu eserlerdeki karşılığı da orada. Nasıl okunacağı `OKU.md` içinde. Kayıtlar `sistem/veri/` tablolarına aktarılmadı.
 
 ## Kitap arayışı
 

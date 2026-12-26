@@ -1,6 +1,6 @@
 # Vahiy zaman çizgisi: proje dosyası
 
-Sürüm 3.1, 26 Aralık 2026. 439 bölümün hepsi sınandı; bu sürümde yayınlardan gelen yeni kanıtlar eklendi ve 65 bölüm ikinci kez, ilk sonuca bakmadan yargılandı. Yan yana sonuç 7. bölümde "Hepsi yan yana" başlığında, önceki araştırmalarla karşılaştırma 8. bölümde. İlk sürüm `arsiv/vahiy-zaman-cizgisi-proje-ozgun-2026-12-25.md` dosyasında olduğu gibi duruyor. Neyin neden değiştiği 14. bölümde.
+Sürüm 3.2, 26 Aralık 2026. Bu güncellemede [iki yayın karşılaştırması ve Mûsâ için sekiz tanık eşleştirmesi](devam/karsilastirma-01.md) eklendi. 3.1 sürümünde şu aşamaya gelinmişti. 439 bölümün hepsi sınandı, yayınlardan gelen yeni kanıtlar eklendi ve 65 bölüm ikinci kez, ilk sonuca bakmadan yargılandı. Yan yana sonuç 7. bölümde "Hepsi yan yana" başlığında, önceki araştırmalarla karşılaştırma 8. bölümde. İlk sürüm `arsiv/vahiy-zaman-cizgisi-proje-ozgun-2026-12-25.md` dosyasında olduğu gibi duruyor. Neyin neden değiştiği 14. bölümde.
 
 ## 1. Temel fikir
 
@@ -142,6 +142,8 @@ Dönem ve olay bağının güveni, tarihin güvenini aşamaz.
 
 ## 7. Katman karşılaştırması: bütün kıssalar
 
+**Sayıları okurken.** Aşağıdaki tek tek peygamber özetleri ilk turu belgeler. Güncel karşılaştırma “Hepsi yan yana” bölümünde. 3.2’de kaynağı çözülememiş aktarımları bağımsız sayımdan çıkardık. [Dokuz muhatap bağının](devam/guven-gecmisi.csv) güveni orta düzeyden düşüğe indi. En güçlü muhatap notu yalnız üç bölümde değişti. [Yöntem](sistem/yontem/inceleme.md) · [Güncel denetim](devam/arastirma-denetimi.md)
+
 ### Mûsâ: 93 bölümün sonucu
 
 Mûsâ'nın, kavminin ve Firavun'un geçtiği bütün bölümler incelendi, 227 bağ yazıldı.
@@ -270,7 +272,7 @@ Yûsuf surenin kendisinde, En'âm 84-90'da ve Mü'min 34'te geçiyor. Üçü de 
 
 **Çürüyenler:** Bakara 135-141'in Necran heyetiyle, Tevbe 111'in Akabe'de, Tevbe 30'un kıble değişince inmesi.
 
-**Rol değişti mi?** Kendi topluluğunun ayrılığa düşmesi Medine'de çok artıyor (Mekke'de 58 ayetten 3'ü, Medine'de 82 ayetten 23'ü). Mûsâ ve İbrâhim'deki gibi bu da ona özgü değil. Mucizelerin yalnız Medine'de anlatıldığı görüşü ayrıca sınanmadı.
+**Rol değişti mi?** Kendi topluluğunun ayrılığa düşmesi Medine'de çok artıyor (Mekke'de 58 ayetten 3'ü, Medine'de 82 ayetten 23'ü). Mûsâ ve İbrâhim'deki gibi bu da ona özgü değil. Meryem 29-33’te beşikte konuşma zaten anlatılır. Zuhruf 63-65’te sayılmayan kuş, şifa ve diriltme örnekleri Âl-i İmrân 49 ve Mâide 110’da yer alır. Zellentin de bu genişlemeyi anlatır ve beşikte konuşmayı mucize sayar (s. 23, 39-40). [Ayetler ve sayım](devam/karsilastirma-01.md).
 
 ### Âdem: 36 bölümün sonucu
 
@@ -336,6 +338,8 @@ Hac suresindeki tek bölüm tabloda yok; onun iddiası düşük güvenle ayakta.
 
 Bu üçü Arap topraklarının elçileri. Hûd Âd'a, Sâlih Semûd'a, Şuayb Medyen'e ve Eyke halkına gönderildi. Toplam 117 bağ yazıldı ve 52 bölümün hepsinde kime söylendiği bulundu.
 
+Zellentin’in Medine’de bu anlatıların azalması yönündeki gözlemi (s. 26, dn. 17) üç elçide karşılık buluyor. Örtüşmeler birleşince Mekke’de 191 yerin 33’ünde, Medine’de 74 yerin yalnız birinde bu elçiler veya kavimleri anılıyor. Tevbe 70’te kavimlerin adları topluca geçer. Hac 42-44’ü Medine’ye katsak da yön değişmiyor. [Sayım ve sınırlar](devam/karsilastirma-01.md).
+
 | | Sâlih | Hûd | Şuayb |
 |---|---|---|---|
 | Bölüm ve bağ | 23 bölüm, 53 bağ | 20 bölüm, 40 bağ | 9 bölüm, 24 bağ |
@@ -397,16 +401,16 @@ Toplam 160 bağ yazıldı. 63 bölümün hepsinde kime söylendiği arandı; 25'
 
 ### Hepsi yan yana: 439 bölümün sonucu
 
-Bütün bölümler sınandı: 439 bölüm, 1.204 bağ. Bölümlerin 222'sinde en güçlü muhatap ayette açık ya da ona yakın (yüksek), 192'sinde orta, 25'inde düşük.
+Bütün bölümler sınandı: 439 bölüm, 1.204 bağ. Bölümlerin 222'sinde en güçlü muhatap ayette açık ya da ona yakın (yüksek), 189'unda orta, 28'inde düşük.
 
 Bir ayet birkaç peygamberin altında yer alabildiği için aşağıdaki oranlar bölümleri değil **ayrı yerleri** sayar. Örtüşen bölümler birleşince 272 ayrı yer kalıyor: 191'i Mekke, 74'ü Medine surelerinde, 7'si yeri tartışmalı surelerde.
 
 | Kime söylendi? | Mekke'de 191 yer | en az orta güvenli | Medine'de 74 yer | en az orta güvenli |
 |---|---|---|---|---|
-| Karşı çıkanlar | 178 (%93) | 153 | 17 (%23) | 9 |
-| Peygamber | 121 (%63) | 95 | 20 (%27) | 11 |
+| Karşı çıkanlar | 178 (%93) | 151 | 17 (%23) | 8 |
+| Peygamber | 121 (%63) | 93 | 20 (%27) | 11 |
 | Müminler | 62 (%32) | 15 | 35 (%47) | 24 |
-| Kitap ehli | 21 (%11) | 7 | 51 (%69) | 45 |
+| Kitap ehli | 21 (%11) | 7 | 51 (%69) | 44 |
 | Münafıklar | 0 | 0 | 2 (%3) | 1 |
 
 Bir yer birden çok kişiye dönebilir, bu yüzden oranların toplamı yüzü aşar.

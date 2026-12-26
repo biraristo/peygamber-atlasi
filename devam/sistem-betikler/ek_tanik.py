@@ -7,6 +7,15 @@ def y(*a): return ["T-yayin-%04d"%n for n in a]
 def k(*a): return ["T-komsu-%04d"%n for n in a]
 # bölüm | muhatap | koşul ya da olay | destek | karşı
 EK=[
+# Derveze. Muhatap yorumları ile iki ayrı nüzul rivayetine itirazlarını ayır.
+("005-012-013-musa",I,"",["T-okuma-1115"],[]),
+("005-020-026-musa",I,"",["T-okuma-1145"],[]),
+("005-044-045-musa",E,"",["T-okuma-1157"],[]),
+("005-060-060-musa",E,"",["T-okuma-1160"],[]),
+("005-060-060-musa",E,"O-yahudi-konusmalari",[],["T-okuma-1159"]),
+("005-066-068-musa",P,"",["T-okuma-1164"],[]),
+("005-066-068-musa",E,"O-yahudi-konusmalari",[],["T-okuma-1166"]),
+("057-016-016-musa",I,"",["T-okuma-1179"],[]),
 ("068-048-050-yunus",P,"",y(119,204,208),[]),("037-123-132-ilyas",P,"",y(214,217),[]),("031-012-019-lokman",I,"O-sad-annesi",[],y(213)),("073-015-016-musa",K,"",y(122),[]),("079-015-026-musa",P,"",y(123),[]),
 ("087-018-019-ibrahim",K,"",y(126),[]),("087-018-019-musa",K,"",y(126),[]),("089-010-014-musa",K,"",y(128),[]),("089-006-008-hud",K,"",y(128),[]),
 ("091-011-015-salih",K,"",y(187),[]),("017-101-104-musa",P,"",y(134),[]),
@@ -39,7 +48,12 @@ olay("012-003-111-yusuf","9-9",P,"KS-habes","TR-012-9","mufessir",G,"dusuk",y(16
 ]
 TB=("Yalnız Derveze söyler, bu yüzden güven düşük.","Bağı yalnız Derveze kurar. Mücâhid hemen önceki 29. ayetin Tebük seferi buyrulunca indiğini söyler, bu onu destekler ama 30-31'i anmaz; sözün zinciri Peygamber dönemine ulaşmaz. Ebû'ş-Şeyh'in aktardığı başka bir söz 29'u Kurayza ile Nadîr'e bağlar. Güven bu yüzden düşük.")
 # bağ | eski söz (boşsa sona eklenir) | yeni söz
-GEREKCE=[("BG-isa-0054",*TB),("BG-uzeyr-0006",*TB),
+GEREKCE=[
+("BG-musa-0061","Yalnız İbn Âşûr söyler; yine de 7. ayetin müminlerin verdiği sözü anması bunu destekler.","İbn Âşûr 7. ayetteki söze dikkat çeker. Derveze de bağlama bakarak müminlere öğüt ihtimalini açık tutar. Taberî ile Râzî’nin 11. ayete dayanan okuması karşısında müminlere dolaylı uyarı ihtimaline düşük güven verdik."),
+("BG-musa-0066",""," Derveze de burada Müslümanlara yönelik süregelen bir öğüt görür. Bu yorum Mikdâd rivayetinin ikinci bir yolu sayılmadı."),
+("BG-musa-0073",""," Derveze, rivayeti güvenilir hadis kitaplarında görmediğini ve bu okumanın 59-60. ayetleri önceki bağlamdan kopardığını söyler."),
+("BG-musa-0221",""," Derveze görüşmenin daha önce yapılmış olabileceğini kabul eder. Bağlama bakarak 68. ayetin sırf bu görüşme üzerine tek başına indiği yorumuna itiraz eder."),
+("BG-isa-0054",*TB),("BG-uzeyr-0006",*TB),
 ("BG-musa-0062",""," Süyûtî'nin aktardığı bir söz 11-13'ü tek parça hâlinde bu olaya bağlar, ama zinciri kopuktur; bir başka söz öldürmek isteyenin Gavres adlı bir bedevî olduğunu söyler."),
 ("BG-ibrahim-0092",""," Demirci bütün baba-oğul kıssaları için Peygamber'in hayatıyla doğrudan bir bağ bulamadığını yazar."),
 ("BG-salih-0030",""," Corpus Coranicum yorumu gerçek bir komplonun yansımasını zorunlu görmez."),

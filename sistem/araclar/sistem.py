@@ -16,6 +16,8 @@ import datetime
 import json
 import re
 import sqlite3
+import tempfile
+from contextlib import closing
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -161,35 +163,40 @@ def kok_bul(veri):
     return kokler, donguler
 
 
-def bagimsiz_kumeler(veri, tanik_idleri):
-    """Tanıkları bağımsız kümelere ayırır.
+class TanikDizini:
+    """Bir veri anında kökleri bir kez çöz. Veri değişirse dizini yeniden oluştur."""
 
-    Aynı köke gidenler tek kümedir. İki yazarın kendi sözü, biri eserini öbüründen aktarıyor ya da
-    görüşünü izliyorsa ve aynı yönde konuşuyorlarsa birleşir. Kökü rivayet olan tanıklar yalnız
-    köke göre ayrılır: bir derlemenin verdiği iki ayrı rivayet iki ayrı köktür.
-    Birleştirme iyimser sayımı önlemek içindir: şüphede tanık sayısı az tutulur.
-    """
-    taniklar = veri.sozluk("taniklar")
-    kokler, _ = kok_bul(veri)
-    bagli = {frozenset((b["alan_id"], b["veren_id"])) for b in veri["kaynak_baglari"]
-             if b["derece"] in ("metin-aktarimi", "surekli-basvuru", "gorus-takibi")}
-    kumeler = []
-    for kimlik in tanik_idleri:
-        if kimlik not in taniklar:
-            continue
-        uyan = []
-        for kume in kumeler:
-            for diger in kume:
-                ayni_kok = kokler[kimlik] == kokler[diger]
-                kaynaklar = frozenset((taniklar[kimlik]["kaynak_id"], taniklar[diger]["kaynak_id"]))
-                ayni_yon = taniklar[kimlik]["yon"] == taniklar[diger]["yon"] and \
-                    kokler[kimlik] in taniklar and kokler[diger] in taniklar
-                if ayni_kok or ayni_yon and (len(kaynaklar) == 1 or kaynaklar in bagli):
-                    uyan.append(kume)
-                    break
-        birlesik = {kimlik}.union(*uyan) if uyan else {kimlik}
-        kumeler = [k for k in kumeler if k not in uyan] + [birlesik]
-    return kumeler
+    def __init__(self, veri):
+        self.t = veri.sozluk("taniklar")
+        self.kok, self.dongu = kok_bul(veri)
+        self.r = veri.sozluk("rivayetler")
+        self.bagli = {frozenset((b["alan_id"], b["veren_id"])) for b in veri["kaynak_baglari"]
+                      if b["derece"] in ("metin-aktarimi", "surekli-basvuru", "gorus-takibi")}
+        self.gecerli = {i for i, k in self.kok.items() if i not in self.dongu and
+                        (k in self.r or (k in self.t and self.t[k]["soz_kimin"] == "yazarin-kendi-sozu"
+                                        and self.t[k]["kok"] == "kendi"))}
+
+    def ayni(self, a, b):
+        x, y = self.kok[a], self.kok[b]
+        if x == y:
+            return True
+        if x in self.r or y in self.r:
+            return False
+        # Aktaranın değil asıl söz sahibinin eseri ve yönü karşılaştırılır.
+        kaynaklar = frozenset((self.t[x]["kaynak_id"], self.t[y]["kaynak_id"]))
+        return (self.t[x]["yon"] == self.t[y]["yon"] and
+                (len(kaynaklar) == 1 or kaynaklar in self.bagli))
+
+    def kumeler(self, idler):
+        gruplar = []
+        for i in sorted(self.gecerli.intersection(idler)):
+            uyan = [g for g in gruplar if any(self.ayni(i, j) for j in g)]
+            gruplar = [g for g in gruplar if g not in uyan] + [{i}.union(*uyan)]
+        return sorted(gruplar, key=min)
+
+
+def bagimsiz_kumeler(veri, tanik_idleri):
+    return TanikDizini(veri).kumeler(tanik_idleri)
 
 
 # --- Yöntem kuralları ---------------------------------------------------------
@@ -381,13 +388,13 @@ DAYANAK_TAVANI = {"ayette-acik": "yuksek", "rivayet": "yuksek", "mufessir": "ort
 TUTMAYAN = ("gosterilemedi", "curudu")
 
 
-def bag_tavani(veri, s):
+def bag_tavani(veri, s, dizin=None):
     """Bir bağa verilebilecek en yüksek güveni ve nedenini döndürür."""
     tavan, neden = DAYANAK_TAVANI.get(s["dayanak"], "yuksek"), f"dayanak '{s['dayanak']}'"
     if s["dayanak"] == "rivayet" and not saglam_rivayet_var(veri, parcala(s["taniklar"])):
         tavan, neden = "orta", "sahih ya da hasen ve açık kalıplı rivayet yok"
-    if s["dayanak"] == "mufessir" and len(bagimsiz_kumeler(veri, parcala(s["taniklar"]))) < 2:
-        tavan, neden = "dusuk", "müfessir dayanağında tek bağımsız küme var"
+    if s["dayanak"] == "mufessir" and len((dizin or TanikDizini(veri)).kumeler(parcala(s["taniklar"]))) < 2:
+        tavan, neden = "dusuk", "müfessir dayanağında en çok tek bağımsız küme var"
     if s["dayanak"] in ("rivayet", "mufessir") and tavan == "yuksek":
         okumalar = {t["okuma"] for t in veri["taniklar"] if t["tanik_id"] in parcala(s["taniklar"])}
         if "bolum-okundu" not in okumalar:
@@ -404,6 +411,7 @@ def bag_tavani(veri, s):
 
 
 def kural_baglar(veri):
+    dizin = TanikDizini(veri)
     tarihler = veri.sozluk("tarihler")
     kosullar = veri.sozluk("kosullar")
     olaylar = veri.sozluk("siyer_olaylari")
@@ -450,7 +458,7 @@ def kural_baglar(veri):
             k = kosullar.get(s["kosul_id"])
             if k and k["yalniz_kurandan"] == "evet":
                 yield "hata", yer, "döngü: bu koşul yalnız Kur'an'dan biliniyor, tek başına dayanak olamaz"
-        tavan, neden = bag_tavani(veri, s)
+        tavan, neden = bag_tavani(veri, s, dizin)
         if tavan_asimi(s["guven"], tavan):
             yield "hata", yer, f"bağ güveni en çok '{tavan}' olabilir ({neden}), yazılan '{s['guven']}'"
 
@@ -589,9 +597,12 @@ def komut_tanik_say(_):
     for t in veri["taniklar"]:
         if t["okuma"] != "yalniz-kelime":
             gruplar[(t["pasaj_id"] or t["birim_id"], t["katman"], t["yon"])].append(t["tanik_id"])
-    print("yer,katman,yon,kaynak_sayisi,bagimsiz_kume_sayisi")
+    dizin = TanikDizini(veri)
+    print("yer,katman,yon,kaynak_sayisi,bagimsiz_kume_sayisi,tanik_sayisi,koku_belirsiz_tanik")
     for (yer, katman, yon), idler in sorted(gruplar.items()):
-        print(f"{yer},{katman},{yon},{len(idler)},{len(bagimsiz_kumeler(veri, idler))}")
+        eserler = {dizin.t[i]["kaynak_id"] for i in idler}
+        print(f"{yer},{katman},{yon},{len(eserler)},{len(dizin.kumeler(idler))},"
+              f"{len(idler)},{len(set(idler) - dizin.gecerli)}")
     return 0
 
 
@@ -621,18 +632,41 @@ def komut_belge(_):
 def komut_kur(_):
     veri = Veri()
     yol = KOK / "atlas.sqlite"
-    gecici = Path("/tmp") / "atlas-kur.sqlite"
-    gecici.unlink(missing_ok=True)
+    hatalar = [s for s in denetle(veri) if s[0]=="hata"]
+    if hatalar:
+        sys.exit(f"{len(hatalar)} hata var. Önce denetle çalıştırın.")
     tipler = {"tamsayi": "INTEGER", "ondalik": "REAL"}
-    with sqlite3.connect(gecici) as db:
-        for ad, t in TABLOLAR.items():
-            sutunlar = [s["ad"] for s in t["sutunlar"]]
-            tanim = ", ".join(f'"{s["ad"]}" {tipler.get(s["tip"], "TEXT")}' for s in t["sutunlar"])
-            db.execute(f'CREATE TABLE "{ad}" ({tanim})')
-            db.executemany(f'INSERT INTO "{ad}" VALUES ({", ".join("?" * len(sutunlar))})',
-                           [[s[k] or None for k in sutunlar] for s in veri[ad]])
-    yol.write_bytes(gecici.read_bytes())
-    gecici.unlink()
+    with tempfile.TemporaryDirectory(dir=KOK) as klasor:
+        gecici = Path(klasor) / "atlas.sqlite"
+        with closing(sqlite3.connect(gecici)) as db, db:
+            for ad, t in TABLOLAR.items():
+                sutunlar = [s["ad"] for s in t["sutunlar"]]
+                tanim = ", ".join(f'"{s["ad"]}" {tipler.get(s["tip"], "TEXT")}' for s in t["sutunlar"])
+                db.execute(f'CREATE TABLE "{ad}" ({tanim})')
+                db.executemany(f'INSERT INTO "{ad}" VALUES ({", ".join("?" * len(sutunlar))})',
+                               [[s[k] or None for k in sutunlar] for s in veri[ad]])
+            db.execute("CREATE INDEX bag_pasaj ON baglar(pasaj_id)")
+            db.execute("CREATE INDEX tanik_pasaj ON taniklar(pasaj_id)")
+            db.execute("CREATE INDEX pasaj_ayet ON pasajlar(sure_no,ayet_bas,ayet_son)")
+            db.execute("CREATE TABLE kanit (bag_id TEXT, taraf TEXT, tanik_id TEXT, kok TEXT, kume INTEGER)")
+            dizin = TanikDizini(veri)
+            for bag in veri["baglar"]:
+                for taraf in ("taniklar","karsi_taniklar"):
+                    ids = parcala(bag[taraf])
+                    gr = {i:no for no,g in enumerate(dizin.kumeler(ids),1) for i in g}
+                    db.executemany("INSERT INTO kanit VALUES (?,?,?,?,?)",
+                        [(bag["bag_id"],taraf,i,dizin.kok[i] if i in gr else None,gr.get(i)) for i in ids])
+            db.execute("CREATE INDEX kanit_bag ON kanit(bag_id,taraf)")
+            db.execute("CREATE INDEX kanit_kok ON kanit(kok)")
+            db.execute("""CREATE VIEW kanit_izi AS
+                SELECT b.bag_id, b.pasaj_id, b.iddia, b.sonuc, b.guven, k.taraf, k.tanik_id,
+                       k.kok, k.kume, t.kaynak_id, t.yer, t.turkce, r.sihhat, r.kalip
+                FROM baglar b LEFT JOIN kanit k ON b.bag_id=k.bag_id
+                LEFT JOIN taniklar t ON t.tanik_id=k.tanik_id
+                LEFT JOIN rivayetler r ON r.rivayet_id=k.kok""")
+            if db.execute("PRAGMA integrity_check").fetchone()[0] != "ok":
+                sys.exit("SQLite bütünlük denetimi başarısız.")
+        gecici.replace(yol)
     print(f"Yazıldı: {yol} ({sum(len(veri[t]) for t in TABLOLAR)} kayıt)")
     return 0
 

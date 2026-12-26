@@ -16,6 +16,10 @@ Bu iş kitapları, makaleleri, tezleri ve araştırma sitelerini tarar. İşe ya
 
 - 26 Aralık, 12:01: "Önemli olan dilde değil akademide ki ağırlık. Yani klasik eserler modern çalışmalar vs her şeyi kapsayan bir çalışma olmalı". Okuma sırası buna göre: önce temel klasik ve modern eserler.
 
+## 3.2 güncellemesi
+
+Depo kökünde `python3 -I kaynak-taramasi/ham/araclar/build.py` yerel notlardan çalışır. Zellentin’in s. 40’taki beşikte konuşma değerlendirmesi ve s. 26 dipnot 17’nin konumu kontrol edildi. [Karşılaştırma](karsilastirma-01.md). İlk sürümün diğer betiklerindeki mutlak yolları çalıştırmadan önce kontrol et.
+
 ## Yayınlardan çıkan sonuç
 
 - **Okunacak sonuç: `kaynak-taramasi/yayinlardan-sonuclar.md`.** Bütün peygamberler ve Lokmân için klasik ile modern görüş yan yana; dayanakları ve açılamayan eserler orada.

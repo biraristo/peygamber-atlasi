@@ -24,9 +24,9 @@ Yöntemi ve veri altyapısını kurar, kıssaların kime söylendiğini (bağlar
    - Proje sahibi, bu konuyu daha önce tartışan kitap, makale ve sitelerden sonuç çıkarılmasını istedi. Ölçü dil değil akademik ağırlıktır; klasik eserlerle modern çalışmalar birlikte ele alınır (yöntem kitabı, 6. bölüm). Her peygamberde önce araştırmacıların vardığı sonuçları topla, sonra kendi sınamamızla karşılaştır (proje dosyası, 8. bölümdeki tablo).
    - Yayın kolunun T-yayin-0119…0203 ve veri kolunun T-komsu tanıkları bağlara eklendi (`ek_tanik.py`). Atlananlar: sonucu değiştirmeyenler ve 28:51 için 0100, 0101 (Medine'yi düşündürür, sure tarihiyle çatışır), 2:135 için 0007, 0011 (2:142'nin sebebidir).
    - Îsâ'da kalanlar:
-     - Zellentin (43:57-65), Mevdûdî ve Abdel Haleem (Meryem suresinin tarihi) `kaynak-taramasi/yayinlardan-sonuclar.md` içinde özetli, ama tanık olarak yazılmadıkları için bağlarda yok. Topal eklendi.
+     - Zellentin’in iki tanığı zaten bağlı (T-yayin-0181 → BG-isa-0078, T-yayin-0182 → BG-isa-0013). Mevdûdî ve Abdel Haleem (Meryem suresinin tarihi) `kaynak-taramasi/yayinlardan-sonuclar.md` içinde özetli, ama tanık olarak yazılmadıkları için bağlarda yok. Topal eklendi.
      - Taramada sonradan bulunan beş söz için tanık yazılmadı, çünkü karşılarında veri kolunun "bulunamadi" kaydı duruyor. O kayıt düzeltilince eklenebilir: Bikāî 5:14 (yerine getirmedikleri bir ad), Râzî 5:75 (yemek yemeleri), Ebû Hayyân 19:34 (yalnız Meryem'in oğlu), Zemahşerî 19:33 (Selam sözü), Ebüssuûd 43:59 (melekler hakkındaki görüşe dokundurma).
-     - Mucizelerin yalnız Medine'de anlatıldığı görüşü (Zellentin) ayetlerle ayrıca sınanmadı.
+     - Îsâ’nın mucizeleri karşılaştırıldı. Yazar beşikte konuşmayı açıkça mucize sayar. [Çözümleme ve Mûsâ tanıkları](karsilastirma-01.md).
    - Âdem ve Lût'ta kalanlar:
      - Rashwani'nin aktardığı Bell görüşü (Mâide 27-30 savaş izninden önce) tanık olarak yazılmadı.
      - "Bulunamadi" kaydı yüzünden tanık yazılamayan sözler: Râzî 38:71 (amaç kıskançlık ve büyüklenmekten alıkoymak), İbn Âşûr 36:60 (müşriklere tanıklık), Ebû Hayyân 53:30 (teselli), Râzî 27:59 (müşrikleri susturma), İbn Atıyye 54:43 (Kureyş'e sesleniş), İbn Kesîr 15:72 (yemin Peygamber'e).
@@ -41,7 +41,7 @@ Yöntemi ve veri altyapısını kurar, kıssaların kime söylendiğini (bağlar
      - Zülkarneyn için soru anlatısının başka yolları aranmalı; şimdiki zincirde adı verilmeyen bir kişi var.
    - Yûsuf'ta bakılmayanlar: fetihte 12:92'nin okunduğu rivayetin sıhhat hükmü (R-sistem-0019) ve Ali Akbar'ın 2022 tarihli Yûsuf makalesinin bağlara katılması.
 2. Mûsâ'da tek müfessire dayanan bağların tefsir metnini baştan sona oku (gerekçesinde "yalnız" geçenler).
-3. Derveze'nin ve yayın kolunun yeni tanıklarını bağlara kat. Mûsâ'nın 93 bölümünün hepsinde Derveze artık kayıtlı; ilk 64'ü işlendi.
+3. Derveze'nin ve yayın kolunun yeni tanıklarını bağlara kat. Mûsâ'nın 93 bölümünün hepsinde Derveze artık kayıtlı; önceki not ilk 64’ün işlendiğini bildiriyor. Sonraki turda altı bölümde sekiz eşleştirme yapıldı. Sıra numarasından tamamlanma sonucu çıkarma. DEVAM.md başındaki güncel işi izle.
 4. Uzman kontrolü. İkinci tur 65 bölümde yapıldı; istenirse kalan 374 bölüm için `ikinci_tur.py sec` başka tohumla yinelenir. Müminler ve dönem-olay en oynak iki başlık, uzman önce onlara bakmalı.
 
 ### Bir peygamber için sıra
@@ -53,7 +53,7 @@ Yöntemi ve veri altyapısını kurar, kıssaların kime söylendiğini (bağlar
 5. `<peygamber>_tanik.py` ve `<peygamber>_bag.py` yaz, `pyaz.py <veri> <peygamber>` ile tabloya geçir. Örnek: `isa_tanik.py`, `isa_bag.py`, ardından `resim.py isa`. `_bag` dosyasındaki `DR` listesi dönem resmidir.
 6. `sistem.py denetle`, `ozet.py <peygamber>` ile say, belgeleri güncelle, `sistem.py kur`.
 
-Dikkat: `pyaz.py veri ibrahim` yeniden çalıştırılırsa ardından `derveze_ekle.py` ve `zincir_duzelt.py` de çalıştırılmalı. Sonraki boş numaralar: T-sistem-0257 (0209, 0210 ve 0252 de boş), R-sistem-0027, BG-musa-0228. 21:76 için İbn Atıyye'nin genel sözü (T-sistem-0114) Enbiyâ suresindeki bütün peygamberler için ikinci küme sayılır.
+Dikkat: `pyaz.py veri ibrahim` yeniden çalıştırılırsa ardından `derveze_ekle.py` ve `zincir_duzelt.py` de çalıştırılmalı. Önceki oturumun aşağıdaki numaraları artık dolu olabilir. Yeni kimliği güncel tabloların tümünden denetle. Eski adaylar: T-sistem-0257 (0209, 0210 ve 0252 de boş), R-sistem-0027, BG-musa-0228. 21:76 için İbn Atıyye'nin genel sözü (T-sistem-0114) Enbiyâ suresindeki bütün peygamberler için ikinci küme sayılır.
 
 Bir dizinin bütünü için söylenen sözler (Enbiyâ 72-90, Sâd 45-48) iki bağımsız küme bulunca "orta" yazıldı, tek küme varsa "düşük".
 

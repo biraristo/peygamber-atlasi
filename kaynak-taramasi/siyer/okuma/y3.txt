@@ -1,0 +1,341 @@
+@enes
+ebunuaymm|Enes b. Mâlik|“Uhud'dan cennet kokusu geliyor” dediğini ve bedeninde seksen küsur yara bulunduğunu yeğeninden aktarır.|
+ibnabdilber||Peygamber öldü sanılınca “Ondan sonra yaşayıp ne yapacaksınız?” deyip ilerlediğini anlatır.|Olayı ölüm haberine bağlar.
+muntazam|Enes b. Mâlik|Onu yalnız kız kardeşinin parmak uçlarından tanıdığını yazar.|
+bidaye|Enes b. Mâlik|Bedir'i kaçırınca söz verdiğini, fazlasını söylemekten çekindiğini aktarır.|
+@miras
+ibnsad|Câbir|Sa'd'ın eşinin iki kızıyla gelip amcanın bütün malı aldığını söylediğini, hükmün bunun üzerine geldiğini anlatır.|
+@amrumeyye
+ibnhisam|İbn Hişâm|Bu görevi İbn İshak'ın anmadığını, güvendiği başka birinden aldığını söyler.|İbn İshak'ın kitabında eksik.
+ibnsad||Yol arkadaşını Seleme b. Eslem sayar, nedeni Ebû Süfyân'ın önce Medine'ye bir suikastçı göndermesine bağlar.|Yol arkadaşı Seleme. Neden: karşılık.
+taberit|İbn İshak|Görevi Hubeyb ve arkadaşlarının öldürülmesinin ardına koyar.|Neden: Hubeyb'in öldürülmesi. İbn Hişâm'ın sözüyle çelişir.
+bidaye||Yol arkadaşını Cebbâr b. Sahr sayar, Ebû Süfyân'ı öldüremediklerini yazar.|Yol arkadaşı Cebbâr.
+mevahib||Ebû Süfyân'ın gönderdiği adamın hançeriyle yakalandığını anlatır.|
+@nadirplan
+ibnhisam|İbn İshak|Diyet yardımı istemeye gittiğinde aralarında “Onu bir daha bu kadar yakın bulamazsınız” dediklerini anlatır.|
+ibnsad|Vâkıdî|Ziyareti cumartesiye koyar, önce Kubâ mescidinde namaz kıldığını yazar.|Gün verir.
+belazuri||Yanında Ebû Bekir, Ömer ve Üseyd b. Hudayr olduğunu yazar.|
+ibnhazm||Yanında Ebû Bekir, Ömer ve Ali olduğunu yazar.|Yanındakilerin listesi değişir.
+@hurma
+vakidi|Vâkıdî|Bir sahabinin iyi hurmayı, ötekinin kötüsünü kestiğini, ayetin ikisini de onayladığını anlatır.|
+buldan||Hurmaların hem kesilip hem yakıldığını yazar, Hassân'ın şiirini verir.|
+ibnhibbans||Neden iyi hurmayı kestiği sorulunca “Onları daha çok üzer” yanıtını aktarır.|
+suheyli||Yahudilerin “Bozgunculuğu yasaklıyordun” sözünün Müslümanları da duraksattığını anlatır.|
+@icki
+semhudi||Yasağı dördüncü yıla koyar, sonraki yıl diyenleri ve İbn Hacer'in başka görüşünü de verir.|Yıl tartışmalı.
+mevahib||Yasağa içkili bir toplulukta çıkan kavgayı neden gösterir.|
+futuhmisr|İbn Ömer|Yasak gelince içki kaplarının döküldüğünü aktarır.|
+@zeynebhuzeyme
+ibnishak|İbn İshak|Zeyneb'i Hafsa'dan sonraki eş sayar, önceki kocası için Husayn ya da Tufeyl b. Hâris der.|Önceki koca: Husayn ya da Tufeyl.
+ibnsad|Vâkıdî|Zeyneb'in evlilik işini Peygamber'e bıraktığını yazar.|
+maarif||Önceki kocasını Ubeyde b. Hâris sayar.|Önceki koca: Ubeyde.
+mevahib|Zührî|Önceki kocasını Abdullah b. Cahş sayar, evliliğin iki üç ay sürdüğünü söyler.|Önceki koca: Abdullah b. Cahş. Süre için sekiz ay diyen de var.
+@tume
+ibnsebbe|Katâde b. Nu'mân|Amcası Rifâa'nın ambarının delinip yiyeceğiyle silahının çalındığını, Übeyrikoğulları'ndan kuşkulanıldığını anlatır.|Hırsız: Übeyrikoğulları.
+suheyli|İbn İshak|Hırsızlığı üç kardeşin mi yoksa yalnız Büşeyr'in mi yaptığında ayrılık olduğunu söyler.|Hırsızın adı değişir: Büşeyr.
+muntazam||Hırsızı Tu'me b. Übeyrık sayar, un çuvalının delik olduğunu, izin böyle sürüldüğünü anlatır.|Hırsız: Tu'me.
+@hasan
+neseb||Hasan'ın ölümünü ellinci yılın rebîülevveline koyar.|
+belazuri||Hasan'ı üçüncü yıl ramazan ortasına koyar, Hüseyin'e elli gece sonra gebe kalındığını söyler.|
+taberit||Aynı tarihi verir, elli gece sözünü ayrı bir görüş olarak ekler.|
+hamis||Hasan için “Uhud'dan bir yıl sonra” ve “iki yıl sonra” diyen görüşleri de verir.|Doğum yılı tartışmalı.
+@cuveyriye
+ibnishak|Âişe|Cüveyriye'nin özgürlük bedeli için yardım istemeye geldiğini, Âişe'nin kıskandığını kendi ağzından verir.|
+yakubi||Mehrinin azat edilmesi olduğunu, bütün esirlerin salındığını yazar.|Mehir: azatlık.
+vefa||Bedelin Sâbit ile amcasının oğluna ortak olduğunu ya da yalnız Sâbit'e olduğunu söyler.|
+zad||Yüz ailenin salındığını yazar.|
+@ubeysoz
+ibnhisam|İbn İshak|Su başı kavgasını ve genç Zeyd b. Erkam'ın sözü duyup haber verdiğini anlatır.|
+ibnsebbe||Kavgayı ve sözü ayrı bir zincirle, konuşmaları uzatarak verir.|
+fesevi|Zeyd b. Erkam|Sözü duyan Zeyd'in kendi ağzından, yalnız “bir yolculuk” diyerek verir.|Hangi sefer olduğu söylenmez.
+usd||Duyanın Zeyd b. Erkam olduğunu doğrular, Sinân'ın ise kavga eden kişi olduğunu yazar.|Bazı haberler duyanı Sinân sayar.
+@teyemmum
+vakidi|Vâkıdî|Gerdanlık yüzünden Zâtülceyş'te beklendiğini, tan ağarırken teyemmüm ayetinin indiğini anlatır.|
+abdurrezzak|Âişe|Ebû Bekir'in kızına “Bilmezdim, sen ne bereketliymişsin” dediğini aktarır.|
+ibnsad|Vâkıdî|Olayı Mustalik seferine, İfk olayıyla aynı yolculuğa koyar.|Sefer: Mustalik.
+ibnsebbe|Âişe|Âişe'nin “Başka bir yolculukta gerdanlığım yine düştü” dediğini aktarır.|İfk'ten ayrı, sonraki bir sefer.
+@zeyneb
+ibnsad|Enes, Âişe|Zeyd'e “Eşini bırakma” dediğini ve Ahzâb 37'nin indiğini anlatır.|
+neseb||Zeyneb'in “Beni Allah evlendirdi” diye övündüğünü yazar.|
+nuveyri||İkiyüzlülerin “Oğlunun eşini aldı” diye konuştuğunu yazar.|
+zehebi||Yıl için üç, dört ve beş diyen görüşleri verir, dördü daha doğru bulur.|Yıl tartışmalı.
+fusul|Vâkıdî|Perde ayetinin düğünün sabahında indiğini söyler, Enes'in yaşından tarih çıkarır.|
+@hicab
+ibnsad|Vâkıdî, Enes|Perde ayetini beşinci yıla, Zeyneb'in düğününe koyar.|
+harkusi|Enes|Annesinin düğün için yemek gönderdiğini Enes'ten aktarır.|
+zehebi|Enes|Perde sözünü Safiyye'nin düğün yemeğiyle birlikte de anar: konuklar “Eşi mi cariyesi mi?” diye bakmıştı.|Safiyye için ayrı haber.
+@izinev
+ibnsebbe|İbn Abbas|Medineli genç Müdlic'in öğle vakti Ömer'in odasına girdiğini, Ömer'in rahatsız olduğunu anlatır.|
+hamis||Aynı olayı verir, Ömer'in “Keşke izin istense” dediğini ekler.|
+@duldahhak
+belazuri||Ma'kıl'in kız kardeşini ilk kocasına vermek istemediğini, Bakara 232'nin indiğini yazar.|
+ibnkani||Benzer bir haberi Ma'kıl b. Sinân el-Eşcaî için verir.|Kişi: Ma'kıl b. Sinân.
+usd|Hasan-ı Basrî|Olayı Ma'kıl b. Yesâr'ın kendi ağzından verir.|
+isabe||Kız kardeşin adını Cümeyl, kocasını Ebü'l-Beddâh olarak verir.|
+sami||Ma'kıl'in “Seni onurlandırdım, sen boşadın, bir daha asla” dediğini aktarır.|
+@ortu
+ibnsad|Vâkıdî|Ahzâb 59'u ve örtünün kadınların tanınıp rahatsız edilmemesi için olduğunu aktarır.|
+@cabir
+ibnebuseybe|Câbir|Karnına taş bağlıyken kayayı kazmayla toz ettiğini aktarır.|
+beyhaki|Câbir|Câbir'in evdeki oğlağı kesip bir ölçek arpayı öğüttürdüğünü anlatır.|
+bidaye|Câbir|İbn İshak kolundaki anlatının Buhârî'dekinden daha tam olduğunu söyler.|
+sami|Câbir|Üç gün bir şey yemediklerini ekler.|
+@aliamr
+belazuri||Bazı atlıların hendeği geçtiğini, Amr'ın da içlerinde olduğunu yazar.|
+yakubi||Ali'nin Amr'ı öldürdüğünü, ötekilerin kaçtığını yazar.|
+ibnabdilber||Hendek'te ölen müşrikler arasında Ali'nin öldürdüğü Amr'ı sayar.|
+mevahib|İbn İshak|Ok atışmaları dışında tek ciddi dövüşün bu olduğunu söyler.|
+@nuaym
+ibnhisam|İbn İshak|Kurayza'nın rehin istemesini ve iki tarafın birbirinden kuşkulanmasını anlatır.|
+ibnsad||Nuaym'ın her tarafa ayrı söz taşıdığını, herkesin onu dost sandığını yazar.|
+beyhaki|Mûsâ b. Ukbe|Nuaym'ı söz taşıyan biri olarak anlatır, haberin kendiliğinden yayıldığını düşündürür.|Görevli gizli Müslüman değil, laf taşıyan biri.
+imta|Vâkıdî|Onun gece gelip Müslüman olduğunu, görevi sonra aldığını yazar.|
+semhudi||Kurayza'ya “Kureyş gider, siz kalırsınız” dediğini aktarır.|
+@ebululabe
+beyhaki||Kendini tövbe direğine yedi gün bağladığını, sıcakta yemeden içmeden kaldığını anlatır.|Neden bu haberde Tebük'e gitmemesi olabilir.
+usd||Yedi gün aç kaldıktan sonra bayıldığını, tövbesinin kabul edildiğini yazar.|
+zad||Onu yalnız Peygamber'in çözmesine yemin ettiğini yazar.|
+imta||Kurayza'ya boğazını gösterip “kesilme” işareti yaptığını anlatır.|
+mevahib|Mücâhid|Tevbe 102'nin onun için indiğini Mücâhid'den aktarır.|
+@zihar
+ibnsad|Vâkıdî|Kocası Evs b. Sâmit'in bütün savaşlara katıldığını, zıhar olayını onun maddesinde anlatır.|
+ibnsebbe|Âişe|Kadının adını Cemîle olarak verir.|Ad: Cemîle, Havle değil.
+usd|Âişe|Cemîle adını Ebû Dâvûd'dan aktarır.|Ad: Cemîle.
+sami|Âişe|Kadına “O amcanın oğludur, sabret” dediğini, ayet gelene kadar kadının ayrılmadığını anlatır.|
+@secme
+ibnsad|Âişe|Bir ay dolunca önce Âişe'ye sorduğunu, “Annene babana danış” dediğini aktarır.|
+ebunuaymm|Katâde|O sırada dokuz eşi olduğunu, adlarını sayarak yazar.|
+istiab||Dünyayı seçip ayrılan bir kadın haberini doğru bulmaz.|Bazı haberlerde bir eşin ayrıldığı söylenir.
+vefa|Âişe, Câbir|Eşlerinin “Bir daha elinde olmayanı istemeyiz” dediğini aktarır.|
+@siraesler
+ibnsad|Âişe|Sevde'nin gününü Âişe'ye bıraktığını aktarır.|
+ibnebuseybe|Ebû Rezîn|Ahzâb 51'i, yanında tuttuğu ve sırasını ertelediği eşleri sayarak açıklar.|
+muhabber||Bazılarını boşamak isteyince eşlerinin “Bizi bırakma” dediğini yazar.|
+zad||Sırası olmayan eşin Safiyye sayılmasını yanlış bulur, Sevde olduğunu söyler.|Müslim'deki bir söze itiraz eder.
+@evhalki
+ibnebuseybe|Vâsile|Fâtıma ile Ali'yi önüne, iki torununu dizlerine oturtup üstlerine örtü örttüğünü aktarır.|
+harkusi|Ümmü Seleme|Ümmü Seleme'nin “Ben de mi?” diye sorduğunu, onu da örtüye aldığını aktarır.|Ümmü Seleme örtüye alınır, başka haberlerde alınmaz.
+zehebi|Ümmü Seleme|Haberin sağlam zincirleri olduğunu söyler, Ebû Saîd'den de aktarır.|
+sami|Ümmü Seleme|Ayet inince dört kişiyi çağırdığını aktarır.|
+@gizli
+abdurrezzak|Âişe|“Ölüm size” diyenlere Âişe'nin çıkıştığını, onun “Yumuşak ol” dediğini aktarır.|
+harkusi|Âişe|Aynı haberi, yumuşaklık öğüdünü uzatarak verir.|
+cunainfi||Sözün gizli bir hakaret olduğunu, ceza gerektirip gerektirmediğini tartışır.|
+@avf
+vakidi|Vâkıdî|Kelb kabilesine gönderildiğini, “Kabul ederlerse önderlerinin kızıyla evlen” dediğini anlatır.|
+belazuri|Kelbî|Hristiyan önder Esbağ'ın Müslüman olduğunu, kızı Tümâdır'la evlendiğini yazar.|
+ibnhibbans||Sarığını kendi eliyle sardığını yazar.|
+kamil||Seferi şâban ayına koyar.|
+@fedekali
+vakidi|Vâkıdî|Seferi altıncı yılın şâbanına koyar, yüz kişiyle Sa'doğulları'na gidildiğini anlatır.|
+halife||Altıncı yılın birliklerini sayarken anar.|
+semhudi||Gece yürüyüp gündüz saklandıklarını, yolda bir casusu yakaladıklarını anlatır.|
+@kabucre
+vakidi|Kâ'b b. Ucre|Bakara 196'nın kendisi için indiğini Kâ'b'ın ağzından verir.|
+fakihi|Kâ'b b. Ucre|Tencere kaynatırken yüzüne bit döküldüğünü, altı yoksulu doyurmasının söylendiğini aktarır.|
+ebunuaymm|Kâ'b b. Ucre|Üç seçeneği sayar: üç gün oruç, altı yoksul ya da bir koyun.|
+@ridvan
+ibnhisam|İbn İshak, Câbir|Ölüm üzerine söz verildi diyenlere karşı Câbir'in “Hayır, kaçmamak üzere” dediğini aktarır.|Sözün içeriği: ölüm mü, kaçmamak mı.
+taberit|Câbir|Bin dört yüz kişi olduklarını, söz verirken elini Ömer'in tuttuğunu aktarır.|
+bed||Osman'ın öldürüldüğü haberinin sonradan yanlış çıktığını yazar.|
+mevahib||Osman'ın yerine bir elini ötekinin üstüne koyduğunu anlatır.|
+@hicretkadin
+vakidi|Zührî, Urve|Urve'nin bu ayeti soran bir devlet adamına yazdığı mektubu aktarır.|
+ibnhisam|İbn İshak|Ümmü Külsûm bint Ukbe'yi geri almaya iki kardeşinin geldiğini, verilmediğini anlatır.|
+ibnsad||Kadının “Kadınların gücü az, beni inanmayanlara mı vereceksin?” dediğini aktarır.|
+ibnhazm||Müslümanların inanmayan eşleriyle evliliğinin de bununla sona erdiğini yazar.|
+@kisra
+ibnsad|Vâkıdî|Kisrâ'nın mektubu yırttığını, Yemen valisine “Onu getirt” diye yazdığını anlatır.|
+taberit|İbn İshak|“Egemenliği parçalansın” sözünü Ebû Seleme zinciriyle aktarır.|
+halife||Kisrâ'nın oğlu Şîrûye tarafından öldürülmesini aynı yıla koyar.|
+@mariye
+ibnsad|Vâkıdî|Gelişi yedinci yıla koyar, altın, kumaş ve katırla birlikte gönderildiğini yazar.|
+taberit|Vâkıdî|Mâriye ile kız kardeşi Sîrîn'in yolda Müslüman olduğunu, Ümmü Süleym'in evine indirildiğini yazar.|
+suheyli||Onu Hâtıb ile Cebr'in getirdiğini söyler.|
+zad||İki kız kardeşinin daha geldiğini yazar: Sîrîn ve Kayserâ.|Gelen kadın sayısı değişir.
+@ummuhabibe
+ibnsad|Vâkıdî|Nikâhı Necâşî'ye yazılan mektuba bağlar.|
+neseb||Kocasının Habeşistan'da öldüğünü, Amr b. Ümeyye'nin gönderildiğini yazar.|
+ebunuaymm||Nikâhı Necâşî kıydı diyenlerin yanında akrabası Osman kıydı diyen görüşü verir. Mehir 400 dinar.|Nikâhı kıyan kişi değişir.
+beyhaki|Urve|Mehri 4.000 dirhem olarak verir.|Mehir 4.000 dirhem.
+zehebi||Nikâhı altıncı yıla koyar, kıyanı Hâlid b. Saîd sayar.|Kıyan: Hâlid b. Saîd.
+@bedevi
+vakidi||Selam veren Âmir b. Adbat'ı Muhallim'in öldürüp devesini aldığını anlatır.|Öldüren: Muhallim.
+muhabber||Öldürmeyi eski bir düşmanlığa bağlar.|
+ebunuaymm|Kelbî|Öldürülenin Mirdâs, öldürenin Üsâme b. Zeyd olduğunu söyler.|Öldüren: Üsâme.
+mevahib||Üsâme'nin “Artık Allah'tan başka tanrı yok diyeni öldürmem” dediğini aktarır.|
+@zeynebkiz
+ibnsad|Vâkıdî|Onu yıkayan kadınları sayar: Ümmü Eymen, Sevde ve Ümmü Seleme.|
+halife||Ölümü sekizinci yıla koyar.|
+istiab||Ölümü göç sırasında düşürülmesine bağlı bir hastalıkla açıklar.|
+belazuri||Ölümü sekizinci yılda, Medine'de olarak verir.|
+@ebusufyanelci
+vakidi|Vâkıdî|Süreyi uzatmak istediğini, “Bir şey mi oldu?” sorusuna “Hayır” dediğini anlatır.|
+ibnhisam|İbn İshak|Kızı Ümmü Habîbe'nin döşeği altından çektiğini anlatır.|
+ibnhazm||Yolda Büdeyl ile karşılaştığını, Büdeyl'in Medine'ye gittiğini gizlediğini yazar.|
+ilam||Önce Ebû Bekir'e başvurduğunu, sırayla geri çevrildiğini anlatır.|
+@hatib
+ibnhisam|Urve|Mektubu taşıyan kadın için iki farklı ad bulunduğunu söyler.|Taşıyan kadının kimliği değişir.
+belazuri|Ali|Ali'nin Zübeyr ile birlikte gönderildiğini kendi ağzından verir.|
+harkusi||Ömer'in kılıcını çektiğini, onun Bedir'e katıldığını hatırlatıp engellediğini aktarır.|
+beyhaki|Ali|Kadının önce inkâr ettiğini, sonra mektubu çıkardığını anlatır.|
+@ebusufyan
+vakidi|Abbas|Elçiliği konusunda duraksadığını, Abbas'ın uyarısıyla tanıklık ettiğini anlatır.|
+fakihi|İkrime|Aynı geceyi İkrime'den kısa biçimde aktarır.|
+belazuri||“Kureyş'in kökü kazındı” diye yakındığını, Abbas'ın ona onur verilmesini istediğini anlatır.|
+taberit|İbn Abbas|Merrüzzahrân gecesini İbn Abbas'tan aktarır.|
+@ezanfetih
+vakidi|Vâkıdî|Kureyşli gençlerin “Babam bunu görmeden öldü, ne iyi” dediğini aktarır.|
+ibnhisam|İbn Hişâm|Attâb ile Hâris b. Hişâm'ın konuştuğunu, sözleri kendilerine söylenince Müslüman olduklarını anlatır.|
+belazuri||Sözü Ebû Cehil'in kızı Cüveyriye'ye de verir.|Söyleyen kişiler değişir.
+@fadale
+ibnhisam|İbn Hişâm|“İçinden ne geçiriyordun?” diye sorduğunu, gülüp elini göğsüne koyduğunu anlatır.|Haberi İbn Hişâm eklemiştir, İbn İshak'ta yok.
+@kadinbiat
+ibnsad|Meymûn b. Mihrân|Hind'in “Onları sen öldürdün” yanıtını aktarır.|
+taberit||Hind'in tanınmamak için gizlendiğini, sözleriyle anlaşıldığını anlatır.|
+suheyli||Kocasının malından gizlice almasını sorduğunu aktarır.|
+usd||“Özgür kadın zina eder mi?” ve “Küçükken büyüttük, büyüyünce öldürdünüz” sözlerini aktarır.|
+@cirane
+ilam|İbn İshak|Ebû Süfyân, oğlu Muâviye ve Hakîm b. Hizâm'a yüzer deve verildiğini sayar.|
+@sima
+vakidi|Vâkıdî|Onu sırtında taşırken ısırdığını söyleyip izini gösterdiğini anlatır.|
+taberit|İbn İshak|Aynı izi ve üstüne oturması için giysisini serdiğini anlatır.|
+istiab||Asıl adının Huzâfe olduğunu yazar.|
+halebi||Gelenin kız kardeşi mi sütannesi mi olduğu konusundaki karışıklığı tartışır.|Bazı haberlerde gelen Halîme'dir.
+@kabzuheyr
+istiab||Şiirinde ensarı anmadığını, onlar gücenince ayrı bir şiir yazdığını aktarır.|
+vefa||Bağışlandığını ve kendisine hırka giydirildiğini yazar.|
+kamil||Kardeşi Büceyr'e yazdığı şiiri ve sonradan sözcüğü değiştirdiğini aktarır.|
+@ibrahim
+yakubi||Cebrâil'in “Ey İbrâhim'in babası” dediğini, ensar kadınlarının emzirmek için yarıştığını yazar.|
+istiab||Doğumu sekizinci yılın zilhiccesine, yerini Medine'nin yukarı köylerine koyar, ebenin Selmâ olduğunu yazar.|
+muntazam|Vâkıdî|Müjdeyi getiren Ebû Râfi'e bir köle verdiğini, yedinci gün kurban kestiğini anlatır.|
+@ila
+muntazam||Ayrılığın iki nedenini verir, biri Zeyneb'in geri gönderdiği et payıdır.|Neden: yemek payı ya da gizli söz.
+vefa||Nedenin üç görüşünü sayar.|Neden için üç görüş.
+nuveyri|Âişe|Hafsa'nın yanında bal içmesini neden gösterir.|Neden: bal.
+belazuri|Âişe|Seçme sorusunun boşama sayılmadığını Âişe'den aktarır.|
+@heyet
+ibnhisam|İbn İshak|Dokuzuncu yılı heyetler yılı sayar, Sakîf heyetini ramazana koyar.|
+beyhaki|İbn İshak|Heyetlere Temîm heyetiyle başlar.|
+ibnhazm||Tebük dönüşünden sonra gelen heyetleri sıralar.|
+muktefa||Temîm heyetini dokuzuncu yıla koyar.|
+@amirerbed
+ibnhisam|İbn İshak|Âmir'in “Selûllü bir kadının evinde deve vebası gibi” diye öldüğünü, Erbed'e yıldırım düştüğünü anlatır.|
+ibnsad||Aynı sonu anlatır, Lebîd'in Erbed'e ağıt yaktığını yazar.|
+vefa||Erbed'in kılıcını her çekişinde araya Âmir'in girdiğini aktarır.|
+usd||Âmir'in inanmadan öldüğünde birlik olduğunu söyler.|
+@himyer
+ibnhisam|İbn İshak|Mektubu gönderenleri sayar: Hâris ile Nuaym b. Abdükülâl, Nu'mân ve Zür'a.|
+ibnabdilber||Yanıtın metninin raviler arasında korunduğunu söyler.|
+kivam||Yanıtı Amr b. Hazm'ın götürdüğünü yazar.|
+@fervecuzami
+ibnhisam|İbn İshak|Bizans adına Meân'ı yönettiğini, beyaz bir katır gönderdiğini anlatır.|
+muntazam|Zührî|Ona yanıt yazıldığını, elçisine gümüş verildiğini aktarır.|
+mevahib||Filistin'de bir su başında asılıp boynunun vurulduğunu yazar.|
+@velidukbe
+vakidi|Vâkıdî|Yirmi kişinin sevinçle karşılamaya çıktığını, onun ise dönüp kaçtığını anlatır.|
+usd||Hucurât 6'nın onun için indiğinde görüş birliği olduğunu söyler.|
+seyyidunnas||Olayı kabilenin Müslüman oluşundan iki yıldan fazla sonraya koyar.|
+zehebi|Mücâhid, Katâde|Velîd'in korkaklığını bir raviden ekler.|
+@kavga
+ibnsebbe|İbn Abbas|Eşeğin kokusundan yakınan Abdullah b. Übey'e yanıt verenin Abdullah b. Revâha olduğunu söyler.|
+sami|Enes|Yanıtı adı verilmeyen bir Medineliye verir.|
+@necasi
+ibnhibbans||Haberi recep ayına koyar, dört tekbirle namaz kıldığını yazar.|
+suheyli||Ölümü dokuzuncu yılın recebine koyar, tabutun ona gösterildiğini söyler.|
+muntazam|Ebû Hüreyre|Ölümü aynı gün haber verdiğini aktarır.|
+kamil||Aynı ay ve yılı verir.|Ay recep, atlastaki ekim 630 ile bir arada değerlendirilmeli.
+@aglayanlar
+ibnsad||Yedi kişinin adını verir: Sâlim, Heremî, Ulbe, Ebû Leylâ, Amr, Seleme, İrbâz.|
+beyhaki|İbn İshak|Bir adda görüş ayrılığı olduğunu söyler.|Yedinin adları listeden listeye değişir.
+usd|İbn Abbas|Listeye Abdullah b. Mugaffel'i katar.|
+@ced
+vakidi|Vâkıdî|Ced'in kabilesinin en varlıklısı olduğunu, kadınlara düşkünlüğünü öne sürdüğünü anlatır.|
+ibnhisam|İbn İshak|İzin verildiğini, Tevbe 49'un onun için indiğini yazar.|
+ibnsad||Oğlu Abdullah'ın babasını kınadığını onun maddesinde anar.|
+belazuri||Kabilesine “Önderiniz kim?” diye sorulduğunu ve cimrilik eleştirisini aktarır.|
+@sadaka
+ibnhisam|İbn İshak|Abdurrahman b. Avf ile Âsım b. Adî'nin çok verdiğini, “gösteriş” dendiğini anlatır.|
+ebunuaymm|Katâde|Az verenin adını Habhâb Ebû Akīl olarak verir, sırtıyla su taşıyıp kazandığını anlatır.|
+kivam||Ebû Akīl'in bir ölçek getirdiğini yazar.|
+@yolalay
+vakidi|Vâkıdî|Vedîa b. Sâbit ile arkadaşlarının “Rumlar bizi iplere bağlar” ve Kur'an okuyanlar için “obur, korkak” dediğini anlatır.|
+suheyli||Bağışlananın Mahşî b. Humeyyir olduğunu, adını değiştirdiğini yazar.|
+@ekidir
+vakidi|Vâkıdî|Hâlid'in Ükeydir'e “Seni ölümden korurum, Dûme'yi açarsan” dediğini aktarır.|
+ibnhisam|İbn İshak|“Onu yaban sığırı avlarken bulacaksın” dediğini, öyle olduğunu anlatır.|
+bed||Mehtaplı gecede sığırların kale kapısına sürtündüğünü anlatır.|
+ibnhazm||Aynı av haberini kısaltarak verir.|
+isabe|İbn İshak|Ükeydir'in Hristiyan bir Kinde önderi olduğunu yazar.|
+@ummukulsumolum
+istiab||Ölümü dokuzuncu yıla koyar, namazını babasının kıldırdığını yazar.|
+kamil||Onu Esmâ bint Umeys ile Safiyye'nin ya da ensar kadınlarının yıkadığını yazar.|Yıkayanlar tartışmalı.
+bidaye|Vâkıdî|Ölümü şâban ayına koyar.|
+@salebe
+ibnhisam|İbn İshak|Ayetin Sa'lebe b. Hâtıb ile Muattib b. Kuşeyr için indiğini söyler.|İki kişi sayar.
+ibnhazm||Sa'lebe'nin Bedir'e katıldığını yazar, bu yüzden haberi kuşkulu bulur.|Kişinin kimliğine itiraz.
+istiab|Katâde, Saîd b. Cübeyr|Zekâtı vermeyen kişinin o olduğunu “dediklerine göre” diye aktarır.|
+usd||Uzun anlatıyı verir: malı çoğalan Sa'lebe zekât memurlarını geri çevirir.|
+@urve
+ibnsebbe|Urve|Kavmine gönderildiğini, okla öldürüldüğünü aktarır.|
+ebunuaym|Mûsâ b. Ukbe, Urve|Sabah odasının üstünde ezan okurken vurulduğunu anlatır.|
+kamil||“Şehitlik bana Allah'ın ikramı” dediğini, Yâsîn'deki adama benzetildiğini yazar.|
+sami|Urve|Aynı benzetmeyi birkaç zincirle verir.|
+@sakif
+beyhaki|Mûsâ b. Ukbe|Heyeti Urve'nin öldürülmesinden sonraya koyar, on küsur kişi sayar, önderini Kinâne b. Abdüyâlîl yapar.|Önder: Kinâne. Öteki haberlerde Abdüyâlîl.
+muktefa||Başlarına Osman b. Ebü'l-Âs'ın getirildiğini yazar.|
+@ubeyolum
+abdurrezzak|Câbir|Mezara konduktan sonra geldiğini Câbir'den aktarır.|
+ibnsebbe|Katâde|Gömleğini verip namazını kıldırınca itiraz edildiğini aktarır.|
+ibnhibbans||Ölümü zilkadeye koyar, hastalığında onu ziyaret ettiğini yazar.|
+beyhaki|Câbir|Oğlunun bedenine değen gömleği istediğini aktarır.|
+@necran
+ibnhisam|İbn İshak|Altmış binicinin geldiğini, on dördünün önder, üçünün söz sahibi olduğunu anlatır.|
+ibnsad||Onlara verilen güvence metnini aktarır.|
+ibnsebbe||Hasan ile Hüseyin'le çıkınca lanetleşmeden çekilip vergiyi kabul ettiklerini anlatır.|
+yakubi||Anlaşmayı iki bin giysi, her biri kırk dirhem olarak verir.|
+beyhaki||Olayı önce gönderilen bir mektupla başlatır.|Başlangıç: mektup.
+@hariskab
+ibnsad||Hâlid'le Necran'dan gelen heyetteki adları verir.|
+belazuri||Hâlid'in değil başka bir komutanın da Mezhic'le savaştığını anlatır.|
+taberit||Heyetin üyelerini sayar, gelince neler konuşulduğunu verir.|
+kamil||Üç gün çağırıp kabul edilmezse savaşmasının buyrulduğunu yazar.|
+@zulhalasa
+ibnebuseybe|Cerîr|Yüz elli atlıyla gidip yaktıklarını Cerîr'in ağzından verir.|
+belazuri||Yıkım haberi gelince şükür secdesi ettiğini, Cerîr'in onuncu yıl ramazanda geldiğini yazar.|
+usd|Cerîr|Cerîr'in at üstünde duramadığını söyleyip dua istediğini aktarır.|
+@museylime
+ibnhisam|İbn İshak|İki elçiye “Elçiler öldürülmeseydi boynunuzu vururdum” dediğini anlatır.|
+ibnebuseybe|İbn Mes'ûd|Elçilerden İbnü'n-Nevvâha'nın sonradan Kûfe'de öldürüldüğünü aktarır.|
+ibnhibbans||Müseylime'nin Medine'ye geldiğini, “Bu hurma dalını istesen vermem” yanıtını aldığını anlatır.|Yüz yüze görüştüler mi, haberler ayrılır.
+halebi||Rüyada gördüğü iki altın bileziği anlatır.|
+@esved
+halife||Öldüreni Fîrûz sayan San'âlıların sözünü verir, Kays b. Mekşûh diyenleri de ekler.|Öldüren tartışmalı.
+fesevi|Nu'mân b. Büzrûc|San'â'yı alıp vali Bâzâm'ı öldürdüğünü, eşini aldığını anlatır.|
+buldan|Nu'mân b. Büzrûc|San'â'dan çıkarılan valinin Ebân b. Saîd olduğunu söyler.|Vali: Ebân, Bâzâm değil.
+taberit|Seyf b. Ömer|Peygamber'in ona karşı mektup ve elçilerle uğraştığını yazar.|
+usd||Vefattan önce öldürüldüğünü, öldürenlerin Kays, Dâzeveyh ve Fîrûz olduğunu yazar.|
+@ibrahimolum
+ibnsad|Katâde|“Güneş ile ay kimsenin ölümü için tutulmaz” dediğini ve ağladığını aktarır.|
+belazuri||Dağa bakıp “Bendeki acı sende olsa yıkılırdın” dediğini aktarır.|
+yakubi||Yaşını bir yıl on ay, güneş tutulmasını iki saat olarak verir.|Yaşı kaynaktan kaynağa değişir.
+zehebi|Enes|“Göz yaşarır, yürek üzülür” sözünü Enes'ten aktarır.|
+@hutbe
+ibnebuseybe|Câbir|Can ve mal dokunulmazlığını, kan davalarının ve faizin kaldırıldığını Câbir'in uzun hac haberi içinde verir.|
+kamil||“Belki bu yıldan sonra sizi göremem” sözüyle başlatır.|
+@gadir
+ibnebuseybe||Sözü bir sahabiye mescitte sordurulan bir tanıklık içinde aktarır.|
+belazuri|Zeyd b. Erkam|“Ben kimin dostuysam bu da onun dostudur” sözünü ve duasını verir.|
+isabe||Habere tanık olarak gösterilen az bilinen bir sahabiyi anar, zinciri çok garip bulur.|
+sami||Sözün farklı biçimlerini yan yana koyar.|Sözün söylenişi haberden habere değişir.
+@sonayet
+ibnebuseybe|Süddî|Berâ'nın Nisâ 176, Süddî'nin Bakara 281 dediğini verir.|İki aday ayet.
+yakubi||Mâide 3'ün son inen olduğunu, Ali'yle ilgili indiğini savunur, Bakara 281 görüşünü de anar.|Aday: Mâide 3.
+zehebi|İbn Abbas|Bakara 281'i İbn Abbas'tan, faiz ayetini Ömer'den aktarır.|
+@kirtas
+abdurrezzak|İbn Abbas|“Perşembe günü, ah o perşembe” diye ağlayarak anlattığını verir.|
+ibnsad|İbn Abbas, Ömer|“Sayıklıyor” sözünü ve Ömer'in kendi anlatısını ayrı ayrı aktarır.|
+bed||Ömer'in “Ağrısı arttı, Allah'ın kitabı bize yeter” dediğini, onun ardından üç vasiyet ettiğini yazar.|
+ibnhazm||Ömer'in sözünü iyi niyetle söylediğini ama yazının yazılmamasına yol açtığını söyler.|
+menakib||Tartışmayı kınayarak anlatır, Müslim ile Taberî'ye dayandırır.|
