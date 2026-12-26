@@ -332,9 +332,11 @@ Bu dosya `olaylar.json` içindeki okunmuş kayıtlardan üretilir. Yalnız bir e
 
 ## Çok günah işleyenlerin umudu (610-630)
 
-- **İbn Hişâm, es-Sîretü'n-nebeviyye, 1/476:** Kişi: Hişâm b. Âs. Yaygın anlatımdaysa Vahşî.
-- **Belâzürî, Ensâbü'l-eşrâf, 1/220:** Kişi: Ayyâş ve arkadaşları.
-- **Beyhakī, Delâilü'n-nübüvve, 2/462:** Kişi: Hişâm b. Âs.
+- **İbn Hişâm, es-Sîretü'n-nebeviyye, 1/476:** İbn İshak ayeti Hişâm b. Âs gibi Mekke'de alıkonanlara bağlar. Yaygın anlatımda ayet Vahşî için inmiştir.
+- **Belâzürî, Ensâbü'l-eşrâf, 1/220:** Belâzürî ayeti Ayyâş ile arkadaşlarına bağlar. İbn İshak Hişâm b. Âs'ı, başkaları Vahşî'yi anar.
+- **Beyhakī, Delâilü'n-nübüvve, 2/462:** Bu haberde ayetin ulaştığı kişi Hişâm b. Âs'tır, yaygın anlatımda Vahşî.
+- **İbnü'l-Esîr, Üsdü'l-gābe, 4/626:** Kişi burada Hişâm b. Âs'tır, yaygın anlatımda Vahşî.
+- **Şâmî, Sübülü'l-hüdâ, 3/226:** Kişi burada Hişâm b. Âs'tır, yaygın anlatımda Vahşî.
 
 ## On dokuz melek ile alay (613-622)
 
@@ -1110,14 +1112,24 @@ Bu dosya `olaylar.json` içindeki okunmuş kayıtlardan üretilir. Yalnız bir e
 
 ## Zülkassa seriyyeleri (Ağustos-Eylül 627)
 
-- **İbn Sa'd, et-Tabakātü'l-kübrâ, 2/65:** Tarih: Rebîülâhir.
-- **İbn Hibbân, es-Sîretü'n-nebeviyye, 1/270:** Sıra: önce Ebû Ubeyde.
-- **İbnü'l-Esîr, el-Kâmil, 2/87:** Tarih: Rebîülevvel.
+- **İbn Sa'd, et-Tabakātü'l-kübrâ, 2/65:** İbn Sa'd ayı Rebîülâhir verir, İbnü'l-Esîr Rebîülevvel. İbn Sa'd'da önce Muhammed b. Mesleme gider.
+- **İbn Hibbân, es-Sîretü'n-nebeviyye, 1/270:** İbn Hibbân önce Ebû Ubeyde'yi gönderir. İbn Sa'd'a göre o, öldürülen on kişinin ardından gitti.
+- **Kıvâmüssünne el-İsfahânî, el-Meb'as ve'l-megāzî, 2/529:** Sırayı İbn Hibbân gibi verir, İbn Sa'd'da Muhammed b. Mesleme önce gider.
+- **İbnü'l-Esîr, el-Kâmil, 2/87:** İbnü'l-Esîr ayı Rebîülevvel verir, İbn Sa'd Rebîülâhir.
+- **Makrîzî, İmtâu'l-esmâ', 1/266:** Ayı Rebîülevvel verir, İbn Sa'd Rebîülâhir.
+- **Kastallânî, el-Mevâhibü'l-ledünniyye, 1/306:** İlk birliği Rebîülevvel'e koyar, İbn Sa'd Rebîülâhir der.
+
+## Zeyd b. Hârise'nin seriyyeleri (Ağustos 627-Ocak 628)
+
+- **Kıvâmüssünne el-İsfahânî, el-Meb'as ve'l-megāzî, 2/530:** Îs seferini Hismâ'dan sonra anlatır, Vâkıdî önce koyar.
 
 ## Damadı Ebü'l-Âs'ın kervanı (Eylül-Ekim 627)
 
-- **Vâkıdî, el-Megāzî, 2/553:** Esir alınmıştır.
-- **İbn Abdülber, el-İstîâb, 4/1702:** Kaçıp kendisi gelmiştir.
+- **Vâkıdî, el-Megāzî, 2/553:** Vâkıdî'nin kitabında Ebü'l-Âs Îs'te tutsak alınır. İbn Abdülber'e göre kaçar ve Medine'ye gece kendisi gelir.
+- **İbn Sa'd, et-Tabakātü'l-kübrâ, 2/67:** Ebü'l-Âs burada tutsaklar arasındadır, başka haberlerde kaçıp gelir.
+- **İbn Abdülber, el-İstîâb, 4/1702:** İbn Abdülber'e göre Ebü'l-Âs kaçıp kendisi gelir. Vâkıdî ile İbn Sa'd onu tutsaklar arasında sayar.
+- **İbnü'l-Esîr, Üsdü'l-gābe, 5/185:** Bu anlatımda tutsak değildir, İbn Sa'd'da tutsaktır.
+- **Şâmî, Sübülü'l-hüdâ, 11/31:** Bu anlatımda Medine'ye kendisi gelir, İbn Sa'd'da tutsak getirilir.
 
 ## Ali'nin Fedek seriyyesi (Aralık 627)
 
@@ -1125,12 +1137,20 @@ Bu dosya `olaylar.json` içindeki okunmuş kayıtlardan üretilir. Yalnız bir e
 
 ## Üseyr b. Zârim'in öldürülmesi (Şubat 628)
 
-- **İbn Hişâm, es-Sîretü'n-nebeviyye, 2/618:** Ad: Yüseyr ya da Üseyr.
+- **İbn Hişâm, es-Sîretü'n-nebeviyye, 2/618:** Adı eserlerde Yüseyr ya da Üseyr diye geçer.
+- **Süheylî, er-Ravzü'l-ünüf, 7/478:** Babasının adı Rizâm ya da Râzim diye okunur.
+
+## Sümâme'nin Müslüman olması (628'den önce)
+
+- **İbn Seyyidünnâs, Uyûnü'l-eser, 2/112:** Hâkim olayı altıncı yılın Muharrem ayına koyar.
+- **İbn Hacer, el-İsâbe, 1/411:** İbn İshak'ın haberinde önceden Peygamber'i öldürmek istemişti.
 
 ## Ureyneliler olayı (628)
 
-- **İbn Hişâm, es-Sîretü'n-nebeviyye, 2/641:** Zaman: Zû Kared dönüşü.
-- **Belâzürî, Ensâbü'l-eşrâf, 1/378:** Kabile: Ureyne ya da Ukl.
+- **İbn Hişâm, es-Sîretü'n-nebeviyye, 2/641:** İbn Hişâm olayı Zû Kared seferinin dönüşüne koyar. İbn Sa'd altıncı yılın Şevval ayını verir.
+- **Belâzürî, Ensâbü'l-eşrâf, 1/378:** Kabilenin adı Ureyne ya da Ukl diye geçer.
+- **Süheylî, er-Ravzü'l-ünüf, 7/504:** Bu anlatımda olay Zû Kared dönüşündedir, İbn Sa'd Şevval ayını verir.
+- **İbn Kesîr, el-Bidâye ve'n-nihâye, 8/22:** Kabile Enes'in haberinde Ukl ya da Ureyne'dir, İbn İshak Becîle der.
 
 ## Hudeybiye anlaşması (Mart 628)
 
@@ -1155,12 +1175,14 @@ Bu dosya `olaylar.json` içindeki okunmuş kayıtlardan üretilir. Yalnız bir e
 
 ## Ebû Basîr'in kaçışı (628-629)
 
-- **İbnü'l-Esîr, Üsdü'l-gābe, 5/36:** Sayı: 60-70.
+- **İbnü'l-Esîr, Üsdü'l-gābe, 5/36:** İbnü'l-Esîr yanındakileri altmış yetmiş kişi sayar. İbn İshak yetmişe yakın der.
+- **Diyârbekrî, Târîhu'l-hamîs, 2/25:** Mûsâ b. Ukbe'ye göre Ebû Cendel yetmiş atlıyla kendisi kaçıp gelir.
 
 ## Hükümdarlara mektuplar (628-629)
 
-- **Belâzürî, Ensâbü'l-eşrâf, 1/531:** Tarih: 7 ya da 6.
-- **Nüveyrî, Nihâyetü'l-ereb, 18/156:** Elçi sayısı: 11.
+- **Belâzürî, Ensâbü'l-eşrâf, 1/531:** Mektuplar için yedinci yıl da altıncı yıl da denir. Belâzürî yedinciyi sağlam bulur.
+- **Taberî, Târîhu'r-rusül ve'l-mülûk, 2/644:** Belâzürî yedinci yılı daha sağlam bulur.
+- **Nüveyrî, Nihâyetü'l-ereb, 18/156:** Dimyâtî elçileri on bir kişi sayar, Taberî'nin aktardığı listede altı kişi vardır.
 
 ## Mâriye'nin gelişi (628-629)
 
@@ -1183,19 +1205,28 @@ Bu dosya `olaylar.json` içindeki okunmuş kayıtlardan üretilir. Yalnız bir e
 
 ## Sancağın Ali'ye verilmesi (628)
 
-- **İbn Sa'd, et-Tabakātü'l-kübrâ, 2/85:** Öldüren: Ali.
-- **Ya'kūbî, et-Târîh, 2/56:** Öldüren: Ali.
-- **Makdisî, el-Bed' ve't-târîh, 4/226:** Öldüren: Muhammed b. Mesleme ya da Ali.
-- **İbn Hacer, el-İsâbe, 4/567:** Kapı rivayeti zayıf.
+- **İbn Sa'd, et-Tabakātü'l-kübrâ, 2/85:** İbn Sa'd'a göre Merhab'ı Ali öldürdü. İbn İshak Muhammed b. Mesleme'yi anar.
+- **Ya'kūbî, et-Târîh, 2/56:** Ya'kūbî öldüren olarak Ali'yi verir, İbn İshak Muhammed b. Mesleme'yi.
+- **Makdisî, el-Bed' ve't-târîh, 4/226:** Merhab'ı öldüren için iki söz vardır: Muhammed b. Mesleme ya da Ali.
+- **İbn Abdülber, ed-Dürer, 1/200:** Bu haberde öldüren Ali'dir, İbn İshak'ta Muhammed b. Mesleme.
+- **İbn Abdülber, el-İstîâb, 2/787:** Bu haberde öldüren Ali'dir, İbn İshak'ta Muhammed b. Mesleme.
+- **İbnü'l-Cevzî, el-Muntazam, 3/296:** Bu haberde öldüren Ali'dir, İbn İshak'ta Muhammed b. Mesleme.
+- **İbn Hacer, el-İsâbe, 4/567:** İbn Hacer kapının söküldüğü öyküsünün bu yolunu zayıf bulur.
 
 ## Zehirli et (628)
 
-- **Ya'kūbî, et-Târîh, 2/56:** Akrabalığı: kız kardeşi.
-- **İbn Hibbân, es-Sîretü'n-nebeviyye, 1/305:** Bağışlandı.
-- **Beyhakī, Delâilü'n-nübüvve, 4/263:** Akrabalığı: yeğeni.
-- **İbn Abdülber, ed-Dürer, 1/204:** Bağışlandı.
-- **Süheylî, er-Ravzü'l-ünüf, 6/571:** Bağışlandı ya da öldürüldü.
-- **İbn Kesîr, el-Fusûl, 1/168:** Bişr'e karşılık öldürüldü.
+- **Ya'kūbî, et-Târîh, 2/56:** Ya'kūbî Zeyneb'i Merhab'ın kız kardeşi sayar, Beyhakī'nin haberi kardeşinin kızı.
+- **İbn Hibbân, es-Sîretü'n-nebeviyye, 1/305:** İbn Hibbân'a göre kadın bağışlandı. Bişr ölünce öldürüldüğünü söyleyenler de vardır.
+- **Beyhakī, Delâilü'n-nübüvve, 4/263:** Bu haberde Zeyneb Merhab'ın kardeşinin kızıdır, Ya'kūbî'de kız kardeşi.
+- **İbn Abdülber, ed-Dürer, 1/204:** İbn Abdülber'e göre kadın öldürülmedi. Bişr'e karşılık öldürüldüğünü yazan eserler de vardır.
+- **Süheylî, er-Ravzü'l-ünüf, 6/571:** Kadının bağışlandığını söyleyen haber de öldürüldüğünü söyleyen haber de vardır.
+- **İbnü'l-Esîr, el-Kâmil, 2/100:** Bişr'e karşılık öldürüldüğünü yazan eserler de vardır.
+- **İbn Kesîr, el-Fusûl, 1/168:** İbn Kesîr burada kadının Bişr'e karşılık öldürüldüğünü yazar. İbn Hibbân ve başkaları bağışlandığını söyler.
+- **İbn Kesîr, el-Bidâye ve'n-nihâye, 6/329:** Bu haberde Peygamber de lokmayı yutar, İbn İshak'ta tükürür. Kadın Merhab'ın kardeşinin kızıdır.
+
+## Safiyye ile evliliği ve Habeşistan'dan dönenler (628)
+
+- **İbn Abdülber, ed-Dürer, 1/197:** İbn Hazm'ın metninde karşılık dokuz baştır.
 
 ## Fedek ve Vâdilkurâ (628)
 
@@ -1209,8 +1240,8 @@ Bu dosya `olaylar.json` içindeki okunmuş kayıtlardan üretilir. Yalnız bir e
 
 ## Yedinci yılın seriyyeleri (Aralık 628-Nisan 629)
 
-- **Nüveyrî, Nihâyetü'l-ereb, 17/270:** Ebû Bekir'in hedefi: Kilâb.
-- **Kastallânî, el-Mevâhibü'l-ledünniyye, 1/352:** Ebû Bekir'in hedefi: Fezâre.
+- **Nüveyrî, Nihâyetü'l-ereb, 17/270:** Nüveyrî Ebû Bekir'in Kilâb üzerine gittiğini yazar. Kastallânî Müslim'e dayanarak Fezâre'yi doğru bulur.
+- **Kastallânî, el-Mevâhibü'l-ledünniyye, 1/352:** Ebû Bekir'in üzerine gittiği topluluk için Kilâb da Fezâre de denir. Kastallânî Fezâre'yi seçer.
 
 ## Selam veren adamın öldürülmesi (628-631)
 
@@ -1221,13 +1252,16 @@ Bu dosya `olaylar.json` içindeki okunmuş kayıtlardan üretilir. Yalnız bir e
 
 ## Meymûne ile evliliği (Mart 629)
 
-- **Belâzürî, Ensâbü'l-eşrâf, 1/445:** İhramdan çıkınca evlendi.
-- **Kastallânî, el-Mevâhibü'l-ledünniyye, 1/503:** İhramlıyken evlendi.
-- **Şâmî, Sübülü'l-hüdâ, 11/208:** Üç ayrı anlatım.
+- **Belâzürî, Ensâbü'l-eşrâf, 1/445:** Saîd b. Müseyyeb evliliğin ihramdan çıkınca olduğunu söyler, İkrime ihramlıyken olduğunu.
+- **Nüveyrî, Nihâyetü'l-ereb, 18/189:** Nikâhı ihramlıyken, Serif'te bir araya gelişi ihramsızken gösterir. Meymûne'nin kendi sözüne göre nikâh da ihramsızken oldu.
+- **Kastallânî, el-Mevâhibü'l-ledünniyye, 1/503:** Evliliğin ihramlıyken mi ihramdan çıkınca mı olduğu tartışmalıdır. Meymûne'nin kendi sözüne göre ihramsızdı.
+- **Şâmî, Sübülü'l-hüdâ, 11/208:** Üç ayrı söz vardır: ihramlıyken, ihramsızken ya da Meymûne'nin kendini mehirsiz sunmasıyla evlenildi.
+- **Zürkānî, Şerhu'l-Mevâhib, 4/420:** “İhramlıydı” sözünü “Harem sınırı içindeydi” diye yorumlayanlar da vardır.
 
 ## Hâlid ile Amr'ın Müslüman olması (629)
 
-- **Taberî, Târîhu'r-rusül ve'l-mülûk, 3/29:** Tarih: Safer 8.
+- **Taberî, Târîhu'r-rusül ve'l-mülûk, 3/29:** Taberî Medine'ye gelişlerini sekizinci yılın Safer ayına koyar.
+- **İbn Abdülber, el-İstîâb, 3/1185:** Sekizinci yılı doğru bulur. Hudeybiye ile Hayber arasında geldiklerini söyleyenler de vardır.
 
 ## Mûte savaşı (Eylül 629)
 
@@ -1237,19 +1271,21 @@ Bu dosya `olaylar.json` içindeki okunmuş kayıtlardan üretilir. Yalnız bir e
 
 ## Zâtüsselâsil seferi (Ekim 629)
 
-- **Vâkıdî, el-Megāzî, 2/770:** Destek: 200 kişi.
-- **Abdürrezzâk es-San'ânî, el-Musannef (Ma'mer'in megāzîsi içinde), no 9770:** Destek değil, iki eş birlik.
-- **İbn Hişâm, es-Sîretü'n-nebeviyye, 2/623:** Neden: gönül kazanmak ve çağırmak.
-- **İbn Sa'd, et-Tabakātü'l-kübrâ, 2/99:** Neden: toplanan düşman.
+- **Vâkıdî, el-Megāzî, 2/770:** Vâkıdî'ye göre Ebû Ubeyde iki yüz kişiyle desteğe gitti. Zührî'ye göre iki ayrı birlik yola çıktı.
+- **Abdürrezzâk es-San'ânî, el-Musannef (Ma'mer'in megāzîsi içinde), no 9770:** Zührî'ye göre bunlar iki eş birlikti. İbn İshak ile Vâkıdî Ebû Ubeyde'yi destek sayar.
+- **İbn Hişâm, es-Sîretü'n-nebeviyye, 2/623:** İbn İshak'a göre neden, Amr'ın akrabalarını kazanmaktı. İbn Sa'd'a göre Kudâa Medine'ye saldırmak için toplanıyordu.
+- **İbn Sa'd, et-Tabakātü'l-kübrâ, 2/99:** İbn Sa'd nedeni Kudâa'nın toplanmasına bağlar, İbn İshak gönül kazanmaya ve çağrıya.
 
 ## Habat seriyyesi (Ekim-Kasım 629)
 
 - **Abdürrezzâk es-San'ânî, el-Musannef (Ma'mer'in megāzîsi içinde), no 8667:** Süre: yarım ay.
-- **Zehebî, Târîhu'l-İslâm, 1/348:** Amaç: Kureyş kervanı.
+- **Zehebî, Târîhu'l-İslâm, 1/348:** Bu haberde amaç Kureyş kervanını gözlemektir. İbn Kesîr buna bakarak seferi Hudeybiye barışından öncesine koyar.
+- **İbn Kayyim, Zâdü'l-meâd, 3/343:** Seferin Receb ayında yapıldığı sözünü de yanılma sayar, çünkü Peygamber haram ayda birlik göndermemiştir.
+- **İbn Kesîr, el-Bidâye ve'n-nihâye, 6/503:** İbn Sa'd ve başkaları sekizinci yılı verir.
 
 ## Ebû Katâde'nin seriyyeleri (Aralık 629)
 
-- **İbn Hişâm, es-Sîretü'n-nebeviyye, 2/626:** Ayet: Nisâ 94.
+- **İbn Hişâm, es-Sîretü'n-nebeviyye, 2/626:** İbn İshak Nisâ 94'ü bu olaya bağlar.
 
 ## Ebû Süfyân'ın barışı yenileme isteği (629-630)
 
@@ -1274,10 +1310,13 @@ Bu dosya `olaylar.json` içindeki okunmuş kayıtlardan üretilir. Yalnız bir e
 
 ## Kâbe'nin anahtarı (11 Ocak 630)
 
-- **Ezrakī, Ahbâru Mekke, 1/109:** Ayet: Nisâ 58.
-- **Belâzürî, Ensâbü'l-eşrâf, 9/403:** Önce Abbas'a verildi.
-- **Şâmî, Sübülü'l-hüdâ, 5/244:** İsteyen: Ali.
-- **Diyârbekrî, Târîhu'l-hamîs, 2/88:** İsteyen: Abbas.
+- **Ezrakī, Ahbâru Mekke, 1/109:** Ezrakī Nisâ 58'i anahtarın Osman b. Talha'ya geri verilmesine bağlar.
+- **Belâzürî, Ensâbü'l-eşrâf, 9/403:** Bu haberde anahtar önce Abbas'a verilip geri alınır. Öteki anlatımlarda Abbas ya da Ali yalnız ister.
+- **Nüveyrî, Nihâyetü'l-ereb, 17/313:** İsteyen burada Ali'dir, başka haberlerde Abbas.
+- **Fâsî, Şifâü'l-garâm, 2/105:** İsteyen burada Abbas'tır, İbn İshak'ta Ali.
+- **Kastallânî, el-Mevâhibü'l-ledünniyye, 1/390:** Başka bir anlatımda Osman o gün kapıyı kilitleyip dama çıkar ve anahtarı vermek istemez.
+- **Şâmî, Sübülü'l-hüdâ, 5/244:** Bu haberde anahtarı isteyen Ali'dir, başka haberlerde Abbas.
+- **Diyârbekrî, Târîhu'l-hamîs, 2/88:** Bu haberde isteyen Abbas'tır, Ali yalnız anahtarı geri götürür. İbn İshak'ta isteyen Ali'dir.
 
 ## Bilâl'in Kâbe'de ezan okuması (11 Ocak 630)
 
@@ -1292,8 +1331,9 @@ Bu dosya `olaylar.json` içindeki okunmuş kayıtlardan üretilir. Yalnız bir e
 
 ## Adı verilen birkaç kişi (Ocak 630)
 
-- **Belâzürî, Ensâbü'l-eşrâf, 1/357:** Sayı: 6 erkek, 4 kadın.
-- **Kastallânî, el-Mevâhibü'l-ledünniyye, 1/379:** Sâre'nin sonu tartışmalı.
+- **Belâzürî, Ensâbü'l-eşrâf, 1/357:** Belâzürî altı erkek ile dört kadın sayar. Sayı ve adlar eserden esere değişir.
+- **Kastallânî, el-Mevâhibü'l-ledünniyye, 1/379:** Sâre'nin Müslüman olduğu da öldürüldüğü de söylenir.
+- **Zürkānî, Şerhu'l-Mevâhib, 3/423:** İbn Hatal'ın iki şarkıcısından hangisinin öldürüldüğü tartışmalıdır.
 
 ## Kadınların söz vermesi (Ocak 630)
 
@@ -1304,6 +1344,11 @@ Bu dosya `olaylar.json` içindeki okunmuş kayıtlardan üretilir. Yalnız bir e
 - **İbn Sa'd, et-Tabakātü'l-kübrâ, 2/111:** İbn Sa'd'a göre Hâlid iki kez gitti: İlkinde putu yıktı, ikincisinde çıkan siyah kadını öldürdü.
 - **Ezrakī, Ahbâru Mekke, 1/126:** Ezrakī'ye göre Uzzâ Nahle'deki üç ağaçtı. Diyârbekrî üç taş üstüne kurulduğunu, İbn İshak bir tapınak olduğunu yazar.
 - **Diyârbekrî, Târîhu'l-hamîs, 2/96:** Diyârbekrî Uzzâ'nın üç taş üstüne kurulduğu öyküsünü verir. Ezrakī ve Ebû Nuaym üç ağaçtan söz eder.
+
+## Hâlid'in Benî Cezîme'yi öldürmesi (Ocak 630)
+
+- **Diyârbekrî, Târîhu'l-hamîs, 2/97:** Buhârî'nin haberinde ise “Müslüman olduk” diyemezler.
+- **Zürkānî, Şerhu'l-Mevâhib, 3/492:** “Müslümanız” dedikleri de bunu düzgün söyleyemedikleri de aktarılır.
 
 ## Huneyn savaşı (Şubat 630)
 
@@ -1350,8 +1395,10 @@ Bu dosya `olaylar.json` içindeki okunmuş kayıtlardan üretilir. Yalnız bir e
 
 ## Tay kabilesinin putunun yıkılması (Temmuz-Ağustos 630)
 
-- **Vâkıdî, el-Megāzî, 3/984:** Sayı: 150.
-- **Kastallânî, el-Mevâhibü'l-ledünniyye, 1/415:** Sayı: 200. İbn Sa'd'ın elimizdeki metninde 150.
+- **Vâkıdî, el-Megāzî, 3/984:** Vâkıdî ve İbn Sa'd'ın elimizdeki metni yüz elli kişi sayar. Kastallânî İbn Sa'd'dan iki yüz aktarır.
+- **Kastallânî, el-Mevâhibü'l-ledünniyye, 1/415:** Kastallânî İbn Sa'd'dan iki yüz sayısını aktarır, oysa İbn Sa'd'ın elimizdeki metninde yüz elli yazar.
+- **Diyârbekrî, Târîhu'l-hamîs, 2/120:** Kızı tutsak edeni Ali değil Hâlid sayan bir söz de aktarır.
+- **Zürkānî, Şerhu'l-Mevâhib, 4/48:** İbn Sa'd'dan aktarılan bir söze göre onu tutsak eden Hâlid'dir.
 
 ## Heyetler yılı (630-632)
 
@@ -1359,11 +1406,22 @@ Bu dosya `olaylar.json` içindeki okunmuş kayıtlardan üretilir. Yalnız bir e
 
 ## Abdülkays heyeti (630-631)
 
-- **İbn Sa'd, et-Tabakātü'l-kübrâ, 1/238:** Tarih: fetih yılı.
+- **İbn Sa'd, et-Tabakātü'l-kübrâ, 1/238:** İbn Sa'd gelişi fetih yılına koyar.
+
+## Tay heyeti ve Zeyd el-Hayl (630-631)
+
+- **Tabersî, İ'lâmü'l-verâ, 1/251:** Tabersî Adî b. Hâtim'i de aynı heyette sayar.
+- **Zehebî, Târîhu'l-İslâm, 1/460:** Zeyd'in dönüş yolunda sıtmadan öldüğü yaygındır. Ömer döneminin sonunda öldüğünü söyleyenler de vardır.
+- **Kastallânî, el-Mevâhibü'l-ledünniyye, 1/581:** İbn Abdülber'den Ömer döneminin sonunda öldüğü sözünü de aktarır.
+- **Diyârbekrî, Târîhu'l-hamîs, 2/194:** Dönüşte öldüğü de Ömer döneminin sonunda öldüğü de söylenir.
 
 ## Yemen heyetleri (631)
 
-- **İbn Hişâm, es-Sîretü'n-nebeviyye, 2/585:** Sayı: 80.
+- **İbn Hişâm, es-Sîretü'n-nebeviyye, 2/585:** İbn İshak heyeti seksen atlı sayar. Taberî'nin aktarımında altmış, İbn Sa'd'da on küsurdur.
+- **Taberî, Târîhu'r-rusül ve'l-mülûk, 3/138:** Sayıyı altmış verir, İbn Hişâm'ın metninde seksendir.
+- **Beyhakī, Delâilü'n-nübüvve, 5/370:** Sayıyı seksen ya da altmış diye verir.
+- **Nüveyrî, Nihâyetü'l-ereb, 18/87:** Sayı İbn Sa'd'a göre on küsur, İbn İshak'a göre seksendir.
+- **Halebî, İnsânü'l-uyûn, 3/261:** Peygamber'in Kindeli bir büyük annesi olduğu için bu sözün söylendiğini savunanlar da vardır.
 
 ## Himyer krallarının mektubu (630-631)
 
@@ -1393,7 +1451,7 @@ Bu dosya `olaylar.json` içindeki okunmuş kayıtlardan üretilir. Yalnız bir e
 
 ## Zararlı mescidin yıktırılması (Aralık 630)
 
-- **Semhûdî, Vefâü'l-vefâ, 3/29:** İkinci kişi: Ma'n ya da kardeşi.
+- **Semhûdî, Vefâü'l-vefâ, 3/29:** Mâlik b. Duhşum'un yanında giden kişi Ma'n b. Adî ya da kardeşi Âsım'dır.
 
 ## Kızı Ümmü Külsûm'ün ölümü (Kasım 630)
 
@@ -1427,17 +1485,27 @@ Bu dosya `olaylar.json` içindeki okunmuş kayıtlardan üretilir. Yalnız bir e
 
 ## Muâz ile Ebû Mûsâ'nın Yemen'e gönderilmesi (631)
 
-- **İbn Kesîr, el-Bidâye ve'n-nihâye, 7/379:** Tarih: Vedâ haccından önce.
+- **İbn Kesîr, el-Bidâye ve'n-nihâye, 7/379:** İbn Kesîr gönderilişi Vedâ haccından önceye koyar.
 
 ## Ali'nin Yemen'e gönderilmesi (Aralık 631)
 
-- **İbn Sa'd, et-Tabakātü'l-kübrâ, 2/128:** Bir mi iki kez mi, tartışmalı.
+- **İbn Sa'd, et-Tabakātü'l-kübrâ, 2/128:** Ali'nin Yemen'e bir mi iki kez mi gittiği tartışmalıdır.
+- **Nüveyrî, Nihâyetü'l-ereb, 17/368:** İki kez gönderildiği sözünü verir, birini onuncu yılın Ramazan ayına koyar.
+- **Makrîzî, İmtâu'l-esmâ', 2/102:** Hemdân'ın Müslüman olmasını ayrı bir söz olarak ekler.
 
 ## Hanîfe heyeti (631)
 
-- **İbn Hişâm, es-Sîretü'n-nebeviyye, 2/576:** Müseylime Peygamber'le görüştü mü, iki anlatım.
-- **Nüveyrî, Nihâyetü'l-ereb, 18/73:** Görüşmedi.
-- **Kastallânî, el-Mevâhibü'l-ledünniyye, 1/581:** İki geliş olabilir.
+- **İbn Hişâm, es-Sîretü'n-nebeviyye, 2/576:** İki söz vardır: Müseylime Peygamber'le konuştu ya da eşyaların yanında kaldı ve görüşmedi.
+- **Taberî, Târîhu'r-rusül ve'l-mülûk, 3/137:** Hanîfeli bir yaşlıya göre ise eşyaların yanında bırakılmıştı.
+- **Süheylî, er-Ravzü'l-ünüf, 7/400:** Birinde Müseylime Peygamber'le konuşur, ötekinde eşyaların yanında kalır.
+- **İbnü'l-Cevzî, el-Muntazam, 3/383:** Müseylime'nin Peygamber'le görüşüp görüşmediği bu iki anlatımda değişir.
+- **Kelâî, el-İktifâ, 1/625:** Görüşüp görüşmediği iki anlatımda değişir.
+- **Nüveyrî, Nihâyetü'l-ereb, 18/73:** Nüveyrî'ye göre Müseylime eşyaların yanında kaldı. Buhârî'deki haberde Peygamber onunla yüz yüze konuşur.
+- **İbn Seyyidünnâs, Uyûnü'l-eser, 2/292:** Görüşüp görüşmediği iki anlatımda değişir.
+- **İbn Kayyim, Zâdü'l-meâd, 3/533:** Birinde Müseylime görüşür, ötekinde eşyaların yanında kalır.
+- **Kastallânî, el-Mevâhibü'l-ledünniyye, 1/581:** Kastallânî iki haberi uzlaştırır: Müseylime iki kez gelmiş ya da kibrinden geride kalmış olabilir.
+- **Diyârbekrî, Târîhu'l-hamîs, 2/194:** Birinde Müseylime görüşür, ötekinde eşyaların yanında kalır.
+- **Zürkānî, Şerhu'l-Mevâhib, 5/156:** İki anlatım bu yorumla uzlaştırılır.
 
 ## Müseylime'nin peygamberlik iddiası (631-632)
 
