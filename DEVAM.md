@@ -3,13 +3,13 @@
 ## Claude ve ChatGPT için güncel devir
 
 <!-- atlas-devir -->
-- Sıra = 9
+- Sıra = 11
 - Durum = açık
-- Yazan = ChatGPT
+- Yazan = Claude
 - İş = HARITA-08
-- Son kayıt = 3.5 sürümüne 13 harita, 220 konum işareti ve Vahiy dizinleri eklendi. 439 pasajda siyer karşılaştırması açılıyor. Yerel sürüm.
+- Son kayıt = ChatGPT'nin 3.5 sürümü 436 kayıtlık arka planla birleştirildi. İki haritanın olay yerleri karşılaştırıldı.
 - Sıradaki adım = KAYNAK-07 işine dön. BG-salih-0026 ve BG-suleyman-0002 için asıl tanıkları, T-sistem-0242 dipnotunu ve T-kissa-0458 ile 0891 aktarımlarını denetle.
-- Dayanak = devam/harita-35.md
+- Dayanak = devam/birlesim-35.md
 <!-- atlas-devir -->
 
 [Devir kuralı](devam/ortak-calisma.md) · [Güncel tarama](devam/arastirma-denetimi.md) · [Güven geçmişi](devam/guven-gecmisi.csv)
@@ -30,6 +30,7 @@
 | Kıssa verisi | 439 bölümün hepsi listede, bütün kollarda 3.696 tanık. Derveze'nin tefsiri ve 206 komşu rivayet işlendi | `devam/kissalar.md` |
 | Yöntem ve bağlar | **İlk tur bitti, ikinci tur 65 bölümde yapıldı.** 439 bölümün hepsi sınandı, 1.204 bağ yazıldı. Sırada uzman kontrolü var | `devam/sistem.md` |
 | Yayın taraması | Corpus Coranicum'un kalan sureleri okundu, bütün peygamberler için klasik ve modern görüşler karşılaştırıldı. Güncel sayılar ve açılamayan eserler notta | `devam/yayinlar.md`, `kaynak-taramasi/yayinlardan-sonuclar.md` |
+| Önceki dinlerin arka planı | İlk tarama bitti. 436 kayıt, 114 surenin hepsinde. Açılamayan 107 metin ve görülmeyen ayetler sırada | `devam/arka-plan.md`, `sistem/arka-plan/OKU.md` |
 | Uzman kontrolü | Başlamadı. Bir tefsir uzmanı gerekli | |
 | Site | Başlamadı. Proje sahibi istemeden başlanmaz | |
 

@@ -31,10 +31,10 @@ class EkDizin(unittest.TestCase):
         self.assertEqual(sum(bool(v['siyer_izi']) for v in self.a.a.values()),696)
 
     def test_metinler(self):
-        self.assertEqual(len(self.e.kayit),166)
-        self.assertEqual(sum(len(v['ayetler']) for v in self.e.kayit.values()),571)
-        self.assertEqual(sum(bool(v['arka_plan']) for v in self.a.a.values()),1539)
-        self.assertEqual(sum(map(len,self.e.kaynak.values())),444)
+        self.assertEqual(len(self.e.kayit),436)
+        self.assertEqual(sum(len(v['ayetler']) for v in self.e.kayit.values()),2424)
+        self.assertEqual(sum(bool(v['arka_plan']) for v in self.a.a.values()),3517)
+        self.assertEqual(sum(map(len,self.e.kaynak.values())),1140)
         self.assertTrue(any(m['okuma']=='acilmadi' for v in self.e.kaynak.values() for m,_ in v))
 
     def test_nuh(self):

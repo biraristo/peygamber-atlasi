@@ -1,0 +1,108 @@
+olay,yer_35,ad_35,sonuc,site_yerleri,km
+akabe1,mekke.akabe,Akabe,ayni,Akabe,0.3
+akabe1,akabe,Akabe,ayni,Akabe,0.0
+akabe2,mekke.akabe,Akabe,ayni,Akabe,0.3
+akabe2,akabe,Akabe,ayni,Akabe,0.0
+anahtar,mekke.kabe,Kâbe,ayni,Kâbe,0.0
+bedir,bedir,Bedir,ayni,Bedir,0.1
+bedir,bedir.kuyular,Bedir kuyuları,ayni,Bedir,0.0
+bedir,bedir.aris,Arîş,ayni,Bedir,0.6
+bedir,bedir.udvedunya,el-Udvetü'd-dünyâ,yakin,Bedir,2.0
+bedir,bedir.udvekusva,el-Udvetü'l-kusvâ,yakin,Bedir,2.6
+bedir,bedir.kervan,Kervanın geçtiği sahil yolu,yakin,Bedir,6.3
+bilal,mekke,Mekke,ayni,Mekke,0.0
+boykot,mekke.sib,Şi'b Ebî Tâlib,ayni,Ebû Tâlib mahallesi,0.0
+boykotson,mekke.sib,Şi'b Ebî Tâlib,ayni,Kâbe,0.6
+buvat,buvat,Buvât,ayni,Buvât;Uşeyre,0.0
+cirane,cirane,Ci'râne,ayni,Ci'râne,0.0
+cirane,cirane.ganimet,Paylaştırma yeri,ayni,Ci'râne,0.5
+defin,medine.hucreler,Hücreler,ayni,Peygamber'in odaları,0.0
+dogum,mekke,Mekke,ayni,Doğum yeri,0.4
+ebva,ebva,Ebvâ,ayni,Ebvâ,0.0
+elciler,mekke,Mekke,farkli,Hudeybiye,22.4
+erkam,mekke.erkam,Dâru'l-Erkam,ayni,Erkam'ın evi,0.0
+esir,bedir,Bedir,farkli,Medine,112.9
+ezan,medine.mescid,Mescid-i Nebevî,ayni,Mescid-i Nebevî,0.0
+ezanfetih,mekke.kabe,Kâbe,ayni,Kâbe,0.0
+fedek,fedek,Fedek,ayni,Fedek;Vâdilkurâ,0.0
+fetih,mekke,Mekke,ayni,Merruzzahrân;Kâbe,0.0
+gadir,gadir,Gadîr-i Hum,ayni,Gadîrihum,0.0
+ganimet,bedir,Bedir,ayni,Bedir,0.1
+hamraulesed,hamraulesed,Hamrâü'l-Esed,ayni,Hamrâülesed,0.0
+hamza,mekke,Mekke,ayni,Safâ;Kâbe,0.0
+hamzaolum,medine.sehitlik,Uhud şehitliği,ayni,Uhud,0.0
+hatice,mekke.hatice,Hz. Hatice'nin evi,ayni,Mekke,0.3
+haticeolum,mekke,Mekke,yakin,Hacûn,1.1
+hayber,hayber,Hayber,ayni,Hayber,0.0
+hendek,hendek,Hendek,ayni,Hendek,0.0
+hendek,medine.hendek,Hendek,ayni,Hendek,0.0
+hicr,hicr,Hicr (Medâin-i Sâlih),ayni,Hicr (Semûd),0.0
+hira,mekke.hiramagara,Hira Mağarası,ayni,Hira,0.0
+hira,hira,Nur Dağı ve Hira,ayni,Hira,0.2
+hudeybiye,hudeybiye,Hudeybiye,ayni,Hudeybiye anlaşma yeri,0.1
+hudeybiye,hudeybiye.antlasma,Hudeybiye Antlaşması,ayni,Hudeybiye anlaşma yeri,0.0
+hudeybiye,hudeybiye.kuyu,Hudeybiye kuyusu,ayni,Hudeybiye anlaşma yeri,0.1
+huneyn,huneyn,Huneyn,ayni,Huneyn,0.0
+huneyn,cirane.huneyn,Huneyn vadisi,ayni,Huneyn,0.1
+ila,medine,Medine,ayni,Peygamber'in odaları,0.0
+isra,kudus,Kudüs,ayni,Hicr;Kudüs,0.0
+kabe,mekke.kabe,Kâbe,ayni,Hacerülesved,0.0
+kabe,mekke.hacer,Hacerü'l-Esved,ayni,Hacerülesved,0.0
+kaynuka,medine,Medine,ayni,Medine çarşısı,0.5
+kible,kudus,Kudüs,farkli,Mescid-i Nebevî;Kıbleteyn,905.4
+kible,mekke.kabe,Kâbe,farkli,Mescid-i Nebevî;Kıbleteyn,337.5
+kible,kibleteyn,Kıbleteyn,ayni,Mescid-i Nebevî;Kıbleteyn,0.0
+kible,medine.kibleteyn,Kıbleteyn Mescidi,ayni,Mescid-i Nebevî;Kıbleteyn,0.0
+kitlik,mekke,Mekke,ayni,Mekke,0.0
+kuba,kuba,Kubâ,ayni,Kubâ,0.0
+kuba,medine.kuba,Kubâ Mescidi,ayni,Kubâ,0.0
+leheb,mekke,Mekke,ayni,Safâ,0.2
+magara,mekke.sevrmagara,Sevr Mağarası,ayni,Sevr,0.0
+magara,sevr,Sevr Dağı,ayni,Sevr,0.1
+makam,mekke.makam,Makâm-ı İbrâhim,ayni,Makâm-ı İbrâhîm,0.0
+maune,maune,Bi'r-i Maûne,ayni,Bi'rimaûne,0.0
+medine,medine,Medine,ayni,Ebû Eyyûb'un evi,0.1
+mescit,medine.mescid,Mescid-i Nebevî,ayni,Mescid-i Nebevî,0.0
+minber,medine.mescid,Mescid-i Nebevî,ayni,Mescid-i Nebevî,0.0
+mute,mute,Mûte,ayni,Mûte,0.0
+nadir,medine,Medine,yakin,Nadîr yurdu,4.9
+nahle,nahle,Batn-ı Nahle,ayni,Nahle,0.0
+necran,medine,Medine,ayni,Mescid-i Nebevî,0.0
+okculat,uhud,Uhud,ayni,Uhud,0.1
+okculat,medine.rumat,Okçular Tepesi,ayni,Uhud,0.2
+omer,mekke,Mekke,ayni,Erkam'ın evi,0.2
+plan,mekke.nedve,Dâru'n-Nedve,ayni,Dârünnedve,0.0
+putlar,mekke.kabe,Kâbe,ayni,Kâbe,0.0
+reci,reci,Recî',ayni,Recî',0.0
+recm,medine,Medine,ayni,Medine,0.0
+ridvan,hudeybiye,Hudeybiye,ayni,Rıdvân ağacı,0.3
+ridvan,hudeybiye.secere,Rıdvân ağacı,ayni,Rıdvân ağacı,0.0
+safa,mekke.safa,Safâ Tepesi,ayni,Safâ,0.0
+safamerve,mekke.safa,Safâ Tepesi,ayni,Safâ;Merve,0.0
+safamerve,mekke.merve,Merve Tepesi,ayni,Safâ;Merve,0.0
+safamerve,mekke.mesa,Mes'â,ayni,Safâ;Merve,0.2
+sakife,medine.sakife,Benî Sâide sakîfesi,ayni,Benî Sâide gölgeliği,0.0
+sehitler,medine.sehitlik,Uhud şehitliği,ayni,Uhud,0.0
+suffe,medine.suffe,Suffe,ayni,Suffe,0.0
+taif,taif,Tâif,yakin,Tâif bağı,1.8
+taif,taif.bag,Utbe ve Şeybe'nin bağı,ayni,Tâif bağı,0.0
+taifkus,taif,Tâif,ayni,Tâif ordugâhı;Tâif surları,0.4
+taifkus,taif.ordugah,Kuşatma ordugâhı,ayni,Tâif ordugâhı;Tâif surları,0.0
+tebuk,tebuk,Tebük,ayni,Tebük,0.0
+ucler,tebuk,Tebük,farkli,Medine,526.5
+uhud,uhud,Uhud,ayni,Uhud;Okçular Tepesi,0.1
+uhud,medine.uhud,Uhud Dağı,yakin,Uhud;Okçular Tepesi,1.0
+ummumabed,ummumabed,Ümmü Ma'bed'in çadırı,yakin,Kudeyd,12.6
+utbe,mekke,Mekke,ayni,Mekke,0.0
+vahiy,mekke.hiramagara,Hira Mağarası,ayni,Hira,0.0
+vahiy,hira,Nur Dağı ve Hira,ayni,Hira,0.2
+veda,mekke.mina,Mina,ayni,Zülhuleyfe;Kâbe;Arafat;Minâ,0.0
+veda,mina,Mina,ayni,Zülhuleyfe;Kâbe;Arafat;Minâ,0.0
+veda,mekke.muzdelife,Müzdelife,yakin,Zülhuleyfe;Kâbe;Arafat;Minâ,5.6
+veda,muzdelife,Müzdelife,yakin,Zülhuleyfe;Kâbe;Arafat;Minâ,5.6
+veda,arafat,Arafat,ayni,Zülhuleyfe;Kâbe;Arafat;Minâ,0.0
+veda,mekke.rahme,Arafat ve Cebel-i Rahme,ayni,Zülhuleyfe;Kâbe;Arafat;Minâ,0.0
+vefat,medine.hucreler,Hücreler,ayni,Peygamber'in odaları,0.0
+yakinlar,mekke.safa,Safâ Tepesi,ayni,Safâ,0.0
+yoksul,mekke,Mekke,ayni,Mekke,0.0
+zeyneb,medine,Medine,ayni,Medine,0.0

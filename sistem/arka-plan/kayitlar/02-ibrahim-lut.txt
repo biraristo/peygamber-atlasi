@@ -31,8 +31,8 @@ K: İbrâhim büyüğü dışında putları parçalar. "Onu şu büyükleri yapm
 #: Midraşta olay dükkânda ve babayla geçer, Kur'an'da bütün kavimle ve tapınakta geçer.
 W: c660 | Sopa en büyük putun eline konur; baba "Bunların aklı mı var?" der.
 W: c1238 | Malalas: İbrâhim babasının putlarını kırar.
-W: c1237 | Philastrius da olayı anar.
-W: s:Book of Jubilees 12.12 | İbrâhim gece put evini yakar.
+W: c1237 | Philastrius İbrâhim'in putları kırmakta haklı olduğunu yazar.
+W: s:Book of Jubilees 12.12 | İbrâhim gece kalkıp put evini yakar; putlar kırılmaz, yanar.
 @ibrahim-ates|ibrahim|İbrâhim'in ateşe atılıp kurtulması|hikaye|yuksek|21:68-70 29:24 37:97-98
 O: Tevrat'ta yoktur. Çıkış noktası "Kildanîlerin Ur'u" sözüdür: "ur" İbranicede ateş demektir. Midraşta Nemrut İbrâhim'i fırına atar, Tanrı kurtarır. 4. ve 5. yüzyılda Hieronymus ve Augustinus bunu Yahudi anlatısı olarak aktarır.
 K: Kavmi "Onu yakın" der. "Ey ateş, İbrâhim'e serin ve esenlik ol" buyrulur.
@@ -40,7 +40,7 @@ K: Kavmi "Onu yakın" der. "Ey ateş, İbrâhim'e serin ve esenlik ol" buyrulur.
 #: Kur'an Nemrut adını vermez. Ateşe seslenilmesi Kur'an'a özgüdür.
 W: c664 | Nemrut İbrâhim'i ateşli fırına atar, İbrâhim kurtulur; kardeşi Harân ölür.
 W: c1236 | Hieronymus: Yahudilere göre İbrâhim ateşe tapmadığı için ateşe atıldı ve kurtuldu.
-W: c1026 | Augustinus aynı anlatıyı bilir.
+W: c1026 | Augustinus, İbrâhim'in Kildanilerin ateşinden kurtarıldığı anlatısını bilir.
 W: s:Daniel 3.19-27 | Danyal'ın üç arkadaşının fırından zarar görmeden çıkması; aynı kalıbın Kitab-ı Mukaddes'teki örneği.
 @ibrahim-hukumdar|ibrahim|İbrâhim'le tartışan hükümdar|hikaye|orta|2:258
 O: Midraşta İbrâhim Nemrut'la ateş, su, bulut ve rüzgâr üzerine tartışır.
@@ -55,7 +55,7 @@ K: İbrâhim "Ölüleri nasıl dirilttiğini göster" der. Dört kuşu alıştı
 #: Tevrat'ta konu ülke ve soy vaadidir, Kur'an'da diriliştir. Tevrat kuşların bölünmediğini özellikle söyler.
 Y: Geiger ve Speyer'den beri karşılaştırılır; sayfası bu çalışmada denetlenmedi.
 W: s:Genesis 15.8-11 | Hayvanlar ikiye bölünür, "kuşları bölmedi."
-W: s:Book of Jubilees 14 | Aynı sahne yeniden anlatılır.
+W: s:Book of Jubilees 14 | Parçalanan hayvanlar ve bölünmeyen kuşlar sahnesi yeniden anlatılır.
 @ibrahim-misafir|ibrahim,ishak|Konuk melekler ve oğul müjdesi|hikaye|yuksek|11:69-73 15:51-56 51:24-30 29:31 37:112-113
 O: Tevrat'ta İbrâhim'e üç adam gelir. Buzağı kestirip sunar. Yaşlı Sara'nın çocuğu olacağı söylenince Sara içinden güler.
 K: Konuklar "Selâm" der, İbrâhim kızartılmış buzağı getirir. Yemediklerini görünce korkar. Oğul müjdelenir, eşi güler ya da şaşkınlıkla yüzüne vurur.
@@ -63,14 +63,14 @@ K: Konuklar "Selâm" der, İbrâhim kızartılmış buzağı getirir. Yemedikler
 #: Tevrat'ta konuklar "yediler" denir, Kur'an'da yemezler. Sonraki Yahudi yorumcular da meleklerin yalnız yer gibi göründüğünü söyler; Kur'an'daki anlatım bu yoruma yakındır.
 W: c460 | Üç konuk, buzağı ve Sara'nın gülmesi (Tekvin 18).
 W: c1029 | Philon: Yemedikleri hâlde yer gibi göründüler.
-W: c665 | Midraş: Yer gibi göründüler.
+W: c665 | Midraş: Melekler yemedi, yer gibi göründü.
 @ibrahim-lut-sefaat|ibrahim,lut|İbrâhim'in Lût kavmi için tartışması|hikaye|yuksek|11:74-76 29:31-32 15:57-60 51:31-34
 O: Tevrat'ta İbrâhim Tanrı'yla pazarlık eder: elli, kırk beş, kırk, otuz, yirmi, on doğru kişi varsa şehir yıkılacak mı?
 K: "İbrâhim, Lût kavmi hakkında bizimle tartışmaya başladı." Ona "Vazgeç" denir. Başka yerde "Orada Lût var" der.
 =: İbrâhim'in şehir yıkılmasın diye araya girmesi.
 #: Kur'an pazarlığın sayılarını vermez, tartışmayı kapatır ama İbrâhim'i yumuşak huylu diye över.
-W: c461 | Elliden ona kadar inen pazarlık.
-W: c667 | Midraş bu konuşmayı yorumlar.
+W: c461 | İbrâhim elli doğru kişiden ona kadar inerek şehir için aracılık eder.
+W: c667 | Midraş pazarlığın neden on kişide durduğunu açıklar.
 W: c1079 | "Doğruyu kötüyle birlikte mi yok edeceksin?" sözü.
 @ibrahim-kurban|ibrahim,ismail|Oğulu kurban etme sınavı|hikaye|yuksek|37:101-111
 O: Tevrat'ta Tanrı İbrâhim'den İshak'ı kurban etmesini ister. İshak "Kurbanlık kuzu nerede?" diye sorar, babası ona söylemez. Son anda melek durdurur, çalıya takılı bir koç kurban edilir.
@@ -78,7 +78,7 @@ K: İbrâhim rüyasını oğluna anlatır. Oğul "Babacığım, emredileni yap, 
 =: Tanrısal sınav, oğulun yatırılması, son anda durdurma ve yerine hayvan verilmesi.
 #: Oğulun bilerek razı olması Tevrat'ta yoktur, ama 1. yüzyıldan başlayarak Yahudi ve Hristiyan metinlerinde vardır. Kur'an oğulun adını vermez. Buyruk rüyayla gelir.
 I: Kur'an oğulun kim olduğunu söylemez. İlk müfessirler İshak ve İsmâil diye ikiye ayrılmıştır; bugün yaygın görüş İsmâil'dir.
-W: c465 | Sınav, bağlama, melek ve koç (Tekvin 22).
+W: c465 | Sınav, oğlun bağlanması, meleğin durdurması ve koç (Tekvin 22).
 W: c1245 | 1. yüzyıl metninde İshak kurban edilmeye kendisi razı olur.
 W: c669 | "İshak geleceği bilerek, güvenle kurban olmaya gitti."
 W: c1239 | Meliton, İshak'ı bağlanmış ve susmuş olarak Mesih'le karşılaştırır.
@@ -90,16 +90,16 @@ K: "Rabbi İbrâhim'i birtakım kelimelerle sınamış, o da onları tam yerine 
 =: Birden çok sınav ve hepsinin eksiksiz tamamlanması.
 #: Kur'an sınavların sayısını ve ne olduğunu söylemez.
 W: c927 | Sınavlar sayılır, İbrâhim hepsinde sadık bulunur.
-W: s:Pirkei DeRabbi Eliezer 26 | On sınav teker teker sayılır.
+W: s:Pirkei DeRabbi Eliezer 26 | İbrâhim'in geçtiği on sınavı saymaya başlar.
 @ibrahim-dost|ibrahim|"Allah İbrâhim'i dost edindi"|soz|yuksek|4:125
 O: İbrâhim için "Tanrı'nın dostu" sözü Kitab-ı Mukaddes'te ve sonrasında birçok kez geçer.
 K: "Allah, İbrâhim'i dost edinmiştir."
 =: Aynı sıfat.
 #: Önemli bir fark yoktur; söz ortak bir unvandır, tek bir metne bağlanamaz.
-W: s:Isaiah 41.8 | "Dostum İbrâhim'in soyu."
-W: s:II Chronicles 20.7 | "Dostun İbrâhim."
+W: s:Isaiah 41.8 | Tanrı, İsrail'e "Dostum İbrâhim'in soyu" diye seslenir.
+W: s:II Chronicles 20.7 | Bir duada İbrâhim'e Tanrı'nın dostu denir.
 W: c700 | "Tanrı'nın dostu olarak göksel levhalara yazıldı."
-W: c467 | "Ona Tanrı'nın dostu dendi."
+W: c467 | İnandığı için ona "Tanrı'nın dostu" dendi (Yakup 2:23).
 W: c503 | Tanrı İbrâhim'e "dostum" der.
 @ibrahim-ne-yahudi|ibrahim|İbrâhim ne Yahudi ne Hristiyandı|soz|orta|3:65-68 2:135 2:140 3:95 16:120-123 6:161 22:78
 O: Pavlus, İbrâhim'in sünnetten ve yasadan önce imanıyla doğru sayıldığını, bu yüzden inanan herkesin babası olduğunu söyler. Jübileler ise İbrâhim'i yasaya bağlı yaşamış gösterir.
@@ -110,19 +110,20 @@ B: Âyetler Medine'deki Yahudi ve Hristiyan iddialarına cevap verir.
 Y: Yaygın bir karşılaştırmadır; ilk yazarı bu çalışmada denetlenmedi.
 W: x:romalilar 4:9-12 | İbrâhim sünnetten önce imanıyla doğru sayılır.
 W: x:galatyalilar 3:17 | Yasa ahitten 430 yıl sonra gelmiştir.
+W: c733 | İbrâhim'in inandığında henüz Yahudi olmadığı söylenir.
 @ibrahim-peygamber|ibrahim|İbrâhim'in peygamber sayılması|motif|yuksek|19:41 4:163 2:136 3:84 6:83-84 33:7 42:13
 O: Tevrat'ta İbrâhim'e bir kez "peygamber" denir.
 K: İbrâhim peygamberler arasında sayılır.
 =: Aynı sıfat; Arapça nebî ile İbranice navî aynı köktendir.
 #: Tevrat'ta bu yan bir sözdür, Kur'an'da İbrâhim'in temel görevidir.
-W: c433 | "O bir peygamberdir, senin için dua eder."
+W: c433 | Tanrı İbrâhim için "O bir peygamberdir, senin için dua eder" der.
 @ibrahim-goc|ibrahim,lut|İbrâhim'in kutlu ülkeye göçü|hikaye|orta|21:71 29:26 37:99 19:48-49
 O: Tevrat'ta Tanrı İbrâhim'e "Ülkenden, baba evinden çık" der; İbrâhim Lût'la birlikte Kenan'a gider.
 K: "Onu ve Lût'u âlemler için bereketli kıldığımız yere ulaştırıp kurtardık."
 =: Yurttan ayrılma, Lût'un yanında olması ve bereketli ülke.
 #: Kur'an göçü putperest kavimden kurtulmaya bağlar ve yer adı vermez.
 W: c470 | "Göstereceğim ülkeye git"; Lût da onunla gider.
-W: c765 | "Rabbime gidiyorum" sözüyle karşılaştırılır.
+W: c765 | "Ülkenden çık" buyruğu (Tekvin 12:1), "Rabbime gidiyorum" sözüyle karşılaştırılır.
 @ismail-mekke|ismail,ibrahim|İsmâil'in ekin bitmez vadiye yerleşmesi|hikaye|orta|14:37
 O: Tevrat'ta Hâcer ile İsmâil evden gönderilir ve Beer-Şeva çölünde susuz kalır. Melek seslenir, Hâcer bir kuyu görür. İsmâil Paran çölünde yaşar.
 K: İbrâhim "Soyumdan bir kısmını ekin bitmeyen bir vadide, senin kutsal evinin yanına yerleştirdim" diye dua eder.
@@ -156,17 +157,18 @@ O: Tevrat'ta İshak yaşlı ana babaya verilir, Ya'kûb İshak'ın oğludur.
 K: "Ona İshak'ı, İshak'ın ardından da Ya'kûb'u müjdeledik."
 =: Soy sırası ve geç gelen çocuk.
 #: Bazı âyetlerde İshak ile Ya'kûb birlikte "bağışladık" diye anılır; bunu Ya'kûb'un da oğul sanıldığı biçiminde okuyanlar olmuştur, ama 11:71 sırayı açıkça verir.
-W: s:Genesis 21.1-3 | Sara yaşlı İbrâhim'e İshak'ı doğurur.
+W: s:Genesis 21.1-3 | Söz verilen oğul doğar: Sara yaşlı İbrâhim'e İshak'ı doğurur.
 W: s:Genesis 25.21-26 | İshak'ın ikizleri Esav ve Ya'kûb doğar.
 @yakub-vasiyet|yakub|Ya'kûb'un ölüm döşeğinde oğullarına sorusu|hikaye|yuksek|2:132-133
 O: Midraşta Ya'kûb ölürken oğullarına "Yoksa kalbinizde bir ayrılık mı var?" diye sorar. Onlar "Dinle ey İsrail, Rab Tanrımızdır, Rab birdir" diye cevap verir.
 K: Ya'kûb "Benden sonra neye kulluk edeceksiniz?" der. Oğulları "Senin ilâhına, ataların İbrâhim, İsmâil ve İshak'ın ilâhına, tek ilâha" derler.
 =: Ölüm döşeği, soru ve tek Tanrı'yı söyleyen cevap. Sahne Tevrat'ta yoktur.
 #: Kur'an atalar arasına İsmâil'i ekler ve bunu "Müslüman olarak can verin" öğüdüne bağlar.
-W: c1051 | Oğulları Şema sözüyle cevap verir.
-W: s:Pesachim 56a | Aynı anlatı Talmud'da da vardır.
+W: c1051 | Oğulları babalarına "Tanrımız Rab, Rab birdir" diye cevap verir.
+W: s:Pesachim 56a | Ya'kûb ölürken oğullarının inancını sorar, aynı cevabı alır.
 W: c1482 | "İbrâhim'in, İshak'ın ve Ya'kûb'un Tanrısı" sözü.
-W: c1052 | Aynı söz günlük Yahudi duasının başındadır.
+W: c1052 | Günlük dua "İbrâhim'in, İshak'ın ve Ya'kûb'un Tanrısı" sözüyle başlar.
+W: c1053 | Petrus "atalarımızın Tanrısı" sözünü kullanır (Elçilerin İşleri 3:13).
 @yakub-yasak|yakub|İsrail'in kendine yasakladığı yiyecek|hukum|orta|3:93
 O: Tevrat'ta Ya'kûb gece güreşinde kalçasından sakatlanır; "bu yüzden İsrailoğulları kalça sinirini yemez."
 K: "Tevrat indirilmeden önce İsrail'in kendisine yasakladıkları dışında bütün yiyecekler helaldi."

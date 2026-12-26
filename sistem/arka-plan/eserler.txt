@@ -15,12 +15,14 @@ tarihler1|1. Tarihler|tevrat|yahudi|İbranice|MÖ 4.-2. yüzyıl|-400|-150|evet|
 tarihler2|2. Tarihler|tevrat|yahudi|İbranice|MÖ 4.-2. yüzyıl|-400|-150|evet||II Chronicles
 nehemya|Nehemya|tevrat|yahudi|İbranice|MÖ 5.-4. yüzyıl|-450|-300|evet||Nehemiah
 ester|Ester|tevrat|yahudi|İbranice|MÖ 4.-2. yüzyıl|-400|-150|evet|Ester|Esther
+eyup-vasiyeti|Eyüp'ün Vasiyeti|apokrif|yahudi|Yunanca|MÖ 1. - MS 2. yüzyıl|-100|200|evet||
 eyup|Eyüp|tevrat|yahudi|İbranice|MÖ 6.-3. yüzyıl|-550|-250|evet|Eyüp|Job
 mezmurlar|Mezmurlar|tevrat|yahudi|İbranice|son hâli MÖ 2. yüzyıldan önce|-900|-200|evet|Mezmurlar|Psalms
 ozdeyisler|Süleyman'ın Özdeyişleri|tevrat|yahudi|İbranice|son hâli MÖ 3. yüzyıldan önce|-700|-300|evet|Süleyman.ın Özdeyişleri|Proverbs
 vaiz|Vaiz|tevrat|yahudi|İbranice|MÖ 3. yüzyıl|-300|-190|evet|Vaiz|Ecclesiastes
 yesaya|Yeşaya|tevrat|yahudi|İbranice|MÖ 8.-5. yüzyıl; en eski yazma MÖ 2. yüzyıl|-740|-400|evet|Yeşaya|Isaiah
 yeremya|Yeremya|tevrat|yahudi|İbranice|MÖ 6. yüzyıl dolayı|-620|-400|evet|Yeremya|Jeremiah
+agitlar|Ağıtlar|tevrat|yahudi|İbranice|MÖ 6. yüzyıl|-586|-500|evet|Ağıtlar.*|Lamentations
 hezekiel|Hezekiel|tevrat|yahudi|İbranice|MÖ 6.-5. yüzyıl|-590|-400|evet|Hezekiel|Ezekiel
 daniel|Danyal|tevrat|yahudi|İbranice ve Aramice|son hâli MÖ 2. yüzyıl|-300|-160|evet|Daniel|Daniel
 hosea|Hoşea|tevrat|yahudi|İbranice|MÖ 8. yüzyıl ve sonrası|-750|-300|evet|Hoşea|Hosea
@@ -131,7 +133,8 @@ efrem|Efrem|suryani|hristiyan|Süryanice|306-373|306|373|evet|Cennet İlahileri.
 sahte-efrem|Efrem'e ait gösterilen metinler|suryani|hristiyan|Süryanice|6. yüzyıl ya da öncesi|400|600|evet|Meryem Ana üzerine öğretici.*;Mesih.in ikinci gelişi.*|
 narsai|Narsai, Yaratılış Vaazları|suryani|hristiyan|Süryanice|500 dolayı|470|503|evet|Narsai.*|
 suruclu-yakup|Suruçlu Yakup|suryani|hristiyan|Süryanice|451-521|470|521|evet|Sarughlu Yakup.*;.*üzerine şiir;Himyerli Hristiyanlara.*;Başdiyakoz.*;Perşembe gecesi.*;Âdem.in yaratılışı.*;1. vaaz.*;Meryem Ana.nın doğumu bayramı duası.*|
-filoksenos|Mabbuglu Philoksenos|suryani|hristiyan|Süryanice|450-523|480|523|evet|Mabbuglu.*;Hîreli.*|
+filoksenos-mektup|Philoksenos'a ait gösterilen Ebû Ya'fur mektubu|suryani|hristiyan|Süryanice|5.-6. yüzyıl, sahipliği tartışmalı|480|800|tartismali|Hîreli.*|
+filoksenos|Mabbuglu Philoksenos|suryani|hristiyan|Süryanice|450-523|480|523|evet|Mabbuglu.*|
 suryani-dualari|Süryani kilise duaları|dua|hristiyan|Süryanice|tarihi kesin değil; bugünkü dua kitaplarından|400|1500|tartismali|Cuma sabah duası;Cuma akşam duası;Meryem Ana.ya övgü;Meryem.e Mesih.*;Meryem.in tohumları.*;Yusuf.un rüyası.*;Zekeriya.ya müjde.*|
 himyer-ilahisi|Himyerli Şehitler İlahisi|suryani|hristiyan|Yunanca aslından Süryanice|520-600|520|600|evet|Kutsal Himyerli.*|
 zekeriya-hatip|Sahte Zekeriya, Kilise Tarihi|suryani|hristiyan|Süryanice|570-600 dolayı|568|600|evet|Historia Ecclesiastica|
@@ -204,4 +207,4 @@ malalas|Malalas, Kronik|yunan-roma|yunan-roma|Yunanca|565 dolayı|530|570|evet|C
 strategikon|Strategikon|yunan-roma|yunan-roma|Yunanca|592-610|592|610|evet|Strategikon|
 theophylaktos|Theophylaktos Simokattes, Tarih|yunan-roma|yunan-roma|Yunanca|630 dolayı|628|640|tartismali|Tacitus.*|
 paskalya-kronigi|Paskalya Kroniği|yunan-roma|yunan-roma|Yunanca|630 dolayı|628|635|tartismali|Chronicon Paschale.*|
-herakleios-sikke|Herakleios gümüş parası|yunan-roma|yunan-roma|Latince|615-638|615|638|evet|Bizans gümüş.*|
+herakleios-sikke|Herakleios gümüş parası|yunan-roma|yunan-roma|Latince|615-638|615|638|tartismali|Bizans gümüş.*|

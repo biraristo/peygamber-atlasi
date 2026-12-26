@@ -2,8 +2,9 @@
 """Arka plan kayıtlarını (sistem/arka-plan/kayitlar/*.txt) tablolara çevirir.
 
 Kullanım:
-  python3 sistem/araclar/arka_plan.py yaz            tabloları sistem/arka-plan/cikti/ altına yazar
-  python3 sistem/araclar/arka_plan.py site <dosya>   atlas sayfasının okuduğu JSON dosyasını yazar
+  python3 sistem/araclar/arka_plan.py yaz            tabloları sistem/veri/ altına yazar
+  python3 sistem/araclar/arka_plan.py site <dosya>   atlas sayfasının okuduğu JSON dosyasını ve kayıtları yinelemeyen -sade.json eşini yazar
+  python3 sistem/araclar/arka_plan.py kapsam         114 surenin kapsam listesini sistem/arka-plan/kapsam.md dosyasına yazar
 
 Kayıt biçimi sistem/arka-plan/OKU.md dosyasındadır.
 """
@@ -15,7 +16,7 @@ from pathlib import Path
 
 KOK = Path(__file__).resolve().parent.parent
 GIRDI = KOK / "arka-plan"
-VERI = GIRDI / "cikti"
+VERI = KOK / "veri"
 TURLER = {"hikaye": "ortak-hikaye", "motif": "ortak-motif", "soz": "ortak-soz", "hukum": "ortak-hukum", "tarih": "tarihi-cevre"}
 ALANLAR = {"O": "onceki", "K": "kuran", "=": "ortak", "#": "fark", "B": "bilinirlik", "I": "itiraz", "Y": "karsilastiran"}
 SORUMLU = "arkaplan"
@@ -181,6 +182,10 @@ def yaz(hedef=VERI):
     dosya("arka_plan_metinleri", "arka_plan_id sira metin_id ne".split(), bagli)
 
 
+def yaz_json(hedef, veri):
+    Path(hedef).write_text(json.dumps(veri, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+
+
 def site(hedef):
     eserler, metinler, kayitlar, bagli = derle()
     ozetler = json.loads((GIRDI / "peygamber-ozetleri.json").read_text(encoding="utf-8")) if (GIRDI / "peygamber-ozetleri.json").exists() else {}
@@ -205,13 +210,66 @@ def site(hedef):
              "peygamberler": ozetler, "kissalar": sorted(parcalar, key=lambda p: (p["sure"], p["bas"], p["id"]))}
     for i, e in cikti["eserler"].items():
         e["adres"] = "https://www.sefaria.org/" + eserler[i]["sefaria"].replace(" ", "_") if eserler[i]["sefaria"] and eserler[i]["sefaria"][0] != "@" else ""
-    Path(hedef).write_text(json.dumps(cikti, ensure_ascii=False, indent=1), encoding="utf-8")
+    yaz_json(hedef, cikti)
+    # Aynı içerik, her kayıt bir kez: sayfa hızlı açılsın isteniyorsa bu dosya kullanılır.
+    kayit_alanlari = {p["id"]: {a: d for a, d in p.items() if a not in ("id", "sure", "bas", "son")} for p in cikti["kissalar"]}
+    sade = {**{a: d for a, d in cikti.items() if a != "kissalar"}, "kayitlar": kayit_alanlari,
+            "yerler": [[p["sure"], p["bas"], p["son"], p["id"]] for p in cikti["kissalar"]]}
+    yaz_json(Path(hedef).with_name(Path(hedef).stem + "-sade.json"), sade)
     print(f"{hedef}: {len(kayitlar)} kayıt, {len(parcalar)} ayet yeri, {len(kullanilan)} eser")
+
+
+def aralik_yaz(ayetler):
+    """1,2,3,7 -> 1-3, 7"""
+    parcalar = []
+    for a in sorted(ayetler):
+        if parcalar and parcalar[-1][1] == a - 1:
+            parcalar[-1][1] = a
+        else:
+            parcalar.append([a, a])
+    return ", ".join(str(b) if b == s else f"{b}-{s}" for b, s in parcalar)
+
+
+def kapsam():
+    _, metinler, kayitlar, bagli = derle()
+    with open(VERI / "sureler.sistem.csv", encoding="utf-8", newline="") as f:
+        sureler = list(csv.DictReader(f))
+    with open(GIRDI / "yalniz-sozcuk.csv", encoding="utf-8", newline="") as f:
+        sozcukler = list(csv.DictReader(f))
+    bagli_cc = {metinler[b[2]]["cc_no"] for b in bagli}
+    ayrilan = {s["no"] for s in sozcukler}
+    if ayrilan & bagli_cc:
+        raise SystemExit(f"hem kayıtta hem yalnız sözcük listesinde: {sorted(ayrilan & bagli_cc)}")
+    unutulan = {m["cc_no"] for m in metinler.values() if m["cc_no"]} - bagli_cc - ayrilan
+    if unutulan:
+        raise SystemExit(f"ne kayda bağlı ne listede: {sorted(unutulan)}")
+    ayetler, kayit_sayisi = {}, {}
+    for k in kayitlar:
+        for sure, bas, son in k["ayetler"]:
+            ayetler.setdefault(sure, set()).update(range(bas, son + 1))
+            kayit_sayisi.setdefault(sure, set()).add(k["arka_plan_id"])
+    toplam = sum(int(s["ayet_sayisi"]) for s in sureler)
+    dolu = sum(len(a) for a in ayetler.values())
+    cikti = ["# Arka plan kapsamı", "", "Bu dosya `arka_plan.py kapsam` ile üretilir, elle değiştirilmez.", "",
+             f"{len(kayitlar)} kayıt, {toplam} ayetin {dolu} tanesine bağlı. Bağlı olmayan ayet için \"arka planı yok\" denemez; taramada görülmedi.", "",
+             "Taranan yerler: Corpus Coranicum'un 713 karşılaştırma metninin hepsi ve bunlara ek olarak bakılan kaynaklar. Kur'an ayet ayet bütün eski metinlerle karşılaştırılmadı.", "",
+             "| Sure | Kayıt | Bağlı ayet | Taramada görülmeyen ayetler |", "|---|---|---|---|"]
+    for s in sureler:
+        no, n = int(s["sure_no"]), int(s["ayet_sayisi"])
+        var = ayetler.get(no, set())
+        cikti.append(f"| {no}. {s['ad']} | {len(kayit_sayisi.get(no, ()))} | {len(var)}/{n} | {aralik_yaz(set(range(1, n + 1)) - var) or 'yok'} |")
+    cikti += ["", "## Kayda bağlanmayan metinler", "", "Bu metinlerde yalnız bir sözcük ya da söz biçimi ortak. Ortak hikâye ya da düşünce göstermedikleri için kayda bağlanmadılar.", "",
+              "| Corpus Coranicum | Sözcük | Neden |", "|---|---|---|"]
+    cikti += [f"| [{s['no']}](https://corpuscoranicum.de/de/intertexts/{s['no']}) | {s['sozcuk']} | {s['neden']} |" for s in sozcukler]
+    (GIRDI / "kapsam.md").write_text("\n".join(cikti) + "\n", encoding="utf-8")
+    print(f"kapsam.md: {dolu}/{toplam} ayet, kaydı olmayan sure: {[s['ad'] for s in sureler if int(s['sure_no']) not in ayetler]}")
 
 
 if __name__ == "__main__":
     if len(sys.argv) == 2 and sys.argv[1] == "yaz":
         yaz()
+    elif len(sys.argv) == 2 and sys.argv[1] == "kapsam":
+        kapsam()
     elif len(sys.argv) == 3 and sys.argv[1] == "site":
         site(sys.argv[2])
     else:

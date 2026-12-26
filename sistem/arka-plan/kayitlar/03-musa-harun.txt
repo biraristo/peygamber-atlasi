@@ -69,7 +69,7 @@ W: c163 | "Hârûn senin yerine halka konuşacak." (Çıkış 4:10-16)
 W: s:Shemot Rabbah 1.26 | Mûsâ'nın dilini bebekken kızgın korla yaktığı anlatılır.
 @harun-peygamber|harun,musa|Hârûn'un peygamberliği|motif|orta|4:163 6:84 7:142 10:75 19:53 21:48 23:45 25:35 37:114-122
 O: Tevrat'ta "Kardeşin Hârûn senin peygamberin olacak" denir; burada söz "sözcü" anlamına yakındır. Midraş, Hârûn'un Mûsâ'dan önce Mısır'da peygamberlik ettiğini söyler.
-K: "Ona rahmetimizden kardeşi Hârûn'u peygamber olarak bağışladık." Hârûn'a da vahyedilir, yol gösterilir.
+K: "Ona rahmetimizden kardeşi Hârûn'u peygamber olarak bağışladık" (19:53). Hârûn'a da vahyedilir (4:163).
 =: Hârûn için aynı sözün (nebî, navî) kullanılması.
 #: Tevrat'ta Hârûn'un asıl görevi kâhinliktir, Kur'an kâhinlikten söz etmez.
 W: c434 | "Kardeşin Hârûn senin peygamberin olacak" (Çıkış 7:1).
@@ -106,7 +106,7 @@ I: Bazı araştırmacılar burada iki anlatının birleştiğini, bazıları Hâ
 W: c427 | Hâmân, Yahudilerin yok edilmesi için buyruk çıkartır (Ester 3).
 W: c1061 | Midraş Firavun ile Hâmân'ı birbirini izleyen düşmanlar olarak sayar.
 W: c224 | "Tuğla pişirelim... tepesi göğe varan bir kule yapalım" (Tekvin 11).
-W: c926 | "Onunla göğe çıkalım" denir.
+W: c926 | Babil kulesini yapanlar "Onunla göğe çıkalım" der; Firavun'un isteğiyle karşılaştırılır.
 W: c226 | Babil kralı "Göklere çıkacağım" der.
 @musa-inanan|musa|Firavun ailesinden inanan adam|hikaye|orta|28:20 40:28-45
 O: Tevrat'ta böyle biri yoktur. Talmud'a göre Firavun'un üç danışmanından Yitro kaçmayı seçer. Yeni Ahit'te Gamaliel, elçileri öldürmek isteyen kurula "Bu iş insandansa yıkılır, Tanrı'dansa yıkamazsınız" der.
@@ -134,10 +134,11 @@ O: Tevrat'ta İsrailoğulları deniz kıyısında sıkışır. Mûsâ elini uzat
 K: "Asânla denize vur" denir; deniz yarılır, her parça koca bir dağ gibi olur. Mûsâ'dakiler kurtulur, ötekiler boğulur.
 =: Sıkışma, "Yakalandık" korkusu, yarılma, kuru yol ve boğulma.
 #: Kur'an'da "Rabbim benimledir, bana yol gösterecek" sözü öne çıkar. Tevrat'ta deniz bütün gece esen doğu rüzgârıyla çekilir.
-W: c228 | Denizden geçiş (Çıkış 14).
-W: c620 | Ordunun denizde yok oluşu.
+W: c228 | Deniz yarılır, su iki yanda duvar olur, İsrailoğulları geçer (Çıkış 14).
+W: c620 | Firavun'un ordusunun denizde yok oluşu.
 W: c1062 | "Atı ve binicisini denize attı" ilahisi.
 W: c646 | Aramice çeviri "Bugün yapacağı kurtarışı görün" der; 2:50'deki "siz bakıp dururken" sözüyle karşılaştırılır.
+W: c1336 | Melekler ilahi söylemek ister, Tanrı "Yarattıklarım boğuluyor" der (Sanhedrin 39b).
 @musa-firavun-iman|musa|Firavun'un boğulurken iman etmesi ve bedeninin kurtarılması|hikaye|orta|10:90-92
 O: Tevrat'ta Firavun'un sonu açık değildir; ordusundan "bir kişi bile kalmadı" denir. Mekhilta'da bir bilgin "Firavun dışında" der, yani onun sağ kaldığını söyler. Sonraki midraşta Firavun tövbe eder, kurtulur ve Ninova'da kral olur. Bir Süryani duası da onun boğulurken inandığını anar.
 K: Boğulurken "İsrailoğullarının inandığından başka ilâh olmadığına inandım" der. "Şimdi mi?" denir. "Bugün bedenini kurtaracağız ki ardındakilere ibret olasın."
@@ -153,6 +154,7 @@ K: "Ezilmiş kavmi, bereketli kıldığımız yerin doğularına ve batılarına
 =: Vaadin yerine gelmesi ve bereketli ülke.
 #: Bazı âyetler Mısır'daki bahçelere mirasçı olmaktan söz eder gibidir; müfessirler bunu Mısır, Şam ya da benzer nimetler diye açıklar.
 W: c281 | İbrâhim'e doğuya ve batıya, kuzeye ve güneye bakması söylenir; gördüğü ülke soyuna verilir.
+W: c1343 | "Onların toprağını siz alacaksınız" (Levililer 20:24).
 @musa-put-istegi|musa|Denizi geçince put istemeleri|hikaye|dusuk|7:138-140
 O: Tevrat'ta tam bu sahne yoktur. Midraş ve Hezekiel, halkın Mısır'dan putlarla çıktığını söyler.
 K: Puta tapan bir topluluk görünce "Bize de onların ilâhları gibi bir ilâh yap" derler.
@@ -166,7 +168,7 @@ K: "Otuz gece sözleştik, on geceyle tamamladık; böylece kırk gece oldu." Le
 =: Kırk gece, dağ, levhalar ve Hârûn'un vekil bırakılması.
 #: Otuza on eklenmesi Tevrat'ta yoktur. Kur'an levhaların taş olduğunu ve sayısını söylemez.
 W: s:Exodus 24.12-18 | "Dağda kırk gün kırk gece kaldı"; Hârûn halkın başında bırakılır.
-W: s:Exodus 31.18 | Tanrı'nın parmağıyla yazılmış iki taş levha.
+W: s:Exodus 31.18 | Mûsâ'ya Tanrı'nın parmağıyla yazılmış iki taş levha verilir.
 @musa-gorme|musa|Mûsâ'nın Allah'ı görmek istemesi|hikaye|yuksek|7:143
 O: Tevrat'ta Mûsâ "Bana yüceliğini göster" der. Tanrı "Yüzümü göremezsin, insan beni görüp yaşayamaz" der, onu kaya kovuğuna koyup geçer; Mûsâ arkadan görür.
 K: "Rabbim, bana görün, sana bakayım" der. "Beni göremezsin, dağa bak" denir. Rabbi dağa görününce dağ parçalanır, Mûsâ bayılır, ayılınca tövbe eder.
@@ -201,7 +203,7 @@ K: Halk süs eşyasından böğüren bir buzağı yapar. Onları Sâmirî saptı
 =: Süs eşyası, buzağı, öfke, levhalar, yakıp savurma, "birbirinizi öldürün" buyruğu.
 #: Kur'an'da buzağıyı yapan Hârûn değil Sâmirî'dir; Hârûn halkı uyarır. Yahudi yorumcular da Hârûn'u savunmaya çalışır.
 B: 4:153 ve 2:92, olayı Medine'deki Yahudilere hatırlatır.
-W: c263 | Buzağı olayının tamamı (Çıkış 32).
+W: c263 | Hârûn altından buzağı döker, Mûsâ levhaları kırar (Çıkış 32).
 W: s:Exodus 32.20-24 | Buzağı yakılır, ezilir, suya serpilip içirilir; 2:93'teki "buzağı yüreklerine içirildi" sözüyle karşılaştırılır.
 W: s:Pirkei DeRabbi Eliezer 45 | Buzağı böğürerek çıkar; Samael içine girip onu böğürtür. Metin Kur'an'dan sonradır.
 @musa-samiri|musa|Sâmirî|motif|dusuk|20:85-88 20:95-97
@@ -212,7 +214,7 @@ K: Sâmirî halkı saptırır. Cezası, yaşadıkça "Bana dokunmayın" demektir
 I: Sâmirî'nin kim olduğu çözülmemiştir. Başka öneriler de vardır: Zimri, Samael ya da bir kabile adı.
 Y: Goldziher, Speyer ve başkaları; sayfaları bu çalışmada denetlenmedi.
 W: s:Hosea 8.5-6 | "Ey Samiriye, buzağın atıldı... parça parça olacak."
-W: s:I Kings 12.28 | Yarovam iki altın buzağı yapar.
+W: s:I Kings 12.28 | Kuzey krallığının kralı Yarovam iki altın buzağı yapar; Sâmire bu krallığın başkentidir.
 W: s:Leviticus 13.45-46 | Cüzamlı "Kirli, kirli" diye bağırır ve ayrı oturur; "dokunmayın" cezasıyla karşılaştırılmıştır.
 @musa-gormeden|musa|"Allah'ı açıkça görmedikçe inanmayız"|hikaye|orta|2:55-56 4:153 7:155
 O: Tevrat'ta yetmiş ihtiyar Mûsâ'yla dağa çıkar. Midraşta halk Tanrı'yı görmek ve sesini duymak ister, duyunca canları çıkar, Tanrı onları diriltir.
@@ -229,16 +231,16 @@ K: "Üzerinize bulutu gölge yaptık, size kudret helvası ve bıldırcın indir
 =: Üç nimet birebir aynıdır. "Menn" ile "man" aynı sözcüktür.
 #: Kur'an yalnız nimeti hatırlatır; man toplama kuralları anlatılmaz.
 B: Kısa anılması, dinleyenlerin olayı bildiğini düşündürür.
-W: c243 | Bulut ve ateş sütunu (Çıkış 13:21-22).
-W: c241 | Man ve bıldırcın (Çıkış 16).
-W: c242 | İkinci anlatım (Sayılar 11).
+W: c243 | Yol gösteren bulut ve ateş sütunu; gölge yapan bulutla karşılaştırılır (Çıkış 13:21-22).
+W: c241 | Akşam bıldırcın, sabah gökten ekmek gelir (Çıkış 16).
+W: c242 | Man ve bıldırcının şikâyetle biten ikinci anlatımı (Sayılar 11).
 @musa-kaya|musa|Kayadan fışkıran on iki pınar|hikaye|yuksek|2:60 7:160
 O: Tevrat'ta Mûsâ kayaya asâsıyla vurur, su çıkar. Başka bir yerde halk Elim'de on iki pınar bulur.
 K: "Asânla taşa vur" denir; on iki pınar fışkırır, her kabile kendi suyunu bilir.
 =: Asâ, kaya ve su; on iki sayısı.
 #: On iki pınar Tevrat'ta kayadan çıkmaz, Elim'deki pınarlardır. Kur'an ikisini tek sahnede verir. On iki koldan su akması 3. yüzyılda bir sinagog resminde de görülür.
-W: c239 | Kayadan su çıkması (Çıkış 17:1-7).
-W: c240 | Elim'deki on iki pınar (Çıkış 15:27).
+W: c239 | Mûsâ asâsıyla kayaya vurur, su çıkar (Çıkış 17:1-7).
+W: c240 | Elim'de on iki su kaynağı vardır; on iki sayısı karşılaştırılır (Çıkış 15:27).
 W: x:dura-europos kuyu resmi | Mûsâ'nın vurduğu yerden on iki çadıra on iki su kolu akar.
 @musa-yiyecek|musa|"Tek çeşit yemeğe dayanamayız"|hikaye|yuksek|2:61
 O: Tevrat'ta halk "Mısır'da yediğimiz balığı, salatalığı, karpuzu, pırasayı, soğanı ve sarımsağı hatırlıyoruz" der.
@@ -260,7 +262,7 @@ K: "Orada zorba bir halk var, onlar çıkmadıkça girmeyiz" derler. Allah'tan k
 =: Güçlü halk korkusu, iki yürekli adam ve kırk yıl.
 #: Kur'an adları vermez. "Sen ve Rabbin gidin savaşın" sözü Tevrat'ta bu biçimde yoktur.
 W: c275 | Gözcüler, Yeşu ile Kalev ve kırk yıl (Sayılar 13-14).
-W: c273 | Kırkıncı yılda konuşan Mûsâ (Tesniye 1).
+W: c273 | Mûsâ kırkıncı yılda ülkeye girmeyi reddedenleri hatırlatır (Tesniye 1).
 @musa-on-iki-bas|musa|On iki temsilci|motif|yuksek|5:12 7:160
 O: Tevrat'ta her kabileden bir baş seçilir.
 K: "İçlerinden on iki temsilci (nakîb) göndermiştik."
@@ -339,13 +341,13 @@ O: Tesniye'de Mûsâ halka uzun bir konuşma yapar: söz dinlerseniz bereket, di
 K: Mûsâ halkına Allah'ın nimetini hatırlatır: "Şükrederseniz artırırım, nankörlük ederseniz azabım çetindir."
 =: Mûsâ'nın veda konuşması gibi nimet ve uyarıyı yan yana koyması.
 #: Kur'an'da ölçü şükürdür; Tesniye'deki uzun lanet listesi yoktur.
-W: c282 | Bereketler ve lanetler (Tesniye 28).
+W: c282 | Söz dinlenirse bereket, dinlenmezse lanet gelir (Tesniye 28).
 @musa-bir-topluluk|musa|Yasaya bağlı ahit ve hayırlı bir topluluk olma|motif|yuksek|2:40 2:83-84 4:154-155 5:12-13 5:70 7:169 2:47 2:122 44:32 45:16
 O: Tevrat'ta Tanrı "Ahdime uyarsanız bütün halklar içinde özel halkım olacaksınız" der.
 K: "Ahdime uyun ki ben de ahdinize uyayım" ve "Sizi âlemlere üstün kılmıştım" denir.
 =: Karşılıklı ahit ve seçilmişlik.
 #: Kur'an seçilmişliği geçmişteki bir nimet olarak anar ve bunu ahde uymaya bağlar.
-W: c248 | Sina'daki ahit (Çıkış 19:1-8).
+W: c248 | Ahde uyarlarsa bütün halklar içinde seçkin olacakları söylenir (Çıkış 19:1-8).
 W: s:Deuteronomy 7.6-9 | "Rab sizi bütün halklar arasından seçti."
 @musa-kitap-nur|musa|Mûsâ'ya verilen Kitap, ışık ve ölçü|motif|orta|2:53 5:44 6:91 6:154 11:17 17:2 21:48 23:49 25:35 28:43 32:23 37:117 40:53 41:45 46:12 53:36 87:19
 O: Süleyman'ın Özdeyişleri ve Mezmurlar yasayı ışık ve kandil diye över.
