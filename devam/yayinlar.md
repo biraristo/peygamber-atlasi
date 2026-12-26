@@ -41,7 +41,7 @@ Berlin-Brandenburg Bilimler Akademisi'nin iniş sırasına göre Almanca Kur'an 
 
 ## Biten
 
-- Güncel toplam: 125 eser, 326 iddia, metinle karşılaştırılmış 185 alıntı. Aşağıdaki sayılar ilk turdandır.
+- Güncel toplam: 129 eser, 364 iddia, metinle karşılaştırılmış 203 alıntı. Aşağıdaki sayılar ilk turdandır.
 - Sipahioğlu ve Çalışkan tezleri okundu. Dünya dillerinden Kalbasi 2025, Sanei 2025, Varzandeh-Dewi 2023, Akbar 2022, Rizk 2021, Cuciniello 2019 ve başkaları okundu (`ham/notes12.jsonl`, `notes13.jsonl`; her kaydın `durum` alanı ne kadar okunduğunu söyler).
 - 3.756 kaynakça kaydı çıkarıldı: `ham/kaynakca.tsv`, `ham/atif.txt`.
 - Araç özetiyle okunup tabloya girmeyenler: `kaynak-taramasi/kayda-girmemis-bulgular.md`.
