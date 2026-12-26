@@ -60,6 +60,7 @@ NE={
 "KS-yol-kesme":"Kureyş, Mekke'ye gelenlerin yoluna adam oturtup onları Peygamber'den uzak tutmaya çalışıyordu.",
 "KS-himaye":"Kureyş Peygamber'e kızıyor, ama amcası Ebû Tâlib ve kabilesi koruduğu için ona dokunamıyordu.",
 "O-safa-istegi":"Mekkeliler Peygamber'den Safâ tepesini altın yapmasını, dağları kaldırmasını istedi.",
+"O-ali-duasi":"Peygamber'in, Mûsâ'nın sözleriyle Ali'nin yardımcısı olması için dua ettiği anlatılır; yılı verilmez, bilinen yolları zayıftır.",
 "O-utbe":"Kureyş, Utbe b. Rebîa'yı Peygamber'le konuşmaya gönderdi; Utbe ona mal ve önderlik önerdi, Peygamber Kur'an okudu.",
 "O-isra":"Peygamber gece yolculuğunu ve göğe yükselişini anlattı, Mekkeliler alay etti.",
 "O-fetih":"Müslümanlar Mekke'yi aldı, Peygamber şehre döndü.",
