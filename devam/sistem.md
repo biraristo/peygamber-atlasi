@@ -22,7 +22,7 @@ Yöntemi ve veri altyapısını kurar, kıssaların kime söylendiğini (bağlar
    - Kayma ölçüldü: `elci-kavmi`, `elci-hasim`, `elci-allah` üçünde de gösterilemedi (0/5 soy).
    - **Kalan iş:** `sistem/yontem/yontem.md` §9'a Nûh bölümü ve kayma satırı; `vahiy-zaman-cizgisi-proje.md` §7 ve §13 ("Sırada Yûsuf var"). Proje dosyası `sistem-betikler/proje_sablon.md` şablonundan `proje.py` ile üretilir.
    - Denetimde 18 hata var, hepsi `aramalar.veri.csv` içinde: Nûh için "bulunamadi" yazılmış, ama yeni okumada tanık bulundu. Bu satırlar "bulundu" yapılmalı (veri kolunun dosyası).
-   - Corpus Coranicum'un Nûh yorumu bağlara henüz katılmadı (yayın kolu kaydediyor; liste `kaynak-taramasi/projeler.md`).
+   - Corpus Coranicum'un Nûh yorumu bağlara henüz katılmadı. Metinler `kaynak-taramasi/corpus-coranicum/sNNN.txt`, tanıklar `taniklar.yayin.csv` içinde (`corpus-coranicum-yorum`, 21 satır; Nûh için 71, 54, 23, 26), açıklamalar `kaynak-taramasi/iddialar.csv` içinde. Yorum bağı olaya değil koşula kurar; sure sırası kısmen kıssalara dayandığı için bağımsız tarih kanıtı sayılmaz. 69 ve 51'de Nûh yalnız ceza örneği sayılır.
    - Sonra Yûsuf, Îsâ (38 bölüm) ve ötekiler, birer birer. Boş kimlikler: T-sistem-0144, R-sistem-0019.
 2. Mûsâ'da tek müfessire dayanan bağların tefsir metnini baştan sona oku (gerekçesinde "yalnız" geçenler).
 3. Derveze'nin ve yayın kolunun yeni tanıklarını bağlara kat. Mûsâ'nın 93 bölümünün hepsinde Derveze artık kayıtlı; ilk 64'ü işlendi.

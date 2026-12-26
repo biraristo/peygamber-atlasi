@@ -9,8 +9,10 @@ Bu projede Kur'an'daki peygamber kıssalarını iniş sırasına göre inceliyor
 ## Proje sahibinin istekleri
 
 - Bulunabilen bütün mushaf ve iniş sıralamaları, kitaplar, makaleler ve siteler kapsamda. Kolaya kaçma, acele etme.
+- Kapsam dünya. Yalnız Türkçe yayınlar değil, bütün dillerdeki çalışmalar ve yalnız bu konuya yoğunlaşan projeler taranır.
+- Makalelerin kullandığı kaynaklar da araştırma verisi sayılır, kaynakçaları incele.
 - Bütün içerik Türkçe olacak. Sade ve kısa yaz.
-- Konuyla ilgili kitapları okuyup yararlı olanı sisteme ekle. Eksik kitapları proje sahibinden isteme, onda yok ve satın alamıyor. Yasal açık kopyalarını sen ara.
+- Konuyla ilgili kitapları okuyup yararlı olanı sisteme ekle. Eksik kitapları proje sahibinden isteme, onda yok ve satın alamıyor. Yasal açık kopyalarını sen ara. Sci-Hub gibi yasal olmayan yollar kullanılmaz.
 - O istemeden tasarıma veya siteye geçme.
 
 ## Araştırma kuralları

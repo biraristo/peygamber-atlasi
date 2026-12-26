@@ -9,7 +9,7 @@
 | Sıralamalar | Bitti. 60 liste, sekiz soy | `devam/siralamalar.md`, `siralama/rapor.md` |
 | Kıssa verisi | 439 bölümün hepsi listede, 3.009 tanık. Derveze'nin tefsiri işlendi. 206 komşu rivayet okunmadı | `devam/kissalar.md` |
 | Yöntem ve bağlar | Mûsâ (93 bölüm, 227 bağ), İbrâhim (44 bölüm, 110 bağ) ve Nûh (34 bölüm, 85 bağ) yazıldı. **Nûh'un sonucu belgelere işlenmedi. Sonra Yûsuf var** | `devam/sistem.md` |
-| Yayın taraması | 96 eser ve 46 site kayıtlı, 13 çalışma tam metinden okundu. Ulaşılamayan kitapların yerine geçecek açık tezler bulundu | `devam/yayinlar.md`, `kaynak-taramasi/acik-tezler.md` |
+| Yayın taraması | 113 eser, 46 site ve 253 iddia kayıtlı. Berlin'deki Corpus Coranicum'un iniş sırasına göre yorumu okunuyor, 15 sure kaldı | `devam/yayinlar.md`, `kaynak-taramasi/acik-tezler.md` |
 | Uzman kontrolü | Başlamadı. Bir tefsir uzmanı gerekli | |
 | Site | Başlamadı. Proje sahibi istemeden başlanmaz | |
 
@@ -18,7 +18,7 @@
 1. `python3 sistem/araclar/sistem.py denetle` çalıştır. Bu not yazılırken 0 hata vardı.
 2. **Nûh'un sonucunu yöntem kitabına (9. bölüm) ve proje dosyasına (7. ve 13. bölüm) yaz.** Yazılacak sayılar ve bulgular `devam/sistem.md` içinde, "Sıradaki adımlar" 1. maddede.
 3. **Yûsuf'un bağlarını yaz,** sonra Îsâ ve ötekiler, birer birer. Yol `devam/sistem.md` içinde, "Bir peygamber için sıra" başlığında.
-4. `kaynak-taramasi/acik-tezler.md` içindeki tezleri indirip oku, sonra kalan makalelere geç (`devam/yayinlar.md`).
+4. Corpus Coranicum'un kalan surelerini oku, sonra `kaynak-taramasi/acik-tezler.md` içindeki tezlere geç. Tam sıra `devam/yayinlar.md` içinde.
 5. 206 komşu rivayeti oku (`devam/kissalar.md`).
 6. Derveze'nin, yayınların ve Corpus Coranicum'un yeni açıklamalarını Mûsâ, İbrâhim ve Nûh bağlarına kat.
 
@@ -46,6 +46,6 @@ Proje sahibi Derveze'nin *Kur'an'a Göre Hz. Muhammed'in Hayatı* kitabını öz
 
 ## Yeni ortamda gerekebilecek ayarlar
 
-Metin indirmek için ağ izni gereken siteler: `shamela.ws` (Derveze'nin tefsiri), `archive.org` (ve `ia601807.us.archive.org` gibi sunucuları), `dergipark.org.tr`, `www.acarindex.com`, `gcris.pau.edu.tr`, `api.crossref.org`. Açık tezler için ayrıca: `dspace.ankara.edu.tr`, `openaccess.marmara.edu.tr`, `acikerisim.fsm.edu.tr`, `openaccess.29mayis.edu.tr`. Yalnız eldeki kayıtlarla çalışılacaksa gerekmez.
+Metin indirmek için ağ izni gereken siteler: `shamela.ws` (Derveze'nin tefsiri), `archive.org` (ve `ia601807.us.archive.org` gibi sunucuları), `dergipark.org.tr`, `www.acarindex.com`, `gcris.pau.edu.tr`, `api.crossref.org`. Açık tezler için ayrıca: `dspace.ankara.edu.tr`, `openaccess.marmara.edu.tr`, `acikerisim.fsm.edu.tr`, `openaccess.29mayis.edu.tr`. Dünya dillerindeki yayınlar için gereken uzun liste `devam/yayinlar.md` içinde. Yalnız eldeki kayıtlarla çalışılacaksa gerekmez.
 
-İndirilen tefsir ve makale metinleri depoda yok. Tek istisna `kaynak-taramasi/corpus-coranicum/`: Corpus Coranicum sitesinin sure yorumları. Lisansı doğrulanmadı, depo bu yüzden de gizli kalmalı. Nasıl yeniden indirileceği `devam/` altındaki notlarda yazılı.
+İndirilen tefsir ve makale metinleri depoda yok. Tek istisna `kaynak-taramasi/corpus-coranicum/`: Corpus Coranicum'un sure yorumları. Lisansı CC BY-SA 4.0, `OKU.md` içindeki kaynak notu dosyalarla birlikte kalmalı. Nasıl yeniden indirileceği `devam/` altındaki notlarda yazılı.
