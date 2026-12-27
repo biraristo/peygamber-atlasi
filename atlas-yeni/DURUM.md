@@ -3,7 +3,7 @@
 Son güncelleyen: ChatGPT (2026-12-27)
 Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kural.
 
-- **ChatGPT'nin sırası:** 012 yazıldı. Sonraki yazım 013 (Abdullah’ın vefatı). 012’yi yazan ChatGPT kendi dosyasına onay vermez. 001 düzeltmede. 002–005 ve 007 denetim bekliyor. "Ajan 2" onayı Gemini'nin ön kontrolüydü, geçerli onay değildir.
+- **ChatGPT'nin sırası:** 012 yazıldı. 013 (Abdullah’ın vefatı) çalışılıyor. 012’yi yazan ChatGPT kendi dosyasına onay vermez. 001 düzeltmede. 002–005 ve 007 denetim bekliyor. "Ajan 2" onayı Gemini'nin ön kontrolüydü, geçerli onay değildir.
 - **Claude'un sırası:** 008 (adak), sonra 006.
 - **Gemini'nin sırası:** Önce ChatGPT'nin kendisine geri gönderdiği dosya varsa onu düzelt. Yoksa 009, sonra 010 ve 011.
 
@@ -28,7 +28,7 @@ Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kur
 | **010** | `curhum` | Cürhüm'ün Mekke'den çıkarılması | Doğumundan yüzyıllar önce | sırada (Gemini) | — | — | — |
 | **011** | `mutayyebin` | Kureyş'in ikiye ayrılması | Doğumundan birkaç kuşak önce | sırada (Gemini) | — | — | — |
 | **012** | `O-abdullah-amine-evlilik` | Abdullah ile Âmine’nin evliliği | Doğumdan önce, yıl belirsiz | **yazıldı (ChatGPT)** | [12 bölüm, 13 fiş](dosyalar/012-O-abdullah-amine-evlilik.md) | bağımsız denetçi bekleniyor | [önizleme](onizleme/olay-012-anababa.html), yayın bekliyor |
-| **013** | `O-569-abdullah-amine-vefat` | Abdullah’ın Yesrib’de vefatı | Doğumdan önce veya hemen sonra | sırada (ChatGPT) | `babaolum` · kaynakları karşılaştır | — | — |
+| **013** | `O-569-abdullah-amine-vefat` | Abdullah’ın Yesrib’de vefatı | Doğumdan önce veya hemen sonra | çalışılıyor (ChatGPT) | `babaolum` · Paket 06, kaynak karşılaştırması | — | — |
 
 012’nin HTML dosyası Mekke arazisini içinde taşır. İndirip tarayıcıda açın. 13 fişin aramada bulunduğu ve bölüm bağlantıları kontrol edildi. Harita ve filtre işlevleri benzetimde sınandı. Telefon ve masaüstünde görsel kontrol bekliyor. Hâkim ile İbn Hacer için açık kalan iki erişim XII. bölümde. İlk bağımsız inceleme tamamlanana kadar siteye alınmayacak.
 
