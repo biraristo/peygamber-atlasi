@@ -1,6 +1,6 @@
 # Araştırma denetimi
 
-439 bölüm · 1204 bağ · 3696 tanık · 227 rivayet
+439 bölüm · 1207 bağ · 3696 tanık · 227 rivayet
 
 ## Hangi bağlar tek bir esere duyarlı?
 
