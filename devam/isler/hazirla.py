@@ -1,4 +1,4 @@
-"""Gemini'nin okuyacağı olay paketlerini kurulmuş siteden üretir: python3 site/derle.py && python3 devam/isler/hazirla.py
+"""Olayların kaynak kayıtlarını paketler hâlinde kurulmuş siteden üretir: python3 site/derle.py && python3 devam/isler/hazirla.py
 
 Paket numaraları sabittir: yeni olaylar yeni paketlere gider, eski paketlerin olayları yer değiştirmez.
 """
@@ -24,7 +24,7 @@ for ana, boy in ((True, ANA_BOY), (False, BOY)):  # önce dönüm noktaları, k�
         var[f'{len(var) + 1:02}'] = yeni[i:i + boy]
 O = {x['id']: x for x in olay}
 for no, idler in var.items():
-    s = [f'# Paket {no}\n\nKurallar: GEMINI.md. Her olay için aşağıdaki kayıtları oku, istenen biçimde yaz.\n']
+    s = [f'# Paket {no}\n\nOlayların eldeki kaynak kayıtları. Yazma sırası ve kurallar GEMINI.md içinde.\n']
     for i in idler:
         x = O[i]
         s.append(f"## {i}\n\nAd: {x['ad']}\nTarih: {x['yil'] or 'bilinmiyor'}\nYer: {x['yer']}\nŞimdiki özet: {x['anl']}\nŞimdiki anlatım: {x.get('dt', '')}")

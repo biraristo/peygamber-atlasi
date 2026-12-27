@@ -5,8 +5,11 @@
     13,
     22,
     55,
+    64,
     76,
-    99
+    98,
+    99,
+    110
   ],
   "sureler": [
     {
@@ -25,7 +28,9 @@
       "sira_yayilimi": 85,
       "mekki_oy": 12,
       "medeni_oy": 1,
-      "mekki_uzlasma_orani": 0.923,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
+      "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
     {
@@ -44,6 +49,8 @@
       "sira_yayilimi": 93,
       "mekki_oy": 0,
       "medeni_oy": 24,
+      "mekki_soy": 0,
+      "medeni_soy": 4,
       "mekki_uzlasma_orani": 0.0,
       "yuksek_tartismali": false
     },
@@ -63,6 +70,8 @@
       "sira_yayilimi": 103,
       "mekki_oy": 0,
       "medeni_oy": 23,
+      "mekki_soy": 0,
+      "medeni_soy": 4,
       "mekki_uzlasma_orani": 0.0,
       "yuksek_tartismali": false
     },
@@ -82,6 +91,8 @@
       "sira_yayilimi": 104,
       "mekki_oy": 0,
       "medeni_oy": 23,
+      "mekki_soy": 0,
+      "medeni_soy": 4,
       "mekki_uzlasma_orani": 0.0,
       "yuksek_tartismali": false
     },
@@ -101,6 +112,8 @@
       "sira_yayilimi": 111,
       "mekki_oy": 0,
       "medeni_oy": 23,
+      "mekki_soy": 0,
+      "medeni_soy": 4,
       "mekki_uzlasma_orani": 0.0,
       "yuksek_tartismali": false
     },
@@ -120,6 +133,8 @@
       "sira_yayilimi": 88,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -139,6 +154,8 @@
       "sira_yayilimi": 105,
       "mekki_oy": 23,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -158,6 +175,8 @@
       "sira_yayilimi": 94,
       "mekki_oy": 0,
       "medeni_oy": 23,
+      "mekki_soy": 0,
+      "medeni_soy": 4,
       "mekki_uzlasma_orani": 0.0,
       "yuksek_tartismali": false
     },
@@ -177,6 +196,8 @@
       "sira_yayilimi": 108,
       "mekki_oy": 0,
       "medeni_oy": 22,
+      "mekki_soy": 0,
+      "medeni_soy": 4,
       "mekki_uzlasma_orani": 0.0,
       "yuksek_tartismali": false
     },
@@ -196,6 +217,8 @@
       "sira_yayilimi": 97,
       "mekki_oy": 24,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -215,6 +238,8 @@
       "sira_yayilimi": 98,
       "mekki_oy": 24,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -234,6 +259,8 @@
       "sira_yayilimi": 100,
       "mekki_oy": 24,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -253,7 +280,9 @@
       "sira_yayilimi": 100,
       "mekki_oy": 8,
       "medeni_oy": 15,
-      "mekki_uzlasma_orani": 0.348,
+      "mekki_soy": 3,
+      "medeni_soy": 1,
+      "mekki_uzlasma_orani": 0.75,
       "yuksek_tartismali": true
     },
     {
@@ -272,6 +301,8 @@
       "sira_yayilimi": 81,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -291,6 +322,8 @@
       "sira_yayilimi": 82,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -310,6 +343,8 @@
       "sira_yayilimi": 85,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -329,6 +364,8 @@
       "sira_yayilimi": 108,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -348,6 +385,8 @@
       "sira_yayilimi": 86,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -367,6 +406,8 @@
       "sira_yayilimi": 70,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -386,6 +427,8 @@
       "sira_yayilimi": 99,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -405,6 +448,8 @@
       "sira_yayilimi": 85,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -424,7 +469,9 @@
       "sira_yayilimi": 107,
       "mekki_oy": 5,
       "medeni_oy": 17,
-      "mekki_uzlasma_orani": 0.227,
+      "mekki_soy": 2,
+      "medeni_soy": 1,
+      "mekki_uzlasma_orani": 0.667,
       "yuksek_tartismali": true
     },
     {
@@ -443,6 +490,8 @@
       "sira_yayilimi": 81,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -462,6 +511,8 @@
       "sira_yayilimi": 101,
       "mekki_oy": 0,
       "medeni_oy": 23,
+      "mekki_soy": 0,
+      "medeni_soy": 4,
       "mekki_uzlasma_orani": 0.0,
       "yuksek_tartismali": false
     },
@@ -481,6 +532,8 @@
       "sira_yayilimi": 77,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -500,6 +553,8 @@
       "sira_yayilimi": 62,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -519,6 +574,8 @@
       "sira_yayilimi": 68,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -538,6 +595,8 @@
       "sira_yayilimi": 81,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -557,6 +616,8 @@
       "sira_yayilimi": 88,
       "mekki_oy": 24,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -576,6 +637,8 @@
       "sira_yayilimi": 87,
       "mekki_oy": 23,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -595,6 +658,8 @@
       "sira_yayilimi": 82,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -614,7 +679,9 @@
       "sira_yayilimi": 99,
       "mekki_oy": 24,
       "medeni_oy": 1,
-      "mekki_uzlasma_orani": 0.96,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
+      "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
     {
@@ -633,6 +700,8 @@
       "sira_yayilimi": 102,
       "mekki_oy": 0,
       "medeni_oy": 21,
+      "mekki_soy": 0,
+      "medeni_soy": 4,
       "mekki_uzlasma_orani": 0.0,
       "yuksek_tartismali": false
     },
@@ -652,6 +721,8 @@
       "sira_yayilimi": 100,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -671,6 +742,8 @@
       "sira_yayilimi": 101,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -690,6 +763,8 @@
       "sira_yayilimi": 65,
       "mekki_oy": 26,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -709,6 +784,8 @@
       "sira_yayilimi": 102,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -728,6 +805,8 @@
       "sira_yayilimi": 85,
       "mekki_oy": 24,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -747,6 +826,8 @@
       "sira_yayilimi": 86,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -766,6 +847,8 @@
       "sira_yayilimi": 79,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -785,6 +868,8 @@
       "sira_yayilimi": 80,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -804,6 +889,8 @@
       "sira_yayilimi": 84,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -823,6 +910,8 @@
       "sira_yayilimi": 82,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -842,6 +931,8 @@
       "sira_yayilimi": 83,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -861,6 +952,8 @@
       "sira_yayilimi": 87,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -880,6 +973,8 @@
       "sira_yayilimi": 103,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -899,6 +994,8 @@
       "sira_yayilimi": 97,
       "mekki_oy": 0,
       "medeni_oy": 23,
+      "mekki_soy": 0,
+      "medeni_soy": 4,
       "mekki_uzlasma_orani": 0.0,
       "yuksek_tartismali": false
     },
@@ -918,6 +1015,8 @@
       "sira_yayilimi": 107,
       "mekki_oy": 0,
       "medeni_oy": 23,
+      "mekki_soy": 0,
+      "medeni_soy": 4,
       "mekki_uzlasma_orani": 0.0,
       "yuksek_tartismali": false
     },
@@ -937,6 +1036,8 @@
       "sira_yayilimi": 107,
       "mekki_oy": 0,
       "medeni_oy": 23,
+      "mekki_soy": 0,
+      "medeni_soy": 4,
       "mekki_uzlasma_orani": 0.0,
       "yuksek_tartismali": false
     },
@@ -956,6 +1057,8 @@
       "sira_yayilimi": 56,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -975,6 +1078,8 @@
       "sira_yayilimi": 86,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -994,6 +1099,8 @@
       "sira_yayilimi": 105,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1013,6 +1120,8 @@
       "sira_yayilimi": 106,
       "mekki_oy": 24,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1032,6 +1141,8 @@
       "sira_yayilimi": 82,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1051,7 +1162,9 @@
       "sira_yayilimi": 97,
       "mekki_oy": 11,
       "medeni_oy": 14,
-      "mekki_uzlasma_orani": 0.44,
+      "mekki_soy": 3,
+      "medeni_soy": 1,
+      "mekki_uzlasma_orani": 0.75,
       "yuksek_tartismali": true
     },
     {
@@ -1070,7 +1183,9 @@
       "sira_yayilimi": 110,
       "mekki_oy": 24,
       "medeni_oy": 1,
-      "mekki_uzlasma_orani": 0.96,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
+      "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
     {
@@ -1089,6 +1204,8 @@
       "sira_yayilimi": 106,
       "mekki_oy": 0,
       "medeni_oy": 23,
+      "mekki_soy": 0,
+      "medeni_soy": 4,
       "mekki_uzlasma_orani": 0.0,
       "yuksek_tartismali": false
     },
@@ -1108,6 +1225,8 @@
       "sira_yayilimi": 107,
       "mekki_oy": 0,
       "medeni_oy": 23,
+      "mekki_soy": 0,
+      "medeni_soy": 4,
       "mekki_uzlasma_orani": 0.0,
       "yuksek_tartismali": false
     },
@@ -1127,6 +1246,8 @@
       "sira_yayilimi": 99,
       "mekki_oy": 0,
       "medeni_oy": 23,
+      "mekki_soy": 0,
+      "medeni_soy": 4,
       "mekki_uzlasma_orani": 0.0,
       "yuksek_tartismali": false
     },
@@ -1146,6 +1267,8 @@
       "sira_yayilimi": 106,
       "mekki_oy": 0,
       "medeni_oy": 23,
+      "mekki_soy": 0,
+      "medeni_soy": 4,
       "mekki_uzlasma_orani": 0.0,
       "yuksek_tartismali": false
     },
@@ -1165,6 +1288,8 @@
       "sira_yayilimi": 108,
       "mekki_oy": 0,
       "medeni_oy": 23,
+      "mekki_soy": 0,
+      "medeni_soy": 4,
       "mekki_uzlasma_orani": 0.0,
       "yuksek_tartismali": false
     },
@@ -1184,6 +1309,8 @@
       "sira_yayilimi": 108,
       "mekki_oy": 0,
       "medeni_oy": 23,
+      "mekki_soy": 0,
+      "medeni_soy": 4,
       "mekki_uzlasma_orani": 0.0,
       "yuksek_tartismali": false
     },
@@ -1203,6 +1330,8 @@
       "sira_yayilimi": 100,
       "mekki_oy": 0,
       "medeni_oy": 23,
+      "mekki_soy": 0,
+      "medeni_soy": 4,
       "mekki_uzlasma_orani": 0.0,
       "yuksek_tartismali": false
     },
@@ -1222,8 +1351,10 @@
       "sira_yayilimi": 107,
       "mekki_oy": 1,
       "medeni_oy": 20,
-      "mekki_uzlasma_orani": 0.048,
-      "yuksek_tartismali": false
+      "mekki_soy": 1,
+      "medeni_soy": 3,
+      "mekki_uzlasma_orani": 0.25,
+      "yuksek_tartismali": true
     },
     {
       "sure_no": 65,
@@ -1241,6 +1372,8 @@
       "sira_yayilimi": 104,
       "mekki_oy": 0,
       "medeni_oy": 23,
+      "mekki_soy": 0,
+      "medeni_soy": 4,
       "mekki_uzlasma_orani": 0.0,
       "yuksek_tartismali": false
     },
@@ -1260,6 +1393,8 @@
       "sira_yayilimi": 106,
       "mekki_oy": 0,
       "medeni_oy": 23,
+      "mekki_soy": 0,
+      "medeni_soy": 4,
       "mekki_uzlasma_orani": 0.0,
       "yuksek_tartismali": false
     },
@@ -1279,6 +1414,8 @@
       "sira_yayilimi": 86,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1298,6 +1435,8 @@
       "sira_yayilimi": 75,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1317,6 +1456,8 @@
       "sira_yayilimi": 79,
       "mekki_oy": 24,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1336,6 +1477,8 @@
       "sira_yayilimi": 80,
       "mekki_oy": 24,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1355,6 +1498,8 @@
       "sira_yayilimi": 79,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1374,6 +1519,8 @@
       "sira_yayilimi": 76,
       "mekki_oy": 26,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1393,6 +1540,8 @@
       "sira_yayilimi": 91,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1412,6 +1561,8 @@
       "sira_yayilimi": 103,
       "mekki_oy": 24,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1431,6 +1582,8 @@
       "sira_yayilimi": 104,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1450,7 +1603,9 @@
       "sira_yayilimi": 98,
       "mekki_oy": 7,
       "medeni_oy": 16,
-      "mekki_uzlasma_orani": 0.304,
+      "mekki_soy": 3,
+      "medeni_soy": 1,
+      "mekki_uzlasma_orani": 0.75,
       "yuksek_tartismali": true
     },
     {
@@ -1469,6 +1624,8 @@
       "sira_yayilimi": 79,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1488,6 +1645,8 @@
       "sira_yayilimi": 92,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1507,6 +1666,8 @@
       "sira_yayilimi": 82,
       "mekki_oy": 24,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1526,6 +1687,8 @@
       "sira_yayilimi": 79,
       "mekki_oy": 26,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1545,6 +1708,8 @@
       "sira_yayilimi": 92,
       "mekki_oy": 24,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1564,6 +1729,8 @@
       "sira_yayilimi": 105,
       "mekki_oy": 24,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1583,7 +1750,9 @@
       "sira_yayilimi": 111,
       "mekki_oy": 22,
       "medeni_oy": 3,
-      "mekki_uzlasma_orani": 0.88,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
+      "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
     {
@@ -1602,6 +1771,8 @@
       "sira_yayilimi": 107,
       "mekki_oy": 23,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1621,6 +1792,8 @@
       "sira_yayilimi": 108,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1640,6 +1813,8 @@
       "sira_yayilimi": 109,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1659,6 +1834,8 @@
       "sira_yayilimi": 91,
       "mekki_oy": 26,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1678,6 +1855,8 @@
       "sira_yayilimi": 109,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1697,6 +1876,8 @@
       "sira_yayilimi": 94,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1716,6 +1897,8 @@
       "sira_yayilimi": 90,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1735,6 +1918,8 @@
       "sira_yayilimi": 97,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1754,6 +1939,8 @@
       "sira_yayilimi": 95,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1773,6 +1960,8 @@
       "sira_yayilimi": 95,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1792,6 +1981,8 @@
       "sira_yayilimi": 107,
       "mekki_oy": 26,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1811,6 +2002,8 @@
       "sira_yayilimi": 98,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1830,6 +2023,8 @@
       "sira_yayilimi": 95,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1849,7 +2044,9 @@
       "sira_yayilimi": 104,
       "mekki_oy": 25,
       "medeni_oy": 1,
-      "mekki_uzlasma_orani": 0.962,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
+      "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
     {
@@ -1868,8 +2065,10 @@
       "sira_yayilimi": 102,
       "mekki_oy": 3,
       "medeni_oy": 21,
-      "mekki_uzlasma_orani": 0.125,
-      "yuksek_tartismali": false
+      "mekki_soy": 1,
+      "medeni_soy": 2,
+      "mekki_uzlasma_orani": 0.333,
+      "yuksek_tartismali": true
     },
     {
       "sure_no": 99,
@@ -1887,7 +2086,9 @@
       "sira_yayilimi": 104,
       "mekki_oy": 7,
       "medeni_oy": 15,
-      "mekki_uzlasma_orani": 0.318,
+      "mekki_soy": 3,
+      "medeni_soy": 1,
+      "mekki_uzlasma_orani": 0.75,
       "yuksek_tartismali": true
     },
     {
@@ -1906,7 +2107,9 @@
       "sira_yayilimi": 111,
       "mekki_oy": 24,
       "medeni_oy": 1,
-      "mekki_uzlasma_orani": 0.96,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
+      "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
     {
@@ -1925,6 +2128,8 @@
       "sira_yayilimi": 100,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1944,6 +2149,8 @@
       "sira_yayilimi": 102,
       "mekki_oy": 24,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1963,6 +2170,8 @@
       "sira_yayilimi": 105,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -1982,6 +2191,8 @@
       "sira_yayilimi": 103,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -2001,6 +2212,8 @@
       "sira_yayilimi": 104,
       "mekki_oy": 24,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -2020,6 +2233,8 @@
       "sira_yayilimi": 108,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -2039,6 +2254,8 @@
       "sira_yayilimi": 109,
       "mekki_oy": 23,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -2058,6 +2275,8 @@
       "sira_yayilimi": 110,
       "mekki_oy": 25,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -2077,6 +2296,8 @@
       "sira_yayilimi": 108,
       "mekki_oy": 22,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -2096,8 +2317,10 @@
       "sira_yayilimi": 109,
       "mekki_oy": 1,
       "medeni_oy": 21,
-      "mekki_uzlasma_orani": 0.045,
-      "yuksek_tartismali": false
+      "mekki_soy": 1,
+      "medeni_soy": 3,
+      "mekki_uzlasma_orani": 0.25,
+      "yuksek_tartismali": true
     },
     {
       "sure_no": 111,
@@ -2115,6 +2338,8 @@
       "sira_yayilimi": 110,
       "mekki_oy": 26,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -2134,6 +2359,8 @@
       "sira_yayilimi": 111,
       "mekki_oy": 23,
       "medeni_oy": 0,
+      "mekki_soy": 4,
+      "medeni_soy": 0,
       "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
@@ -2153,7 +2380,9 @@
       "sira_yayilimi": 113,
       "mekki_oy": 22,
       "medeni_oy": 1,
-      "mekki_uzlasma_orani": 0.957,
+      "mekki_soy": 3,
+      "medeni_soy": 0,
+      "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     },
     {
@@ -2172,7 +2401,9 @@
       "sira_yayilimi": 113,
       "mekki_oy": 22,
       "medeni_oy": 1,
-      "mekki_uzlasma_orani": 0.957,
+      "mekki_soy": 3,
+      "medeni_soy": 0,
+      "mekki_uzlasma_orani": 1.0,
       "yuksek_tartismali": false
     }
   ]

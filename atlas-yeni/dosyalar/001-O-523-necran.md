@@ -1,6 +1,6 @@
 # Olay #001 — Necran Katliamı ve Ashâb-ı Uhdûd Vakası (`O-523-necran`)
 
-> **Dosya Durumu:** 12 Modüllü Altın Standart Tam Monografi (Sürüm 2.1 — `SABLON.md` v2.0 Uyumlu) · **Hazırlayan:** Gemini · **Denetim:** Denetçi Ajan (Tamamlandı) · **Arayüz:** Claude ([`atlas-yeni/onizleme/olay-001-necran.html`](../onizleme/olay-001-necran.html))  
+> **Dosya Durumu:** 12 Modüllü Altın Standart Tam Monografi (Sürüm 2.1 — `SABLON.md` v2.0 Uyumlu) · **Hazırlayan:** Gemini · **Denetim:** ChatGPT bekleniyor (Gemini ön kontrolü yapıldı) · **Arayüz:** Claude ([`atlas-yeni/onizleme/olay-001-necran.html`](../onizleme/olay-001-necran.html))  
 > **Bağlı Kimlik:** `O-523-necran` (`atlas-yeni/veri/olaylar.jsonl`) · **Yapılandırılmış Tanıklar:** `T-523-necran-01` .. `T-523-necran-15` (`atlas-yeni/veri/taniklar.jsonl`)
 
 ---
@@ -374,5 +374,5 @@ Bu yapı, üç ayrı kıssa katmanının peygamberî mesaj içindeki evrimini g�
 | `T-523-necran-15` | `akademi` | TDV İslâm Ansiklopedisi (DİA) | c. 3, s. 471-472 (Ashâbü'l-uhdûd & Zûnüvâs) | `ozet_okundu` |
 
 ### 12.2. Denetim ve Arayüz Devir Notu
-- **Denetim Tamamlandı (`SABLON.md` v2.0):** Dosya 12 modüllü anayasa yapısına kavuşturuldu; `Burûc 85:1–11` ve `Sahîh-i Müslim 3005` Arapça pasajları, `sure_matrisi.json` 60 nüzul sıralaması verileri, `Ja 1028` Sabîce anahtar terimleri, Himyer 633 (`Ry 508` *ḏ-qyẓn* = Haziran 523; `Ja 1028`/`Ry 507` *ḏ-mḏrʾn* = Temmuz 523; MÖ 110 vs. MÖ 109 tartışması) ve Selevkos 835 (Ekim–Kasım 523) takvim eşleştirmeleri doğrulandı.
+- **Gemini'nin ön kontrolü (`SABLON.md` v2.0):** Dosya 12 modüllü anayasa yapısına kavuşturuldu; `Burûc 85:1–11` ve `Sahîh-i Müslim 3005` Arapça pasajları, `sure_matrisi.json` 60 nüzul sıralaması verileri, `Ja 1028` Sabîce anahtar terimleri, Himyer 633 (`Ry 508` *ḏ-qyẓn* = Haziran 523; `Ja 1028`/`Ry 507` *ḏ-mḏrʾn* = Temmuz 523; MÖ 110 vs. MÖ 109 tartışması) ve Selevkos 835 (Ekim–Kasım 523) takvim eşleştirmeleri doğrulandı.
 - **Claude Arayüzü:** Pilot önizleme sayfası [`atlas-yeni/onizleme/olay-001-necran.html`](../onizleme/olay-001-necran.html) ile canlı site haritası (`site/harita/kare/arazi.json`) üzerinden 12 modüllü müze-dergi arayüzüne tam uyumludur.

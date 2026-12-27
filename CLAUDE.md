@@ -7,7 +7,7 @@ Her oturumun başında DEVAM.md ile güncel uzak dalı ve varsa daha yeni `ara/`
 
 ## İş bölümü
 
-Proje sahibi 27 Aralık 2026'da işleri böldü: Gemini metin okur ve yazar, ChatGPT denetler, Claude arayüzü yapar. Kendi işini [iş listesinden](devam/isler/isler.csv) al, kuralları [devam/isler/README.md](devam/isler/README.md) içinde oku. Bu bölümdeki işler DEVAM.md başlığındaki tek yazıcı sırasını beklemez, çünkü dosyaları ayrıdır.
+Proje sahibi 27 Aralık 2026'da işleri böldü: Gemini ve Claude araştırıp yazar, ChatGPT denetler, Claude arayüzü yapar. Yazan, olayı önce çizelgede üstlenir. Olaylar tek tek, [şablondaki](atlas-yeni/dosyalar/SABLON.md) ana ilke ve beş kuralla, en ayrıntılı biçimde yazılır. İş asla basite kaçırılmaz. Sıra [atlas-yeni/DURUM.md](atlas-yeni/DURUM.md) içinde. Kendi işini [iş listesinden](devam/isler/isler.csv) al, kuralları [devam/isler/README.md](devam/isler/README.md) içinde oku. Bu bölümdeki işler DEVAM.md başlığındaki tek yazıcı sırasını beklemez, çünkü dosyaları ayrıdır.
 
 ## Her adım siteye çıkar
 
@@ -24,7 +24,7 @@ Bu projede Kur'an'daki peygamber kıssalarını iniş sırasına göre inceliyor
 - Bulunabilen bütün mushaf ve iniş sıralamaları, kitaplar, makaleler ve siteler kapsamda. Kolaya kaçma, acele etme.
 - Kapsam dünya. Yalnız Türkçe yayınlar değil, bütün dillerdeki çalışmalar ve yalnız bu konuya yoğunlaşan projeler taranır.
 - Makalelerin kullandığı kaynaklar da araştırma verisi sayılır, kaynakçaları incele.
-- Bütün içerik Türkçe olacak. Sade ve kısa yaz.
+- Bütün içerik Türkçe olacak. Sade yaz. Olay dosyaları ayrıntılıdır, öteki notlar kısa kalır.
 - Konuyla ilgili kitapları okuyup yararlı olanı sisteme ekle. Eksik kitapları proje sahibinden isteme, onda yok ve satın alamıyor. Yasal açık kopyalarını sen ara. Sci-Hub gibi yasal olmayan yollar kullanılmaz.
 - Site onun isteğiyle yayında. Bitirilen her içerik adımı siteye çıkar. Görünümü o istemeden değiştirme.
 

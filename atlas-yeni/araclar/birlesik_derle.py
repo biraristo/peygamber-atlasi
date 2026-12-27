@@ -211,6 +211,9 @@ def build_event_tree(y_donemler, y_olaylar, s_siyer):
 def build_surah_matrix(y_sureler, s_siralamalar, s_sira_degerleri):
     by_sure_ranks = defaultdict(list)
     by_sure_donem = defaultdict(Counter)
+    # Birbirinden türeyen listeler tek oy, mushaf tertipleri oysuz.
+    soylar = {s["siralama_id"]: s["soy"] for s in s_siralamalar if s["tur"] != "mushaf-tertibi"}
+    by_sure_soy = defaultdict(lambda: defaultdict(Counter))
     for r in s_sira_degerleri:
         if r["ayet_bas"] or r["ayet_son"]:
             # Sure düzeyindeki sıralamaları ana istatistikte tut
@@ -223,8 +226,12 @@ def build_surah_matrix(y_sureler, s_siralamalar, s_sira_degerleri):
         d = (r["donem"] or "").strip().lower()
         if "mekk" in d:
             by_sure_donem[sno]["mekki"] += 1
+            if r["siralama_id"] in soylar:
+                by_sure_soy[sno][soylar[r["siralama_id"]]]["mekki"] += 1
         elif "med" in d:
             by_sure_donem[sno]["medeni"] += 1
+            if r["siralama_id"] in soylar:
+                by_sure_soy[sno][soylar[r["siralama_id"]]]["medeni"] += 1
         elif d:
             by_sure_donem[sno]["diger"] += 1
 
@@ -233,8 +240,11 @@ def build_surah_matrix(y_sureler, s_siralamalar, s_sira_degerleri):
         sno = s["sure_no"]
         ranks = by_sure_ranks.get(sno, [])
         d_cnt = by_sure_donem.get(sno, Counter())
-        total_d = d_cnt["mekki"] + d_cnt["medeni"]
-        mekki_oran = round(d_cnt["mekki"] / total_d, 3) if total_d else None
+        oylar = by_sure_soy.get(sno, {}).values()
+        mekki_soy = sum(o["mekki"] > o["medeni"] for o in oylar)
+        medeni_soy = sum(o["medeni"] > o["mekki"] for o in oylar)
+        total_d = mekki_soy + medeni_soy
+        mekki_oran = round(mekki_soy / total_d, 3) if total_d else None
         matrix.append({
             **s,
             "siralama_gozlem_sayisi": len(ranks),
@@ -244,6 +254,8 @@ def build_surah_matrix(y_sureler, s_siralamalar, s_sira_degerleri):
             "sira_yayilimi": (max(ranks) - min(ranks)) if ranks else None,
             "mekki_oy": d_cnt["mekki"],
             "medeni_oy": d_cnt["medeni"],
+            "mekki_soy": mekki_soy,
+            "medeni_soy": medeni_soy,
             "mekki_uzlasma_orani": mekki_oran,
             "yuksek_tartismali": (mekki_oran is not None and 0.15 < mekki_oran < 0.85),
         })
