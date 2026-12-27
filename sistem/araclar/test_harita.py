@@ -84,7 +84,7 @@ class Harita(unittest.TestCase):
     def test_dokum(self):
         from denetle import tablolar
         r=tablolar(self.d)
-        self.assertEqual([len(x) for x in r.values()],[6236,439,56,256,1343,2273])
+        self.assertEqual([len(x) for x in r.values()],[6236,439,56,256,1343,2387])
         self.assertGreaterEqual(sum(bool(a['notlar']) for a in r['Ayetler']),239)
         self.assertEqual(sum(p['ikinci_tur']=='bekliyor' for p in r['Pasajlar']),439-len(self.d['ikinci']))
         self.assertEqual(sum(p['iddia'] for p in r['Pasajlar']),1226)
@@ -147,8 +147,8 @@ class Harita(unittest.TestCase):
     def test_olay_kaynaklari(self):
         d=self.d['ekKaynak']
         self.assertEqual(len(d['eserler']),235)
-        self.assertEqual(len(d['olaylar']),585)
+        self.assertEqual(len(d['olaylar']),635)
         rows=[r for grup in d['olaylar'].values() for r in grup]
-        self.assertEqual(len(rows),2273)
+        self.assertEqual(len(rows),2387)
         self.assertEqual(sum(r['okuma']=='ikincil' for r in rows),6)
-        self.assertEqual(sum(r['tur']=='hadis' for r in rows),950)
+        self.assertEqual(sum(r['tur']=='hadis' for r in rows),1020)

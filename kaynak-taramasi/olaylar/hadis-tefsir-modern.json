@@ -2963,6 +2963,222 @@
   }
  },
  "olaylar": {
+  "putlarmekke": [
+   {
+    "eser": "fethulbari",
+    "yer": "6/549",
+    "ne": "Getirilen putun Hübel olduğunu, Kâbe'nin yanına dikildiğini yazar.",
+    "ayrilik": "",
+    "kok": "İbn İshak",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "hakim",
+    "yer": "4/647",
+    "ne": "Peygamber'in onu Arapları putlara yönelten ilk kişi diye andığını aktarır.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "hadis"
+   },
+   {
+    "eser": "ibnarabi",
+    "yer": "2/218",
+    "ne": "Belkā'da putlardan yağmur ve yardım beklendiğini görür, birini ister.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
+   },
+   {
+    "eser": "mucahid",
+    "yer": "1/208",
+    "ne": "Hayvanları putlar için ayırma geleneğini de ona bağlar.",
+    "ayrilik": "",
+    "kok": "Ebû Hüreyre",
+    "okuma": "kismi",
+    "tur": "tefsir"
+   }
+  ],
+  "curhum": [
+   {
+    "eser": "fethulbari",
+    "yer": "6/548",
+    "ne": "Mekke yönetiminin Cürhüm'den Huzâa'ya evlilik yoluyla geçtiğini aktarır.",
+    "ayrilik": "Bu anlatımda savaş değil akrabalık öne çıkar",
+    "kok": "İbnü'l-Kelbî",
+    "okuma": "kismi",
+    "tur": "hadis"
+   }
+  ],
+  "necranates": [
+   {
+    "eser": "kummi",
+    "yer": "ayet 85:1",
+    "ne": "Zûnüvâs Yahudi olur, Necran'da Hristiyanlar bulunduğunu duyunca üzerlerine yürür.",
+    "ayrilik": "Bürûc suresindeki hendek için başka yerler de anlatılır",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
+   },
+   {
+    "eser": "hazin",
+    "yer": "4/412",
+    "ne": "Olayı Peygamber'in doğumundan yetmiş yıl önceye koyar. Yakılanların on iki bin olduğunu aktarır.",
+    "ayrilik": "Sayı ve yer kaynaklarda değişir",
+    "kok": "İbn Abbas, Vehb b. Münebbih",
+    "okuma": "kismi",
+    "tur": "tefsir"
+   }
+  ],
+  "kusay": [
+   {
+    "eser": "fethulbari",
+    "yer": "6/534",
+    "ne": "\"Kureyş\" adının bu toplanmadan mı geldiğini, Kusay'dan önce kullanılıp kullanılmadığını tartışır.",
+    "ayrilik": "Adın kökeni tartışılır",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "hadis"
+   },
+   {
+    "eser": "hazin",
+    "yer": "4/476",
+    "ne": "Kureyş'in Mekke dışında dağınık yaşadığını, Kusay'ın onları toplayıp yerleştirdiğini yazar.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
+   }
+  ],
+  "mutayyebin": [
+   {
+    "eser": "ebuyala",
+    "yer": "2/157",
+    "ne": "Peygamber \"Çocukken amcalarımla o anlaşmada bulundum, bozmak istemem\" der.",
+    "ayrilik": "",
+    "kok": "Abdurrahman b. Avf",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "bezzar",
+    "yer": "3/213 no 1000",
+    "ne": "Aynı sözü verir ve bunu yalnız Abdurrahman b. Avf'ın aktardığını belirtir.",
+    "ayrilik": "",
+    "kok": "Abdurrahman b. Avf",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "cessas",
+    "yer": "3/284",
+    "ne": "Bu tür anlaşmaların İslam'dan sonra da geçerli olup olmadığını tartışır.",
+    "ayrilik": "Olayı hukuk için kullanır",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
+   },
+   {
+    "eser": "tabersi",
+    "yer": "ayet 4:33",
+    "ne": "Sözü Nisâ 33'teki anlaşmaları açıklarken verir.",
+    "ayrilik": "",
+    "kok": "Abdurrahman b. Avf",
+    "okuma": "kismi",
+    "tur": "tefsir"
+   }
+  ],
+  "hasimticaret": [
+   {
+    "eser": "hazin",
+    "yer": "4/476",
+    "ne": "Yokluk çeken Kureyş'i Hâşim'in iki yolculukta birleştirdiğini, kazancın yoksullarla paylaşıldığını yazar.",
+    "ayrilik": "",
+    "kok": "İbn Abbas",
+    "okuma": "kismi",
+    "tur": "tefsir"
+   },
+   {
+    "eser": "semani",
+    "yer": "6/287",
+    "ne": "Hâşim'in kıtlıkta halka ekmek doğrayıp yedirdiğini anlatan dizeyi verir.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
+   }
+  ],
+  "zemzem": [
+   {
+    "eser": "hakim",
+    "yer": "2/604",
+    "ne": "Kazma buyruğunu Abdülmuttalib'in oğlunu adamasıyla birlikte anlatır.",
+    "ayrilik": "Yerin rüyada gösterilmesi burada geçmez",
+    "kok": "Muâviye",
+    "okuma": "kismi",
+    "tur": "hadis"
+   }
+  ],
+  "adak": [
+   {
+    "eser": "hakim",
+    "yer": "2/604",
+    "ne": "Adağı Zemzem'in kazılmasına bağlar. Kura Abdullah'a çıkınca dayıları karşı çıkar, yerine yüz deve verilir.",
+    "ayrilik": "Adağın nedeni anlatımlarda değişir",
+    "kok": "Muâviye",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "salebi",
+    "yer": "8/152",
+    "ne": "Bir bedevinin Peygamber'e \"iki kurbanlığın oğlu\" dediğini aktarır. İki kişiden biri Abdullah, öteki İsmâil'dir.",
+    "ayrilik": "İbrâhim'in hangi oğlunu kurban edeceği tartışılır",
+    "kok": "Muâviye",
+    "okuma": "kismi",
+    "tur": "tefsir"
+   },
+   {
+    "eser": "tabersi",
+    "yer": "ayet 3:44",
+    "ne": "Abdullah onuncu oğuldur. Develer onar onar artırılır, yüz olunca kura develere çıkar.",
+    "ayrilik": "Adağın nedeni anlatımlarda değişir",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
+   }
+  ],
+  "anababa": [
+   {
+    "eser": "hakim",
+    "yer": "2/656",
+    "ne": "Yemen'de bir Yahudi bilgin Abdülmuttalib'e Zühre oğullarından eş almasını öğütler. O Hâle'yle, oğlu Âmine'yle evlenir.",
+    "ayrilik": "",
+    "kok": "Abbas",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "fethulbari",
+    "yer": "6/535",
+    "ne": "Zühre oğullarının Peygamber'e yakınlığını, annesinin bu kabileden olmasıyla açıklar.",
+    "ayrilik": "Evliliği ayrıca anlatmaz",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "hadis"
+   }
+  ],
   "fil": [
    {
     "eser": "tusi",
@@ -3115,6 +3331,28 @@
     "tur": "modern"
    }
   ],
+  "babaolum": [
+   {
+    "eser": "tabersi",
+    "yer": "ayet 93:1",
+    "ne": "Babasının, Peygamber doğmadan önce öldüğünü yazar. Doğumundan kısa süre sonra öldüğünü söyleyenleri de anar.",
+    "ayrilik": "Doğumdan önce mi sonra mı",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
+   },
+   {
+    "eser": "cusemi",
+    "yer": "10/7456",
+    "ne": "İki görüşü yan yana verir ve yetim büyümesinin hikmetini tartışır.",
+    "ayrilik": "Doğumdan önce mi sonra mı",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
+   }
+  ],
   "dogum": [
    {
     "eser": "tirmizi",
@@ -3233,6 +3471,89 @@
     "tur": "modern"
    }
   ],
+  "suveybe": [
+   {
+    "eser": "beyhakis",
+    "yer": "7/162",
+    "ne": "Süveybe Ebû Seleme'yi de emzirmiştir. Ebû Leheb onu özgür bıraktığı için ölümünden sonra biraz su verildiğini rüyada söyler.",
+    "ayrilik": "",
+    "kok": "Urve b. Zübeyr",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "fethulbari",
+    "yer": "9/145",
+    "ne": "Peygamber'in Süveybe'ye ölünceye kadar yardım gönderdiğini yazar.",
+    "ayrilik": "Emzirmeden önce mi sonra mı özgür bırakıldığı tartışılır",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "hadis"
+   }
+  ],
+  "yemenhabes": [
+   {
+    "eser": "fethulbari",
+    "yer": "13/348",
+    "ne": "Kâbe'ye yürüyen Ebrehe'nin soyunu Yemen'den Seyf b. Zîyezen'in çıkardığını yazar.",
+    "ayrilik": "",
+    "kok": "İbn İshak",
+    "okuma": "kismi",
+    "tur": "hadis"
+   }
+  ],
+  "sutanne": [
+   {
+    "eser": "ebuyala",
+    "yer": "13/93",
+    "ne": "Halîme'nin kendi ağzından uzun anlatımı verir.",
+    "ayrilik": "",
+    "kok": "Halîme",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "ibnhibban",
+    "yer": "14/244 no 6335",
+    "ne": "Kıtlık yılıdır. Halîme'nin eşeği güçsüz, yaşlı devesi sütsüzdür, çocuğu açlıktan uyutmaz.",
+    "ayrilik": "",
+    "kok": "Halîme",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "cusemi",
+    "yer": "10/7457",
+    "ne": "Halîme onu Mekke'ye geri getirirken yolda kaybeder, yaşlı bir adam Hübel putundan yardım ister.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
+   },
+   {
+    "eser": "tabersi",
+    "yer": "ayet 93:1",
+    "ne": "Aynı kaybolma olayını Duhâ suresini açıklarken verir.",
+    "ayrilik": "Duhâ 7 için başka açıklamalar da vardır",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
+   }
+  ],
+  "dedeyagmur": [
+   {
+    "eser": "taberanik",
+    "yer": "24/260",
+    "ne": "Abdülmuttalib'in duası bitmeden yağmur başlar. Rukayka'nın onu öven dizelerini de verir.",
+    "ayrilik": "",
+    "kok": "Rukayka bint Ebû Sayfî",
+    "okuma": "kismi",
+    "tur": "hadis"
+   }
+  ],
   "gogus": [
    {
     "eser": "ebuyala",
@@ -3348,6 +3669,38 @@
     "tur": "tefsir"
    }
   ],
+  "ebutalib": [
+   {
+    "eser": "fethulbari",
+    "yer": "7/194",
+    "ne": "Ebû Tâlib'in, Peygamber'in babasıyla öz kardeş olduğunu yazar. Abdülmuttalib bu yüzden torununu ona bırakır.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "hadis"
+   },
+   {
+    "eser": "semani",
+    "yer": "6/244",
+    "ne": "Dedesi öldüğünde sekiz yaşında olduğunu yazar. Duhâ 6'daki barındırmayı Ebû Tâlib'le açıklar.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
+   },
+   {
+    "eser": "meragi",
+    "yer": "30/185",
+    "ne": "Duhâ 6'yı önce dedesinin, sonra amcasının korumasıyla açıklar.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
+   }
+  ],
   "suriye": [
    {
     "eser": "tirmizi",
@@ -3428,6 +3781,36 @@
     "tur": "hadis"
    }
   ],
+  "eglence": [
+   {
+    "eser": "ibnhibban",
+    "yer": "14/169 no 6272",
+    "ne": "Arkadaşına sürüsünü bırakıp Mekke'ye iner, bir düğünden def ve düdük sesi duyar.",
+    "ayrilik": "",
+    "kok": "Hz. Ali",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "hakim",
+    "yer": "4/273",
+    "ne": "Peygamber'in ağzından \"Yalnız iki kez niyetlendim, ikisinde de Allah beni korudu\" sözünü verir.",
+    "ayrilik": "",
+    "kok": "Hz. Ali",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "nesefi",
+    "yer": "28/376",
+    "ne": "Aynı olayı Peygamber'in vahiyden önce korunmasına örnek verir.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
+   }
+  ],
   "hilf": [
    {
     "eser": "ahmed",
@@ -3506,6 +3889,38 @@
     "tur": "modern"
    }
   ],
+  "kus": [
+   {
+    "eser": "bezzar",
+    "yer": "12/159 no 5347",
+    "ne": "Kus'un sözlerini verir: \"Yaşayan ölür, ölen gider, gelecek olan gelir.\"",
+    "ayrilik": "",
+    "kok": "İbn Abbas",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "taberanik",
+    "yer": "12/88",
+    "ne": "Konuşmayı Peygamber yıllar sonra gelen heyete anlatır.",
+    "ayrilik": "Heyet Abdülkays mı Bekir b. Vâil mi",
+    "kok": "İbn Abbas",
+    "okuma": "kismi",
+    "tur": "hadis"
+   }
+  ],
+  "nestura": [
+   {
+    "eser": "fethulbari",
+    "yer": "7/134",
+    "ne": "Meysere'nin yolculukta gördükleri Hatice'yi evliliğe istekli kılar.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "hadis"
+   }
+  ],
   "hatice": [
    {
     "eser": "beyhakis",
@@ -3567,6 +3982,46 @@
     "tur": "modern"
    }
   ],
+  "ortaklik": [
+   {
+    "eser": "ibnmace",
+    "yer": "no 2287",
+    "ne": "Sâib \"Cahiliyede ortağımdın, en iyi ortaktın\" der.",
+    "ayrilik": "",
+    "kok": "Sâib",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "evsat",
+    "yer": "1/268",
+    "ne": "Ortağın adını Abdullah b. Sâib diye verir. Peygamber Medine'de \"Beni tanıyor musun?\" diye sorar.",
+    "ayrilik": "Ortağın adı kaynaklarda değişir",
+    "kok": "Abdullah b. Sâib",
+    "okuma": "kismi",
+    "tur": "hadis"
+   }
+  ],
+  "ucgun": [
+   {
+    "eser": "ebudavud",
+    "yer": "no 4996",
+    "ne": "Peygamber yalnız \"Bana zahmet verdin, üç gündür burada seni bekliyorum\" der.",
+    "ayrilik": "",
+    "kok": "Abdullah b. Ebü'l-Hamsâ",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "beyhakis",
+    "yer": "10/198",
+    "ne": "Aynı anlatımı söz verme konusunda verir.",
+    "ayrilik": "",
+    "kok": "Abdullah b. Ebü'l-Hamsâ",
+    "okuma": "kismi",
+    "tur": "hadis"
+   }
+  ],
   "kasim": [
    {
     "eser": "ibnmace",
@@ -3616,6 +4071,36 @@
     "okuma": "kismi",
     "okunan": "anılan sayfa ya da paragraflar",
     "tur": "modern"
+   }
+  ],
+  "zeynebevlilik": [
+   {
+    "eser": "ahmed",
+    "yer": "43/385 no 26362",
+    "ne": "Hatice kızına düğününde bir gerdanlık takar. Peygamber onu yıllar sonra Bedir'de fidye olarak görünce duygulanır.",
+    "ayrilik": "",
+    "kok": "Hz. Âişe",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "tahavi",
+    "yer": "12/136",
+    "ne": "Aynı gerdanlık anlatımını verir.",
+    "ayrilik": "",
+    "kok": "Hz. Âişe",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "tabersi",
+    "yer": "ayet 8:67",
+    "ne": "Ebü'l-Âs'ın Hatice'nin kız kardeşinin oğlu olduğunu yazar.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
    }
   ],
   "zeydogul": [
@@ -3769,6 +4254,26 @@
     "okuma": "kismi",
     "okunan": "sonuç bölümü ve anılan sayfalardaki ilgili parçalar",
     "tur": "modern"
+   }
+  ],
+  "aliyanina": [
+   {
+    "eser": "hakim",
+    "yer": "3/666",
+    "ne": "Kureyş darlığa düşünce Peygamber Abbas'a Ebû Tâlib'in yükünü hafifletmeyi önerir.",
+    "ayrilik": "",
+    "kok": "Mücâhid",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "salebi",
+    "yer": "5/84",
+    "ne": "Ebû Tâlib, Akīl kendisinde kalmak üzere öneriyi kabul eder.",
+    "ayrilik": "",
+    "kok": "Mücâhid",
+    "okuma": "kismi",
+    "tur": "tefsir"
    }
   ],
   "hira": [
@@ -3947,6 +4452,60 @@
     "tur": "modern"
    }
   ],
+  "beldah": [
+   {
+    "eser": "nesaik",
+    "yer": "5/55",
+    "ne": "Yemeği Peygamber sunar, Zeyd yemez.",
+    "ayrilik": "Eti kimin sunduğu rivayetlerde değişir",
+    "kok": "İbn Ömer",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "bezzar",
+    "yer": "12/299 no 6057",
+    "ne": "Zeyd \"Putlarınız için kestiğinizi yemem\" der. Görüşme vahiyden öncedir.",
+    "ayrilik": "Eti kimin sunduğu rivayetlerde değişir",
+    "kok": "İbn Ömer",
+    "okuma": "kismi",
+    "tur": "hadis"
+   }
+  ],
+  "heyyeban": [
+   {
+    "eser": "beyhakis",
+    "yer": "9/114",
+    "ne": "Yaşlı adam bolluk içindeki yurdunu, çıkacak bir peygamberi beklediği için bıraktığını söyler. Kurayza kuşatmasında üç genç onun sözünü hatırlatır.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "hadis"
+   }
+  ],
+  "necasikole": [
+   {
+    "eser": "ahmed",
+    "yer": "3/268",
+    "ne": "Necâşî \"Allah bana ülkemi geri verirken benden rüşvet almadı\" der.",
+    "ayrilik": "Satılması burada anlatılmaz, bu söz ona bir değinmedir",
+    "kok": "Ümmü Seleme",
+    "okuma": "kismi",
+    "tur": "hadis"
+   }
+  ],
+  "selamekomsu": [
+   {
+    "eser": "fethulbari",
+    "yer": "6/583",
+    "ne": "Yahudi komşu, gelecek peygamberi gösterirken Mekke yönünü işaret eder. Peygamber gelince kendisi inanmaz.",
+    "ayrilik": "",
+    "kok": "Seleme b. Selâme",
+    "okuma": "kismi",
+    "tur": "hadis"
+   }
+  ],
   "hums": [
    {
     "eser": "humeydi",
@@ -4037,6 +4596,35 @@
     "ne": "Sebep olarak Kureyş'in Harem dışına çıkmama âdetini verir.",
     "ayrilik": "",
     "kok": "Süfyân b. Uyeyne",
+    "okuma": "kismi",
+    "tur": "tefsir"
+   }
+  ],
+  "tasselam": [
+   {
+    "eser": "darimi",
+    "yer": "1/25",
+    "ne": "Aynı bölümde Ali, Mekke çevresinde ağaç ve dağların da selam verdiğini anlatır.",
+    "ayrilik": "",
+    "kok": "Câbir b. Semüre",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "ahmed",
+    "yer": "34/432 no 20828",
+    "ne": "Yalnız taşın selamını verir.",
+    "ayrilik": "",
+    "kok": "Câbir b. Semüre",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "hazin",
+    "yer": "1/55",
+    "ne": "Rivayeti, taşların da Allah'tan ürperdiğini söyleyen Bakara 74 için örnek yapar.",
+    "ayrilik": "",
+    "kok": "Câbir b. Semüre",
     "okuma": "kismi",
     "tur": "tefsir"
    }
@@ -4456,6 +5044,97 @@
     "tur": "tefsir"
    }
   ],
+  "abdest": [
+   {
+    "eser": "taberanik",
+    "yer": "5/85",
+    "ne": "Cebrâil'in ilk vahiy günlerinde geldiğini, Peygamber'e abdesti ve namazı öğrettiğini yazar.",
+    "ayrilik": "",
+    "kok": "Zeyd b. Hârise",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "evsat",
+    "yer": "4/174",
+    "ne": "Aynı rivayeti yalnız abdest için verir.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "hadis"
+   },
+   {
+    "eser": "nesefi",
+    "yer": "28/394",
+    "ne": "Cebrâil ayağını yere vurur, su çıkar. Peygamber'le iki rekât namaz kılar, Hatice de Addâs'a gidip Cebrâil'i sorar.",
+    "ayrilik": "Olayı ilk vahiyle aynı güne koyar",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
+   },
+   {
+    "eser": "mukatil",
+    "yer": "ayet 93:1",
+    "ne": "Cebrâil elleriyle yere vurup su çıkarır. Peygamber öğrendiklerini Hatice'ye anlatır, o da onunla namaz kılar.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
+   }
+  ],
+  "afif": [
+   {
+    "eser": "taberanik",
+    "yer": "22/453",
+    "ne": "Afîf koku almaya gelir ve Abbas'ın evinde kalır. Güneş yükselince Kâbe'nin önünde üç kişinin namaz kıldığını görür.",
+    "ayrilik": "",
+    "kok": "Afîf el-Kindî",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "nesaik",
+    "yer": "5/106",
+    "ne": "Afîf \"Büyük bir iş\" der, Abbas da aynı sözle karşılık verip gencin kim olduğunu anlatır.",
+    "ayrilik": "",
+    "kok": "Afîf el-Kindî",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "tabersi",
+    "yer": "ayet 9:100",
+    "ne": "Olayın hac günlerinde Mina'da geçtiğini yazar.",
+    "ayrilik": "Kâbe'nin yanı mı Mina mı",
+    "kok": "Afîf el-Kindî",
+    "okuma": "kismi",
+    "tur": "tefsir"
+   },
+   {
+    "eser": "salebi",
+    "yer": "5/84",
+    "ne": "Aynı görüşmeyi, ilk Müslümanın kim olduğunu konuşurken verir.",
+    "ayrilik": "Kâbe'nin yanı mı Mina mı",
+    "kok": "Afîf el-Kindî",
+    "okuma": "kismi",
+    "tur": "tefsir"
+   }
+  ],
+  "taliborum": [
+   {
+    "eser": "kummi",
+    "yer": "ayet 15:94",
+    "ne": "Ebû Tâlib yanındaki oğlu Ca'fer'e \"Amcanın oğlunun yanında dur\" der, Ca'fer de namaza katılır.",
+    "ayrilik": "Burada karşı çıkma değil destek anlatılır",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
+   }
+  ],
   "ilkler": [
    {
     "eser": "bezzar",
@@ -4505,6 +5184,37 @@
     "tur": "tefsir"
    }
   ],
+  "sutsagma": [
+   {
+    "eser": "ibnhibban",
+    "yer": "14/432 no 6504",
+    "ne": "Koyunların Ukbe b. Ebû Muayt'a ait olduğunu yazar. Süt, henüz yavrulamamış genç bir hayvandan sağılır.",
+    "ayrilik": "",
+    "kok": "İbn Mes'ûd",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "tahavi",
+    "yer": "11/277",
+    "ne": "Çobanın \"Bana emanet\" demesinin ne anlama geldiğini hukuk açısından tartışır.",
+    "ayrilik": "",
+    "kok": "İbn Mes'ûd",
+    "okuma": "kismi",
+    "tur": "hadis"
+   }
+  ],
+  "halidruya": [
+   {
+    "eser": "hakim",
+    "yer": "3/277",
+    "ne": "Hâlid uyanınca rüyasının gerçek olduğuna yemin eder. Kardeşleri içinde ilk Müslüman olan odur.",
+    "ayrilik": "",
+    "kok": "Vâkıdî",
+    "okuma": "kismi",
+    "tur": "hadis"
+   }
+  ],
   "ebuzer": [
    {
     "eser": "bezzar",
@@ -4514,6 +5224,44 @@
     "kok": "Ebû Zer",
     "okuma": "kismi",
     "tur": "hadis"
+   }
+  ],
+  "amrabese": [
+   {
+    "eser": "beyhakis",
+    "yer": "2/454",
+    "ne": "Amr putlara tapanların yanlış yolda olduğunu düşünmektedir. Peygamber'e \"Sen nesin?\" diye sorar, \"Peygamberim\" cevabını alır.",
+    "ayrilik": "",
+    "kok": "Amr b. Abese",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "hakim",
+    "yer": "1/268",
+    "ne": "Görüşmeyi abdestin hicretten önce de bilindiğine tanık gösterir.",
+    "ayrilik": "",
+    "kok": "Amr b. Abese",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "ibnarabi",
+    "yer": "2/571",
+    "ne": "Peygamber'in yanında kim olduğunu sorunca \"Bir özgür, bir köle\" cevabını aldığını aktarır.",
+    "ayrilik": "İlk Müslümanın kim olduğu bu sözle tartışılır",
+    "kok": "Amr b. Abese",
+    "okuma": "kismi",
+    "tur": "tefsir"
+   },
+   {
+    "eser": "salebi",
+    "yer": "9/235",
+    "ne": "Amr'ın neden kendini ilk dört Müslümandan biri saydığını anlatır.",
+    "ayrilik": "İlk Müslümanların sırası tartışılır",
+    "kok": "Amr b. Abese",
+    "okuma": "kismi",
+    "tur": "tefsir"
    }
   ],
   "sihab": [
@@ -4608,6 +5356,17 @@
     "okuma": "kismi",
     "okunan": "anılan sayfa ya da paragraflar",
     "tur": "modern"
+   }
+  ],
+  "sevad": [
+   {
+    "eser": "fethulbari",
+    "yer": "7/181",
+    "ne": "Ömer, Sevâd'a kâhinlik günlerini sorar. O da gece duyduğu bir sesi anlatır.",
+    "ayrilik": "Sesi duyanın Ömer mi Sevâd mı olduğu rivayetlerde değişir",
+    "kok": "İbn Ömer",
+    "okuma": "kismi",
+    "tur": "hadis"
    }
   ],
   "gece": [
@@ -4796,6 +5555,18 @@
     "yer": "3/574",
     "ne": "Erkam'ın oğlu \"Babam yedincinin yedincisiydi\" der; evi Safâ tepesindeydi, Peygamber İslam'ın ilk günlerinde orada kalırdı.",
     "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "hadis"
+   }
+  ],
+  "musabev": [
+   {
+    "eser": "hakim",
+    "yer": "3/221",
+    "ne": "Annesinin ona en güzel giysileri aldığını, Mekke'nin en hoş kokulu genci olduğunu yazar.",
+    "ayrilik": "Hapsedilmesi burada geçmez",
     "kok": "",
     "okuma": "kismi",
     "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
@@ -5016,6 +5787,36 @@
     "tur": "hadis"
    }
   ],
+  "aslan": [
+   {
+    "eser": "beyhakis",
+    "yer": "5/211",
+    "ne": "Olayı \"saldırgan köpek\" sözünün aslanı da içerdiğini göstermek için anar.",
+    "ayrilik": "Kişinin adı Utbe mi Uteybe mi",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "hadis"
+   },
+   {
+    "eser": "nesefi",
+    "yer": "26/98",
+    "ne": "Yolda bir rahip aslanlara karşı uyarır. Arkadaşları onu ortalarına alır, aslan yüzleri koklayarak onu bulur.",
+    "ayrilik": "Burada adı Utbe'dir",
+    "kok": "Urve b. Zübeyr",
+    "okuma": "kismi",
+    "tur": "tefsir"
+   },
+   {
+    "eser": "semani",
+    "yer": "6/158",
+    "ne": "Abese 17'nin Ebû Leheb'in bu oğlu için indiği rivayetini verir.",
+    "ayrilik": "Ayet için başka kişiler de anılır",
+    "kok": "İbn Abbas",
+    "okuma": "kismi",
+    "tur": "tefsir"
+   }
+  ],
   "acikdavet": [
    {
     "eser": "salebi",
@@ -5028,6 +5829,24 @@
    }
   ],
   "alay": [
+   {
+    "eser": "vasit",
+    "yer": "4/383",
+    "ne": "Velîd b. Mugīre hac için gelenlere tek söz söylenmesini ister. Şair, kâhin ve deli sözleri tutmayınca \"büyücü\"de karar kılarlar.",
+    "ayrilik": "",
+    "kok": "Mücâhid",
+    "okuma": "kismi",
+    "tur": "tefsir"
+   },
+   {
+    "eser": "yahya",
+    "yer": "1/58",
+    "ne": "Velîd'in Mekke yollarına adamlar koyduğunu, her birinin gelenlere başka bir kötü ad söylediğini yazar.",
+    "ayrilik": "",
+    "kok": "Kelbî",
+    "okuma": "kismi",
+    "tur": "tefsir"
+   },
    {
     "eser": "dp470531",
     "yer": "s. 929-930",
@@ -5733,6 +6552,18 @@
     "tur": "tefsir"
    }
   ],
+  "irasi": [
+   {
+    "eser": "nesefi",
+    "yer": "28/400",
+    "ne": "Kureyşliler adamı alay için Peygamber'e yollar. Ebû Cehil kapıyı korkuyla açar ve parayı öder.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
+   }
+  ],
   "iskembe": [
    {
     "eser": "nesaik",
@@ -5767,6 +6598,26 @@
     "ne": "Küçük yaştaki Fâtıma'nın işkembeyi sırtından attığını anlatır.",
     "ayrilik": "",
     "kok": "İbn Mes'ûd",
+    "okuma": "kismi",
+    "tur": "hadis"
+   }
+  ],
+  "agac": [
+   {
+    "eser": "ibnmace",
+    "yer": "no 4028",
+    "ne": "Kan içinde oturan Peygamber'e Cebrâil \"Sana bir işaret göstereyim mi?\" diye sorar.",
+    "ayrilik": "",
+    "kok": "Enes",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "ebuyala",
+    "yer": "6/358",
+    "ne": "Çağrılan ağaç yürüyüp gelir, sonra yerine döner.",
+    "ayrilik": "",
+    "kok": "Enes",
     "okuma": "kismi",
     "tur": "hadis"
    }
@@ -5917,6 +6768,18 @@
     "okuma": "kismi",
     "okunan": "sonuç bölümü ve anılan sayfalardaki ilgili parçalar",
     "tur": "modern"
+   }
+  ],
+  "ikibagli": [
+   {
+    "eser": "hakim",
+    "yer": "3/416",
+    "ne": "Ebû Bekir Talha'yı Peygamber'e götürür. Müslüman olunca Nevfel ikisini bir ipe bağlar, kendi kabileleri de engel olmaz.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "hadis"
    }
   ],
   "ammar": [
@@ -6505,6 +7368,35 @@
     "kok": "",
     "okuma": "kismi",
     "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
+   }
+  ],
+  "husayn": [
+   {
+    "eser": "tirmizi",
+    "yer": "no 3483",
+    "ne": "Husayn \"Altısı yerde, biri gökte\" der. Zor anda gökteki tanrıya sığındığını söyler.",
+    "ayrilik": "",
+    "kok": "İmrân b. Husayn",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "evsat",
+    "yer": "2/280",
+    "ne": "Peygamber Müslüman olursa iki söz öğreteceğini söyler. Husayn sonra gelip bu sözleri ister.",
+    "ayrilik": "",
+    "kok": "İmrân b. Husayn",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "ibnarabi",
+    "yer": "3/519",
+    "ne": "Rivayetten yalnız tanrıların sayısıyla ilgili soru ve cevabı verir.",
+    "ayrilik": "",
+    "kok": "İmrân b. Husayn",
+    "okuma": "kismi",
     "tur": "tefsir"
    }
   ],
@@ -8944,6 +9836,58 @@
     "tur": "tefsir"
    }
   ],
+  "necasisavas": [
+   {
+    "eser": "ahmed",
+    "yer": "3/268",
+    "ne": "Göçenler Necâşî'nin yenilmesinden korkar. Zübeyr şişirilmiş tulumla Nil'i geçip haber getirir.",
+    "ayrilik": "",
+    "kok": "Ümmü Seleme",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "beyhakis",
+    "yer": "9/144",
+    "ne": "Göçenler Necâşî için dua eder. Zübeyr, aralarında en gençlerden biridir.",
+    "ayrilik": "",
+    "kok": "Ümmü Seleme",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "nesefi",
+    "yer": "9/459",
+    "ne": "Aynı anlatımı Necâşî'nin göçenleri korumasıyla birlikte verir.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
+   }
+  ],
+  "osmanhimaye": [
+   {
+    "eser": "taberanik",
+    "yer": "9/36",
+    "ne": "Velîd korumayı mescitte herkesin önünde kaldırır. Osman, şair Lebîd'in dizesine karşı çıkınca gözüne vurulur.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "hadis"
+   },
+   {
+    "eser": "fethulbari",
+    "yer": "7/153",
+    "ne": "Velîd korumayı yeniden önerir. Osman \"Allah'ın korumasından hoşnudum\" der.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "hadis"
+   }
+  ],
   "habesheyet": [
    {
     "eser": "nesaik",
@@ -9939,6 +10883,104 @@
     "tur": "modern"
    }
   ],
+  "ilkcuma": [
+   {
+    "eser": "ibnhuzeyme",
+    "yer": "3/112",
+    "ne": "Kâ'b b. Mâlik cuma ezanını duyunca Es'ad'a dua eder, oğlu nedenini sorar.",
+    "ayrilik": "",
+    "kok": "Kâ'b b. Mâlik",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "ebudavud",
+    "yer": "no 1069",
+    "ne": "Namazın Beyâza oğullarının taşlığında kılındığını, kırk kişi olduklarını yazar.",
+    "ayrilik": "",
+    "kok": "Kâ'b b. Mâlik",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "hazin",
+    "yer": "4/291",
+    "ne": "Es'ad'ın kıldırdığı bu namazı, Peygamber'in kıldırdığı ilk cumadan ayırır.",
+    "ayrilik": "",
+    "kok": "Kâ'b b. Mâlik",
+    "okuma": "kismi",
+    "tur": "tefsir"
+   }
+  ],
+  "berakible": [
+   {
+    "eser": "tahavi",
+    "yer": "14/151",
+    "ne": "Peygamber ona Kudüs'e dönmesini söyletir, o da uyar. Ölürken yüzünün Kâbe'ye çevrilmesini ister.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "hadis"
+   },
+   {
+    "eser": "ibnhuzeyme",
+    "yer": "1/223",
+    "ne": "Berâ'nın Akabe yolculuğunda bu konuyu Peygamber'e sorduğunu yazar.",
+    "ayrilik": "",
+    "kok": "Kâ'b b. Mâlik",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "vasit",
+    "yer": "1/227",
+    "ne": "Kıble değişmeden ölenlerin durumu sorulunca Bakara 143'ün indiğini, Berâ'nın da onlardan olduğunu yazar.",
+    "ayrilik": "",
+    "kok": "İbn Abbas",
+    "okuma": "kismi",
+    "tur": "tefsir"
+   },
+   {
+    "eser": "nesefi",
+    "yer": "4/1",
+    "ne": "Berâ'yı Es'ad b. Zürâre ile birlikte, kıble değişmeden ölenler arasında sayar.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
+   }
+  ],
+  "cabirbaba": [
+   {
+    "eser": "ahmed",
+    "yer": "25/91 no 15798",
+    "ne": "Yol arkadaşları ona \"Yarın ateşe odun olmanı istemeyiz\" diye açılır, buluşma yerini söyler.",
+    "ayrilik": "",
+    "kok": "Kâ'b b. Mâlik",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "fethulbari",
+    "yer": "7/221",
+    "ne": "Adını on iki temsilci arasında sayar.",
+    "ayrilik": "",
+    "kok": "İbn İshak",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "hazin",
+    "yer": "1/279",
+    "ne": "Çağrıyı kabul edip aynı gece Müslüman olur.",
+    "ayrilik": "",
+    "kok": "Kâ'b b. Mâlik",
+    "okuma": "kismi",
+    "tur": "tefsir"
+   }
+  ],
   "akabe2": [
    {
     "eser": "ibnhibban",
@@ -10053,6 +11095,27 @@
     "okuma": "kismi",
     "okunan": "anılan sayfa ya da paragraflar",
     "tur": "eski Batı araştırması"
+   }
+  ],
+  "amrput": [
+   {
+    "eser": "fethulbari",
+    "yer": "5/178",
+    "ne": "Putunu kuyuda bir köpekle yan yana bulan Amr'ın dizesini verir: \"Tanrı olsaydın bu hâlde olmazdın.\"",
+    "ayrilik": "",
+    "kok": "İbn İshak",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "meragi",
+    "yer": "9/145",
+    "ne": "Put her sabah yıkanıp kokulanır, yanına kendini korusun diye bir kılıç konur.",
+    "ayrilik": "",
+    "kok": "",
+    "okuma": "kismi",
+    "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
+    "tur": "tefsir"
    }
   ],
   "medinegoc": [
@@ -10336,6 +11399,44 @@
     "tur": "tefsir"
    }
   ],
+  "hisammektup": [
+   {
+    "eser": "beyhakis",
+    "yer": "9/13",
+    "ne": "Ömer, Ayyâş ve Hişâm bir yerde buluşmaya sözleşir. Hişâm gelemez, Mekke'de tutulur.",
+    "ayrilik": "",
+    "kok": "Hz. Ömer",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "fethulbari",
+    "yer": "8/550",
+    "ne": "Ömer, inen ayeti yazıp Hişâm'a gönderir.",
+    "ayrilik": "Zümer 53 için başka iniş nedenleri de anlatılır",
+    "kok": "Hz. Ömer",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "vahidi",
+    "yer": "1/371",
+    "ne": "Olayı Zümer 53'ün iniş nedeni olarak verir.",
+    "ayrilik": "Zümer 53 için başka iniş nedenleri de anlatılır",
+    "kok": "Hz. Ömer",
+    "okuma": "kismi",
+    "tur": "tefsir"
+   },
+   {
+    "eser": "salebi",
+    "yer": "8/242",
+    "ne": "Medine'dekilerin \"Allah bunların tövbesini kabul eder mi?\" diye konuştuğunu aktarır.",
+    "ayrilik": "Zümer 53 için başka iniş nedenleri de anlatılır",
+    "kok": "Hz. Ömer",
+    "okuma": "kismi",
+    "tur": "tefsir"
+   }
+  ],
   "plan": [
    {
     "eser": "hud",
@@ -10525,6 +11626,35 @@
     "tur": "eski Batı araştırması"
    }
   ],
+  "yolsut": [
+   {
+    "eser": "ebuyala",
+    "yer": "1/107",
+    "ne": "Ebû Bekir anlatmaya, aldığı bir eyeri taşıtırken başlar. Peygamber içince içi rahatlar.",
+    "ayrilik": "",
+    "kok": "Ebû Bekir",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "tahavi",
+    "yer": "10/265",
+    "ne": "Ebû Bekir gölgeye bir kürk serer, Peygamber uyurken çevreyi gözetler. Çoban o sırada gelir.",
+    "ayrilik": "",
+    "kok": "Ebû Bekir",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "nesefi",
+    "yer": "13/342",
+    "ne": "Çobanın sahibini Ebû Bekir'in tanıdığı bir Kureyşli diye verir.",
+    "ayrilik": "",
+    "kok": "Ebû Bekir",
+    "okuma": "kismi",
+    "tur": "tefsir"
+   }
+  ],
   "ummumabed": [
    {
     "eser": "hakim",
@@ -10603,6 +11733,37 @@
     "okuma": "kismi",
     "kok_notu": "Okunan parçada ravi adı ayrıca seçilmedi, senet incelenmedi.",
     "tur": "tefsir"
+   }
+  ],
+  "beyazgiysi": [
+   {
+    "eser": "hazin",
+    "yer": "2/363",
+    "ne": "Karşılaşılan kişinin Zübeyr olduğunu, Suriye'den ticaretten döndüğünü yazar.",
+    "ayrilik": "Giysiyi verenin Zübeyr mi Talha mı olduğu kaynaklarda değişir",
+    "kok": "Urve b. Zübeyr",
+    "okuma": "kismi",
+    "tur": "tefsir"
+   }
+  ],
+  "kilavuzdeve": [
+   {
+    "eser": "nesai",
+    "yer": "no 800",
+    "ne": "Mes'ûd'un kendi anlatımıdır: Ebû Bekir onu efendisi Ebû Temîm'e yollar. Bir deve, azık ve süt getirir.",
+    "ayrilik": "Efendisi burada Ebû Temîm künyesiyle anılır",
+    "kok": "Mes'ûd",
+    "okuma": "kismi",
+    "tur": "hadis"
+   },
+   {
+    "eser": "nesaik",
+    "yer": "1/285",
+    "ne": "Mes'ûd onları gizli yollardan götürür ve yolda onlarla namaz kılar.",
+    "ayrilik": "",
+    "kok": "Mes'ûd",
+    "okuma": "kismi",
+    "tur": "hadis"
    }
   ],
   "k11": [
