@@ -3,12 +3,12 @@
 ## Claude ve ChatGPT için güncel devir
 
 <!-- atlas-devir -->
-- Sıra = 23
+- Sıra = 25
 - Durum = açık
 - Yazan = Claude
-- İş = IKINCI-02
-- Son kayıt = En zayıf 40 bölüm yeniden değerlendirildi, 5'inde kayıt düzeltildi. İkinci tur 105/439 bölümde.
-- Sıradaki adım = Kalan 334 bölümü tek tek yineleme. Önce ayetin doğrudan seslendiği kişi yazılmamış mı diye bütün bölümleri tara.
+- İş = SESLENIS-01
+- Son kayıt = Bütün 439 bölümde ayetin doğrudan seslendiği kişi kontrol edildi, 19 bölüme Peygamber muhatap olarak eklendi. Tam ikinci kontrol 105, yalnız dar kontrol 334 bölüm.
+- Sıradaki adım = Bir tefsir uzmanına önce müminlere ilişkin bağları ile dönem ve olay bağlarını göster. Bölümleri baştan yargılama.
 - Dayanak = devam/ikinci-tur-02.md
 <!-- atlas-devir -->
 
@@ -28,7 +28,7 @@ Güncel durum [3.7 kullanım ve devir notunda](devam/atlas-37.md). Kaynakların 
 |---|---|---|
 | Sıralamalar | Bitti. 60 liste, sekiz soy | `devam/siralamalar.md`, `siralama/rapor.md` |
 | Kıssa verisi | 439 bölümün hepsi listede, bütün kollarda 3.696 tanık. Derveze'nin tefsiri ve 206 komşu rivayet işlendi | `devam/kissalar.md` |
-| Yöntem ve bağlar | **İlk tur bitti, ikinci tur 105 bölümde yapıldı.** 439 bölümün hepsi sınandı, 1.207 bağ yazıldı. Sırada uzman kontrolü var | `devam/sistem.md` |
+| Yöntem ve bağlar | **İlk tur bitti, tam ikinci tur 105 bölümde, dar sesleniş kontrolü 439 bölümde yapıldı.** 439 bölümün hepsi sınandı, 1.226 bağ yazıldı. Sırada uzman kontrolü var | `devam/sistem.md` |
 | Yayın taraması | Corpus Coranicum'un kalan sureleri okundu, bütün peygamberler için klasik ve modern görüşler karşılaştırıldı. Güncel sayılar ve açılamayan eserler notta | `devam/yayinlar.md`, `kaynak-taramasi/yayinlardan-sonuclar.md` |
 | Önceki dinlerin arka planı | İlk tarama bitti. 436 kayıt, 114 surenin hepsinde. Açılamayan 107 metin ve görülmeyen ayetler sırada | `devam/arka-plan.md`, `sistem/arka-plan/OKU.md` |
 | Uzman kontrolü | Başlamadı. Bir tefsir uzmanı gerekli | |
@@ -62,7 +62,7 @@ Makale bir tefsiri aktarıyorsa önce `taniklar.veri.csv` içinde aynı ayet ve 
 - **Âdem kıssası her surede başka bir yönüyle anlatılıyor.** Sâd'da büyüklenen Kureyş önderlerine, A'râf'ta Kâbe'yi çıplak tavaf edenlere, Kehf'te yoksulları küçümseyenlere, Tâhâ'da Peygamber'in kendisine.
 - **Lût'ta uyarı somuttur:** Kureyş kervanları o yıkıntıların yanından geçiyordu (Sâffât 137-138). Kovma tehdidi ise bir yıla bağlanamadı.
 - **Sâlih, Hûd ve Şuayb Mekkelilerin tanıdığı yurtların elçileridir.** Semûd'un devesi, "Safâ'yı altın yap" diyenlere cevap olarak anılır (İsrâ 59, orta). Şuayb'ın kavmi gibi Kureyş de gelenleri elçiden uzak tutuyordu (A'râf 86, orta).
-- **Kıssaların işi şehirle birlikte değişiyor.** Örtüşen bölümler birleşince 272 ayrı yer kalıyor. Mekke'de bunların %93'ü karşı çıkanlara, %63'ü Peygamber'e, %32'si müminlere dönüyor; Medine'de %69'u Kitap ehline, %47'si müminlere.
+- **Kıssaların işi şehirle birlikte değişiyor.** Örtüşen bölümler birleşince 272 ayrı yer kalıyor. Mekke'de bunların %93'ü karşı çıkanlara, %69'u Peygamber'e, %32'si müminlere dönüyor; Medine'de %69'u Kitap ehline, %47'si müminlere.
 - **Mekke'de 116 dönem ve olay iddiasının 19'u, Medine'de 103'ün 62'si ayakta kaldı.** Hüzün Yılı, öldürme planı ve hicret hiçbir kıssa için sağlam biçimde gösterilemedi; hicretle ilgili tek ayakta kalan bağ düşük güvenli.
 - **Yoksul inananların küçümsenmesi** Mekke'nin en çok yinelenen koşulu: Nûh, Âdem ve Sâlih'te dört ayrı yer.
 - **"İlk işaret edilen peygamber Yûnus'tur" sonucunu** yalnız rivayet listeleri veriyor.

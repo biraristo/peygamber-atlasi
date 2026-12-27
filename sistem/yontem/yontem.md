@@ -561,7 +561,7 @@ Mekke'de 9 bölüm karşı çıkanlara, 4 bölüm Peygamber'e, 2 bölüm Kitap e
 
 `karsilastir.py` örtüşen bölümleri birleştirir, çünkü aynı ayet yedi peygamberin altında olabilir. 439 bölümden 272 ayrı yer çıkar (191 Mekke, 74 Medine, 7 tartışmalı). Bir dönem ya da olay iddiası aynı yerde birkaç peygamber için sınandıysa bir kez sayılır, en güçlü sonucu alınır.
 
-- **Muhatap:** Mekke'de karşı çıkanlar %93, Peygamber %63, müminler %32, Kitap ehli %11. Medine'de Kitap ehli %69, müminler %47, Peygamber %30, karşı çıkanlar %23. İkinci turdan önce müminlerin Mekke'deki payı %16 görünüyordu; aşağıya bak.
+- **Muhatap:** Mekke'de karşı çıkanlar %93, Peygamber %69, müminler %32, Kitap ehli %11. Medine'de Kitap ehli %69, müminler %47, Peygamber %34, karşı çıkanlar %23. İkinci turdan önce müminlerin Mekke'deki payı %16 görünüyordu; aşağıya bak.
 - **Dönem ve olay:** Mekke'de 116 ayrı iddianın 19'u, Medine'de 103 iddianın 62'si ayakta. Ayakta kalanlardan orta güvenli olan Mekke'de 10, Medine'de 45. Yüksek güvenli olan yok.
 - **Okurken dikkat:** Medine'deki yüksek oranın bir nedeni, koşulların daha belirli olmasıdır (kiminle tartışıldığı ayette yazar). Bir nedeni de "Yahudilerle tartışma" gibi geniş koşulların kolay tutmasıdır; 62 bağın 21'i odur. Oran, Medine'deki kıssaların tek tek olaylara bağlandığını göstermez: yalnız olaylar sayılınca Medine'de 64 iddianın 28'i, Mekke'de 78 iddianın 9'u ayakta.
 
@@ -610,6 +610,16 @@ Aynı ayetler birkaç peygamberde durduğu için bir kez sayılınca (37 yer, 50
 
 Ayrılan öteki yerlerde ilk hüküm kaldı. Dökümü `devam/ikinci-tur-02.md` içinde.
 
+### Sesleniş kontrolü: bütün 439 bölüm, tek soru
+
+Tek soru soruldu: ayet birine doğrudan sesleniyorsa o muhatap yazılmış mı? `seslenis_tara.py` bölümün Arapça metninde ve bir önceki ile bir sonraki ayette sesleniş sözlerini aradı. Eksik görünen 131 eşleşme, bölüm bölüm okunarak ayıklandı.
+
+- **Eklenir:** Söz Peygamber'e bölümün konusu üzerine bir şey söylüyor, buyuruyor ya da bildiriyorsa.
+- **Eklenmez:** Söz kıssadaki kişilerin birbirine sözüyse; yalnız "Rabbin", "görürsün", "görmedin mi", "sor" ya da "de ki" kalıbıysa; komşu ayet başka bir konuya geçmişse.
+- **Güven:** Sesleniş bölümün içinde ve konunun kendisiyse yüksek. Komşu ayetteyse ya da söz ona yalnız başkalarına iletmesi için söyleniyorsa orta.
+
+19 bölüme (örtüşenler birleşince 15 yer) Peygamber muhatap olarak eklendi. Müminler, Kitap ehli ve öteki topluluklar için eksik sesleniş görülmedi. Sonuç `devam/seslenis-kontrolu.csv` içinde bölüm bölüm yazılıdır.
+
 ### Açık kalan üç soru
 
 1. **Mâide ne zaman?** Buhârî'ye göre Mikdâd, Bedir günü (624) "Mûsâ'nın kavmi gibi, sen ve Rabbin gidin savaşın demeyiz" dedi. Bu söz Kur'an'da yalnız Mâide 24'te var, Mâide ise geç sayılıyor. Ya bu bölüm surenin geri kalanından eski, ya kıssa başka yoldan biliniyordu, ya da rivayetin sözü sonradan ayete göre biçimlendi.
@@ -645,7 +655,7 @@ Bunlar doğadan gelmez, karar vermek için seçilmiştir. Değiştirilirse sonu�
 ## 12. Bilinen zayıflıklar
 
 - **Kodlayan ve sınayan Claude'dur.** İki ayrı tur bile aynı modelin alışkanlıklarını paylaşır. Yukarıdaki 0,94 gibi oranlar bu yüzden iki ayrı insanın uyuşması gibi okunmamalıdır. Uzman örneklemi bunun için gereklidir.
-- **Bağların çoğunda ikinci göz yok.** İkinci tur yalnız 105 bölümde yapıldı. Kalan 334 bölümün bağları bir kez yargılandı ve denetlendi.
+- **Bağların çoğunda ikinci göz yok.** İkinci tur yalnız 105 bölümde yapıldı. Kalan 334 bölümün bağları bir kez yargılandı; onlarda yalnız sesleniş kontrolü yapıldı.
 - **"Bulunamadı" çoğu yerde "taramada görülmedi" demektir.** Arama tablosundaki 4145 "bulunamadı" kaydının 3900'den çoğunda bölümün tamamı okunmadı. Bağlardaki "yalnız şu müfessir söyler" sözü de bu sınır içinde okunmalı. Ahzâb 69'da olduğu gibi, özgün metne bakınca yeni tanık çıkabilir. Bir bağın hükmü böyle bir kayda dayanacaksa önce metin baştan sona okunur.
 - **Yeni bulunan tanıkların yalnız cümlesi okundu.** Sure başı ve sonu taraması, amaç bildiren sözcüklerle yapıldı. Başka sözle kurulan bağlar gözden kaçmış olabilir.
 - **Tam körlük yok.** Kodlayan surelerin yaygın tarihini zaten bilir.

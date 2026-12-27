@@ -38,7 +38,7 @@ class Harita(unittest.TestCase):
 
     def test_kissa_siyer(self):
         self.assertEqual(len(self.d['ps']),439)
-        self.assertEqual(len(self.d['b']),1207)
+        self.assertEqual(len(self.d['b']),1226)
         self.assertEqual(len(self.d['olay']),56)
         for p in self.d['ps'].values():
             self.assertIn(p['birim_id'],self.d['tarih'])
@@ -87,7 +87,7 @@ class Harita(unittest.TestCase):
         self.assertEqual([len(x) for x in r.values()],[6236,439,56,256,1343,2273])
         self.assertGreaterEqual(sum(bool(a['notlar']) for a in r['Ayetler']),239)
         self.assertEqual(sum(p['ikinci_tur']=='bekliyor' for p in r['Pasajlar']),439-len(self.d['ikinci']))
-        self.assertEqual(sum(p['iddia'] for p in r['Pasajlar']),1207)
+        self.assertEqual(sum(p['iddia'] for p in r['Pasajlar']),1226)
         self.assertEqual(sum(not o['konum'] for o in r['Olaylar']),8)
         self.assertTrue(all(o['konum'] or o['aciklama'] for o in r['Olaylar']))
         self.assertEqual(self.d['grup']['BG-salih-0026'],2)

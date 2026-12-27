@@ -1,0 +1,440 @@
+pasaj_id,tam_ikinci_kontrol,seslenis_kontrolu,sonuc,aciklama
+002-030-039-adem,evet,evet,aday çıkmadı,
+002-040-048-musa,evet,evet,aday çıkmadı,
+002-049-074-musa,evet,evet,aday çıkmadı,
+002-083-086-musa,hayır,evet,aday çıkmadı,
+002-087-091-musa,evet,evet,aday çıkmadı,
+002-087-087-isa,hayır,evet,aday çıkmadı,
+002-092-093-musa,evet,evet,aday çıkmadı,
+002-102-102-suleyman,evet,evet,aday çıkmadı,
+002-108-108-musa,evet,evet,"okundu, eklenmedi","ehl-i-kitap: topluluk anılıyor, ona seslenilmiyor"
+002-122-123-musa,hayır,evet,"okundu, eklenmedi",peygamber: 'sen' ya da topluluk sözü kıssadaki kişilere ait
+002-124-134-ibrahim,hayır,evet,"okundu, eklenmedi",peygamber: 'sen' ya da topluluk sözü kıssadaki kişilere ait
+002-125-133-ismail,hayır,evet,"okundu, eklenmedi",peygamber: 'sen' ya da topluluk sözü kıssadaki kişilere ait
+002-133-133-ishak,evet,evet,"okundu, eklenmedi",peygamber: 'sen' ya da topluluk sözü kıssadaki kişilere ait
+002-132-133-yakub,hayır,evet,"okundu, eklenmedi",peygamber: 'sen' ya da topluluk sözü kıssadaki kişilere ait
+002-135-141-ibrahim,hayır,evet,aday çıkmadı,
+002-135-141-ismail,hayır,evet,aday çıkmadı,
+002-135-141-ishak,evet,evet,aday çıkmadı,
+002-135-141-yakub,hayır,evet,aday çıkmadı,
+002-135-141-musa,hayır,evet,aday çıkmadı,
+002-135-141-isa,hayır,evet,aday çıkmadı,
+002-211-211-musa,evet,evet,"okundu, eklenmedi","peygamber: 'görmedin mi', 'sor' sözü her dinleyene de olabilir; amacı başkaları"
+002-243-243-adsiz,hayır,evet,"okundu, eklenmedi","peygamber: 'görmedin mi', 'sor' sözü her dinleyene de olabilir; amacı başkaları"
+002-246-248-israil-peygamberi,hayır,evet,"okundu, eklenmedi","ehl-i-kitap: topluluk anılıyor, ona seslenilmiyor"
+002-251-251-davud,hayır,evet,aday çıkmadı,
+002-246-248-musa,hayır,evet,"okundu, eklenmedi","peygamber: 'görmedin mi', 'sor' sözü her dinleyene de olabilir; amacı başkaları; ehl-i-kitap: topluluk anılıyor, ona seslenilmiyor"
+002-248-248-harun,hayır,evet,"okundu, eklenmedi",peygamber: 'sen' ya da topluluk sözü kıssadaki kişilere ait
+002-253-253-musa,hayır,evet,aday çıkmadı,
+002-253-253-isa,evet,evet,aday çıkmadı,
+002-258-258-ibrahim,hayır,evet,aday çıkmadı,
+002-259-259-uzeyr,hayır,evet,"okundu, eklenmedi",peygamber: 'sen' ya da topluluk sözü kıssadaki kişilere ait
+002-260-260-ibrahim,hayır,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+003-003-004-musa,evet,evet,eklendi,peygamber: bağ eklendi
+003-003-004-isa,hayır,evet,eklendi,peygamber: bağ eklendi
+003-011-011-musa,evet,evet,aday çıkmadı,
+003-033-033-adem,hayır,evet,aday çıkmadı,
+003-033-033-nuh,hayır,evet,aday çıkmadı,
+003-033-033-ibrahim,hayır,evet,aday çıkmadı,
+003-035-041-zekeriyya,hayır,evet,eklendi,peygamber: bağ eklendi
+003-039-039-yahya,hayır,evet,eklendi,peygamber: bağ eklendi
+003-042-063-isa,evet,evet,aday çıkmadı,
+003-059-059-adem,hayır,evet,eklendi,peygamber: bağ eklendi
+003-065-068-ibrahim,hayır,evet,aday çıkmadı,
+003-079-080-isa,evet,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+003-084-084-ibrahim,evet,evet,aday çıkmadı,
+003-084-084-ismail,hayır,evet,aday çıkmadı,
+003-084-084-ishak,hayır,evet,aday çıkmadı,
+003-084-084-yakub,hayır,evet,aday çıkmadı,
+003-084-084-musa,hayır,evet,aday çıkmadı,
+003-084-084-isa,evet,evet,aday çıkmadı,
+003-093-093-yakub,hayır,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+003-093-093-musa,evet,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+003-095-097-ibrahim,hayır,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+003-187-187-musa,hayır,evet,aday çıkmadı,
+003-187-187-isa,hayır,evet,aday çıkmadı,
+004-001-001-adem,hayır,evet,aday çıkmadı,
+004-047-047-musa,evet,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+004-054-055-ibrahim,evet,evet,aday çıkmadı,
+004-125-125-ibrahim,evet,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+004-153-155-musa,evet,evet,aday çıkmadı,
+004-156-159-isa,evet,evet,aday çıkmadı,
+004-160-161-musa,hayır,evet,"okundu, eklenmedi",peygamber: sesleniş komşu ayette ve başka konuda
+004-163-165-nuh,hayır,evet,aday çıkmadı,
+004-163-165-ibrahim,evet,evet,aday çıkmadı,
+004-163-165-ismail,hayır,evet,aday çıkmadı,
+004-163-165-ishak,evet,evet,aday çıkmadı,
+004-163-165-yakub,hayır,evet,aday çıkmadı,
+004-163-165-isa,hayır,evet,aday çıkmadı,
+004-163-165-eyyub,hayır,evet,aday çıkmadı,
+004-163-165-yunus,hayır,evet,aday çıkmadı,
+004-163-165-harun,evet,evet,aday çıkmadı,
+004-163-165-suleyman,hayır,evet,aday çıkmadı,
+004-163-165-davud,evet,evet,aday çıkmadı,
+004-163-165-musa,hayır,evet,aday çıkmadı,
+004-171-173-isa,evet,evet,aday çıkmadı,
+005-012-013-musa,evet,evet,aday çıkmadı,
+005-014-014-isa,hayır,evet,"okundu, eklenmedi",peygamber: sesleniş komşu ayette ve başka konuda
+005-017-017-isa,evet,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+005-020-026-musa,evet,evet,aday çıkmadı,
+005-027-032-adem,evet,evet,aday çıkmadı,
+005-041-043-musa,evet,evet,aday çıkmadı,
+005-044-045-musa,evet,evet,"okundu, eklenmedi",peygamber: sesleniş komşu ayette ve başka konuda
+005-046-047-isa,hayır,evet,eklendi,peygamber: bağ eklendi
+005-060-060-musa,evet,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+005-066-068-musa,hayır,evet,aday çıkmadı,
+005-066-068-isa,evet,evet,aday çıkmadı,
+005-072-077-isa,evet,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+005-078-079-davud,hayır,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+005-078-079-isa,evet,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+005-101-102-adsiz,evet,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+005-110-120-isa,evet,evet,aday çıkmadı,
+006-002-002-adem,evet,evet,aday çıkmadı,
+006-074-083-ibrahim,hayır,evet,aday çıkmadı,
+006-084-090-ishak,hayır,evet,aday çıkmadı,
+006-084-090-yakub,hayır,evet,aday çıkmadı,
+006-084-090-nuh,hayır,evet,aday çıkmadı,
+006-084-090-davud,hayır,evet,aday çıkmadı,
+006-084-090-suleyman,hayır,evet,aday çıkmadı,
+006-084-090-eyyub,hayır,evet,aday çıkmadı,
+006-084-090-yusuf,hayır,evet,aday çıkmadı,
+006-084-090-musa,evet,evet,aday çıkmadı,
+006-084-090-harun,hayır,evet,aday çıkmadı,
+006-084-090-zekeriyya,hayır,evet,aday çıkmadı,
+006-084-090-yahya,hayır,evet,aday çıkmadı,
+006-084-090-isa,hayır,evet,aday çıkmadı,
+006-084-090-ilyas,evet,evet,aday çıkmadı,
+006-084-090-ismail,hayır,evet,aday çıkmadı,
+006-084-090-elyesa,hayır,evet,aday çıkmadı,
+006-084-090-yunus,hayır,evet,aday çıkmadı,
+006-084-090-lut,hayır,evet,aday çıkmadı,
+006-091-092-musa,hayır,evet,eklendi,peygamber: bağ eklendi
+006-098-098-adem,hayır,evet,aday çıkmadı,
+006-146-146-musa,hayır,evet,eklendi,peygamber: bağ eklendi
+006-154-154-musa,hayır,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+006-155-157-musa,evet,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+006-155-157-isa,hayır,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+006-161-163-ibrahim,hayır,evet,aday çıkmadı,
+007-011-027-adem,hayır,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+007-031-032-adem,evet,evet,aday çıkmadı,
+007-035-036-adem,hayır,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+007-059-064-nuh,hayır,evet,aday çıkmadı,
+007-065-072-hud,hayır,evet,aday çıkmadı,
+007-069-069-nuh,hayır,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+007-073-079-salih,hayır,evet,aday çıkmadı,
+007-074-074-hud,evet,evet,aday çıkmadı,
+007-080-084-lut,evet,evet,aday çıkmadı,
+007-085-093-suayb,hayır,evet,aday çıkmadı,
+007-103-171-musa,hayır,evet,aday çıkmadı,
+007-111-151-harun,evet,evet,"okundu, eklenmedi",ehl-i-kitap: 'sen' ya da topluluk sözü kıssadaki kişilere ait
+007-172-174-adem,hayır,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+007-175-177-adsiz,hayır,evet,eklendi,peygamber: bağ eklendi
+007-189-190-adem,hayır,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+008-052-054-musa,hayır,evet,aday çıkmadı,
+009-030-031-uzeyr,evet,evet,aday çıkmadı,
+009-030-031-isa,hayır,evet,aday çıkmadı,
+009-070-070-nuh,hayır,evet,aday çıkmadı,
+009-070-070-hud,hayır,evet,aday çıkmadı,
+009-070-070-salih,hayır,evet,aday çıkmadı,
+009-070-070-ibrahim,hayır,evet,aday çıkmadı,
+009-070-070-suayb,hayır,evet,aday çıkmadı,
+009-070-070-lut,evet,evet,aday çıkmadı,
+009-111-111-musa,hayır,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+009-111-111-isa,evet,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+009-113-114-ibrahim,hayır,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+010-071-073-nuh,hayır,evet,aday çıkmadı,
+010-075-093-musa,hayır,evet,"okundu, eklenmedi","ehl-i-kitap: topluluk anılıyor, ona seslenilmiyor"
+010-075-089-harun,hayır,evet,"okundu, eklenmedi","ehl-i-kitap: topluluk anılıyor, ona seslenilmiyor"
+010-094-095-musa,hayır,evet,"okundu, eklenmedi","ehl-i-kitap: topluluk anılıyor, ona seslenilmiyor"
+010-098-098-yunus,hayır,evet,aday çıkmadı,
+011-017-017-musa,hayır,evet,eklendi,peygamber: bağ eklendi
+011-025-049-nuh,hayır,evet,aday çıkmadı,
+011-050-060-hud,hayır,evet,aday çıkmadı,
+011-061-068-salih,hayır,evet,aday çıkmadı,
+011-069-076-ibrahim,hayır,evet,aday çıkmadı,
+011-071-071-ishak,hayır,evet,aday çıkmadı,
+011-071-071-yakub,hayır,evet,aday çıkmadı,
+011-070-074-lut,hayır,evet,aday çıkmadı,
+011-077-083-lut,hayır,evet,aday çıkmadı,
+011-084-095-suayb,evet,evet,aday çıkmadı,
+011-089-089-nuh,hayır,evet,aday çıkmadı,
+011-089-089-hud,hayır,evet,aday çıkmadı,
+011-089-089-salih,hayır,evet,aday çıkmadı,
+011-089-089-lut,hayır,evet,aday çıkmadı,
+011-096-099-musa,hayır,evet,aday çıkmadı,
+011-110-110-musa,evet,evet,aday çıkmadı,
+012-003-111-yusuf,hayır,evet,aday çıkmadı,
+012-004-100-yakub,hayır,evet,aday çıkmadı,
+012-006-006-ibrahim,hayır,evet,aday çıkmadı,
+012-038-038-ibrahim,hayır,evet,aday çıkmadı,
+012-006-006-ishak,hayır,evet,aday çıkmadı,
+012-038-038-ishak,hayır,evet,aday çıkmadı,
+014-005-008-musa,hayır,evet,aday çıkmadı,
+014-009-017-nuh,evet,evet,aday çıkmadı,
+014-009-017-hud,hayır,evet,aday çıkmadı,
+014-009-017-salih,hayır,evet,aday çıkmadı,
+014-035-041-ibrahim,hayır,evet,aday çıkmadı,
+014-037-039-ismail,hayır,evet,aday çıkmadı,
+014-039-039-ishak,hayır,evet,aday çıkmadı,
+015-026-044-adem,hayır,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+015-051-060-ibrahim,hayır,evet,aday çıkmadı,
+015-058-060-lut,hayır,evet,aday çıkmadı,
+015-061-077-lut,evet,evet,aday çıkmadı,
+015-078-079-suayb,hayır,evet,aday çıkmadı,
+015-080-084-salih,hayır,evet,aday çıkmadı,
+016-026-026-ibrahim,hayır,evet,aday çıkmadı,
+016-112-113-adsiz,evet,evet,aday çıkmadı,
+016-118-118-musa,hayır,evet,"okundu, eklenmedi",peygamber: 'sana anlattık' sözü yalnız daha önceki ayete gönderme
+016-120-123-ibrahim,hayır,evet,aday çıkmadı,
+016-124-124-musa,hayır,evet,eklendi,peygamber: bağ eklendi
+017-002-008-musa,evet,evet,aday çıkmadı,
+017-003-003-nuh,hayır,evet,aday çıkmadı,
+017-017-017-nuh,hayır,evet,aday çıkmadı,
+017-055-055-davud,hayır,evet,eklendi,peygamber: bağ eklendi
+017-056-057-isa,hayır,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+017-056-057-uzeyr,hayır,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+017-059-059-salih,evet,evet,aday çıkmadı,
+017-061-065-adem,hayır,evet,aday çıkmadı,
+017-070-070-adem,hayır,evet,aday çıkmadı,
+017-101-104-musa,hayır,evet,"okundu, eklenmedi","ehl-i-kitap: topluluk anılıyor, ona seslenilmiyor"
+018-050-050-adem,hayır,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+018-060-082-musa,hayır,evet,"okundu, eklenmedi",peygamber: 'sen' ya da topluluk sözü kıssadaki kişilere ait
+018-065-082-hizir,evet,evet,aday çıkmadı,
+018-083-098-zulkarneyn,evet,evet,eklendi,peygamber: bağ eklendi
+019-002-011-zekeriyya,hayır,evet,aday çıkmadı,
+019-007-015-yahya,hayır,evet,aday çıkmadı,
+019-006-006-yakub,hayır,evet,aday çıkmadı,
+019-016-040-isa,evet,evet,aday çıkmadı,
+019-028-028-harun,hayır,evet,"okundu, eklenmedi",peygamber: 'sen' ya da topluluk sözü kıssadaki kişilere ait
+019-041-050-ibrahim,hayır,evet,aday çıkmadı,
+019-049-050-ishak,hayır,evet,aday çıkmadı,
+019-049-050-yakub,hayır,evet,aday çıkmadı,
+019-051-053-musa,hayır,evet,aday çıkmadı,
+019-053-053-harun,hayır,evet,aday çıkmadı,
+019-054-055-ismail,hayır,evet,aday çıkmadı,
+019-056-057-idris,hayır,evet,aday çıkmadı,
+019-058-059-adem,hayır,evet,aday çıkmadı,
+019-058-059-nuh,hayır,evet,aday çıkmadı,
+019-058-059-ibrahim,hayır,evet,aday çıkmadı,
+019-058-059-yakub,evet,evet,aday çıkmadı,
+020-009-098-musa,hayır,evet,"okundu, eklenmedi",ehl-i-kitap: 'sen' ya da topluluk sözü kıssadaki kişilere ait
+020-029-094-harun,hayır,evet,aday çıkmadı,
+020-115-123-adem,hayır,evet,aday çıkmadı,
+020-133-133-musa,hayır,evet,"okundu, eklenmedi",peygamber: sesleniş komşu ayette ve başka konuda
+020-133-133-ibrahim,hayır,evet,"okundu, eklenmedi",peygamber: sesleniş komşu ayette ve başka konuda
+021-048-050-musa,hayır,evet,aday çıkmadı,
+021-048-050-harun,hayır,evet,aday çıkmadı,
+021-051-073-ibrahim,hayır,evet,aday çıkmadı,
+021-071-071-lut,hayır,evet,aday çıkmadı,
+021-072-073-ishak,hayır,evet,aday çıkmadı,
+021-072-073-yakub,hayır,evet,aday çıkmadı,
+021-074-075-lut,hayır,evet,aday çıkmadı,
+021-076-077-nuh,hayır,evet,aday çıkmadı,
+021-078-080-davud,hayır,evet,aday çıkmadı,
+021-078-082-suleyman,hayır,evet,aday çıkmadı,
+021-083-084-eyyub,hayır,evet,aday çıkmadı,
+021-085-086-ismail,hayır,evet,aday çıkmadı,
+021-085-086-idris,evet,evet,aday çıkmadı,
+021-085-086-zulkifl,hayır,evet,aday çıkmadı,
+021-087-088-yunus,evet,evet,aday çıkmadı,
+021-089-090-zekeriyya,hayır,evet,aday çıkmadı,
+021-089-090-yahya,hayır,evet,aday çıkmadı,
+021-091-094-isa,hayır,evet,aday çıkmadı,
+021-098-103-isa,evet,evet,aday çıkmadı,
+021-098-103-uzeyr,hayır,evet,aday çıkmadı,
+021-105-105-davud,hayır,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+022-005-005-adem,hayır,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+022-026-033-ibrahim,hayır,evet,"okundu, eklenmedi",peygamber: 'sen' ya da topluluk sözü kıssadaki kişilere ait
+022-042-044-nuh,hayır,evet,aday çıkmadı,
+022-042-044-hud,hayır,evet,aday çıkmadı,
+022-042-044-salih,evet,evet,aday çıkmadı,
+022-043-044-ibrahim,hayır,evet,aday çıkmadı,
+022-043-044-lut,evet,evet,aday çıkmadı,
+022-044-044-suayb,hayır,evet,aday çıkmadı,
+022-044-044-musa,hayır,evet,aday çıkmadı,
+022-045-045-adsiz,evet,evet,aday çıkmadı,
+022-078-078-ibrahim,evet,evet,aday çıkmadı,
+023-012-012-adem,hayır,evet,aday çıkmadı,
+023-023-030-nuh,hayır,evet,aday çıkmadı,
+023-031-041-adsiz,hayır,evet,aday çıkmadı,
+023-045-049-musa,hayır,evet,aday çıkmadı,
+023-045-049-harun,hayır,evet,aday çıkmadı,
+023-050-050-isa,hayır,evet,aday çıkmadı,
+025-035-036-musa,hayır,evet,aday çıkmadı,
+025-035-036-harun,hayır,evet,aday çıkmadı,
+025-037-037-nuh,hayır,evet,aday çıkmadı,
+025-038-039-hud,evet,evet,aday çıkmadı,
+025-038-039-salih,hayır,evet,aday çıkmadı,
+025-038-039-adsiz,hayır,evet,aday çıkmadı,
+025-040-040-lut,hayır,evet,aday çıkmadı,
+026-010-068-musa,hayır,evet,"okundu, eklenmedi",ehl-i-kitap: 'sen' ya da topluluk sözü kıssadaki kişilere ait
+026-012-048-harun,hayır,evet,"okundu, eklenmedi",ehl-i-kitap: 'sen' ya da topluluk sözü kıssadaki kişilere ait
+026-069-104-ibrahim,hayır,evet,aday çıkmadı,
+026-105-122-nuh,hayır,evet,aday çıkmadı,
+026-123-140-hud,hayır,evet,aday çıkmadı,
+026-141-159-salih,hayır,evet,aday çıkmadı,
+026-160-175-lut,hayır,evet,aday çıkmadı,
+026-176-191-suayb,hayır,evet,aday çıkmadı,
+026-192-197-musa,hayır,evet,eklendi,"peygamber: bağ eklendi; ehl-i-kitap: topluluk anılıyor, ona seslenilmiyor"
+027-007-014-musa,hayır,evet,aday çıkmadı,
+027-015-044-suleyman,hayır,evet,aday çıkmadı,
+027-015-016-davud,hayır,evet,aday çıkmadı,
+027-045-053-salih,hayır,evet,aday çıkmadı,
+027-054-058-lut,hayır,evet,aday çıkmadı,
+027-076-076-musa,hayır,evet,aday çıkmadı,
+028-003-046-musa,hayır,evet,aday çıkmadı,
+028-034-035-harun,hayır,evet,aday çıkmadı,
+028-047-051-musa,evet,evet,eklendi,peygamber: bağ eklendi
+028-076-082-musa,hayır,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+029-014-015-nuh,hayır,evet,aday çıkmadı,
+029-016-027-ibrahim,evet,evet,aday çıkmadı,
+029-026-026-lut,hayır,evet,aday çıkmadı,
+029-027-027-ishak,hayır,evet,aday çıkmadı,
+029-027-027-yakub,hayır,evet,aday çıkmadı,
+029-028-035-lut,hayır,evet,"okundu, eklenmedi",peygamber: 'sen' ya da topluluk sözü kıssadaki kişilere ait
+029-031-032-ibrahim,hayır,evet,"okundu, eklenmedi",peygamber: 'sen' ya da topluluk sözü kıssadaki kişilere ait
+029-036-037-suayb,evet,evet,aday çıkmadı,
+029-038-038-hud,hayır,evet,aday çıkmadı,
+029-038-038-salih,hayır,evet,aday çıkmadı,
+029-039-040-musa,hayır,evet,aday çıkmadı,
+030-020-020-adem,hayır,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+031-012-019-lokman,evet,evet,"okundu, eklenmedi",peygamber: 'sen' ya da topluluk sözü kıssadaki kişilere ait
+032-007-007-adem,hayır,evet,aday çıkmadı,
+032-023-025-musa,hayır,evet,"okundu, eklenmedi","ehl-i-kitap: topluluk anılıyor, ona seslenilmiyor"
+033-007-008-nuh,evet,evet,"okundu, eklenmedi",muminler: sesleniş komşu ayette ve başka konuda; topluluk: sesleniş komşu ayette ve başka konuda
+033-007-008-ibrahim,evet,evet,"okundu, eklenmedi",muminler: sesleniş komşu ayette ve başka konuda; topluluk: sesleniş komşu ayette ve başka konuda
+033-007-008-musa,hayır,evet,"okundu, eklenmedi",muminler: sesleniş komşu ayette ve başka konuda; topluluk: sesleniş komşu ayette ve başka konuda
+033-007-008-isa,hayır,evet,"okundu, eklenmedi",muminler: sesleniş komşu ayette ve başka konuda; topluluk: sesleniş komşu ayette ve başka konuda
+033-069-069-musa,evet,evet,aday çıkmadı,
+033-072-073-adem,evet,evet,aday çıkmadı,
+034-010-013-davud,evet,evet,aday çıkmadı,
+034-012-014-suleyman,evet,evet,aday çıkmadı,
+034-015-021-suleyman,hayır,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+035-011-011-adem,hayır,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+036-013-032-yasin-elcileri,hayır,evet,aday çıkmadı,
+036-041-044-nuh,hayır,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+036-060-062-adem,hayır,evet,aday çıkmadı,
+037-011-011-adem,evet,evet,aday çıkmadı,
+037-075-082-nuh,evet,evet,aday çıkmadı,
+037-083-113-ibrahim,hayır,evet,aday çıkmadı,
+037-099-111-ismail,hayır,evet,aday çıkmadı,
+037-112-113-ishak,hayır,evet,aday çıkmadı,
+037-114-122-musa,evet,evet,aday çıkmadı,
+037-114-122-harun,hayır,evet,aday çıkmadı,
+037-123-132-ilyas,evet,evet,aday çıkmadı,
+037-133-138-lut,hayır,evet,aday çıkmadı,
+037-139-148-yunus,hayır,evet,"okundu, eklenmedi",topluluk: sesleniş komşu ayette ve başka konuda
+038-007-007-isa,hayır,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+038-012-015-nuh,hayır,evet,aday çıkmadı,
+038-012-015-hud,hayır,evet,aday çıkmadı,
+038-012-015-musa,evet,evet,aday çıkmadı,
+038-012-015-salih,evet,evet,aday çıkmadı,
+038-012-015-lut,hayır,evet,aday çıkmadı,
+038-012-015-suayb,hayır,evet,aday çıkmadı,
+038-017-026-davud,hayır,evet,aday çıkmadı,
+038-030-040-suleyman,hayır,evet,aday çıkmadı,
+038-030-030-davud,hayır,evet,aday çıkmadı,
+038-041-044-eyyub,hayır,evet,aday çıkmadı,
+038-045-047-ibrahim,hayır,evet,aday çıkmadı,
+038-045-047-ishak,hayır,evet,aday çıkmadı,
+038-045-047-yakub,hayır,evet,aday çıkmadı,
+038-048-048-ismail,evet,evet,aday çıkmadı,
+038-048-048-elyesa,hayır,evet,aday çıkmadı,
+038-048-048-zulkifl,hayır,evet,aday çıkmadı,
+038-071-085-adem,hayır,evet,aday çıkmadı,
+039-006-006-adem,hayır,evet,aday çıkmadı,
+040-005-006-nuh,hayır,evet,aday çıkmadı,
+040-023-046-musa,evet,evet,aday çıkmadı,
+040-031-031-nuh,hayır,evet,aday çıkmadı,
+040-031-031-hud,evet,evet,aday çıkmadı,
+040-031-031-salih,hayır,evet,aday çıkmadı,
+040-034-034-yusuf,hayır,evet,aday çıkmadı,
+040-053-055-musa,hayır,evet,"okundu, eklenmedi","ehl-i-kitap: topluluk anılıyor, ona seslenilmiyor"
+040-067-067-adem,hayır,evet,aday çıkmadı,
+041-013-018-hud,hayır,evet,aday çıkmadı,
+041-013-018-salih,hayır,evet,aday çıkmadı,
+041-029-029-adem,hayır,evet,aday çıkmadı,
+041-045-045-musa,hayır,evet,aday çıkmadı,
+042-013-013-nuh,hayır,evet,eklendi,peygamber: bağ eklendi
+042-013-013-ibrahim,hayır,evet,eklendi,peygamber: bağ eklendi
+042-013-013-musa,hayır,evet,eklendi,peygamber: bağ eklendi
+042-013-013-isa,hayır,evet,eklendi,peygamber: bağ eklendi
+042-051-051-musa,hayır,evet,aday çıkmadı,
+043-026-028-ibrahim,hayır,evet,aday çıkmadı,
+043-046-056-musa,hayır,evet,aday çıkmadı,
+043-057-065-isa,evet,evet,"okundu, eklenmedi","ehl-i-kitap: topluluk anılıyor, ona seslenilmiyor"
+044-017-033-musa,hayır,evet,"okundu, eklenmedi","peygamber: 'sen' ya da topluluk sözü kıssadaki kişilere ait; ehl-i-kitap: topluluk anılıyor, ona seslenilmiyor"
+044-037-037-adsiz,hayır,evet,aday çıkmadı,
+045-016-017-musa,hayır,evet,"okundu, eklenmedi","ehl-i-kitap: topluluk anılıyor, ona seslenilmiyor"
+046-010-010-musa,evet,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil; ehl-i-kitap: topluluk anılıyor, ona seslenilmiyor"
+046-012-012-musa,hayır,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+046-021-028-hud,hayır,evet,aday çıkmadı,
+046-029-032-musa,evet,evet,aday çıkmadı,
+048-029-029-musa,evet,evet,aday çıkmadı,
+048-029-029-isa,hayır,evet,aday çıkmadı,
+049-013-013-adem,hayır,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+050-012-012-nuh,hayır,evet,aday çıkmadı,
+050-012-012-salih,hayır,evet,aday çıkmadı,
+050-013-013-hud,hayır,evet,aday çıkmadı,
+050-013-013-musa,hayır,evet,aday çıkmadı,
+050-013-013-lut,evet,evet,aday çıkmadı,
+050-014-014-suayb,hayır,evet,aday çıkmadı,
+050-012-014-adsiz,evet,evet,aday çıkmadı,
+051-024-034-ibrahim,hayır,evet,aday çıkmadı,
+051-031-037-lut,hayır,evet,aday çıkmadı,
+051-038-040-musa,hayır,evet,aday çıkmadı,
+051-041-042-hud,hayır,evet,aday çıkmadı,
+051-043-045-salih,hayır,evet,aday çıkmadı,
+051-046-046-nuh,hayır,evet,aday çıkmadı,
+052-001-001-musa,hayır,evet,aday çıkmadı,
+053-032-032-adem,hayır,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+053-036-049-musa,evet,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+053-037-049-ibrahim,evet,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+053-050-050-hud,hayır,evet,aday çıkmadı,
+053-051-051-salih,evet,evet,aday çıkmadı,
+053-052-052-nuh,hayır,evet,aday çıkmadı,
+053-053-054-lut,hayır,evet,aday çıkmadı,
+054-009-017-nuh,hayır,evet,aday çıkmadı,
+054-018-022-hud,hayır,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+054-023-032-salih,hayır,evet,"okundu, eklenmedi",peygamber: 'sen' ya da topluluk sözü kıssadaki kişilere ait
+054-033-040-lut,hayır,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+054-041-042-musa,hayır,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+055-014-014-adem,hayır,evet,aday çıkmadı,
+057-016-016-musa,evet,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+057-016-016-isa,hayır,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği
+057-026-026-nuh,hayır,evet,aday çıkmadı,
+057-026-026-ibrahim,hayır,evet,aday çıkmadı,
+057-027-027-isa,evet,evet,aday çıkmadı,
+060-004-006-ibrahim,hayır,evet,"okundu, eklenmedi",peygamber: 'sen' ya da topluluk sözü kıssadaki kişilere ait
+061-005-005-musa,evet,evet,aday çıkmadı,
+061-006-006-isa,evet,evet,aday çıkmadı,
+061-014-014-isa,evet,evet,"okundu, eklenmedi","peygamber: sesleniş komşu ayette ve başka konuda; ehl-i-kitap: topluluk anılıyor, ona seslenilmiyor"
+062-005-005-musa,hayır,evet,aday çıkmadı,
+066-010-010-nuh,hayır,evet,"okundu, eklenmedi",peygamber: sesleniş komşu ayette ve başka konuda
+066-010-010-lut,hayır,evet,"okundu, eklenmedi",peygamber: sesleniş komşu ayette ve başka konuda
+066-011-011-musa,hayır,evet,"okundu, eklenmedi",peygamber: 'sen' ya da topluluk sözü kıssadaki kişilere ait
+066-012-012-isa,hayır,evet,"okundu, eklenmedi",peygamber: 'sen' ya da topluluk sözü kıssadaki kişilere ait
+068-048-050-yunus,hayır,evet,"okundu, eklenmedi",topluluk: yalnız yazım benzerliği
+069-004-008-salih,hayır,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+069-004-008-hud,hayır,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+069-009-010-musa,hayır,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+069-009-010-lut,hayır,evet,"okundu, eklenmedi","peygamber: yalnız 'Rabbin', 'görürsün', 'bak' ya da 'de ki' kalıbı; bölümün sözü ona dönük değil"
+069-011-012-nuh,hayır,evet,aday çıkmadı,
+071-001-028-nuh,hayır,evet,aday çıkmadı,
+073-015-016-musa,hayır,evet,aday çıkmadı,
+076-001-002-adem,evet,evet,aday çıkmadı,
+079-015-026-musa,hayır,evet,aday çıkmadı,
+085-017-018-musa,hayır,evet,aday çıkmadı,
+085-017-018-salih,hayır,evet,aday çıkmadı,
+087-018-019-ibrahim,hayır,evet,aday çıkmadı,
+087-018-019-musa,hayır,evet,aday çıkmadı,
+089-006-008-hud,hayır,evet,aday çıkmadı,
+089-009-009-salih,hayır,evet,aday çıkmadı,
+089-010-014-musa,hayır,evet,aday çıkmadı,
+090-003-003-adem,hayır,evet,aday çıkmadı,
+090-003-003-ibrahim,hayır,evet,aday çıkmadı,
+091-011-015-salih,hayır,evet,aday çıkmadı,
+092-003-003-adem,evet,evet,"okundu, eklenmedi",peygamber: yalnız yazım benzerliği; topluluk: sesleniş bütün insanlara
+095-001-003-isa,hayır,evet,aday çıkmadı,
+095-001-003-musa,hayır,evet,aday çıkmadı,
+095-001-003-ibrahim,hayır,evet,aday çıkmadı,

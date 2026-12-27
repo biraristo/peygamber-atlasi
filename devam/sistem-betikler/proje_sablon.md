@@ -401,14 +401,14 @@ Toplam 160 bağ yazıldı. 63 bölümün hepsinde kime söylendiği arandı; 25'
 
 ### Hepsi yan yana: 439 bölümün sonucu
 
-Bütün bölümler sınandı: 439 bölüm, 1.207 bağ. Bölümlerin 222'sinde en güçlü muhatap ayette açık ya da ona yakın (yüksek), 189'unda orta, 28'inde düşük.
+Bütün bölümler sınandı: 439 bölüm, 1.226 bağ. Bölümlerin 224'ünde en güçlü muhatap ayette açık ya da ona yakın (yüksek), 189'unda orta, 26'sında düşük.
 
 Bir ayet birkaç peygamberin altında yer alabildiği için aşağıdaki oranlar bölümleri değil **ayrı yerleri** sayar. Örtüşen bölümler birleşince 272 ayrı yer kalıyor: 191'i Mekke, 74'ü Medine surelerinde, 7'si yeri tartışmalı surelerde.
 
 | Kime söylendi? | Mekke'de 191 yer | en az orta güvenli | Medine'de 74 yer | en az orta güvenli |
 |---|---|---|---|---|
 | Karşı çıkanlar | 178 (%93) | 151 | 17 (%23) | 8 |
-| Peygamber | 121 (%63) | 93 | 22 (%30) | 13 |
+| Peygamber | 131 (%69) | 103 | 25 (%34) | 16 |
 | Müminler | 62 (%32) | 15 | 35 (%47) | 24 |
 | Kitap ehli | 21 (%11) | 7 | 51 (%69) | 44 |
 | Münafıklar | 0 | 0 | 3 (%4) | 2 |
@@ -443,6 +443,7 @@ Bir yer birden çok kişiye dönebilir, bu yüzden oranların toplamı yüzü a�
 - **İlk turda müminler eksik yazılmıştı.** Fark çoğunlukla tek yöndeydi: ikinci tur müminleri daha çok görüyordu. Bunun üzerine bütün tanıklar tarandı, eksik muhatap bağları eklendi. Müminlerin Mekke'deki payı %16'dan %32'ye çıktı. Yeni bağların çoğu düşük güvenlidir, çünkü sözü yalnız Derveze söyler.
 - **Dönem ve olay hükümleri daha oynak.** 13 iddiada iki tur ayrıldı. Altısında neden aynıydı: rivayetin zinciri tartışmalı, ikinci turda bu görünmüyordu. Tek tek bakıldı, hiçbirinde ilk hüküm değişmedi.
 - **En zayıf 40 bölüm ayrıca kontrol edildi (27 Aralık 2026).** Bunlar rastgele değil, güveni en düşük ve en tartışmalı olanlardan seçildi. Beş bölümde kayıt düzeltildi: iki bölüme eksik muhatap eklendi, üç bölümde dönem ya da olay hükmü aşağı çekildi. Zayıf bir hüküm yukarı çıkmadı. Ayrıntı `devam/ikinci-tur-02.md` içinde.
+- **Bütün 439 bölümde yalnız "ayet kime sesleniyor?" sorusuna ayrıca bakıldı.** 19 bölümde Peygamber'e dönük açık söz yazılmamıştı, eklendi. Bu dar bir kontroldür, tam ikinci tur sayılmaz.
 - **Bu tam bir bağımsızlık değildir.** Bütün turları Claude yaptı. İki ayrı insanın uyuşması gibi okunmamalı.
 
 Bu oranlar bizim kayıtlarımızı sayar. Bir yerde bir muhatabın yazılmaması, tefsirlerde öyle bir sözün taramada görülmediği anlamına gelir.
@@ -451,26 +452,26 @@ Bu oranlar bizim kayıtlarımızı sayar. Bir yerde bir muhatabın yazılmaması
 
 | Peygamber | Bölüm | Mekke | Medine |
 |---|---|---|---|
-| Mûsâ | 93 | 57: karşı çıkanlar 50, Peygamber 32, müminler 19, Kitap ehli 7 | 35: karşı çıkanlar 3, Peygamber 12, müminler 15, Kitap ehli 26, münafıklar 2 |
-| İbrâhim | 44 | 25: karşı çıkanlar 22, Peygamber 17, müminler 3, Kitap ehli 6 | 16: karşı çıkanlar 7, Peygamber 6, müminler 5, Kitap ehli 9, münafıklar 1 |
-| Îsâ | 38 | 11: karşı çıkanlar 9, Peygamber 4, müminler 2, Kitap ehli 2 | 27: karşı çıkanlar 3, Peygamber 9, müminler 14, Kitap ehli 21 |
-| Âdem | 36 | 26: karşı çıkanlar 23, Peygamber 4, müminler 4, Kitap ehli 3 | 7: karşı çıkanlar 2, Peygamber 2, müminler 3, Kitap ehli 4 |
-| Nûh | 34 | 27: karşı çıkanlar 26, Peygamber 20, müminler 8, Kitap ehli 4 | 6: karşı çıkanlar 2, Peygamber 2, Kitap ehli 2, münafıklar 1 |
+| Mûsâ | 93 | 57: karşı çıkanlar 50, Peygamber 39, müminler 19, Kitap ehli 7 | 35: karşı çıkanlar 3, Peygamber 13, müminler 15, Kitap ehli 26, münafıklar 2 |
+| İbrâhim | 44 | 25: karşı çıkanlar 22, Peygamber 18, müminler 3, Kitap ehli 6 | 16: karşı çıkanlar 7, Peygamber 6, müminler 5, Kitap ehli 9, münafıklar 1 |
+| Îsâ | 38 | 11: karşı çıkanlar 9, Peygamber 5, müminler 2, Kitap ehli 2 | 27: karşı çıkanlar 3, Peygamber 11, müminler 14, Kitap ehli 21 |
+| Âdem | 36 | 26: karşı çıkanlar 23, Peygamber 4, müminler 4, Kitap ehli 3 | 7: karşı çıkanlar 2, Peygamber 3, müminler 3, Kitap ehli 4 |
+| Nûh | 34 | 27: karşı çıkanlar 26, Peygamber 21, müminler 8, Kitap ehli 4 | 6: karşı çıkanlar 2, Peygamber 2, Kitap ehli 2, münafıklar 1 |
 | Lût | 24 | 21: karşı çıkanlar 20, Peygamber 18, müminler 9 | 2: karşı çıkanlar 2, münafıklar 1 |
 | Sâlih | 23 | 21: karşı çıkanlar 21, Peygamber 15, müminler 7 | 1: karşı çıkanlar 1, münafıklar 1 |
 | Hûd | 20 | 18: karşı çıkanlar 18, Peygamber 12, müminler 2 | 1: karşı çıkanlar 1, münafıklar 1 |
 | İshak | 14 | 10: karşı çıkanlar 10, Peygamber 10, müminler 2, Kitap ehli 2 | 4: karşı çıkanlar 2, Peygamber 2, Kitap ehli 4 |
 | Ya'kûb | 14 | 9: karşı çıkanlar 8, Peygamber 8, müminler 2, Kitap ehli 2 | 5: Peygamber 2, Kitap ehli 5 |
 | Hârûn | 14 | 12: karşı çıkanlar 12, Peygamber 11, müminler 8, Kitap ehli 1 | 2: Peygamber 1, müminler 1, Kitap ehli 1 |
-| Dâvûd | 11 | 8: karşı çıkanlar 6, Peygamber 6, müminler 4 | 3: Peygamber 2, müminler 1, Kitap ehli 2 |
+| Dâvûd | 11 | 8: karşı çıkanlar 6, Peygamber 7, müminler 4 | 3: Peygamber 2, müminler 1, Kitap ehli 2 |
 | İsmâil | 10 | 6: karşı çıkanlar 5, Peygamber 6, müminler 2, Kitap ehli 2 | 4: karşı çıkanlar 2, Peygamber 2, Kitap ehli 4 |
 | Şuayb | 9 | 7: karşı çıkanlar 7, Peygamber 6, müminler 2 | 1: karşı çıkanlar 1, münafıklar 1 |
-| Adsız elçiler | 9 | 6: karşı çıkanlar 6, Peygamber 3, müminler 2 | 2: müminler 2, Kitap ehli 1 |
+| Adsız elçiler | 9 | 6: karşı çıkanlar 6, Peygamber 4, müminler 2 | 2: müminler 2, Kitap ehli 1 |
 | Süleymân | 8 | 6: karşı çıkanlar 6, Peygamber 5, müminler 2 | 2: Peygamber 1, Kitap ehli 2 |
 | Yûnus | 6 | 5: karşı çıkanlar 3, Peygamber 5, müminler 2 | 1: Peygamber 1, Kitap ehli 1 |
 | Üzeyr | 4 | 2: karşı çıkanlar 2 | 2: karşı çıkanlar 1, müminler 2, Kitap ehli 2 |
-| Zekeriyyâ | 4 | 3: karşı çıkanlar 2, Peygamber 3, müminler 2, Kitap ehli 1 | 1: Kitap ehli 1 |
-| Yahyâ | 4 | 3: karşı çıkanlar 2, Peygamber 3, müminler 2, Kitap ehli 1 | 1: müminler 1, Kitap ehli 1 |
+| Zekeriyyâ | 4 | 3: karşı çıkanlar 2, Peygamber 3, müminler 2, Kitap ehli 1 | 1: Peygamber 1, Kitap ehli 1 |
+| Yahyâ | 4 | 3: karşı çıkanlar 2, Peygamber 3, müminler 2, Kitap ehli 1 | 1: Peygamber 1, müminler 1, Kitap ehli 1 |
 | Eyyûb | 4 | 3: karşı çıkanlar 3, Peygamber 3, müminler 3 | 1: Peygamber 1, Kitap ehli 1 |
 | Yûsuf | 3 | 3: karşı çıkanlar 3, Peygamber 2, müminler 3 | yok |
 | İlyâs | 2 | 2: karşı çıkanlar 2, Peygamber 2, müminler 2 | yok |
@@ -478,7 +479,7 @@ Bu oranlar bizim kayıtlarımızı sayar. Bir yerde bir muhatabın yazılmaması
 | İdrîs | 2 | 2: karşı çıkanlar 2, Peygamber 2, müminler 1, Kitap ehli 1 | yok |
 | Zülkifl | 2 | 2: karşı çıkanlar 2, Peygamber 2, müminler 1 | yok |
 | Hızır | 1 | 1: karşı çıkanlar 1, Peygamber 1, Kitap ehli 1 | yok |
-| Zülkarneyn | 1 | 1: karşı çıkanlar 1, müminler 1 | yok |
+| Zülkarneyn | 1 | 1: karşı çıkanlar 1, Peygamber 1, müminler 1 | yok |
 | Lokmân | 1 | 1: karşı çıkanlar 1 | yok |
 | Yâsîn elçileri | 1 | 1: karşı çıkanlar 1, Peygamber 1, müminler 1 | yok |
 | İsrâil peygamberi | 1 | yok | 1: Peygamber 1, müminler 1 |
@@ -646,7 +647,7 @@ Fikir yeni değil. Klasik müfessirler kıssaların Peygamber'in durumuna ne sö
 | Ayetler indiğinde neler yaşanıyordu? | Bütün peygamberler için yazıldı |
 | Sıralama listeleri | 60 liste sistemde, tarihler ve kayma bunlarla ölçüldü |
 | Kitap ve makale taraması | İlk tur tamam, tam metin okuması sürüyor |
-| İkinci kodlama turu | 105 bölümde yapıldı, sonuç 7. bölümde. Kalan 334 bölüm bir kez yargılandı |
+| İkinci kodlama turu | 105 bölümde yapıldı, sonuç 7. bölümde. Kalan 334 bölüm bir kez yargılandı, yalnız sesleniş kontrolünden geçti |
 | 114 surenin tarih aralığı | Tamam. Mekke sureleri için yıl verilemiyor |
 | Uzman kontrolü | Başlamadı, bir tefsir uzmanı gerekli |
 
