@@ -11,8 +11,8 @@ T-kissa-0360,42:13,27755,Mukātil,1/1094,metin,Yazım farkları giderilince söz
 T-kissa-0361,42:13,27755,Mukātil,1/1094,metin,Yazım farkları giderilince söz ilgili ayetin tefsirinde bulundu. Aracı eser zinciri açık.
 T-kissa-0362,42:13,27755,Mukātil,1/1094,metin,Yazım farkları giderilince söz ilgili ayetin tefsirinde bulundu. Aracı eser zinciri açık.
 T-kissa-0432,79:26,27755,Mukātil,1/1552,metin,Yazım farkları giderilince söz ilgili ayetin tefsirinde bulundu. Aracı eser zinciri açık.
-T-kissa-0457,2:102,4,Taberî,2/408,metin,Yazım farkları giderilince söz ilgili ayetin tefsirinde bulundu. Aracı eser zinciri açık.
-T-kissa-0458,2:102,4,Taberî’nin naklettiği görüş,"II, 407",anlam,Süleyman dönemindeki Yahudiler görüşü başkalarına ait. Derlemenin soru cümlesi kaynakta bu biçimde geçmiyor.
+T-kissa-0457,2:102,4,Taberî,2/408,metin,"Mevsûat açıklama 392, Taberî’nin görüşünü aktarır. Eleştiri çağdaşlara yönelir. Devamında öncekilerin de davranışı anılır."
+T-kissa-0458,2:102,,Mevsûat’ın sorusu,Açıklama 392,soru,"İkinci şık editörlerin soru cümlesinde. Q4 II, 407’de nakledilen görüşle karşılaştırılabilir. Taberî’nin tercihi iki grubu da kapsıyor."
 T-kissa-0500,5:17,27755,Mukātil,1/371,metin,Yazım farkları giderilince söz ilgili ayetin tefsirinde bulundu. Aracı eser zinciri açık.
 T-kissa-0504,5:27,27755,Mukātil,1/373,metin,Yazım farkları giderilince söz ilgili ayetin tefsirinde bulundu. Aracı eser zinciri açık.
 T-kissa-0514,6:2,27755,Mukātil,1/400,metin,Yazım farkları giderilince söz ilgili ayetin tefsirinde bulundu. Aracı eser zinciri açık.
@@ -27,5 +27,5 @@ T-kissa-0738,26:159,27755,Mukātil,1/899,metin,Yazım farkları giderilince söz
 T-kissa-0783,36:41,27755,Mukātil,1/1015,metin,Yazım farkları giderilince söz ilgili ayetin tefsirinde bulundu. Aracı eser zinciri açık.
 T-kissa-0825,40:67,27755,Mukātil,1/1079,metin,Yazım farkları giderilince söz ilgili ayetin tefsirinde bulundu. Aracı eser zinciri açık.
 T-kissa-0826,41:13,27755,Mukātil,1/1084,metin,Yazım farkları giderilince söz ilgili ayetin tefsirinde bulundu. Aracı eser zinciri açık.
-T-kissa-0891,71:23,4,Taberî’de Katâde aktarımı,"XXIII, 639",anlam,Arapların putları benimsemesi hakkında benzer anlatı bulundu. Fiiller farklı. Derlemedeki lafzın nispeti açık.
-T-sistem-0242,20:32,,Derleme heyeti olabilir,20:32 notu,açık,Önceki fiş bunu editörün hükmü olarak kaydetmiş. Dipnotun bütünü yeniden görülmedi.
+T-kissa-0891,71:23,,Mevsûat’ta Mukātil b. Süleyman,"79048 · IV, 452–453",derleme,"Mukātil’e atıf açık. Q27755 I, 1522 aynı ayrıntıyı içermiyor. Q4 XXIII, 639’daki Katâde rivayeti ayrı bir paralel."
+T-sistem-0242,20:32,,Mevsûat dipnotu,"47665 · X, 182",dipnot,"Zayıflık hükmü Ahmed’in Fezâilü’s-sahâbe II, 678, 1158 yoluna ait. Aynı dipnotta anılan İbn Asâkir yolu ayrıca incelenmeli."

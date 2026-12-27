@@ -69,8 +69,12 @@ class Karsilastirma:
     def aktar(self, yol, yaz):
         arka_plan.yaz(yol)
         for grup, dosya in [(self.okuma,'Siyer_okuma'),(self.eslesme,'Siyer_eslesme')]:
+            # Son eşleşme de okunduğunda bile başlık kalsın. Bağlı kaynak
+            # bilgisi her satırda bulunmadığından ilk satır şema olamaz.
+            alanlar=['olay','kaynak','eser','yer','ne','ayrilik','okuma']
+            alanlar+=['kok','bagli'] if dosya=='Siyer_okuma' else ['ayni','kok']
             yaz(yol/(dosya+'.csv'),[dict(olay=i,kaynak=self.ad(r),**r)
-                for i,rows in grup.items() for r in rows])
+                for i,rows in grup.items() for r in rows],alanlar)
         yaz(yol/'Siyer_tarama.csv',[dict(olay=i,kapsam=ar,kaynak=self.ad(r),
             kismi_okuma_var=i in self.okuma,eser=r['eser'],yer=r['yer'],otomatik_inis_kalibi=r['indi'])
             for i,v in self.iz.items() for ar,rows in v.items() for r in rows])

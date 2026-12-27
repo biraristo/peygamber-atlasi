@@ -1,7 +1,7 @@
 'use strict';
 const $=i=>document.getElementById(i),can=$('c'),ctx=can.getContext('2d'),article=$('a');
 const pairs=Object.entries,keys=Object.keys,unique=a=>[...new Set(a)],esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-const fold=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f'’‘.]/g,'').replaceAll('ı','i');
+const fold=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f\u0640\u064b-\u065f\u0670\u06d6-\u06ed'’‘.]/g,'').replaceAll('ı','i');
 const chip=(id,txt,hot=false)=>'<a class="chip '+(hot?'hot':'')+'" href="#'+esc(id)+'">'+esc(txt)+'</a> ';
 const ln=(i,txt,small='')=>'<a class="line" href="#'+esc(i)+'"><span><small>'+esc(small)+'</small>'+esc(txt)+'</span><b>›</b></a>';
 const p=s=>s?'<p>'+esc(s)+'</p>':'',detail=(t,b,open=false)=>b?'<details '+(open?'open':'')+'><summary>'+esc(t)+'</summary>'+b+'</details>':'',title=(t,h)=>'<div class="over">'+esc(t)+'</div><h1>'+esc(h)+'</h1>',note=t=>'<div class="call">'+t+'</div>';
@@ -20,6 +20,7 @@ function pos(y){
 function bounds(i){let b=M.harita[i];return i==='hicaz'?[0,0,13.3*.87965*110600,17.2*110600]:[b.x0,b.z0,b.w,b.h]}
 const dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]),screen=([x,z])=>[W/2+(x-cx)*scale,H/2+(z-cy)*scale];
 function resize(){
+ if($('map').hidden)return;
  let r=can.getBoundingClientRect(),f=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;can.width=W*f;can.height=H*f;ctx.setTransform(f,0,0,f,0,0);if(M)fit();
 }
 function fit(){
@@ -138,7 +139,7 @@ function onMap(ids,defaultRegion='hicaz'){
 const home=()=>title('Kıssa ve siyer   /   İsrâ 59','Semûd’un devesi ve Safâ tepesi')+
  '<p class="lead">Mekkelilerin bir mucize talebiyle Sâlih’in kavmine verilen işaret arasında nasıl bir bağ var?</p>'+
  '<div class="pair"><a href="#y/hicr"><small>01 · KISSA</small>Hicr →</a><a href="#y/mekke.safa"><small>02 · SİYER</small>Safâ Tepesi →</a></div>'+
- p('İsrâ 59, önceki toplulukların işaretleri yalanladığını anlatırken Semûd’a verilen deveyi hatırlatır. Şuarâ 155–157’de suyun paylaşılması, uyarı ve devenin öldürülmesi anlatılır.')+
+ dersLink(4)+p('İsrâ 59, önceki toplulukların işaretleri yalanladığını anlatırken Semûd’a verilen deveyi hatırlatır. Şuarâ 155–157’de suyun paylaşılması, uyarı ve devenin öldürülmesi anlatılır.')+
  p('İbn Abbas’a dayandırılan haberde Mekkeliler Safâ’nın altına dönüşmesini ister. Derveze ise ayetin daha genel bir uyarı olabileceğini söyler.')+
  chip('a/17:59','Ayet ve dayanakları →',true)+chip('p/017-059-059-salih','Sâlih kıssası')+chip('s/017-059-059-salih','Siyerle karşılaştır')+
  note('<b>Bağın gücü · Orta</b>'+p('Safâ adı bu ayette geçmez. Olayla kurulan bağ rivayete dayanıyor. Bu kayıttan kesin bir iniş yılı çıkarılamıyor.'))+
@@ -196,7 +197,7 @@ function donem(i){
 function pasaj(i){
  let r=D.ps[i],t=D.tarih[r.birim_id],ys=unique(r.ay.flatMap(k=>byPlace[k]||[])),bb=keys(D.b).filter(k=>D.b[k].pasaj_id===i),es=unique(bb.map(k=>D.b[k].olay_id).filter(Boolean));
  onMap(ys);
- return title(D.ad[r.peygamber]+' · Kıssa',span(r))+chip('s/'+i,'Siyerle karşılaştır',true)+chip('k/'+r.peygamber,'Tüm bölümler')+'<h2>'+esc(r.sahne)+'</h2>'+p(r.cerceve)+locations(ys)+
+ return title(D.ad[r.peygamber]+' · Kıssa',span(r))+(i===yusufId?dersLink(4):'')+dosyaDurum(i,bb)+chip('s/'+i,'Siyerle karşılaştır',true)+chip('k/'+r.peygamber,'Tüm bölümler')+'<h2>'+esc(r.sahne)+'</h2>'+p(r.cerceve)+locations(ys)+
  (t?detail('İniş aralığı · '+date(t)+' / '+tr(t.guven),p(t.gerekce)+small('Bu aralık vahiy dönemi için önerilmiştir. Kıssanın olay tarihi değildir.')):'')+
  detail('Pasajdaki ayetler · '+r.ay.length,aylinks(r.ay),r.ay.length<12)+
  '<h2>Kıssa ve siyer bağları</h2>'+bagYerleri(bb)+small('Başlıktaki sonuç her iddianın kendi değerlendirmesidir. Tarih ayrı incelenir.')+bb.sort((a,b)=>(D.b[b].duzey==='olay')-(D.b[a].duzey==='olay')).map(bag).join('')+
@@ -206,7 +207,7 @@ function olay(i){
  let r=D.olay[i],ys=byEvent[i]||[],b=pairs(D.b).filter(([k,x])=>x.olay_id===i),ps=unique(b.map(([k,x])=>x.pasaj_id));
  onMap(ys);
  return title('Siyer · '+date(r),r.ad)+small('Olayın tarihine güven · '+tr(r.guven))+p(r.anlatim)+locations(ys)+
- (!ys.length?small('Bu olayın konumu henüz işaretlenmedi.'):'')+
+ (D.konum[i]?note(p(D.konum[i])):'')+(i==='O-kissa-istegi'?dersLink(3):'')+
  detail('Kaynaklar',r.kaynaklar.split(';').map(k=>D.kaynak[k]?'<p>'+ext(D.kaynak[k].adres,D.kaynak[k].ad)+'</p>':'').join(''))+
  (ps.length?'<h2>İlişkilendirilen kıssalar</h2>'+small('Gösterilemeyen ve çürütülen iddialar da listede tutulur.')+ps.map(k=>codeLink(k,D.ps[k])).join('')+b.map(([k])=>bag(k)).join(''):small('Bu olay kimliğine bağlanmış kıssa iddiası yok.'))
 }
@@ -223,7 +224,7 @@ function yer(i){
  (n!=='hicaz'?chip('bolge/'+n,names[n]+' geneli')+chip('y/'+n,'Bölgesel görünüm'):'')+
  (r.yorum?note(p(r.yorum)):'')+
  (r.ay?.length?'<h3>Ayet bağlantıları</h3>'+aylinks(r.ay):'')+
- (r.olay?.length?'<h3>Siyer olayları</h3>'+r.olay.map(olayLink).join(''):'')+
+ (r.olay?.length?'<h3>Siyer olayları</h3>'+r.olay.map(i=>olayLink(i)+(D.konum[i]?small(D.konum[i]):'')).join(''):'')+
  (i==='hicr'?ln('p/017-059-059-salih','Sâlih ve Safâ talebi','İsrâ 59')+ln('y/mekke.safa','Safâ Tepesi’ne geç','Mekke'):'')+
  (i==='mekke.safa'?ln('y/hicr','Hicr’e geç','Semûd'):'')+
  '<h3>Mekke 600+ kaydı</h3>'+p(r.bilgi||M.bolge[i]?.alt)+p(r.ek)+small(r.kaynak)+
@@ -259,9 +260,11 @@ function ayet(k){
  let r=D.ayet[k],ys=byPlace[k]||[],n=keys(D.ayet),j=n.indexOf(k);
  onMap(ys);
  let tb=unique(r.tarama.map(x=>x.olay)).map(fis).join('');
- return title('Ayet · '+k,ref(k))+locations(ys)+'<div class="ar" lang="ar">'+esc(r.metin)+'</div>'+
+ return title('Ayet · '+k,ref(k))+locations(ys)+(k.startsWith('12:')?dersLink(k.slice(3)):'')+'<div class="ar" lang="ar">'+esc(r.metin)+'</div>'+
  '<div class="row">'+(j?chip('a/'+n[j-1],'← '+ref(n[j-1])):'')+chip('ayet/'+k.split(':')[0],'Sûre')+(j<n.length-1?chip('a/'+n[j+1],ref(n[j+1])+' →'):'')+'</div>'+
- (r.notlar.length?r.notlar.map(t=>note('<b>'+esc(t.konu)+'</b>'+p(t.inceleme)+p(t.sinir)+small(t.dayanak))).join(''):small('Bu ayet için ayrı bir araştırma notu henüz yazılmadı.'))+
+ (r.notlar.length?r.notlar.map(t=>note('<b>'+esc(t.konu)+'</b>'+p(t.inceleme)+(t.tur==='yakın okuma'?'':p(t.sinir))+small(t.dayanak))).join(''):small('Bu ayet için ayrı bir araştırma notu henüz yazılmadı.'))+
+ (D.birlikte[k]?'<h3>Birlikte okuyun</h3>'+aylinks(D.birlikte[k]):'')+
+ '<p>'+kaynakBag(k)+'</p>'+sozKimin(k)+izler(k)+
  (k==='11:29'||k==='26:114'||k==='6:52'?'<h3>İnananları uzaklaştırma talebi</h3>'+aylinks(['11:29','26:114','6:52','18:28']):'')+
  (r.p.length?'<h2>Kıssa ve siyer</h2>'+r.p.map(k=>codeLink(k,D.ps[k])).join('')+bagYerleri(r.b)+r.b.map(bag).join(''):'')+
  r.t.map(t=>note('<b>'+esc(t.olay_adi)+'</b>'+small('Önerilen olay tarihi · '+date(t))+p(t.ne))).join('')+
@@ -276,28 +279,32 @@ function render(){
  selected=[];region='hicaz';route='';let out='';
  try{
  switch(page){
+ case 'ders':out=ders(Number(code));break;
  case 'ana':selected=['hicr','mekke'];out=home();break;
- case 'kissa':out=title('439 bölüm · 31 başlık','Kıssalar')+ln('siyer','Hz. Muhammed · Siyer','56 olay')+detail('Kıssa ve siyer örnekleri',ln('s/017-059-059-salih','Sâlih · Safâ talebi')+ln('s/011-025-049-nuh','Nûh · Dışlama talebi')+ln('s/005-041-043-musa','Mûsâ · Mâide’de iki dava')+ln('s/012-003-111-yusuf','Yûsuf · Kıssa anlatma isteği'),true)+small('Peygamberlerin yanı sıra kimliği veya konumu tartışılan kişiler ve topluluklar da ayrı başlıklarda incelenir.')+keys(byPerson).map(i=>ln('k/'+i,D.ad[i],byPerson[i].length+' bölüm')).join('');break;
+ case 'kissa':out=title('439 bölüm · 31 başlık','Kıssalar')+dersLink(4)+ln('siyer','Hz. Muhammed · Siyer','56 olay')+detail('Kıssa ve siyer örnekleri',ln('s/017-059-059-salih','Sâlih · Safâ talebi')+ln('s/011-025-049-nuh','Nûh · Dışlama talebi')+ln('s/005-041-043-musa','Mûsâ · Mâide’de iki dava')+ln('s/012-003-111-yusuf','Yûsuf · Kıssa anlatma isteği'),true)+small('Peygamberlerin yanı sıra kimliği veya konumu tartışılan kişiler ve topluluklar da ayrı başlıklarda incelenir.')+keys(byPerson).map(i=>ln('k/'+i,D.ad[i],byPerson[i].length+' bölüm')).join('');break;
  case 'k':out=kisi(code);break;
  case 's':out=donem(code);break;
  case 'p':out=pasaj(code);break;
- case 'siyer':out=title('Hz. Muhammed · 56 olay','Siyer')+small('Tarih aralıkları olaylara aittir. Her olayın bir ayetle bağlantısı kurulmuş olmayabilir.')+keys(D.olay).sort((a,b)=>D.olay[a].en_erken-D.olay[b].en_erken).map(olayLink).join('')+detail('Siyer taramasındaki 403 dosya',keys(D.siyer).sort().map(i=>ln('f/'+i,i,D.siyer[i][0].ne)).join(''));break;
+ case 'siyer':out=title('Hz. Muhammed · 56 olay','Siyer')+detail('Konumu işaretlenmeyen olaylar · '+keys(D.olay).filter(i=>!byEvent[i]).length,keys(D.olay).filter(i=>!byEvent[i]).map(i=>olayLink(i)+small(D.konum[i])).join(''))+small('Tarih aralıkları olaylara aittir. Her olayın bir ayetle bağlantısı kurulmuş olmayabilir.')+keys(D.olay).sort((a,b)=>D.olay[a].en_erken-D.olay[b].en_erken).map(olayLink).join('')+detail('Siyer taramasındaki 403 dosya',keys(D.siyer).sort().map(i=>ln('f/'+i,i,D.siyer[i][0].ne)).join(''));break;
  case 'f':onMap(keys(Y).filter(i=>Y[i].fis?.includes(code)));out=title('Kısmi okumalar',code)+locations(selected)+fis(code)+aylinks(keys(D.ayet).filter(k=>D.ayet[k].tarama.some(x=>x.olay===code)));break;
  case 'o':out=olay(code);break;
  case 'a':out=ayet(code);break;
  case 'ayet':{
   let s=V.adi[code]?code:'1',n=V.adi[s].ayet;
-  out=title('114 sûre · 6.236 ayet','Ayetler')+'<div class="top"><select id="sure" aria-label="Sûre">'+sec(V.adi,(i,r)=>opt(i,i+' · '+r.tr))+'</select><input id="no" type="number" aria-label="Ayet" min="1" max="'+n+'" placeholder="Ayet"><button id="git">Git</button></div>'+rule+
-  Array.from({length:n},(_,j)=>{let k=s+':'+(j+1);return chip('a/'+k,j+1,!!D.ayet[k].notlar.length)}).join('')+small('Koyu düğmelerde araştırma notu var.');break}
+  out=title('114 sûre · 6.236 ayet','Ayetler')+(s==='12'?dersLink(1):'')+'<div class="top"><select id="sure" aria-label="Sûre">'+sec(V.adi,(i,r)=>opt(i,i+' · '+r.tr))+'</select><input id="no" type="number" aria-label="Ayet" min="1" max="'+n+'" placeholder="Ayet"><button id="git">Git</button></div>'+rule+
+  Array.from({length:n},(_,j)=>{let k=s+':'+(j+1);return chip('a/'+k,j+1,!!D.ayet[k].notlar.length)}).join('')+small('Koyu düğmelerde araştırma notu var.')+detail('Türkçe not bulunan ayetler · '+notlu.length,notlu.map(k=>ln('a/'+k,ref(k),D.ayet[k].notlar.map(t=>t.konu).join(' · '))).join(''));break}
  case 'kok':{let q=decodeURIComponent(code);out=title('Vahiy · Kelime kökü',q)+small('Aynı kök farklı anlamlar taşıyabilir.')+aylinks(byRoot[q]);break}
  case 'y':out=yer(code);break;
  case 'rota':out=rota(code);break;
  case 'bolge':region=code;out=title('Yer dizini',names[code])+(code!=='hicaz'?chip('y/'+code,'Hicaz haritasına dön'):'')+placeList(code);break;
- case 'bilgi':out=title('3.5 · Araştırma kopyası','Harita nasıl okunur?')+
+ case 'bilgi':out=title('3.6 · Araştırma kopyası','Harita nasıl okunur?')+
  p('Bu görünümde kıssanın geçtiği yer, siyer olayının konumu ve ayetin iniş dönemi ayrı değerlendirilir. Kaynak işaretleri tarihî yapıların bugünkü kesin yerini göstermez. Her pasajın bir yeri yoktur.')+
  p('Dolu mavi işaretler ölçülmüş veya kaynakta yer alan konumları, içi boş işaretler yaklaşık veya temsilî konumları gösterir. Karttaki etiket ayrıntıyı verir. Mahalle sınırları yaklaşık, bütün güzergâhlar modeldir.')+
+ p('Arapça metinde harekesiz, Türkçe notlarda konu veya ifadeyle arama yapılabilir. Yûsuf dersine Kıssalar sekmesinden ulaşılır.')+
  p('Haritayı sürükleyin, iki parmakla veya + ve − ile yakınlaşın. Yerler düğmesi o ölçekteki bütün kayıtları açar. Arama, kişi ve olay adları ile sûre ve ayet numaralarını kabul eder.')+
- '<h2>Kaynaklar</h2>'+ext('https://github.com/biraristo/peygamber-atlasi','Peygamber Atlası')+p('Ana veri, kıssa, güven notları, olaylar ve siyer fişleri. Arapça metin, projenin simple.json kaydından.')+
+ '<h2>Kaynaklar</h2>'+ext('https://github.com/biraristo/peygamber-atlasi','Peygamber Atlası')+p('Yûsuf dersindeki sahneler ve sorular bu çalışma için hazırlandı. Gökyüzü çizimi temsilîdir. Ayet bağlantıları metin içi karşılaştırma önerisidir.')+
+ ext('https://islamansiklopedisi.org.tr/etiyopya','TDV · Etiyopya')+p('Habeşistan hicreti ve Şuayba limanı.')+
+ p('Ana veri, kıssa, güven notları, olaylar ve siyer fişleri. Arapça metin, projenin simple.json kaydından.')+
  ext('https://github.com/biraristo/Mekke/tree/0ed489d8f600e87cc8503f75f8fdb071d0215243','Mekke 600+')+
  p('Arazi, yer tarifleri, kabile bölgeleri ve yollar. EZ · Ezrakî, Ahbâru Mekke. ID · İbnü’d-Diyâ, Târîh Mekke. TDV · İslâm Ansiklopedisi. Yer kayıtlarında özgün kaynak kısaltmaları korundu.')+
  small('Contains modified Copernicus DEM data. © DLR e.V. (2010–2014) and © Airbus Defence and Space GmbH (2014–2018) provided under COPERNICUS by the European Union and ESA. All rights reserved.')+
@@ -307,18 +314,26 @@ function render(){
  default:throw Error('Kayıt yok')
  }
  }catch(e){console.error(e);out=title('Atlas','Kayıt açılamadı')+chip('ana','Haritaya dön');region='hicaz';selected=[]}
+ const reading=page==='ders'&&!!D.ayet['12:'+Number(code)];
+ $('sahne').hidden=!reading;$('map').hidden=reading;
+ document.body.classList.toggle('ders',reading);
  article.innerHTML=out+'<div class="end">'+chip('bilgi','Yöntem ve kaynaklar')+chip('ana','Başlangıç')+'</div>';
  article.scrollTop=0;window.scrollTo(0,0);
+ if($('secDers')){
+  $('secDers').value=D.sahne.find(x=>Number(code)>=+x.bas&&Number(code)<=+x.son).bas;
+  $('secDers').onchange=e=>go('ders/'+e.target.value);
+  $('yazdir').onclick=()=>window.print();
+ }
  if($('sirala'))$('sirala').onchange=e=>$('pasajlar').innerHTML=pasajlar(code,e.target.value);
  if($('sure')){
   $('sure').value=code||1;$('sure').onchange=e=>go('ayet/'+e.target.value);
   const git=()=>{let k=$('sure').value+':'+Number($('no').value);if(D.ayet[k])go('a/'+k);else{$('no').required=true;$('no').reportValidity()}};
   $('git').onclick=git;$('no').onkeydown=e=>{if(e.key==='Enter')git()};
  }
- document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+(['k','p','s','kissa'].includes(page)?'kissa':['f','o','siyer'].includes(page)?'siyer':['a','ayet','kok'].includes(page)?'ayet':'ana')));
+ document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+(['k','p','s','kissa','ders'].includes(page)?'kissa':['f','o','siyer'].includes(page)?'siyer':['a','ayet','kok'].includes(page)?'ayet':'ana')));
  $('durum').textContent=page==='s'?'Siyer olaylarının yerleri':page==='ana'?'Kıssa ve siyer':route?'Model güzergâh':!selected.length?'Genel görünüm':selected.length+' yer seçili';
  document.title=article.querySelector('h1').textContent+' · Peygamber Atlası';
- fit();
+ if(!reading)resize();
 }
 function openSearch(m='all'){
  mode=m;$('dt').textContent=m==='all'?'Atlas içinde ara':m==='kabile'?'Temsilî mahalleler':names[region]+' · Yerler';
@@ -329,17 +344,19 @@ function list(){
  if(mode==='kabile'){$('sonuc').innerHTML=M.kabile.filter(x=>fold(x.ad).includes(q)).map(x=>detail(x.ad,p(x.bilgi)+small(x.kaynak))).join('');return}
  let result=search.filter(r=>(mode!=='yer'||Y[r[0].slice(2)]?.grup===region&&r[0].startsWith('y/'))&&r[3].includes(q));
  let ay=q.match(/^(\d+)[: /](\d+)$/);
- if(ay&&mode==='all'){let k=ay[1]+':'+ay[2];if(D.ayet[k])result.unshift(['a/'+k,ref(k),'Ayete git'])}
- $('sonuc').innerHTML=small(result.length+' sonuç')+result.slice(0,250).map(r=>ln(...r)).join('');
+ if(ay&&mode==='all'){let k=ay[1]+':'+ay[2];if(D.ayet[k])result=[['a/'+k,ref(k),'Ayete git'],...result.filter(r=>r[0]!=='a/'+k)]}
+ $('sonuc').innerHTML=small(result.length+' sonuç'+(result.length>250?' · İlk 250 gösteriliyor. Aramayı daraltın.':''))+result.slice(0,250).map(r=>ln(...r)).join('');
 }
 $('dlg').onclick=e=>{if(e.target.closest('a'))$('dlg').close()};
 $('q').oninput=list;$('q').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();e.stopPropagation();$('sonuc').querySelector('a')?.click()}};
 $('ara').onclick=()=>openSearch();$('yerler').onclick=()=>openSearch('yer');
 $('geri').onclick=()=>history.state?.atlas?history.back():go('ana');
+let notlu=[];
 async function boot(){
  let bytes=Uint8Array.from(atob($('data').textContent),c=>c.charCodeAt(0));
  D=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
  M=D.m;Y=M.yer;V=D.v;
+ notlu=keys(D.ayet).filter(k=>D.ayet[k].notlar.length);
  const push=(i,t,s)=>search.push([i,t,s,fold(t+' '+s)]);
  for(let [i,r] of pairs(Y)){
   for(let k of r.ay||[])(byPlace[k]??=[]).push(i);
@@ -347,6 +364,7 @@ async function boot(){
   push('y/'+i,r.ad,names[r.grup]+' · Yer');
  }
  for(let [i,p] of pairs(D.ps))(byPerson[p.peygamber]??=[]).push(i);
+ push('ders/4','Yûsuf · Rüyadan kavuşmaya','Ders görünümü · 111 ayet');
  push('siyer','Hz. Muhammed','Siyer · 56 olay');
  for(let i in byPerson)push('k/'+i,D.ad[i],'Kıssa dizini');
  for(let [i,r] of pairs(D.olay))push('o/'+i,r.ad,'Siyer · '+date(r));
@@ -354,7 +372,9 @@ async function boot(){
  for(let [i,r] of pairs(D.siyer))push('f/'+i,i,r[0].ne);
  for(let [k,r] of pairs(V.ayet)){
   for(let x of r.r)(byRoot[x]??=[]).push(k);
-  push('a/'+k,ref(k),'Ayet · '+k+' '+D.ayet[k].notlar.map(x=>x.konu).join(' '));
+  let card=D.ayet[k];
+  push('a/'+k,ref(k),'Ayet · '+k+' '+card.notlar.map(x=>x.konu).join(' '));
+  search.at(-1)[3]+=' '+fold(card.metin+' '+card.notlar.map(t=>t.inceleme).join(' '));
  }
  $('bolge').innerHTML=sec(names,(k,t)=>opt(k,k==='hicaz'?'Hicaz':t));$('yol').innerHTML=opt('','Güzergâhlar')+sec(M.yol,(i,r)=>opt(i,r.ad));
  window.onhashchange=()=>{history.replaceState({atlas:true},'');render()};window.onresize=resize;

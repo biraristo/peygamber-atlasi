@@ -42,9 +42,9 @@ def benzersiz(rows,k):
     return d
 
 
-def yaz(p, rows):
+def yaz(p, rows, alanlar=None):
     with p.open('w',encoding='utf-8-sig',newline='') as f:
-        w = csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator='\n')
+        w = csv.DictWriter(f,fieldnames=alanlar or list(rows[0]),lineterminator='\n')
         w.writeheader()
         for r in rows:
             w.writerow({k:("'"+v if isinstance(v,str) and v.startswith(('=','+','-','@')) else v)

@@ -42,8 +42,8 @@ class Harita(unittest.TestCase):
         self.assertEqual(len(self.d['olay']),56)
         for p in self.d['ps'].values():
             self.assertIn(p['birim_id'],self.d['tarih'])
-        self.assertEqual(len({k for r in self.y.values() for k in r.get('ay',[])}),361)
-        self.assertEqual(len({k for r in self.y.values() for k in r.get('olay',[])}),42)
+        self.assertEqual(len({k for r in self.y.values() for k in r.get('ay',[])}),371)
+        self.assertEqual(len({k for r in self.y.values() for k in r.get('olay',[])}),48)
         self.assertIn('17:59',self.y['mekke.safa']['ay'])
         self.assertIn('17:59',self.y['hicr']['ay'])
         self.assertEqual(self.d['b']['BG-salih-0019']['guven'],'orta')
@@ -65,3 +65,39 @@ class Harita(unittest.TestCase):
         for a in self.v['ayet'].values():
             self.assertTrue(all(str(i) in self.v['kitap'] for i,_,_ in a['tarih']))
         self.assertEqual(sum(sum(x['say'].values()) for x in self.v['ayet'].values()),6195664)
+
+    def test_yusuf(self):
+        rows=self.d['sahne']
+        self.assertEqual(len(rows),12)
+        self.assertEqual([i for r in rows for i in range(int(r['bas']),int(r['son'])+1)],list(range(1,112)))
+        notes=[]
+        for i in range(1,112):
+            k='12:'+str(i)
+            t=[r for r in self.d['ayet'][k]['notlar'] if r['tur']=='yakın okuma']
+            self.assertEqual(len(t),1)
+            notes.append(t[0]['inceleme'])
+            self.assertTrue(self.d['birlikte'][k])
+            self.assertTrue(all(kk.startswith('12:') for kk in self.d['birlikte'][k]))
+        self.assertEqual(len(set(notes)),111)
+        self.assertIn('12:93',self.d['birlikte']['12:18'])
+
+    def test_dokum(self):
+        from denetle import tablolar
+        r=tablolar(self.d)
+        self.assertEqual([len(x) for x in r.values()],[6236,439,56])
+        self.assertGreaterEqual(sum(bool(a['notlar']) for a in r['Ayetler']),193)
+        self.assertEqual(sum(p['ikinci_tur']=='bekliyor' for p in r['Pasajlar']),439-len(self.d['ikinci']))
+        self.assertEqual(sum(p['iddia'] for p in r['Pasajlar']),1204)
+        self.assertEqual(sum(not o['konum'] for o in r['Olaylar']),8)
+        self.assertTrue(all(o['konum'] or o['aciklama'] for o in r['Olaylar']))
+        self.assertEqual(self.d['grup']['BG-salih-0026'],2)
+        self.assertEqual(self.d['grup']['BG-suleyman-0002'],2)
+        self.assertNotIn('O-kissa-istegi',self.y['mekke']['olay'])
+        self.assertEqual(self.y['suayba']['olay'],['O-habes-1'])
+
+    def test_editor(self):
+        d=self.d['nispet']
+        self.assertEqual(sum(map(len,d.values())),30)
+        self.assertEqual(d['20:32'][0]['kontrol'],'dipnot')
+        self.assertEqual(d['71:23'][0]['kontrol'],'derleme')
+        self.assertEqual({r['kontrol'] for r in d['2:102']},{'metin','soru'})

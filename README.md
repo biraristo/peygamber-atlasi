@@ -4,6 +4,12 @@ Kur'an'daki peygamber kıssalarını iniş sırasına göre inceleyen bir araşt
 
 Depo gizli tutulmalıdır, çünkü kayıtlarda telifli eserlerden alıntılar var.
 
+## 3.6 · Yûsuf dersleri ve siyer haritası
+
+Haritayı `python3 harita/derle.py` ile üretin. `harita/index.html` dosyasında Kıssalar sekmesinden Yûsuf dersini açın. 111 ayetin okuma notları 12 sahnede incelenebilir. [3.6 kullanım ve devir notu](devam/atlas-36.md) · [Kaynak denetimi](devam/kaynak-07.md)
+
+[Siyer taraması](kaynak-taramasi/siyer/OKU.md), [256 yeni olay](kaynak-taramasi/siyer/yeni-olaylar/OKU.md), [iniş sebebi notları](kaynak-taramasi/ayet-inis/OKU.md) ve [olay kaynakları](kaynak-taramasi/olaylar/OKU.md) ayrı dizinlerdir. Haritadaki 56 çekirdek olayla aynı kapsamda sayılmazlar.
+
 ## 3.5 kıssa ve siyer haritası
 
 `python3 harita/derle.py` ile tarayıcıda açılabilir harita/index.html üretilir. [Kullanım ve kaynaklar](devam/harita-35.md) · [Mekân ve ayet bağlantıları](harita/baglar.txt)

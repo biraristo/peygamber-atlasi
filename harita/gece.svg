@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 280" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0f223e"/><stop offset=".72" stop-color="#305376"/><stop offset="1" stop-color="#bb9373"/></linearGradient>
+<linearGradient id="hill"><stop stop-color="#0c203c"/><stop offset=".78" stop-color="#203d58"/><stop offset="1" stop-color="#24445d"/></linearGradient>
+<path id="star" d="M0 -9L1.6 -2 7 0 1.6 1.7 0 9-1.6 2-7 0-1.6-2Z"/>
+<path id="palm" d="M0 0Q-4-20 2-40Q-11-41-16-30Q-14-42 0-43Q-8-47-17-45Q-6-52 1-45Q-2-51-10-55Q2-54 4-45Q9-55 18-53Q10-51 6-44Q17-50 24-41Q14-45 7-42Q18-40 17-29Q12-38 5-40Q0-20 3 0Z"/>
+</defs>
+<path fill="url(#sky)" d="M0 0H820V280H0Z"/>
+<g stroke="#f4d68e" fill="none" opacity=".34">
+<circle cx="598" cy="199" r="168" stroke-dasharray="2 6"/><circle cx="598" cy="199" r="158"/><circle cx="598" cy="199" r="133" stroke-dasharray="1 4"/>
+<path d="M399 190Q557 4 800 164M433 153Q626 21 759 186" opacity=".6"/>
+</g>
+<g fill="#ffdda2"><use href="#star" x="416" y="124"/><use href="#star" x="461" y="84"/><use href="#star" x="507" y="110"/><use href="#star" x="537" y="60"/><use href="#star" x="567" y="144"/><use href="#star" x="634" y="56"/><use href="#star" x="652" y="119"/><use href="#star" x="703" y="88"/><use href="#star" x="744" y="140"/><use href="#star" x="688" y="160"/><use href="#star" x="486" y="157"/>
+<circle cx="596" cy="103" r="19"/><circle fill="none" stroke="#ffdc98" cx="596" cy="103" r="26" stroke-width="5" stroke-dasharray="1 4.1"/>
+<path d="M731 41a21 21 0 1 0 19 33 23 23 0 0 1-19-33"/>
+</g>
+<path fill="#907567" d="M0 229L192 200 320 217 418 174 466 184 488 178 549 202 656 171 722 195 820 142V280H0Z"/>
+<path fill="#c29968" d="M0 212Q195 178 409 207T700 201T820 198V280H0Z"/>
+<path fill="#715e55" d="M0 244Q211 159 408 231Q536 263 710 198L820 170V280H0Z"/>
+<path fill="url(#hill)" d="M0 185Q130 224 291 213T599 228T820 196V280H0Z"/>
+<g fill="#182e43"><use href="#palm" transform="translate(655 229) scale(1.5)"/><use href="#palm" transform="translate(649 231) scale(-.88 1) rotate(-14)"/><use href="#palm" transform="translate(710 227) scale(.68)"/></g>
+<path d="M0 232Q252 195 446 248T820 216V280H0" fill="#102640"/>
+</svg>
