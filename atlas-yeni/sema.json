@@ -1,0 +1,104 @@
+{
+  "surum": "1.0",
+  "aciklama": "Peygamber Atlası sıfırdan kurulum veri şeması",
+  "enumlar": {
+    "onem": ["ana", "ara", "ayrinti"],
+    "guven": ["yuksek", "orta", "dusuk", "belirsiz", "reddedildi"],
+    "okuma_durumu": ["birincil_okundu", "ceviri_okundu", "ozet_okundu", "ikincil_aktarim"],
+    "klasik_tur": ["siyer", "tarih", "hadis", "tefsir", "esbab_nuzul", "tabakat", "sehir_tarihi", "delail"],
+    "eski_gelenek": [
+      "yahudi_tevrat",
+      "yahudi_talmud_midras",
+      "hristiyan_incil",
+      "hristiyan_suryani_apokrif",
+      "zerdust_avesta_pehlevi",
+      "guney_arabistan_yazit",
+      "antik_tarih_cografya",
+      "eski_yakin_dogu",
+      "diger"
+    ],
+    "muhatap": ["peygamber", "muminler", "inkarcilar", "ehl_i_kitap", "munafiklar", "genel", "belirsiz"],
+    "bag_turu": [
+      "dogrudan_nuzul",
+      "donem_ortami",
+      "sonraki_uygulama",
+      "kissa_ornegi",
+      "eski_paralel",
+      "tarihi_arka_plan",
+      "elestiri_ayrilik"
+    ]
+  },
+  "zorunlu_alanlar": {
+    "donemler": ["id", "sira", "ad", "tarih_araligi", "ozet"],
+    "olaylar": [
+      "id",
+      "donem_id",
+      "ad",
+      "onem",
+      "tek_cumle",
+      "tarih",
+      "tarih_guven",
+      "yer",
+      "anlatim",
+      "kisiler",
+      "kaynak_ayriliklari"
+    ],
+    "kissalar": [
+      "id",
+      "peygamber_veya_konu",
+      "sure",
+      "ayet_bas",
+      "ayet_son",
+      "donem_id",
+      "muhataplar",
+      "mesaj",
+      "anlatim",
+      "baglam_guven"
+    ],
+    "klasik_kaynaklar": [
+      "id",
+      "tur",
+      "yazar",
+      "eser",
+      "vefat_h",
+      "yer",
+      "ozet",
+      "okuma_durumu",
+      "erisim_yolu"
+    ],
+    "eski_kaynaklar": [
+      "id",
+      "gelenek",
+      "eser",
+      "donem_tahmini",
+      "yer",
+      "eski_metin_ozeti",
+      "kuran_karsiligi",
+      "ortak_yonler",
+      "farkli_yonler",
+      "okuma_durumu",
+      "erisim_yolu"
+    ],
+    "akademik": [
+      "id",
+      "yazar",
+      "yil",
+      "baslik",
+      "yayin",
+      "dil",
+      "bulgu",
+      "okuma_durumu",
+      "erisim_yolu"
+    ],
+    "baglar": [
+      "id",
+      "kaynak_tip",
+      "kaynak_id",
+      "hedef_tip",
+      "hedef_id",
+      "bag_turu",
+      "guven",
+      "gerekce"
+    ]
+  }
+}

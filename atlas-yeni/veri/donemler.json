@@ -1,0 +1,58 @@
+[
+  {
+    "id": "D0-eski-arka-plan",
+    "sira": 0,
+    "ad": "571 Öncesi: Eski Toplumlar, Arabistan ve Kureyş'in Kuruluşu",
+    "tarih_araligi": "571 öncesi",
+    "ozet": "Kur'an'da anılan eski topluluklar, geç antik çağ Arabistan'ındaki dinî-siyasi ortam (Necran, Yemen, Habeş-Sâsânî rekabeti), Kureyş'in Mekke'de toplanması ve Fil Olayı."
+  },
+  {
+    "id": "D1-mekke-oncesi",
+    "sira": 1,
+    "ad": "Doğumdan İlk Vahye (Mekke Öncesi)",
+    "tarih_araligi": "569/571–610",
+    "ozet": "Hz. Muhammed'in doğumu, yetim kalması, çocukluğu, gençliği, ticareti, Hz. Hatice ile evliliği, Kâbe hakemliği ve Hira'da inzivaya çekilmesi."
+  },
+  {
+    "id": "D2-erken-mekke",
+    "sira": 2,
+    "ad": "İlk Vahiy ve Gizli Davet (Erken Mekke)",
+    "tarih_araligi": "610–613",
+    "ozet": "İlk vahyin gelmesi, fetret, ilk Müslümanlar, gizli tebliğ ve peygamberlik yükünü doğrudan ele alan ilk uyarı ve kıssa atıfları (Hz. Yûnus, Âd, Semûd, Firavun)."
+  },
+  {
+    "id": "D3-orta-mekke",
+    "sira": 3,
+    "ad": "Açık Davet, Baskı ve Habeşistan (Orta Mekke)",
+    "tarih_araligi": "613–619",
+    "ozet": "Açık davet, Kureyş önderlerinin alay ve işkencesi, Habeşistan hicretleri, boykot ve genişleyen peygamber kıssaları (Mûsâ, Nûh, Âdem, İbrâhim, Lût, Hûd, Sâlih, Şuayb, Meryem)."
+  },
+  {
+    "id": "D4-gec-mekke",
+    "sira": 4,
+    "ad": "Hüzün Yılı, Tâif, İsrâ ve Akabe (Geç Mekke)",
+    "tarih_araligi": "619–622",
+    "ozet": "Ebû Tâlib ve Hz. Hatice'nin vefatı, Tâif yolculuğu, İsrâ-Mi'râc, kabilelere arz, Akabe biatları ve uzun kıssa sureleri (Yûsuf, Kehf/Zülkarneyn, Kasas, Hûd, A'râf)."
+  },
+  {
+    "id": "D5-medine-kurulus",
+    "sira": 5,
+    "ad": "Medine'de Kuruluş ve Büyük Çatışmalar",
+    "tarih_araligi": "622–627",
+    "ozet": "Hicret, Medine Vesikası, kıblenin değişmesi, Bedir, Uhud, Hendek, Yahudi kabileleriyle ilişkiler ve Ehl-i Kitap tartışmalarında kıssaların yeni işlevi (Dâvûd-Câlût, Mûsâ-İsrailoğulları)."
+  },
+  {
+    "id": "D6-medine-olgunluk",
+    "sira": 6,
+    "ad": "Hudeybiye'den Fetih, Veda Haccı ve Vefata",
+    "tarih_araligi": "627–632",
+    "ozet": "Hudeybiye barışı, Hayber, hükümdarlara mektuplar, Mekke'nin fethi, Huneyn, Tebük, Necran heyeti, Veda Haccı ve Hz. Muhammed'in vefatı."
+  },
+  {
+    "id": "D7-donemsiz",
+    "sira": 7,
+    "ad": "Tek Bir Döneme Bağlanamayan veya Bağımsız Anlatılar",
+    "tarih_araligi": "belirsiz / bağımsız",
+    "ozet": "Kaynakların belirli bir yıl veya olaya kesin olarak bağlayamadığı olaylar ile Peygamber'in hayatındaki tek bir olaya doğrudan bağlanmadan anlatılan kıssa ve arka plan kayıtları."
+  }
+]
