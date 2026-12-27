@@ -27,7 +27,7 @@ Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kur
 | **009** | `putlarmekke` | Putların Mekke'ye getirilmesi | Doğumundan yüzyıllar önce | **sıradaki (Gemini)** | — | — | — |
 | **010** | `curhum` | Cürhüm'ün Mekke'den çıkarılması | Doğumundan yüzyıllar önce | sırada (Gemini) | — | — | — |
 | **011** | `mutayyebin` | Kureyş'in ikiye ayrılması | Doğumundan birkaç kuşak önce | sırada (Gemini) | — | — | — |
-| **012** | `O-abdullah-amine-evlilik` | Abdullah ile Âmine’nin evliliği | Doğumdan önce, yıl belirsiz | çalışılıyor (ChatGPT) | [I–III yazıldı](dosyalar/012-O-abdullah-amine-evlilik.md), 13 fiş işlendi, sırada IV–XII | yazardan bağımsız denetim gerekli | bekliyor |
+| **012** | `O-abdullah-amine-evlilik` | Abdullah ile Âmine’nin evliliği | Doğumdan önce, yıl belirsiz | çalışılıyor (ChatGPT) | [I–XII yazıldı](dosyalar/012-O-abdullah-amine-evlilik.md), 13 fiş işlendi, sırada önizleme ve test | yazardan bağımsız denetim gerekli | bekliyor |
 
 012 için evlilik kaydı açıldı. Vefat için eski `O-569-abdullah-amine-vefat` kimliği korundu. `anababa`, `babaolum` ve `dogum` kendi ana kayıtlarına bağlı.
 
@@ -51,7 +51,7 @@ Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kur
 - Dönemler: 8 (`veri/donemler.json`)
 - Sureler: 114 (`veri/sureler.json` + 60 sıralamalı `birlesik/sure_matrisi.json`)
 - Ana Olaylar: **67** (`veri/olaylar.jsonl`, bunun **40'ı 610 öncesi**) + 56 sistem mikro olayı + 668 site olayı (`birlesik/olay_agaci.json`)
-- Derin Olay Dosyaları: **6** (1 düzeltmede, 5 denetim bekliyor)
+- Derin Olay Dosyaları: **7** (1 düzeltmede, 5 denetim bekliyor, 1 önizleme aşamasında)
 - Derin Olay Tanıkları: **98** (`veri/taniklar.jsonl` → SQLite `olay_taniklari` + FTS5)
 - Kıssalar / Vahiy pasajları: **36** (`veri/kissalar.jsonl`) + 439 sistem pasajı
 - Klasik kaynaklar: **29** (`veri/klasik_kaynaklar.jsonl`) + 3.696 klasik tanık
