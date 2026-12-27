@@ -16,8 +16,10 @@ subprocess.run([sys.executable, K + 'sistem/araclar/arka_plan.py', 'site', G + '
 os.chdir(S + 'metin')
 sys.path[:0] = [S, S + 'sayfa']
 runpy.run_path(S + 'kur.py')
+runpy.run_path(S + 'kronoloji.py')
 runpy.run_path(S + 'ek.py')
 runpy.run_path(S + 'kayit.py')
+runpy.run_path(S + 'sayfa/sahne.py')
 runpy.run_path(S + 'sayfa/arayuz.py')
 for f in os.listdir(S + 'harita/kare'):
     shutil.copy(S + 'harita/kare/' + f, C + 'harita/' + f)
