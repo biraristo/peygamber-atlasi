@@ -1,7 +1,7 @@
 {
   "ozet": {
     "donem_sayisi": 8,
-    "ana_olay_sayisi": 64,
+    "ana_olay_sayisi": 66,
     "sistem_olay_sayisi": 56,
     "eslesen_sistem_olayi": 28,
     "bagimsiz_mikro_olay": 28,
@@ -289,26 +289,67 @@
           "eslesen_sistem_olaylari": []
         },
         {
-          "id": "O-520-550-abdulmuttalib-zemzem-adak",
+          "id": "O-500-530-abdulmuttalib-gelis",
           "donem_id": "D0-eski-arka-plan",
-          "ad": "Abdülmuttalib'in Mekke'ye Gelişi, Zemzem'in Yeniden Kazılması ve Abdullah'ın Adağı",
           "onem": "ana",
-          "tek_cumle": "Yesrib'de doğan Abdülmuttalib Mekke'ye getirilerek Hâşimoğulları lideri oldu, kayıp Zemzem kuyusunu yeniden kazdı ve oğlu Abdullah'ı yüz deve fidyesiyle adaktan kurtardı.",
-          "tarih": "MS ~520–565",
-          "tarih_guven": "orta",
-          "yer": "Yesrib → Mekke (Kâbe / Zemzem)",
+          "ad": "Abdülmuttalib'in Mekke'ye Getirilmesi",
+          "tek_cumle": "Yesrib'de annesinin ailesi yanında büyüyen Şeybe'yi amcası Muttalib Mekke'ye getirdi, adı Abdülmuttalib kaldı.",
+          "tarih": "6. yüzyılın ilk çeyreği (tahminî)",
+          "tarih_guven": "dusuk",
+          "yer": "Yesrib → Mekke",
+          "koordinat": [
+            24.467,
+            39.611
+          ],
+          "anlatim": "Hâşim'in Yesrib'li Selmâ bint Amr'dan doğan oğlu Şeybe (Abdülmuttalib), amcası Muttalib tarafından Mekke'ye getirildi. Muttalib'in ölümünden sonra hacılara su ve yemek verme görevini üstlendi. Bu kayıt iskelettir, ayrıntısı 006 numaralı dosyada yazılacaktır.",
+          "kisiler": [
+            "Abdülmuttalib (Şeybe)",
+            "Muttalib b. Abdümenâf",
+            "Selmâ bint Amr"
+          ],
+          "kaynak_ayriliklari": "006 numaralı dosyada incelenecek.",
+          "eslesen_sistem_olaylari": []
+        },
+        {
+          "id": "O-530-560-zemzem",
+          "donem_id": "D0-eski-arka-plan",
+          "onem": "ana",
+          "ad": "Zemzem'in Yeniden Bulunması",
+          "tek_cumle": "Abdülmuttalib, rüyasında yeri gösterilen ve uzun süredir kapalı duran Zemzem kuyusunu oğlu Hâris ile kazıp ortaya çıkardı.",
+          "tarih": "530–560 dolayları (kesin yıl bilinmiyor)",
+          "tarih_guven": "dusuk",
+          "yer": "Mekke, Kâbe'nin yanı",
+          "koordinat": [
+            21.4225,
+            39.8264
+          ],
+          "anlatim": "Abdülmuttalib'e rüyada Zemzem'i kazması söylendi, yeri kurban artığı, karga ve karınca yuvasıyla tarif edildi. O sırada tek çocuğu olan Hâris'le kazdı ve eski kuyunun taş örgüsüne ulaştı. Kureyş kuyunun ataları İsmâil'e ait olduğunu söyleyip ortaklık istedi, o kabul etmedi. Bir anlatımda dava, kâhine giderken çölde çıkan su üzerine kapandı. Bir başka anlatımda kuyudan altın ceylan, kılıç ve zırh çıktı, paylar ok çekilerek belirlendi. Kuyu hacılara su verme görevini Hâşimoğulları'nın elinde güçlendirdi.",
+          "kisiler": [
+            "Abdülmuttalib b. Hâşim",
+            "Hâris b. Abdülmuttalib"
+          ],
+          "kaynak_ayriliklari": "Vâkıdî kazıyı Abdülmuttalib'in kırk yaşına, Mes'ûdî Kubâd'ın dönemine, Zührî Fil olayından sonraya, Ya'kūbî Abdullah'ın evliliğinden on ya da on küsur yıl önceye koyar. Çıkan eşya ve payları da kaynaklara göre değişir. Çağdaş yazılı kanıt yoktur, Kur'an kazıyı anlatmaz.",
+          "eslesen_sistem_olaylari": []
+        },
+        {
+          "id": "O-560-570-abdullah-adak",
+          "donem_id": "D0-eski-arka-plan",
+          "onem": "ana",
+          "ad": "Abdullah'ın Kurban Edilmekten Kurtulması",
+          "tek_cumle": "Abdülmuttalib'in adağı için çekilen kura Abdullah'a çıktı, yerine yüz deve kesildi.",
+          "tarih": "560'lı yıllar (tahminî)",
+          "tarih_guven": "dusuk",
+          "yer": "Mekke (Kâbe)",
           "koordinat": [
             21.4225,
             39.8262
           ],
-          "anlatim": "Hâşim'in Yesrib'li Selmâ bint Amr'dan doğan oğlu Şeybe (Abdülmuttalib), amcası Muttalib tarafından Mekke'ye getirildi. Kureyş içinde yalnızlık çektiği yıllarda Zemzem kuyusunun yerini yeniden tespit edip kazması ona büyük saygınlık kazandırdı. İbn İshâk'ın aktardığı meşhur rivayete göre Abdülmuttalib on oğlu olursa birini Kâbe yanında kurban etmeyi adamış; kura en küçük oğlu Abdullah'a (Hz. Muhammed'in babası) çıkınca, Kureyş'in itirazıyla kura yüz deveye ulaşana dek tekrarlanarak Abdullah yüz deve fidyesiyle kurtarılmıştır.",
+          "anlatim": "Yaygın rivayete göre Abdülmuttalib on oğlu olursa birini Kâbe yanında kurban etmeyi adadı. Kura Abdullah'a çıkınca Kureyş itiraz etti, kura yüz deveye ulaşana dek tekrarlandı ve develer kesildi. Bu kayıt iskelettir, ayrıntısı 008 numaralı dosyada yazılacaktır.",
           "kisiler": [
-            "Abdülmuttalib (Şeybe)",
-            "Muttalib b. Abdümenâf",
-            "Abdullah b. Abdülmuttalib",
-            "Hâris b. Abdülmuttalib"
+            "Abdülmuttalib b. Hâşim",
+            "Abdullah b. Abdülmuttalib"
           ],
-          "kaynak_ayriliklari": "Yüz deve fidyesi anlatısı klasik İslâm hukukunda diyet miktarının kökeni ve 'iki kurbanlığın oğlu' (İsmâil ve Abdullah) vurgusuyla anılır; modern araştırmacılar anlatının Hz. İbrâhim–İsmâil kurban tipolojisiyle paralelliğine dikkat çeker.",
+          "kaynak_ayriliklari": "Yüz deve fidyesi klasik İslâm hukukunda diyet miktarının kökeni ve 'iki kurbanlığın oğlu' (İsmâil ve Abdullah) vurgusuyla anılır; modern araştırmacılar anlatının Hz. İbrâhim–İsmâil kurban tipolojisiyle paralelliğine dikkat çeker.",
           "eslesen_sistem_olaylari": []
         },
         {
