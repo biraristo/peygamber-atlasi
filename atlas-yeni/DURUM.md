@@ -27,7 +27,7 @@ Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kur
 | **009** | `putlarmekke` | Putların Mekke'ye getirilmesi | Doğumundan yüzyıllar önce | **sıradaki (Gemini)** | — | — | — |
 | **010** | `curhum` | Cürhüm'ün Mekke'den çıkarılması | Doğumundan yüzyıllar önce | sırada (Gemini) | — | — | — |
 | **011** | `mutayyebin` | Kureyş'in ikiye ayrılması | Doğumundan birkaç kuşak önce | sırada (Gemini) | — | — | — |
-| **012** | `O-abdullah-amine-evlilik` | Abdullah ile Âmine’nin evliliği | Doğumdan önce, yıl belirsiz | çalışılıyor (ChatGPT) | Paket 06, kaynak karşılaştırması | yazardan bağımsız denetim gerekli | bekliyor |
+| **012** | `O-abdullah-amine-evlilik` | Abdullah ile Âmine’nin evliliği | Doğumdan önce, yıl belirsiz | çalışılıyor (ChatGPT) | [I–III yazıldı](dosyalar/012-O-abdullah-amine-evlilik.md), sırada IV–XII ve kayıtlar | yazardan bağımsız denetim gerekli | bekliyor |
 
 006-008 tek kayıttan üçe ayrıldı: `O-500-530-abdulmuttalib-gelis`, `O-530-560-zemzem`, `O-560-570-abdullah-adak`. 006 ve 008 kayıtları iskelettir. 009 ile 010 hâlâ tek kayıttadır (`O-200-400-curhum-amr-putlar`), onu Gemini ayırır.
 
