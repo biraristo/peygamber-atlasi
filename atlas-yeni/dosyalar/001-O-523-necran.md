@@ -1,6 +1,6 @@
 # Olay #001 — Necran Katliamı ve Ashâb-ı Uhdûd Vakası (`O-523-necran`)
 
-> **Dosya Durumu:** 12 Modüllü Altın Standart Tam Monografi (Sürüm 2.1 — `SABLON.md` v2.0 Uyumlu) · **Hazırlayan:** Gemini · **Denetim:** ChatGPT bekleniyor (Gemini ön kontrolü yapıldı) · **Arayüz:** Claude ([`atlas-yeni/onizleme/olay-001-necran.html`](../onizleme/olay-001-necran.html))  
+> **Dosya Durumu:** 12 Modüllü Altın Standart Tam Monografi (Sürüm 2.1 — `SABLON.md` v2.0 Uyumlu) · **Hazırlayan:** Gemini · **Denetim:** **Düzeltme için Gemini’ye döndü** (bk. §12.3, yayına kapalı) · **Arayüz:** Claude ([`atlas-yeni/onizleme/olay-001-necran.html`](../onizleme/olay-001-necran.html))  
 > **Bağlı Kimlik:** `O-523-necran` (`atlas-yeni/veri/olaylar.jsonl`) · **Yapılandırılmış Tanıklar:** `T-523-necran-01` .. `T-523-necran-15` (`atlas-yeni/veri/taniklar.jsonl`)
 
 ---
@@ -141,11 +141,11 @@ Katliamın haberi birkaç ay içinde Hîre'ye, Suriye'ye ve Konstantinopolis'e u
 |---|---|
 | **Ayet Sayısı** | **22 ayet** |
 | **Gözlem Sayısı** | **52** (60 sıralama havuzunda) |
-| **Mekkî / Medenî Uzlaşması** | **%100 Mekkî** (25 Mekkî oy · 0 Medenî oy · `donem_uyusmazligi: false`) |
+| **Mekkî / Medenî dağılımı** | 4 Mekkî kaynak ailesi, 0 Medenî (`mekki_soy`, `medeni_soy`). Aynı aile içindeki listeler birlikte sayılır. Bu veri tek başına nüzul yılını göstermez. |
 | **Mısır Resmî Nüzul Sırası** | **27.** |
 | **Medyan Sıra** | **26.5** |
 | **En Erken – En Geç Sıra** | **1. – 109.** (yayılım: 108) |
-| **Nöldeke Dönemi** | **Erken Mekkî** (`erken_mekki` / `D2-erken-mekke`, ~MS 614–615) |
+| **Nöldeke Dönemi** | **Erken Mekkî** (`erken_mekki` / `D2-erken-mekke`) |
 | **Bağlantı Derecesi** | `telmih / ihtilafli` (Kur'an özel yer ve kişi adı vermez; klasik çoğunluk ve modern akademi 523 Necran vakasıyla ilişkilendirir) |
 
 ### 5.3. Sefaria Modeli Ayet İçi Tefsir & Bağlam Notları
@@ -160,8 +160,8 @@ Katliamın haberi birkaç ay içinde Hîre'ye, Suriye'ye ve Konstantinopolis'e u
 ## Modül VI — Klasik Hadis, Siyer, Tarih ve Tefsir İhtilafları
 
 ### 6.1. Sahîh-i Müslim 3005 — Suheyb b. Sinân er-Rûmî Rivayeti (Arapça Kilit Pasajlar + Akış)
-- **Kaynak Künyesi:** *Sahîh-i Müslim*, Kitâbü'z-Zühd ve'r-Rekâik, Bâbü kıssati ashâbi'l-uhdûd ve's-sâhir ve'r-râhib ve'l-ğulâm (**Hadis No: 3005**, Bâb 17); ayrıca *Tirmizî*, Tefsîr 85/3340; *Ahmed b. Hanbel*, Müsned, VI, 16–17; *Nesâî*, es-Sünenü'l-Kübrâ.
-- **İsnad Zinciri ve Sıhhat:** **Suheyb b. Sinân er-Rûmî** (ö. 38/659) ← Abdurrahman b. Ebî Leylâ ← Sâbit el-Bünânî ← Hammâd b. Seleme ← Hedbe b. Hâlid. Hadis âlimlerinin ittifakıyla **sahih** ve Müslim'in en uzun merfû kıssa rivayetlerinden biridir.
+- **Kaynak** [Müslim 3005](https://sunnah.com/muslim:3005), Zühd, kitap içi no. 93. Aşağıdaki alıntılar bu metinden seçilmiştir.
+- **Rivayetin aktarımı** Müslim, Heddâb b. Hâlid’den, o Hammâd b. Seleme’den, o Sâbit’ten, o Abdurrahman b. Ebî Leylâ’dan, o da Suheyb’den nakleder. Hz. Peygamber’e nispet edilen anlatıda Necran adı geçmez.
 
 **Arapça Kilit Pasajlar (`Sahîh-i Müslim`, 3005):**
 1. **Başlangıç:**
@@ -176,19 +176,19 @@ Katliamın haberi birkaç ay içinde Hîre'ye, Suriye'ye ve Konstantinopolis'e u
 4. **Şehadet anı ve halkın toplu imanı:**
    > «بِاسْمِ اللَّهِ رَبِّ الْغُلَامِ» ... فَقَالَ النَّاسُ: «آمَنَّا بِرَبِّ الْغُلَامِ، آمَنَّا بِرَبِّ الْغُلَامِ، آمَنَّا بِرَبِّ الْغُلَامِ»  
    *(Gencin Rabbi Allah'ın adıyla! ... Bunun üzerine halk hep bir ağızdan: "Gencin Rabbine iman ettik!" dedi.)*
-5. **Ateş hendeğinin başında konuşan bebek:**
-   > «يَا أُمَّهْ اصْبِرِي فَإِنَّكِ عَلَى الْحَقِّ»  
+5. **Hendeğin başında konuşan çocuk**
+   > «يَا أُمَّهِ اصْبِرِي فَإِنَّكِ عَلَى الْحَقِّ»  
    *(Anneciğim sabret! Çünkü sen hak üzeresin.)*
 
 **Kıssanın Ayrıntılı Akışı:**
 1. **Sihirbaz, Rahip ve Genç (*Ğulâm*):** Yaşlanan kral sihirbazının yerine yetiştirilen zeki genç, yol üstünde bir rahiple tanışıp tevhidi öğrenir; hem sihirbaza hem rahibe uğrar.
 2. **Hak Yolun İmtihanı ve Şifa:** Halkın yolunu kesen dev hayvanı bir taş ve dua ile öldürür; Allah'ın izniyle doğuştan kör ve alacalıları iyileştirir. Kralın âmâ nedimi (*celîs*) iman edip gözleri açılınca kralın karşısında *"Benim de senin de Rabbimiz Allah'tır"* der.
 3. **İşkence ve İnfaz Girişimleri:** Kral önce rahibi ve nedimi başlarından testere ile ikiye biçtirir. Genci dağdan atma ve denizde boğma girişimleri gencin duasıyla boşa çıkar.
-4. **Halkın Gözü Önünde Şehadet ve Ateş Hendekleri (*Uhdûd*):** Genç, kralın bütün halkı toplayıp *"Gencin Rabbi Allah'ın adıyla"* diyerek kendi okunu atması hâlinde öleceğini söyler. Ok gencin şakağına saplanınca bütün halk iman eder; bunun üzerine kral yol başlarına ateş hendekleri kazdırıp dininden dönmeyenleri ateşe attırır; son sahnede kucağındaki bebek annesine sabır telkin eder.
+4. **Halkın Gözü Önünde Şehadet ve Ateş Hendekleri (*Uhdûd*):** Genç, kralın bütün halkı toplayıp *"Gencin Rabbi Allah'ın adıyla"* diyerek kendi okunu atması hâlinde öleceğini söyler. Ok gencin şakağına saplanınca bütün halk iman eder; bunun üzerine kral yol başlarına ateş hendekleri kazdırıp dininden dönmeyenleri ateşe attırır; son sahnede yanındaki çocuk annesine sabır telkin eder.
 - **Hadis–Tarih İlişkisi:** Suheyb rivayeti yer ve kral adı vermez; ancak *"rahip–genç–halkın toplu ihtidası–ateş hendekleri"* iskeleti, İbn İshâk'ın Necran'daki **Feymiyûn ve Abdullah b. Sâmir** anlatısıyla çarpıcı biçimde örtüşür.
 
 ### 6.2. Sahîh-i Buhârî — Habbâb b. Eret Rivayeti (Mekke İşkence Bağlamı)
-- *Sahîh-i Buhârî*, Menâkıbü'l-Ensâr 29 (**Hadis No: 3612**); İkrâh 1 (**Hadis No: 6943**): Mekke'de işkencelerin dayanılmaz olduğu bir günde **Habbâb b. Eret**, Kâbe'nin gölgesinde kaftanını yastık yapmış dinlenen Hz. Peygamber'e gelip *"Bizim için yardım dilemeyecek misin, dua etmeyecek misin?"* diye sorar. Peygamber doğrulup yüzü kızararak şöyle buyurur: *"Sizden öncekilerden bir adam için yerde çukur kazılır, içine konur, sonra başına testere getirilip ikiye biçilirdi; demir taraklarla etleri kemiklerinden ayrılırdı da yine dininden dönmezdi. Allah bu dini mutlaka tamamlayacaktır..."* Bu hadis, Müslim 3005'teki testere motifiyle aynı erken Mekke atmosferini paylaşır.
+- [Buhârî 3612](https://sunnah.com/bukhari:3612) (Menâkıb), [3852](https://sunnah.com/bukhari:3852) (Menâkıbü’l-Ensâr) ve [6943](https://sunnah.com/bukhari:6943) (İkrâh) Habbâb’ın aynı hatırasının farklı aktarımlarıdır. Kâbe yanında yardım talebine karşı önceki inananların işkence karşısındaki sebatı anılır. Testere motifi Müslim 3005 ile karşılaştırılabilir. Bu üç kayıt Necran için tanık sayılmaz.
 
 ### 6.3. Klasik Siyer ve Tarih Kaynakları
 - **İbn İshâk (ö. 151/768) / İbn Hişâm (ö. 218/833) — *es-Sîretü'n-Nebeviyye*:** Siyer kitabının girişindeki Yemen tarihi bölümünde **Yezîd b. Ziyâd ← Muhammed b. Ka'b el-Kurazî**, **Necranlı raviler** ve **Vehb b. Münebbih** (ö. 114/732) kanallarından üç perdeli geniş bir anlatı sunar: (1) Gezgin zâhid **Feymiyûn (Phemion)** ve Necranlı genç **Abdullah b. Sâmir** aracılığıyla Necran'ın Hristiyanlaşması; (2) Asıl adı **Zür'a / Yûsuf** olan **Zûnüvâs**'ın Necran seferi ve bir sabahta ~20.000 kişinin kılıç ve ateş hendekleriyle katledilmesi; (3) Katliamdan kurtulan **Devsu Zû Sa'lebân**'ın yanmış bir İncil ile Bizans İmparatoru'na (I. Justinus) sığınması, onun mektubuyla Habeş Necaşî'sinin (Kaleb) **Eryât** ve **Ebrehe** komutasındaki orduyu Yemen'e göndermesi ve Zûnüvâs'ın atını Kızıldeniz'e sürüp boğulması.
@@ -208,34 +208,17 @@ Klasik tefsir literatürü (Taberî *Câmiu'l-beyân*, Mukâtil b. Süleyman, Ku
 
 ---
 
-## Modül VII — 4 Bağımsız Aktarım ve İsnad Ağacı (Transmission Graph)
+## Modül VII — Aktarım ilişkileri ve kanıt sınırları
 
-Olay, birbirinden dil, coğrafya ve dinî gelenek bakımından tamamen bağımsız **4 ayrı aktarım koluyla** günümüze ulaşmıştır. Bu çoklu bağımsız teyit, olayı siyer-öncesi dönemin en sağlam tarihî çekirdeği hâline getirir:
+Dört başlık malzemeyi türüne göre gruplar. Necran kuşatması, şehirdeki infazlar ve Burûc’un hangi olaya değindiği üç ayrı sorudur. Her biri için aynı kaynaklar kullanılamaz.
 
-```
-                    [ 523 MS NECRAN VAKASI / TARİHÎ ÇEKİRDEK ]
-                                       │
-       ┌───────────────────┬───────────┴───────────┬────────────────────┐
-       ▼                   ▼                       ▼                    ▼
-  KOL 1: EPİGRAFİ    KOL 2: SÜRYANİ &        KOL 3: KUR'AN &      KOL 4: SİYER, TARİH
-  (523–525 MS)       BİZANS/YUNAN (521–550)  HADİS (7.–9. yy)     & TEFSİR (8.–14. yy)
-  ───────────────    ──────────────────────  ─────────────────    ─────────────────────
-  • Şarah'îl Yaqbul  • Suruçlu Yakub (<521)  • Burûc 85:1–11      • Necranlı raviler
-    (Sabîce: Ja1028,   Mektup 18 (Süry.)       (Mekke, ~614–615)  • Vehb b. Münebbih
-    Ry 507, Ry 508)  • Beyt Erşamlı Şem'ûn   • Hz. Peygamber        (ö. 114/732)
-  • Kral Kaleb         (Hîre, 524 MS; I &      └─ Suheyb er-Rûmî  • Muhammed b. Ka'b
-    (Ge'ez: RIE 191,   II. Mektup, Süry.)        (ö. 38/659)        ← Yezîd b. Ziyâd
-    RIE 195)         • Himyerliler Kitabı        └─ Abdurrahman   • Hişâm el-Kelbî
-    [Sıfır sözlü       (6. yy, Süry.)               b. Ebî Leylâ    (ö. 204/819)
-     mesafe]         • Martyrium of Arethas         └─ Sâbit el-        │
-                       (Selevkos 835, Yun.)            Bünânî           ▼
-                     • Prokopius (De Bellis)           └─ Hammâd   İbn İshâk (151/768)
-                                                          b. Seleme  ├─ İbn Hişâm (218)
-                                                          └─ Müslim  ├─ Taberî (310)
-                                                            (3005)   └─ İbn Kesîr (774)
-```
+- **Askerî evre.** Ja 1028, Ry 507 ve Ry 508 aynı harekâtın yazıtlarıdır. Yakın tarihli oluşları, sonraki infazları anlattıkları anlamına gelmez.
+- **Şehirde yaşananlar.** Şem’ûn’un ilk mektubundan ikinciye ve Yunanca Martyrium’un ilk bölümüne malzeme taşındığına dair değerlendirme için Nebes, dn. 85. Bu parçaları ayrı ayrı saymak mükerrer kanıt üretir.
+- **Dinî anlatı.** Burûc 85:4–10 ile Suheyb hadisinin Necran’a bağlanması ayrı bir yorum adımıdır. İsnad §6.1’de gösterildi.
+- **Yer adı veren rivayet.** İbn İshak’ın haberi İbn Hişâm üzerinden okunur. Sonraki yazarlardaki aynı haber, bağımsızlığı gösterilmeden tekrar sayılmaz.
 
-| Aktarım Kolu | Dil & Coğrafya | Olayla Zaman Mesafesi | Özgün Katkısı |
+
+| Kaynak grubu | Dil & Coğrafya | Olayla Zaman Mesafesi | Özgün Katkısı |
 |---|---|---|---|
 | **1. Çağdaş Taş Yazıtları** | Sabîce (Bi'r Himâ) & Ge'ez (Aksum/Marib) | **0–2 yıl** (523–525 MS) | Kesin takvim (Himyer 633), Kral Yûsuf'un resmî adı, Zafâr–el-Muhâ–Bâbü'l-Mendeb–Necran askerî kronolojisi ve Aksum zaferi. |
 | **2. Süryani & Yunan Metinleri** | Süryanice (Hîre/Suriye) & Yunanca (Bizans) | **0–30 yıl** (521–550 MS) | Kurbanların isimleri (el-Hâris/Arethas, Ruhm), emanın bozulması, Selevkos 835 tarihi ve Bizans–Aksum diplomasisi. |
@@ -249,7 +232,7 @@ Olay, birbirinden dil, coğrafya ve dinî gelenek bakımından tamamen bağıms�
 ### 8.1. `Ja 1028` (Bi'r Himâ — Sabîce / Musned, Temmuz 523 MS) ve Anahtar Transliterasyon Terimleri
 - **Konum ve Tarih:** Necran'ın ~100 km kuzeydoğusundaki Bi'r Himâ kaya yazıtı; **Himyer yılı 633, Zü'l-Mezra'ân ayı = Temmuz 523 MS**.
 - **Yazdıran:** Kral **Yûsuf Es'ar Yes'ar**'ın başkomutanı **Şarah'îl Yaqbul Zû Yaz'an**.
-- **Tarihî İçerik:** Zafâr'daki Habeş kilisesinin yakılmasını, el-Muhâ'da Aksum birliklerinin yenilgisini (**12.500–13.000 ölü**, **11.000 esir**, **290.000 deve/sığır/koyun ganimet**) ve **Necran kuşatmasını** belgeler.
+- **Kapsam** [Ja 1028, satır 3–7](https://www.habeshahistory.com/inscriptions/ja-1028) Zafâr’daki kiliseyi, Mendeb’i ve Necran önündeki askerî faaliyetleri anar. Sefer toplamları sonraki infazlardan ayrı tutulmalıdır.
 
 **`Ja 1028` (ve `Ry 507/508`) Sabîce Transliterasyon Anahtar Terimleri:**
 | Sabîce Transliterasyon | Anlamı | Tarihî / Epigrafik Önemi |
@@ -264,8 +247,8 @@ Olay, birbirinden dil, coğrafya ve dinî gelenek bakımından tamamen bağıms�
 | `rbhd` / `s²ʿbn Ys¹rʾl` | Yahudilerin Rabbi / İsrail halkı | Kral Yûsuf ve Yez'enî elitinin Yahudi kimliğine doğrudan epigrafik kanıt. |
 | `wrḫn ḏ-mḏrʾn ... 633` | 633 yılı Zü'l-Mezra'ân ayı | Temmuz 523 MS'ye sabitlenen kesin tarih formülü (`Ry 508`'de `ḏ-qyẓn` = Haziran 523). |
 
-### 8.2. `Ry 507`, `Ry 508` (Bi'r Himâ, 523 MS) ve `RIE 191`, `RIE 195` (Aksum / Marib, ~525 MS)
-- **`Ry 508` (Haziran 523 MS, *ḏ-qyẓn*) & `Ry 507` (Temmuz 523 MS, *ḏ-mḏrʾn*):** Aynı komutan Şarah'îl tarafından Himyer 633'te kazıtılmıştır; Bâbü'l-Mendeb'in zincirle kapatılmasını, Necran kuşatmasının lojistiğini ve Necran'dan ~500 rehine alınmasını kaydeder.
+### 8.2. Ry 508 (Kawkab), Ry 507 (Bi’r Himâ) ve Aksum yazıtları
+- [Nebes, s. 45–47, dn. 87](https://www.gw.uni-jena.de/phifakmedia/19325/54-the-martyrs-of-najran-and-the-end-of-the-himyar-in-a-neuwirth-et-al-ed-the-qurdan-in-context-leiden-2010-s-27-59.pdf?nonactive=1&suffix=pdf) Ry 508’i Haziran, Ry 507 ile Ja 1028’i Temmuz 523’e yerleştirir. İlk iki yazıtın asıl neşirleri ayrıca kontrol edilecek.
 - **`RIE 191` & `RIE 195` (Ge'ez, ~525 MS):** Aksum Kralı **Kaleb (Ella Asbeha)**'in 525'te Yemen'i fethedip Kral Yûsuf'u devirmesini ve yıkılan kiliseleri yeniden inşa ettirmesini belgeleyen zafer yazıtlarıdır.
 
 ### 8.3. Arkeoloji ve Müze Katalogu
@@ -298,7 +281,7 @@ Olay, birbirinden dil, coğrafya ve dinî gelenek bakımından tamamen bağıms�
 ### 9.2. Nicel Kıyas: Kaynaklara Göre Kurban / Kayıp Sayıları
 | Kaynak | Bildirilen Sayı | Kapsam ve Değerlendirme |
 |---|---|---|
-| **`Ja 1028` (523 MS, Himyer)** | **12.500–13.000 ölü** · 11.000 esir · 290.000 hayvan | Zafâr, el-Muhâ ve Necran dâhil **tüm seferin** toplamı (kraliyet zafer abartısı payı içerir). |
+| **Ja 1028, satır 5–6** | Sefer toplamları. İngilizce çeviride 12.000 ölü, 11.000 esir ve 290.000 hayvan. | Çevriyazıda ayrıca beş yüz ifadesi var. Sayı kritik neşirle çözümlenene kadar haritada ve grafikte kullanılmamalı. |
 | ***Martyrium of Arethas* (Yunanca)** | **~340+** (isimli elit şehitler) – **~4.252** (toplam) | Önce Necran ileri gelenlerinin, ardından kilisede yakılan genel halkın toplamı. |
 | **Beyt Erşamlı Şem'ûn (524 MS)** | **4.000'in üzerinde** | Kılıçtan geçirilenler ve kiliselerde yakılanlar dâhil çağdaş tahmin. |
 | **İbn İshâk / İbn Hişâm (8.–9. yy)** | **~20.000** | Sözlü aktarımda kırımın büyüklüğünü vurgulayan yuvarlak toplam. |
@@ -357,22 +340,38 @@ Bu yapı, üç ayrı kıssa katmanının peygamberî mesaj içindeki evrimini g�
 ### 12.1. `atlas-yeni/veri/taniklar.jsonl` Kayıt Dizini (`T-523-necran-01` .. `15`)
 | Tanık ID | Katman | Kaynak Adı | Yer / No | Okuma Durumu |
 |---|---|---|---|---|
-| `T-523-necran-01` | `kuran` | Kur'an-ı Kerim — Burûc Suresi | `85:1-11` | `birincil_okundu` |
-| `T-523-necran-02` | `hadis` | Sahîh-i Müslim — Kitâbü'z-Zühd ve'r-Rekâik | Hadis No: 3005 (Bâb 17) | `ceviri_okundu` |
-| `T-523-necran-03` | `siyer_tarih` | es-Sîretü'n-Nebeviyye (İbn İshâk / İbn Hişâm) | Feymiyûn, Abdullah b. Sâmir ve Zûnüvâs faslı | `ozet_okundu` |
+| `T-523-necran-01` | `kuran` | Kur'an-ı Kerim — Burûc Suresi | 85:1-11 | `birincil_okundu` |
+| `T-523-necran-02` | `hadis` | Sahîh-i Müslim — Kitâbü'z-Zühd ve'r-Rekâik | Müslim 3005, Kitâbü’z-Zühd, kitap içi no. 93 | `birincil_okundu` |
+| `T-523-necran-03` | `siyer_tarih` | es-Sîretü'n-Nebeviyye | Zû Nüvâs ve hendeklerin kazılması (ذو نواس وخد الأخدود), İbn Hişâm, bölüm 32 | `birincil_okundu` |
 | `T-523-necran-04` | `siyer_tarih` | Târîhu'r-Rusül ve'l-Mülûk (Taberî) | Târîh, I (Himyer melikleri ve Necran) | `ikincil_aktarim` |
 | `T-523-necran-05` | `tefsir` | Câmiu'l-beyân (Taberî) & Tefsîru İbn Kesîr | Burûc 85:1-10 tefsiri | `ceviri_okundu` |
-| `T-523-necran-06` | `epigrafi` | Bi'r Himâ Yazıtı — `Ja 1028` | Himyer 633, Zü'l-Mezra'ân (Temmuz 523 MS) | `ikincil_aktarim` |
-| `T-523-necran-07` | `epigrafi` | Bi'r Himâ Yazıtları — `Ry 507` ve `Ry 508` | Himyer 633, Zü'l-Kıyâz / Zü'l-Mezra'ân (523 MS) | `ikincil_aktarim` |
+| `T-523-necran-06` | `epigrafi` | Bi'r Himâ Yazıtı — Ja 1028 | Ja 1028 (Himyer yılı 633, Zü'l-Mezra'ân = Temmuz 523 MS) | `ceviri_okundu` |
+| `T-523-necran-07` | `epigrafi` | Ry 508 (Kawkab) ve Ry 507 (Bi’r Himâ) | Nebes 2010, s. 45–47, özellikle dn. 87 | `ikincil_aktarim` |
 | `T-523-necran-08` | `epigrafi` | Aksum Zafer Yazıtları — `RIE 191` ve `RIE 195` | Aksum / Marib (~525 MS) | `ikincil_aktarim` |
-| `T-523-necran-09` | `eski_metin` | Himyer Şehitleri Mektupları (Beyt Erşamlı Şem'ûn) | Hîre mektupları (524 MS; Guidi 1881 & Shahîd 1971) | `ozet_okundu` |
+| `T-523-necran-09` | `eski_metin` | Beyt Erşamlı Şem’ûn’un ilk mektubunun kısa rivayeti | W. Witakowski (çev.), Pseudo-Dionysius of Tel-Mahre, The Letter of Simeon of Beth Arsham, başlangıç ve dn. 270 | `ceviri_okundu` |
 | `T-523-necran-10` | `eski_metin` | Himyerlilere Mektup (Suruçlu Yakub) | Epistulae, Mektup 18 (ed. Olinder 1937) | `ikincil_aktarim` |
 | `T-523-necran-11` | `eski_metin` | Himyerliler Kitabı & Martyrium of Arethas | ed. Moberg 1924; Selevkos 835 = 523 MS | `ozet_okundu` |
 | `T-523-necran-12` | `eski_metin` | Eski Ahit — Daniel Kitabı (Tipolojik Paralel) | Daniel 3:1-30 | `ozet_okundu` |
-| `T-523-necran-13` | `akademi` | The Qurʾān in Context (Brill — N. Nebes) | 2010, s. 27-59 | `ozet_okundu` |
+| `T-523-necran-13` | `akademi` | The Qurʾān in Context (Brill) | The Martyrs of Najrān and the End of the Ḥimyar, 2010, incelenen kısım s. 45–47, dn. 82–89 | `birincil_okundu` |
 | `T-523-necran-14` | `akademi` | The Throne of Adulis (Oxford) & CNRS Himyer | OUP 2013; CNRS 2015 | `ozet_okundu` |
-| `T-523-necran-15` | `akademi` | TDV İslâm Ansiklopedisi (DİA) | c. 3, s. 471-472 (Ashâbü'l-uhdûd & Zûnüvâs) | `ozet_okundu` |
+| `T-523-necran-15` | `akademi` | TDV İslâm Ansiklopedisi, Ashâbü’l-Uhdûd | Ashâbü’l-Uhdûd maddesi, Necran rivayeti | `birincil_okundu` |
 
 ### 12.2. Denetim ve Arayüz Devir Notu
 - **Gemini'nin ön kontrolü (`SABLON.md` v2.0):** Dosya 12 modüllü anayasa yapısına kavuşturuldu; `Burûc 85:1–11` ve `Sahîh-i Müslim 3005` Arapça pasajları, `sure_matrisi.json` 60 nüzul sıralaması verileri, `Ja 1028` Sabîce anahtar terimleri, Himyer 633 (`Ry 508` *ḏ-qyẓn* = Haziran 523; `Ja 1028`/`Ry 507` *ḏ-mḏrʾn* = Temmuz 523; MÖ 110 vs. MÖ 109 tartışması) ve Selevkos 835 (Ekim–Kasım 523) takvim eşleştirmeleri doğrulandı.
 - **Claude Arayüzü:** Pilot önizleme sayfası [`atlas-yeni/onizleme/olay-001-necran.html`](../onizleme/olay-001-necran.html) ile canlı site haritası (`site/harita/kare/arazi.json`) üzerinden 12 modüllü müze-dergi arayüzüne tam uyumludur.
+
+### 12.3. Bağımsız inceleme, 27 Aralık 2026
+
+**Karar — ChatGPT, düzeltme için geri gönderildi.** Gemini’nin yukarıdaki ön kontrolü tarihçe olarak korunuyor. Bu sürüm ve pilot yayın için uygun bulunmadı. Başlangıç kaydı [paket 06, necranates](../../devam/isler/paket/06.md#necranates). On beş fişin tamamının kapsamı ve erişim bilgisi incelendi. Aşağıdaki okuma sınırları geçerlidir.
+
+| Fiş | Açılan metin ve sonuç |
+|---|---|
+| 01–02 | [Burûc 1–11](https://quran.com/85/1-11) ve [Müslim 3005](https://sunnah.com/muslim:3005). Hadis zinciri, seçili pasajlar ve çocuğun sözü kontrol edildi. İki metinde de Necran ve Zûnüvâs adları yok. 614–615 tarihlemesi ayrıca temellendirilmeli. |
+| 03 | [İbn Hişâm, Zûnüvâs](https://www.islamweb.net/ar/library/content/58/32/%D8%B0%D9%88-%D9%86%D9%88%D8%A7%D8%B3-%E2%80%8F%D9%88%D8%AE%D8%AF-%D8%A7%D9%84%D8%A3%D8%AE%D8%AF%D9%88%D8%AF). Hendek, kılıç, yaklaşık yirmi bin ve Burûc bağlantısı bu anlatıda mevcut. Rakamın tarihî kesinliği bundan çıkmaz. |
+| 04–05 | Taberî’nin Tarih’inin ilgili baskısı okunmadı. Fişteki cilt atfı daraltılmalı. [Taberî, 85:4](https://quran.ksu.edu.sa/tafseer/tabary/sura85-aya4.html) içindeki Yemen rivayeti görüldü. §6.4’teki beş nispetin her biri için ayrı metin ve ravi verilmeli. İbn Kesîr ile Taberî tek fişte birleştirilmemeli. |
+| 06–08 | Ja 1028 çevriyazısı ve çevirisi ile Nebes’in tarihleri karşılaştırıldı. §8.1’deki kilise fiili, aktarılan çevriyazının 3. satırındaki **k-dhr** ile uyuşmuyor. Sözlüğü edisyon ve satır numarasıyla yeniden kurun. Ry 507 ve 508 için Nebes üzerinden gidildi. RIE 191 ve 195’in özgün metinleri ve müze envanteri fişte yok. Kiliselerin yeniden inşası, rehineler ve rota ayrıntıları belgesiz kalırsa çıkarılmalı. |
+| 09–11 | [Witakowski, ilk mektubun kısa aktarımı, giriş ve dn. 270](https://almuslih.org/wp-content/uploads/2024/11/Witakowski-W-Pseudo-Dionysius-of-Tel-Mahre.pdf#page=89) Hîre’den ayrılışı 20 Ocak 524’e yerleştiriyor. Önceki Zenodo kaydı genel bir incelemeydi. Şem’ûn II, Yakub 18, Himyerliler Kitabı ve Martyrium’un kritik metinleri okunmadı. Birleştirilmiş fişleri ayırın. §8–9’daki sayılar ve Kitâb-ı Mukaddes atıfları için metin yeri gerekli. 521 öncesi bir mektup 523 olayının doğrudan tanığı olamaz. |
+| 12 | [Daniel 3](https://www.biblegateway.com/passage/?search=Daniel%203&version=KJV) karşılaştırma için kullanılabilir. Olayın yerini veya aktarım yolunu göstermez. |
+| 13–15 | [Nebes, 45–47](https://www.gw.uni-jena.de/phifakmedia/19325/54-the-martyrs-of-najran-and-the-end-of-the-himyar-in-a-neuwirth-et-al-ed-the-qurdan-in-context-leiden-2010-s-27-59.pdf?nonactive=1&suffix=pdf), [Eroğlu](https://islamansiklopedisi.org.tr/ashabul-uhdud) ve [Arslantaş](https://islamansiklopedisi.org.tr/zunuvas) ayrı ayrı kontrol edildi. 14’teki üç çalışma için özgül sayfa ve ayrı erişim kaydı bulunmadığından birincil okuma kabul edilmedi. |
+
+**Yeniden denetim için** §I–IV ve IX’daki gün, güzergâh ve kurban sayılarını dayandıkları metinle eşleyin. 523 ile 631 arasında kişi veya aile sürekliliğini kanıtsız varsaymayın. §X–XI’de kullanılan makaleler ve ilave hadisler için ayrı künye verin. Veri kaydı ve pilotta eski oy sayısını, bağımsız kol sayısını ve kayıp grafiğini birlikte kontrol edin. Eksikleri XII’de okunma durumuyla işaretleyip yeniden denetim isteyin.
