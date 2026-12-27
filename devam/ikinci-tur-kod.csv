@@ -119,3 +119,105 @@ pasaj_id,tur,kod_id,ilk,kod,not,karar
 002-133-133-ishak,olay,BG-ishak-0003,gosterilemedi,gosterilemedi,,
 029-036-037-suayb,donem,BG-suayb-0019,gosterilemedi,ayakta,,İlk hüküm kaldı: işkence yıllarını ayıran bir söz yok
 037-114-122-musa,donem,BG-musa-0157,gosterilemedi,gosterilemedi,,
+002-030-039-adem,muhatap,,peygamber+karsi-cikanlar+ehl-i-kitap,peygamber+karsi-cikanlar+ehl-i-kitap,,
+002-040-048-musa,muhatap,,ehl-i-kitap,ehl-i-kitap,,
+002-087-091-musa,muhatap,,ehl-i-kitap,ehl-i-kitap,,
+002-211-211-musa,muhatap,,ehl-i-kitap+birden-cok,karsi-cikanlar+ehl-i-kitap,,"aynı topluluklar, ilk tur 'birden-cok' yazmış"
+003-003-004-musa,muhatap,,ehl-i-kitap+birden-cok,karsi-cikanlar+ehl-i-kitap,,"aynı topluluklar, ilk tur 'birden-cok' yazmış"
+003-011-011-musa,muhatap,,karsi-cikanlar+ehl-i-kitap,karsi-cikanlar+ehl-i-kitap,,
+003-042-063-isa,muhatap,,peygamber+ehl-i-kitap,peygamber+ehl-i-kitap,,
+003-079-080-isa,muhatap,,muminler+ehl-i-kitap,muminler+ehl-i-kitap,,
+004-054-055-ibrahim,muhatap,,peygamber+ehl-i-kitap,peygamber+ehl-i-kitap,,
+004-125-125-ibrahim,muhatap,,muminler+ehl-i-kitap,muminler+ehl-i-kitap,,
+004-156-159-isa,muhatap,,ehl-i-kitap,ehl-i-kitap,,
+004-171-173-isa,muhatap,,karsi-cikanlar+ehl-i-kitap,ehl-i-kitap,,"ilk hüküm kaldı: karsi-cikanlar (tek müfessir, düşük)"
+005-012-013-musa,muhatap,,muminler+ehl-i-kitap,peygamber+muminler+ehl-i-kitap,,bağ eklendi: peygamber (BG-musa-0252)
+005-017-017-isa,muhatap,,ehl-i-kitap,ehl-i-kitap,,
+005-027-032-adem,muhatap,,peygamber+muminler+ehl-i-kitap,peygamber+ehl-i-kitap,,"ilk hüküm kaldı: muminler (tek müfessir, düşük)"
+005-041-043-musa,muhatap,,ehl-i-kitap,peygamber+ehl-i-kitap+munafiklar,,"bağ eklendi: peygamber (BG-musa-0253), munafiklar (BG-musa-0254)"
+005-044-045-musa,muhatap,,ehl-i-kitap,ehl-i-kitap,,
+005-060-060-musa,muhatap,,ehl-i-kitap,ehl-i-kitap,,
+005-066-068-isa,muhatap,,peygamber+ehl-i-kitap,peygamber+ehl-i-kitap,,
+005-072-077-isa,muhatap,,ehl-i-kitap,ehl-i-kitap,,
+005-101-102-adsiz,muhatap,,muminler,muminler,,
+009-030-031-uzeyr,muhatap,,muminler+ehl-i-kitap,muminler+ehl-i-kitap,,
+011-084-095-suayb,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar,,
+015-061-077-lut,muhatap,,peygamber+karsi-cikanlar+muminler,peygamber+karsi-cikanlar+muminler,,
+016-112-113-adsiz,muhatap,,karsi-cikanlar+muminler,karsi-cikanlar+muminler,,
+017-002-008-musa,muhatap,,peygamber+karsi-cikanlar+ehl-i-kitap,karsi-cikanlar+ehl-i-kitap,,"ilk hüküm kaldı: peygamber (tek müfessir, düşük)"
+017-059-059-salih,muhatap,,peygamber+karsi-cikanlar+muminler,peygamber+karsi-cikanlar+muminler,,
+018-065-082-hizir,muhatap,,peygamber+karsi-cikanlar+ehl-i-kitap,karsi-cikanlar,,"ilk hüküm kaldı: peygamber, ehl-i-kitap (tek müfessir, düşük)"
+018-083-098-zulkarneyn,muhatap,,karsi-cikanlar+muminler,karsi-cikanlar,,"ilk hüküm kaldı: muminler (tek müfessir, düşük)"
+019-016-040-isa,muhatap,,peygamber+karsi-cikanlar+ehl-i-kitap,peygamber+karsi-cikanlar+ehl-i-kitap,,
+022-045-045-adsiz,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar,,
+029-016-027-ibrahim,muhatap,,peygamber+karsi-cikanlar+muminler,peygamber+karsi-cikanlar+muminler,,
+033-072-073-adem,muhatap,,birden-cok,karsi-cikanlar+muminler+munafiklar,,"aynı topluluklar, ilk tur 'birden-cok' yazmış"
+043-057-065-isa,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar,,
+046-010-010-musa,muhatap,,karsi-cikanlar,karsi-cikanlar,,
+046-029-032-musa,muhatap,,peygamber+karsi-cikanlar,peygamber+karsi-cikanlar,,
+057-016-016-musa,muhatap,,muminler,muminler,,
+057-027-027-isa,muhatap,,muminler+ehl-i-kitap,muminler+ehl-i-kitap,,
+061-005-005-musa,muhatap,,peygamber+muminler+ehl-i-kitap+munafiklar,peygamber+muminler+ehl-i-kitap,,"ilk hüküm kaldı: munafiklar (tek müfessir, düşük)"
+092-003-003-adem,muhatap,,belirsiz,karsi-cikanlar,,ilk hüküm kaldı: belirsiz (muhatap belirten tanık yok)
+002-030-039-adem,donem,BG-adem-0005,ayakta,ayakta,,
+002-040-048-musa,donem,BG-musa-0014,ayakta,ayakta,,
+002-087-091-musa,donem,BG-musa-0023,ayakta,ayakta,,
+002-087-091-musa,olay,BG-musa-0024,ayakta,ayakta,,
+003-003-004-musa,olay,BG-musa-0044,gosterilemedi,gosterilemedi,,
+003-011-011-musa,olay,BG-musa-0046,ayakta,ayakta,,
+003-011-011-musa,olay,BG-musa-0219,ayakta,ayakta,,
+003-042-063-isa,donem,BG-isa-0015,ayakta,ayakta,,
+003-042-063-isa,olay,BG-isa-0016,gosterilemedi,gosterilemedi,,
+003-079-080-isa,olay,BG-isa-0019,gosterilemedi,gosterilemedi,,
+004-054-055-ibrahim,donem,BG-ibrahim-0029,ayakta,ayakta,,
+004-054-055-ibrahim,olay,BG-ibrahim-0030,ayakta,ayakta,,
+004-054-055-ibrahim,olay,BG-ibrahim-0031,gosterilemedi,gosterilemedi,,
+004-125-125-ibrahim,olay,BG-ibrahim-0034,gosterilemedi,gosterilemedi,,
+004-156-159-isa,donem,BG-isa-0024,ayakta,ayakta,,
+004-156-159-isa,olay,BG-isa-0025,ayakta,ayakta,,
+004-171-173-isa,donem,BG-isa-0031,ayakta,ayakta,,
+004-171-173-isa,olay,BG-isa-0032,gosterilemedi,gosterilemedi,,
+005-012-013-musa,olay,BG-musa-0062,gosterilemedi,ayakta,,"ilk hüküm kaldı: 11. ayetteki topluluk tartışmalı, zincir kopuk"
+005-012-013-musa,olay,BG-musa-0063,gosterilemedi,gosterilemedi,,
+005-017-017-isa,donem,BG-isa-0036,ayakta,ayakta,,
+005-017-017-isa,olay,BG-isa-0037,gosterilemedi,gosterilemedi,,
+005-027-032-adem,donem,BG-adem-0017,ayakta,ayakta,,
+005-027-032-adem,olay,BG-adem-0018,gosterilemedi,ayakta,,"ilk hüküm kaldı: 11. ayetteki topluluk tartışmalı, zincir kopuk"
+005-041-043-musa,olay,BG-musa-0068,ayakta,ayakta,,
+005-044-045-musa,olay,BG-musa-0070,ayakta,ayakta,,
+005-060-060-musa,donem,BG-musa-0072,ayakta,ayakta,,
+005-060-060-musa,olay,BG-musa-0073,ayakta,ayakta,,
+005-066-068-isa,donem,BG-isa-0041,ayakta,ayakta,,
+005-066-068-isa,olay,BG-isa-0042,ayakta,ayakta,,
+005-072-077-isa,donem,BG-isa-0044,ayakta,ayakta,,
+005-101-102-adsiz,olay,BG-adsiz-0005,ayakta,ayakta,,
+005-101-102-adsiz,olay,BG-adsiz-0006,gosterilemedi,ayakta,,ilk hüküm kaldı: daha sağlam rivayet minberdeki soruları gösterir
+009-030-031-uzeyr,olay,BG-uzeyr-0006,ayakta,ayakta,,
+009-030-031-uzeyr,olay,BG-uzeyr-0007,curudu,curudu,,
+011-084-095-suayb,donem,BG-suayb-0010,ayakta,ayakta,,
+016-112-113-adsiz,olay,BG-adsiz-0012,ayakta,ayakta,ilk hüküm turdan önce görülmüştü,
+017-002-008-musa,olay,BG-musa-0106,curudu,curudu,,
+017-002-008-musa,olay,BG-musa-0228,gosterilemedi,gosterilemedi,,
+017-059-059-salih,olay,BG-salih-0019,ayakta,ayakta,,
+017-059-059-salih,olay,BG-salih-0020,gosterilemedi,gosterilemedi,,
+018-065-082-hizir,olay,BG-hizir-0004,gosterilemedi,gosterilemedi,,
+018-083-098-zulkarneyn,olay,BG-zulkarneyn-0003,gosterilemedi,gosterilemedi,,
+018-083-098-zulkarneyn,olay,BG-zulkarneyn-0004,curudu,curudu,,
+018-083-098-zulkarneyn,olay,BG-zulkarneyn-0005,gosterilemedi,curudu,,"hüküm düzeltildi: curudu, tarih kesişmiyor"
+019-016-040-isa,donem,BG-isa-0064,gosterilemedi,gosterilemedi,,
+019-016-040-isa,olay,BG-isa-0065,gosterilemedi,gosterilemedi,,
+022-045-045-adsiz,donem,BG-adsiz-0015,ayakta,ayakta,,
+029-016-027-ibrahim,donem,BG-ibrahim-0086,gosterilemedi,gosterilemedi,,
+029-016-027-ibrahim,donem,BG-ibrahim-0117,ayakta,ayakta,,
+033-072-073-adem,donem,BG-adem-0050,ayakta,ayakta,,
+043-057-065-isa,olay,BG-isa-0080,ayakta,ayakta,,
+046-010-010-musa,olay,BG-musa-0178,ayakta,ayakta,,
+046-029-032-musa,olay,BG-musa-0182,ayakta,ayakta,,
+057-016-016-musa,donem,BG-musa-0190,gosterilemedi,curudu,,"hüküm düzeltildi: curudu, tarih kesişmiyor"
+057-016-016-musa,donem,BG-musa-0191,gosterilemedi,curudu,,"hüküm düzeltildi: curudu, tarih kesişmiyor"
+057-016-016-musa,donem,BG-musa-0192,gosterilemedi,curudu,,"hüküm düzeltildi: curudu, tarih kesişmiyor"
+061-005-005-musa,olay,BG-musa-0197,ayakta,ayakta,,
+061-005-005-musa,olay,BG-musa-0198,gosterilemedi,gosterilemedi,,
+061-005-005-musa,donem,BG-musa-0199,ayakta,ayakta,,
+061-005-005-musa,donem,BG-musa-0200,gosterilemedi,gosterilemedi,,
+092-003-003-adem,olay,BG-adem-0073,ayakta,gosterilemedi,,"hüküm düzeltildi: gosterilemedi, sağlamlık hükmü yok"
