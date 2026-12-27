@@ -1,0 +1,1142 @@
+[
+  {
+    "sure_no": 1,
+    "ad": "Fâtiha",
+    "ayet_sayisi": 7,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 5,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 2,
+    "ad": "Bakara",
+    "ayet_sayisi": 286,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 87,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D5-medine-kurulus",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 3,
+    "ad": "Âl-i İmrân",
+    "ayet_sayisi": 200,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 89,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D5-medine-kurulus",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 4,
+    "ad": "Nisâ",
+    "ayet_sayisi": 176,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 92,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D5-medine-kurulus",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 5,
+    "ad": "Mâide",
+    "ayet_sayisi": 120,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 112,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D6-medine-olgunluk",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 6,
+    "ad": "En'âm",
+    "ayet_sayisi": 165,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 55,
+    "noldeke_donem": "gec_mekki",
+    "varsayilan_donem_id": "D4-gec-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 7,
+    "ad": "A'râf",
+    "ayet_sayisi": 206,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 39,
+    "noldeke_donem": "gec_mekki",
+    "varsayilan_donem_id": "D4-gec-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 8,
+    "ad": "Enfâl",
+    "ayet_sayisi": 75,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 88,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D5-medine-kurulus",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 9,
+    "ad": "Tevbe",
+    "ayet_sayisi": 129,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 113,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D6-medine-olgunluk",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 10,
+    "ad": "Yûnus",
+    "ayet_sayisi": 109,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 51,
+    "noldeke_donem": "gec_mekki",
+    "varsayilan_donem_id": "D4-gec-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 11,
+    "ad": "Hûd",
+    "ayet_sayisi": 123,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 52,
+    "noldeke_donem": "gec_mekki",
+    "varsayilan_donem_id": "D4-gec-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 12,
+    "ad": "Yûsuf",
+    "ayet_sayisi": 111,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 53,
+    "noldeke_donem": "gec_mekki",
+    "varsayilan_donem_id": "D4-gec-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 13,
+    "ad": "Ra'd",
+    "ayet_sayisi": 43,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 96,
+    "noldeke_donem": "gec_mekki",
+    "varsayilan_donem_id": "D4-gec-mekke",
+    "donem_uyusmazligi": true
+  },
+  {
+    "sure_no": 14,
+    "ad": "İbrâhîm",
+    "ayet_sayisi": 52,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 72,
+    "noldeke_donem": "gec_mekki",
+    "varsayilan_donem_id": "D4-gec-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 15,
+    "ad": "Hicr",
+    "ayet_sayisi": 99,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 54,
+    "noldeke_donem": "orta_mekki",
+    "varsayilan_donem_id": "D3-orta-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 16,
+    "ad": "Nahl",
+    "ayet_sayisi": 128,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 70,
+    "noldeke_donem": "gec_mekki",
+    "varsayilan_donem_id": "D4-gec-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 17,
+    "ad": "İsrâ",
+    "ayet_sayisi": 111,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 50,
+    "noldeke_donem": "orta_mekki",
+    "varsayilan_donem_id": "D3-orta-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 18,
+    "ad": "Kehf",
+    "ayet_sayisi": 110,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 69,
+    "noldeke_donem": "orta_mekki",
+    "varsayilan_donem_id": "D3-orta-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 19,
+    "ad": "Meryem",
+    "ayet_sayisi": 98,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 44,
+    "noldeke_donem": "orta_mekki",
+    "varsayilan_donem_id": "D3-orta-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 20,
+    "ad": "Tâhâ",
+    "ayet_sayisi": 135,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 45,
+    "noldeke_donem": "orta_mekki",
+    "varsayilan_donem_id": "D3-orta-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 21,
+    "ad": "Enbiyâ",
+    "ayet_sayisi": 112,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 73,
+    "noldeke_donem": "orta_mekki",
+    "varsayilan_donem_id": "D3-orta-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 22,
+    "ad": "Hac",
+    "ayet_sayisi": 78,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 103,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D5-medine-kurulus",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 23,
+    "ad": "Mü'minûn",
+    "ayet_sayisi": 118,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 74,
+    "noldeke_donem": "orta_mekki",
+    "varsayilan_donem_id": "D3-orta-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 24,
+    "ad": "Nûr",
+    "ayet_sayisi": 64,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 102,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D5-medine-kurulus",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 25,
+    "ad": "Furkân",
+    "ayet_sayisi": 77,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 42,
+    "noldeke_donem": "orta_mekki",
+    "varsayilan_donem_id": "D3-orta-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 26,
+    "ad": "Şuarâ",
+    "ayet_sayisi": 227,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 47,
+    "noldeke_donem": "orta_mekki",
+    "varsayilan_donem_id": "D3-orta-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 27,
+    "ad": "Neml",
+    "ayet_sayisi": 93,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 48,
+    "noldeke_donem": "orta_mekki",
+    "varsayilan_donem_id": "D3-orta-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 28,
+    "ad": "Kasas",
+    "ayet_sayisi": 88,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 49,
+    "noldeke_donem": "gec_mekki",
+    "varsayilan_donem_id": "D4-gec-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 29,
+    "ad": "Ankebût",
+    "ayet_sayisi": 69,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 85,
+    "noldeke_donem": "gec_mekki",
+    "varsayilan_donem_id": "D4-gec-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 30,
+    "ad": "Rûm",
+    "ayet_sayisi": 60,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 84,
+    "noldeke_donem": "gec_mekki",
+    "varsayilan_donem_id": "D4-gec-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 31,
+    "ad": "Lokmân",
+    "ayet_sayisi": 34,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 57,
+    "noldeke_donem": "gec_mekki",
+    "varsayilan_donem_id": "D4-gec-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 32,
+    "ad": "Secde",
+    "ayet_sayisi": 30,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 75,
+    "noldeke_donem": "gec_mekki",
+    "varsayilan_donem_id": "D4-gec-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 33,
+    "ad": "Ahzâb",
+    "ayet_sayisi": 73,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 90,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D5-medine-kurulus",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 34,
+    "ad": "Sebe'",
+    "ayet_sayisi": 54,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 58,
+    "noldeke_donem": "gec_mekki",
+    "varsayilan_donem_id": "D4-gec-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 35,
+    "ad": "Fâtır",
+    "ayet_sayisi": 45,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 43,
+    "noldeke_donem": "gec_mekki",
+    "varsayilan_donem_id": "D4-gec-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 36,
+    "ad": "Yâsîn",
+    "ayet_sayisi": 83,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 41,
+    "noldeke_donem": "orta_mekki",
+    "varsayilan_donem_id": "D3-orta-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 37,
+    "ad": "Sâffât",
+    "ayet_sayisi": 182,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 56,
+    "noldeke_donem": "orta_mekki",
+    "varsayilan_donem_id": "D3-orta-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 38,
+    "ad": "Sâd",
+    "ayet_sayisi": 88,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 38,
+    "noldeke_donem": "orta_mekki",
+    "varsayilan_donem_id": "D3-orta-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 39,
+    "ad": "Zümer",
+    "ayet_sayisi": 75,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 59,
+    "noldeke_donem": "gec_mekki",
+    "varsayilan_donem_id": "D4-gec-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 40,
+    "ad": "Mü'min",
+    "ayet_sayisi": 85,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 60,
+    "noldeke_donem": "gec_mekki",
+    "varsayilan_donem_id": "D4-gec-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 41,
+    "ad": "Fussilet",
+    "ayet_sayisi": 54,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 61,
+    "noldeke_donem": "gec_mekki",
+    "varsayilan_donem_id": "D4-gec-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 42,
+    "ad": "Şûrâ",
+    "ayet_sayisi": 53,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 62,
+    "noldeke_donem": "gec_mekki",
+    "varsayilan_donem_id": "D4-gec-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 43,
+    "ad": "Zuhruf",
+    "ayet_sayisi": 89,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 63,
+    "noldeke_donem": "orta_mekki",
+    "varsayilan_donem_id": "D3-orta-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 44,
+    "ad": "Duhân",
+    "ayet_sayisi": 59,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 64,
+    "noldeke_donem": "orta_mekki",
+    "varsayilan_donem_id": "D3-orta-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 45,
+    "ad": "Câsiye",
+    "ayet_sayisi": 37,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 65,
+    "noldeke_donem": "gec_mekki",
+    "varsayilan_donem_id": "D4-gec-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 46,
+    "ad": "Ahkâf",
+    "ayet_sayisi": 35,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 66,
+    "noldeke_donem": "gec_mekki",
+    "varsayilan_donem_id": "D4-gec-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 47,
+    "ad": "Muhammed",
+    "ayet_sayisi": 38,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 95,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D5-medine-kurulus",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 48,
+    "ad": "Fetih",
+    "ayet_sayisi": 29,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 111,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D6-medine-olgunluk",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 49,
+    "ad": "Hucurât",
+    "ayet_sayisi": 18,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 106,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D6-medine-olgunluk",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 50,
+    "ad": "Kâf",
+    "ayet_sayisi": 45,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 34,
+    "noldeke_donem": "orta_mekki",
+    "varsayilan_donem_id": "D3-orta-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 51,
+    "ad": "Zâriyât",
+    "ayet_sayisi": 60,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 67,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 52,
+    "ad": "Tûr",
+    "ayet_sayisi": 49,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 76,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 53,
+    "ad": "Necm",
+    "ayet_sayisi": 62,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 23,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 54,
+    "ad": "Kamer",
+    "ayet_sayisi": 55,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 37,
+    "noldeke_donem": "orta_mekki",
+    "varsayilan_donem_id": "D3-orta-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 55,
+    "ad": "Rahmân",
+    "ayet_sayisi": 78,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 97,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": true
+  },
+  {
+    "sure_no": 56,
+    "ad": "Vâkıa",
+    "ayet_sayisi": 96,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 46,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 57,
+    "ad": "Hadîd",
+    "ayet_sayisi": 29,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 94,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D5-medine-kurulus",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 58,
+    "ad": "Mücâdele",
+    "ayet_sayisi": 22,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 105,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D5-medine-kurulus",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 59,
+    "ad": "Haşr",
+    "ayet_sayisi": 24,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 101,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D5-medine-kurulus",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 60,
+    "ad": "Mümtehine",
+    "ayet_sayisi": 13,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 91,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D6-medine-olgunluk",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 61,
+    "ad": "Saf",
+    "ayet_sayisi": 14,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 109,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D5-medine-kurulus",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 62,
+    "ad": "Cuma",
+    "ayet_sayisi": 11,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 110,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D5-medine-kurulus",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 63,
+    "ad": "Münâfikûn",
+    "ayet_sayisi": 11,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 104,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D5-medine-kurulus",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 64,
+    "ad": "Teğâbün",
+    "ayet_sayisi": 18,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 108,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D5-medine-kurulus",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 65,
+    "ad": "Talâk",
+    "ayet_sayisi": 12,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 99,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D5-medine-kurulus",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 66,
+    "ad": "Tahrîm",
+    "ayet_sayisi": 12,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 107,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D5-medine-kurulus",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 67,
+    "ad": "Mülk",
+    "ayet_sayisi": 30,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 77,
+    "noldeke_donem": "orta_mekki",
+    "varsayilan_donem_id": "D3-orta-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 68,
+    "ad": "Kalem",
+    "ayet_sayisi": 52,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 2,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 69,
+    "ad": "Hâkka",
+    "ayet_sayisi": 52,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 78,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 70,
+    "ad": "Meâric",
+    "ayet_sayisi": 44,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 79,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 71,
+    "ad": "Nûh",
+    "ayet_sayisi": 28,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 71,
+    "noldeke_donem": "orta_mekki",
+    "varsayilan_donem_id": "D3-orta-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 72,
+    "ad": "Cin",
+    "ayet_sayisi": 28,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 40,
+    "noldeke_donem": "orta_mekki",
+    "varsayilan_donem_id": "D3-orta-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 73,
+    "ad": "Müzzemmil",
+    "ayet_sayisi": 20,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 3,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 74,
+    "ad": "Müddessir",
+    "ayet_sayisi": 56,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 4,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 75,
+    "ad": "Kıyâme",
+    "ayet_sayisi": 40,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 31,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 76,
+    "ad": "İnsân",
+    "ayet_sayisi": 31,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 98,
+    "noldeke_donem": "orta_mekki",
+    "varsayilan_donem_id": "D3-orta-mekke",
+    "donem_uyusmazligi": true
+  },
+  {
+    "sure_no": 77,
+    "ad": "Mürselât",
+    "ayet_sayisi": 50,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 33,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 78,
+    "ad": "Nebe'",
+    "ayet_sayisi": 40,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 80,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 79,
+    "ad": "Nâziât",
+    "ayet_sayisi": 46,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 81,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 80,
+    "ad": "Abese",
+    "ayet_sayisi": 42,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 24,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 81,
+    "ad": "Tekvîr",
+    "ayet_sayisi": 29,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 7,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 82,
+    "ad": "İnfitâr",
+    "ayet_sayisi": 19,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 82,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 83,
+    "ad": "Mutaffifîn",
+    "ayet_sayisi": 36,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 86,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 84,
+    "ad": "İnşikâk",
+    "ayet_sayisi": 25,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 83,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 85,
+    "ad": "Burûc",
+    "ayet_sayisi": 22,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 27,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 86,
+    "ad": "Târık",
+    "ayet_sayisi": 17,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 36,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 87,
+    "ad": "A'lâ",
+    "ayet_sayisi": 19,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 8,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 88,
+    "ad": "Gâşiye",
+    "ayet_sayisi": 26,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 68,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 89,
+    "ad": "Fecr",
+    "ayet_sayisi": 30,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 10,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 90,
+    "ad": "Beled",
+    "ayet_sayisi": 20,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 35,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 91,
+    "ad": "Şems",
+    "ayet_sayisi": 15,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 26,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 92,
+    "ad": "Leyl",
+    "ayet_sayisi": 21,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 9,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 93,
+    "ad": "Duhâ",
+    "ayet_sayisi": 11,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 11,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 94,
+    "ad": "İnşirâh",
+    "ayet_sayisi": 8,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 12,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 95,
+    "ad": "Tîn",
+    "ayet_sayisi": 8,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 28,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 96,
+    "ad": "Alak",
+    "ayet_sayisi": 19,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 1,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 97,
+    "ad": "Kadir",
+    "ayet_sayisi": 5,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 25,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 98,
+    "ad": "Beyyine",
+    "ayet_sayisi": 8,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 100,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D5-medine-kurulus",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 99,
+    "ad": "Zilzâl",
+    "ayet_sayisi": 8,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 93,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": true
+  },
+  {
+    "sure_no": 100,
+    "ad": "Âdiyât",
+    "ayet_sayisi": 11,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 14,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 101,
+    "ad": "Kâria",
+    "ayet_sayisi": 11,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 30,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 102,
+    "ad": "Tekâsür",
+    "ayet_sayisi": 8,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 16,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 103,
+    "ad": "Asr",
+    "ayet_sayisi": 3,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 13,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 104,
+    "ad": "Hümeze",
+    "ayet_sayisi": 9,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 32,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 105,
+    "ad": "Fîl",
+    "ayet_sayisi": 5,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 19,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 106,
+    "ad": "Kureyş",
+    "ayet_sayisi": 4,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 29,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 107,
+    "ad": "Mâûn",
+    "ayet_sayisi": 7,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 17,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 108,
+    "ad": "Kevser",
+    "ayet_sayisi": 3,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 15,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 109,
+    "ad": "Kâfirûn",
+    "ayet_sayisi": 6,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 18,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 110,
+    "ad": "Nasr",
+    "ayet_sayisi": 3,
+    "misir_donem": "medeni",
+    "misir_nuzul_sira": 114,
+    "noldeke_donem": "medeni",
+    "varsayilan_donem_id": "D6-medine-olgunluk",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 111,
+    "ad": "Tebbet",
+    "ayet_sayisi": 5,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 6,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 112,
+    "ad": "İhlâs",
+    "ayet_sayisi": 4,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 22,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 113,
+    "ad": "Felak",
+    "ayet_sayisi": 5,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 20,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  },
+  {
+    "sure_no": 114,
+    "ad": "Nâs",
+    "ayet_sayisi": 6,
+    "misir_donem": "mekki",
+    "misir_nuzul_sira": 21,
+    "noldeke_donem": "erken_mekki",
+    "varsayilan_donem_id": "D2-erken-mekke",
+    "donem_uyusmazligi": false
+  }
+]
