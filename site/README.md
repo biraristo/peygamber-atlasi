@@ -14,3 +14,16 @@ Site depodaki verilerden kurulur: `python3 site/derle.py`. Çıktı `site/cikti/
 | `sayfa/` | Arayüz. `arayuz.py`, `temel.html` ile `yol.js` dosyalarını birleştirir |
 
 `harita/derle.py` içindeki ders listesine (`yukle` işlevi) yeni bir ders eklenince site onu kendiliğinden gösterir. Başlık ve siyer notu `ek.py` içindeki `DERS_ADI` sözlüğüne yazılır.
+
+## Hangi kayıt nerede görünür
+
+| Depodaki dosya | Sitedeki yeri |
+|---|---|
+| `devam/gelismeler.csv` | Ana sayfadaki “Son gelişme” ve `#gelisme` |
+| `sistem/veri/` içindeki bağ, tanık ve bölüm dosyaları | Peygamber sayfaları ve ayet sayfaları |
+| `sistem/ayetler/` içindeki notlar | Ayet sayfası, derslerde okuma notu |
+| `harita/` içindeki ders sahneleri (`yusuf.csv`, `kasas.csv`) ve `birlikte.csv` | `#ders` ve ayet sayfası |
+| `harita/veri/vahiy.json` | Ayet sayfasındaki hadis ve yayın listesi |
+| `kaynak-taramasi/siyer/`, `olaylar/` | Olayların altındaki kaynak sözleri |
+| `kaynak-taramasi/siyer/yeni-olaylar/olaylar-yeni.json` ve `site/metin/` | Hayatı çizgisindeki olaylar |
+| `kaynak-taramasi/ayet-inis/` | Ayet sayfasındaki iniş rivayetleri |
