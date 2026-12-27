@@ -42,7 +42,17 @@ def tablolar(d):
         olay.append(dict(olay=i,ad=r['ad'],en_erken=r['en_erken'],en_gec=r['en_gec'],
             tarih_guveni=r['guven'],kaynaklar=r['kaynaklar'],konum=bir(konum[i]),
             aciklama=d['konum'].get(i,''),**ozet(obag[i])))
-    return {'Ayetler':ayet,'Pasajlar':pasaj,'Olaylar':olay}
+    ek=[dict(kimlik=i,ad=x['ad'],zaman=x['yil'],yer=x['yer'],isaret=bir(x['harita']),
+             belge=x['belge'],kaynak=bir(x['kay']),ayet=bir(b['ayet'] for b in x.get('ayet_baglari',[])))
+        for i,x in d['ekOlay'].items()]
+    inis=[dict(adres=k,aktaran=t['kok'],kaynak=d['inis']['eserler'][t['eser']]['ad'],
+               yer=t['yer'],okuma=t['okuma'],ozet=t['ne'],hukum=t['sihhat'],aciklama=t['sihhat_notu'],
+               eslesme=t['dogrulama'],rivayet=t['rivayet']) for k,rows in d['inis']['ayetler'].items() for t in rows]
+    kaynak=[dict(olay=i,tur=t['tur'],eser=d['ekKaynak']['eserler'][t['eser']]['ad'],
+                 yer=t['yer'],okuma=t['okuma'],ozet=t['ne'],fark=t['ayrilik'])
+            for i,rows in d['ekKaynak']['olaylar'].items() for t in rows]
+    return {'Ayetler':ayet,'Pasajlar':pasaj,'Olaylar':olay,'EkOlaylar':ek,
+            'InisRivayetleri':inis,'OlayKaynaklari':kaynak}
 
 if __name__=='__main__':
     yol=Path(sys.argv[1])

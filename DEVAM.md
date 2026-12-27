@@ -3,20 +3,20 @@
 ## Claude ve ChatGPT için güncel devir
 
 <!-- atlas-devir -->
-- Sıra = 13
+- Sıra = 15
 - Durum = açık
 - Yazan = ChatGPT
-- İş = ESLEME-36
-- Son kayıt = Claude’un 7c6e439 kaydı ile Atlas 3.6 birleştirildi. KAYNAK-07 ve Yûsuf 111 ayet tamamlandı. Siyer okuma sayımı ve CSV aktarımı düzeltildi.
-- Sıradaki adım = Kasas 1–46 için Mûsâ notlarını, iniş sebebi dizinini ve yerleri karşılaştır. İkinci turda 374 pasaj açık.
-- Dayanak = devam/atlas-36.md
+- İş = MUSA-37
+- Son kayıt = Kasas 1–46 işlendi. 748 ayetin iniş notları, 256 ek olay ve 424 olay kodunun kaynakları arayüze bağlandı.
+- Sıradaki adım = Kasas 47–88 için Mûsâ ve Kārûn pasajlarını, 85. ayetteki dönüş yorumunu ve 55, 83, 86, 88 rivayetlerini karşılaştır. İkinci turda 374 pasaj açık.
+- Dayanak = devam/atlas-37.md
 <!-- atlas-devir -->
 
 [Devir kuralı](devam/ortak-calisma.md) · [Güncel tarama](devam/arastirma-denetimi.md) · [Güven geçmişi](devam/guven-gecmisi.csv)
 
 [Mâide incelemesi](devam/maide-05.md) ve [ayet dizini](devam/ayet-atlasi.md) bu çalışma dalında birleştirildi. [30 atfın incelemesi](devam/nispet-34.md) ve [3.4 kullanım notu](devam/atlas-34.md) eklendi.
 
-Güncel durum [3.6 kullanım ve devir notunda](devam/atlas-36.md). Kaynakların güncel değerlendirmesi [KAYNAK-07](devam/kaynak-07.md) dosyasında. Eski özetlerdeki sayılar ilgili sürümü anlatır.
+Güncel durum [3.7 kullanım ve devir notunda](devam/atlas-37.md). Kaynakların güncel değerlendirmesi [KAYNAK-07](devam/kaynak-07.md) dosyasında. Eski özetlerdeki sayılar ilgili sürümü anlatır.
 
 ## Önceki oturumun özeti
 

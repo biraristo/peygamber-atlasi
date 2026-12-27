@@ -28,3 +28,11 @@ article{overflow:auto;padding:clamp(22px,2.6vw,52px);scrollbar-gutter:stable;bor
 @media print{header,#map,#sahne,.end,.ileri,.mobilDers,#yazdir,.ayetler,dialog{display:none!important}main,article{display:block!important;height:auto!important;overflow:visible;border:none;padding:0}.sor,.ar,.line{break-inside:avoid}h2,h3{break-after:avoid}body{background:white}}
 #yazdir{white-space:nowrap;flex-shrink:0}
 @media(max-width:520px){.gece p{font-size:14px;text-shadow:0 1px 4px #071728}.gece>div{padding-bottom:15px}.gece{background-position:60% center}.ders .bolum .over{font-size:10px;letter-spacing:.9px}}
+.gece.sure28{background-image:url(vadi.svg)}
+.ileri{flex-wrap:wrap}.ileri .chip{white-space:nowrap}
+.ekliste{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 18px}
+.ekliste select{max-width:100%}.ekliste input{min-width:0;flex:1 1 150px;background:white;padding:8px 10px;border:1px solid var(--line);border-radius:6px}
+.izlek{margin-bottom:16px;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.izlek .line{margin:0;background:#eef0e8;border-radius:8px;padding:10px 13px;border:1px solid #daddcf}
+.izlek .line small{font-size:11px}.izlek .line span{font:19px/1.25 var(--serif)}
+@media(max-width:520px){.izlek .line{padding:8px}.izlek .line span{font-size:17px}}

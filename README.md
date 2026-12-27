@@ -4,6 +4,12 @@ Kur'an'daki peygamber kıssalarını iniş sırasına göre inceleyen bir araşt
 
 Depo gizli tutulmalıdır, çünkü kayıtlarda telifli eserlerden alıntılar var.
 
+## 3.7 · Mûsâ ve Yûsuf dersleri
+
+`python3 harita/derle.py` ile üretilen `harita/index.html` dosyasını tarayıcıda açın. Kıssalar bölümünde Kasas 1–46 ile Yûsuf 1–111 yer alır. Ayetler bölümünde iniş rivayetlerini, Siyer bölümünde ek olayları ve kaynak karşılaştırmalarını arayabilirsiniz.
+
+[Örnek ders, kapsam ve kaynak sınırları](devam/atlas-37.md) · [Güncel devir](DEVAM.md)
+
 ## 3.6 · Yûsuf dersleri ve siyer haritası
 
 Haritayı `python3 harita/derle.py` ile üretin. `harita/index.html` dosyasında Kıssalar sekmesinden Yûsuf dersini açın. 111 ayetin okuma notları 12 sahnede incelenebilir. [3.6 kullanım ve devir notu](devam/atlas-36.md) · [Kaynak denetimi](devam/kaynak-07.md)

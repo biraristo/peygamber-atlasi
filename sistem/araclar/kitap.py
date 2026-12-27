@@ -34,10 +34,10 @@ def xml(s):
 
 
 def belge(ad,metin):
-    return xml('<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" xml:lang="tr" lang="tr"><head><title>'+escape(ad)+'</title><link rel="stylesheet" type="text/css" href="stil.css"/></head><body><p class="ust">PEYGAMBER ATLASI · 3.6</p><h1>'+escape(ad)+'</h1>'+metin+'</body></html>')
+    return xml('<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" xml:lang="tr" lang="tr"><head><title>'+escape(ad)+'</title><link rel="stylesheet" type="text/css" href="stil.css"/></head><body><p class="ust">PEYGAMBER ATLASI · 3.7</p><h1>'+escape(ad)+'</h1>'+metin+'</body></html>')
 
 
-def bolum(at,s):
+def bolum(at,s,birlikte,inis):
     par = []
     for a in range(1,int(at.sure[s]['ayet_sayisi'])+1):
         k = s+':'+str(a)
@@ -46,6 +46,15 @@ def bolum(at,s):
         par.append('<p class="ar" xml:lang="ar" lang="ar" dir="rtl">'+escape(at.ayet[k])+'</p>')
         for r in d['okuma']:
             par.append('<aside><strong>'+escape(r['konu'])+' · '+escape(r['tur'])+'</strong>'+p(escape(r['inceleme']+' '+r['sinir']))+p('<small>'+link('kaynak.xhtml',r['dayanak'])+'</small>')+'</aside>')
+        if k in birlikte:
+            par.append(p('Karşılaştır · '+' · '.join(link(hedef(z),z) for z in birlikte[k])))
+        if k in inis['ayetler']:
+            par.append(p('<b>İniş rivayetleri</b> · Mevsûat üzerinden ikincil notlar. Metin benzerliği sıhhati kanıtlamaz.'))
+            for aktarim in inis['ayetler'][k]:
+                eser=inis['eserler'][aktarim['eser']]
+                bilgi=[eser['yazar'],eser['ad'],aktarim['yer'],aktarim['kok'],
+                       aktarim['sihhat'] or 'Hüküm belirtilmemiş',aktarim['sihhat_notu']]
+                par.append(p(escape(aktarim['ne']))+p('<small>'+escape(' · '.join(filter(None,bilgi)))+'</small>'))
         for r in d['rivayet']:
             par.append(p('<b>Derleme</b> · '+link('riv.xhtml#'+r['kayit'],r['baslik'])+' · '+r['kayit']))
         for r in d['takvim']:
@@ -149,12 +158,16 @@ def nuh(at):
 
 
 def eser(at,dosya):
+    import json
+    birlikte={r['adres']:r['baglar'].split() for r in oku(D.parents[1]/'harita/birlikte.csv')}
+    inis=json.loads((D.parents[1]/'kaynak-taramasi/ayet-inis/ayet-inis.json').read_bytes())
     sayfa = {}
     def ek(i,ad,s):
         sayfa[i]=(ad,belge(ad,s))
     ek('giris','Ayet ve olay rehberi',
         p('27 Aralık 2026 · Araştırma baskısı')+
         p('114 sûrenin 6.236 ayeti için hazırlanan bu dizinde önce Arapça metin, ardından varsa inceleme, olay ve kaynak kayıtları yer alır. Metin depodaki simple.json dosyasından aynen alınmıştır. Bu bir araştırma dizinidir. Arapça metni basılı bir mushafla ayrıca kontrol edin.')+
+        p('Ders · '+link('kasas.xhtml','Mûsâ, Kasas 1–46 ve 12 ders sorusu'))+
         p('Ders · '+link('yusuf.xhtml','Yûsuf sûresi, 12 sahne ve 111 okuma notu'))+
         p('Kıssa · '+link('nuh.xhtml','Nûh kıssası ve altı kişinin uzaklaştırılması talebi'))+
         p('Siyer taraması okura kaynak yerini gösterir. İniş kalıbı bir bilgisayar eşleşmesidir. Ayetin bir aralığa girmesi her cümlenin tek tek o ayeti anlattığını göstermez.')+
@@ -163,12 +176,19 @@ def eser(at,dosya):
         p('M kodları tek bir derlemedeki kayıtların Türkçe konu başlıklarıdır. Bir başlık birden fazla ayete bağlanabilir. Metin benzerliği ve aynı haberi aktaran kitaplar bağımsız kanıt sayılmaz.')+
         p('Q kodu Quranpedia dosya numarasıdır. Yanındaki iki sayı cilt ve sayfayı gösterir. Arama izlerinde en fazla iki örnek gösterilir. “Nispet”, “ardından”, “sebep” ve “itiraz ihtimali” otomatik sözcük eşleşmeleridir. Bir sayfa başka bir ayete değinebilir. Bir iz bulunmaması olay olmadığı anlamına gelmez.')+
         p('Ayrıntılı veri, kaynak yerleri ve henüz incelenmemiş kayıtlar güncelleme paketindedir. '+link('nav.xhtml','İçindekiler')))
-    ders=[p('Bu sahneler ders için önerilmiş bir bölümlemedir. Okuma notları meal yerine geçmez.')]
-    for j,x in enumerate(oku(D.parents[1]/'harita/yusuf.csv'),1):
-        ders.append('<h2>'+str(j)+' · '+escape(x['ad'])+'</h2>'+p(escape(x['soru'])))
-        ders.append(p(' · '.join(link(hedef('12:'+str(i)),str(i)) for i in range(int(x['bas']),int(x['son'])+1))))
-    ders.append(p(link('siyer.xhtml#O-kissa-istegi','Kıssa anlatma isteği')+' · '+link('bag.xhtml#BG-yusuf-0008','Rivayetin değerlendirmesi')))
-    ek('yusuf','Yûsuf · Rüyadan kavuşmaya',''.join(ders))
+    for ad,no,baslik,bag in [('kasas','28','Mûsâ · Medyen’den Tûr’a','BG-musa-0143'),
+                             ('yusuf','12','Yûsuf · Rüyadan kavuşmaya','BG-yusuf-0008')]:
+        ders=[p('Bu sahneler ders için önerilmiş bir bölümlemedir. Okuma notları meal yerine geçmez.')]
+        for j,x in enumerate(oku(D.parents[1]/('harita/'+ad+'.csv')),1):
+            ders.append('<h2>'+str(j)+' · '+escape(x['ad'])+'</h2>'+p(escape(x['soru'])))
+            ders.append(p(' · '.join(link(hedef(no+':'+str(i)),str(i)) for i in range(int(x['bas']),int(x['son'])+1))))
+        if no=='12':
+            ders.append(p(link('siyer.xhtml#O-kissa-istegi','Kıssa anlatma isteği')))
+        else:
+            ders.append(p('Mûsâ’nın dönüşüyle ilgili yorum ile sûrenin hicret yolculuğunda indiği iddiası ayrı değerlendirilir.'))
+            ders.append(p(escape(at.bag['BG-musa-0141']['gerekce'])))
+        ders.append(p(link('bag.xhtml#'+bag,'Rivayetin değerlendirmesi')))
+        ek(ad,baslik,''.join(ders))
     ek('nuh','Nûh kıssası · Kimleri uzaklaştırmak istediler?', ''.join(nuh(at)))
     ek('tarama','Siyer kaynaklarında olaylar', ''.join(siyer_taramasi(at.ek)))
     ek('metin','Önceki ve sonraki metinlerle karşılaştırmalar', ''.join(karsilastirmalar(at.ek)))
@@ -211,7 +231,7 @@ def eser(at,dosya):
             s.append(p('Derlemedeki adresler · '+at.derleme[i]['adresler'].replace(';',', ')+'. '+r['aciklama']))
     ek('riv','Rivayet başlıkları',''.join(s))
     for i in range(1,115):
-        ek('s'+str(i),str(i)+' · '+at.sure[str(i)]['ad'],bolum(at,str(i)))
+        ek('s'+str(i),str(i)+' · '+at.sure[str(i)]['ad'],bolum(at,str(i),birlikte,inis))
     s=[p(link(r['adres'],r['ad'])) for r in oku(D/'atiflar.csv')]
     s.append(p('Önceki proje kataloğunda okuma düzeyleri değişir. Bağlantılar çevrimiçi erişim gerektirir.'))
     for r in at.v['kaynaklar']:
@@ -227,7 +247,7 @@ def eser(at,dosya):
         put('META-INF/container.xml',xml('<container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="atlas.opf" media-type="application/oebps-package+xml"/></rootfiles></container>'))
         put('stil.css',CSS)
         put('nav.xhtml',belge('İçindekiler',nav))
-        opf='<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="kimlik"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="kimlik">urn:uuid:ba0590e5-034c-4df8-9482-3de9280e29ad</dc:identifier><dc:title>Peygamber Atlası · Ayet ve olay rehberi 3.6</dc:title><dc:language>tr</dc:language><meta property="dcterms:modified">2026-12-27T00:00:00Z</meta></metadata><manifest><item href="stil.css" id="css" media-type="text/css"/><item properties="nav" href="nav.xhtml" id="nav" media-type="application/xhtml+xml"/>'
+        opf='<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="kimlik"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="kimlik">urn:uuid:ba0590e5-034c-4df8-9482-3de9280e29ad</dc:identifier><dc:title>Peygamber Atlası · Ayet ve olay rehberi 3.7</dc:title><dc:language>tr</dc:language><meta property="dcterms:modified">2026-12-27T00:00:00Z</meta></metadata><manifest><item href="stil.css" id="css" media-type="text/css"/><item properties="nav" href="nav.xhtml" id="nav" media-type="application/xhtml+xml"/>'
         for i in gorsel:
             put(i+'.png',(D/'gorsel'/(i+'.png')).read_bytes())
             opf+=f'<item href="{i}.png" id="img{i}" media-type="image/png"/>'
