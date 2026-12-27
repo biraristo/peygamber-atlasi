@@ -14,6 +14,22 @@ python3 sistem/araclar/incele.py bag BG-musa-0068
 python3 sistem/araclar/incele.py bag BG-musa-0070
 ```
 
+<a id="ara-kayit"></a>
+## Ara kayıt
+
+Her oturumda GitHub’daki son devir ve daha yeni çalışma dalları kontrol edilir. Ana depoya eklenmemiş bir taslak varsa önce taban ve sıra bilgilerini karşılaştır. Kaydı devraldıktan sonra değişecek dosyaları seç. Yeni dosyayı ilk yazıştan hemen sonra listeye ekle. Proje kökünden ayrı bir terminalde örneğin şu komut çalıştırılabilir.
+
+```bash
+python3 devam/ara.py ChatGPT --izle harita/kasas.csv harita/birlikte.csv sistem/ayetler/okuma.csv
+```
+
+- Claude kendi adıyla çalışır. Örnekteki dosyaların yerine yalnız o anki işin dosyalarını yaz. Çalışan izleyiciye aynı oturumda başka dosyalar eklemek için önce Ctrl+C ile durdurup tam listeyle başlat. Silme veya taşıma için önce mevcut hâli kaydet.
+- İlk kayıt hemen yapılır. İzleme açıkken iki saniyede bir değişen dosyalar ve DEVAM.md yerel bir Git dalında tutulur. Değişiklik yoksa yeni commit üretilmez. `--izle` olmadan tek kayıt alınır. Dosya seçimi açıkça yapılır. Gizli dosyalar, ham metinler, kişisel veriler ve anahtarlar taslağa girmemelidir.
+- Dal adı ekrana yazılır. Sıra, devir veya HEAD değişince izleyici durur. Yeni işe veya yeni sıraya geçildiğinde yeniden başlat. Ara dal değişiklikleri çalışma dalına, Git hazırlama alanına veya uzak sunucuya kendiliğinden aktarılmaz.
+- Yerel kesintiden sonra `git branch --list 'ara/*'` ve `git log -1 DAL` ile kaydı bul. DAL yerine gerçek dal adını yaz. `git diff HEAD DAL -- DOSYA` ile farkı incele. Gerekli satırları çalışma kopyasına al. Geçerli devir başlığını eski bir taslakla değiştirme.
+- Denetlenen her küçük adımı aynı oturumda hemen GitHub’a aktar. Uzun bir işte henüz sınanmamış bir adımı da paylaşmak gerekiyorsa yalnızca paylaşım izni olan, gözden geçirilmiş proje dosyalarını ayrı bir çalışma dalına gönder. Ham taslak geçmişini topluca yayımlama. Asistan değiştiğinde paylaşılmamış yerel kayıtların diğer tarafta bulunduğunu varsayma.
+- Her uzak kaydın kimliğini doğrula. Uzak dal ilerlemişse farkı incele ve iki çalışmayı koruyarak birleştir. Zorla gönderme. Bağlantı kesilirse yerel dalı koru ve son uzak kayıt noktasını belirt. Ara kayıt bir kota izleyicisi değildir.
+
 ## Kota kesilmeden kayıt
 
 Her küçük araştırma birimini bitirince gerekçeyi, açık soruyu ve dayanağı yaz. Bitmemiş kanıtı karar diye kaydetme. Her seferinde son sıra numarasını kullan. Aşağıdakiler komut biçimi örneğidir.

@@ -3,13 +3,13 @@
 ## Claude ve ChatGPT için güncel devir
 
 <!-- atlas-devir -->
-- Sıra = 15
+- Sıra = 17
 - Durum = açık
 - Yazan = ChatGPT
-- İş = MUSA-37
-- Son kayıt = Kasas 1–46 işlendi. 748 ayetin iniş notları, 256 ek olay ve 424 olay kodunun kaynakları arayüze bağlandı.
-- Sıradaki adım = Kasas 47–88 için Mûsâ ve Kārûn pasajlarını, 85. ayetteki dönüş yorumunu ve 55, 83, 86, 88 rivayetlerini karşılaştır. İkinci turda 374 pasaj açık.
-- Dayanak = devam/atlas-37.md
+- İş = KAYIT-01
+- Son kayıt = 3.7 sürümünü takiben iki saniyelik yerel ara kayıt eklendi ve kesinti kurtarma sınandı. Her küçük adımdan sonra yetkili GitHub dalına aktar ve doğrula.
+- Sıradaki adım = Kasas 47–88 için Mûsâ ve Kārûn pasajlarını, 85. ayetteki dönüş yorumunu, 55, 83, 86, 88 rivayetlerini karşılaştır. Önce ilgili dosyalarda izlemeyi başlat.
+- Dayanak = devam/ortak-calisma.md
 <!-- atlas-devir -->
 
 [Devir kuralı](devam/ortak-calisma.md) · [Güncel tarama](devam/arastirma-denetimi.md) · [Güven geçmişi](devam/guven-gecmisi.csv)
