@@ -1,7 +1,7 @@
 {
   "ozet": {
     "donem_sayisi": 8,
-    "ana_olay_sayisi": 47,
+    "ana_olay_sayisi": 64,
     "sistem_olay_sayisi": 56,
     "eslesen_sistem_olayi": 28,
     "bagimsiz_mikro_olay": 28,
@@ -496,6 +496,398 @@
           "kaynak_ayriliklari": "'Tahannüs' kelimesinin kökeni ve tam anlamı (Kureyş'in bilinen bir inziva geleneği mi, İbranice tehinnôt 'dua/yakarış' ile mi ilişkili olduğu — Kister 1968) ile hanîflerin kurumsal bir topluluk mu yoksa bireysel arayışçılar mı olduğu (Uri Rubin) modern literatürde tartışılmıştır.",
           "onceki_olay": "O-605-kabe-hakemlik",
           "sonraki_olay": "",
+          "eslesen_sistem_olaylari": []
+        },
+        {
+          "id": "O-569-abdullah-amine-vefat",
+          "donem_id": "D1-mekke-oncesi",
+          "ad": "Abdullah b. Abdülmuttalib ile Âmine'nin Evliliği ve Abdullah'ın Yesrib'de Vefatı",
+          "onem": "ana",
+          "tek_cumle": "Hz. Muhammed'in babası Abdullah, Zühreoğullarından Âmine bint Vehb ile evlendikten kısa süre sonra Şam ticaretinden dönerken Yesrib'de vefat etti.",
+          "tarih": "569–570",
+          "tarih_guven": "orta",
+          "yer": "Mekke → Yesrib (Medine)",
+          "koordinat": [
+            24.4672,
+            39.6111
+          ],
+          "anlatim": "Abdülmuttalib, yüz deve fidyesiyle kurtardığı oğlu Abdullah'ı Benî Zühre lideri Vehb'in kızı Âmine ile evlendirdi. Abdullah, ticaret kervanıyla Gazze/Şam'a gidip dönerken dayıları Neccâroğullarına uğradığı Yesrib'de hastalanıp genç yaşta vefat etti ve oraya defnedildi. Bu erken kayıp, Hz. Muhammed'in dünyaya yetim olarak gelmesine ve yıllar sonra Medine'ye hicretinde Neccâroğullarıyla kuracağı özel akrabalık bağına zemin hazırladı.",
+          "kisiler": [
+            "Abdullah b. Abdülmuttalib",
+            "Âmine bint Vehb",
+            "Abdülmuttalib"
+          ],
+          "kaynak_ayriliklari": "Çoğunluk rivayet (İbn İshâk, İbn Sa'd) Abdullah'ın Hz. Muhammed doğmadan önce vefat ettiğini söyler; azınlık bir rivayet doğumdan birkaç ay sonra vefat ettiğini aktarır.",
+          "eslesen_sistem_olaylari": []
+        },
+        {
+          "id": "O-570-575-suveybe-halime",
+          "donem_id": "D1-mekke-oncesi",
+          "ad": "Süveybe ve Sütanne Halîme (Benî Sa'd) Yılları",
+          "onem": "ana",
+          "tek_cumle": "Doğumunun ardından kısa süre Süveybe tarafından emzirilen Hz. Muhammed, dört–beş yaşına kadar Benî Sa'd kabilesinden Halîme'nin yanında çölde büyüdü.",
+          "tarih": "570–575",
+          "tarih_guven": "orta",
+          "yer": "Mekke → Benî Sa'd yurdu (Tâif–Hevâzin bölgesi)",
+          "koordinat": [
+            21.2703,
+            40.4158
+          ],
+          "anlatim": "Mekke'nin sıcak ikliminden çocukları korumak ve fasih Arapçayı öğrenmelerini sağlamak amacıyla uygulanan gelenek gereği Hz. Muhammed, önce amcası Ebû Leheb'in cariyesi Süveybe tarafından emzirildi (bu yolla Hz. Hamza ile süt kardeş oldu), ardından Hevâzin'in Benî Sa'd kolundan Halîme bint Ebî Züeyb'e verildi. Çölde geçirdiği bu ilk yıllar dil yetkinliğini ve bedensel dayanıklılığını pekiştirdi; yıllar sonra Huneyn Gazvesi'nde (630) süt kardeşi Şeymâ'yı tanıdığında tüm Hevâzin esirlerine büyük bir vefa gösterdi.",
+          "kisiler": [
+            "Hz. Muhammed",
+            "Halîme bint Ebî Züeyb",
+            "Süveybe",
+            "Şeymâ",
+            "Hz. Hamza"
+          ],
+          "kaynak_ayriliklari": "Halîme'nin yanında kalış süresi rivayetlerde iki yıldan beş yıla kadar değişir.",
+          "eslesen_sistem_olaylari": []
+        },
+        {
+          "id": "O-570-578-yemen-sasani-seyf",
+          "donem_id": "D1-mekke-oncesi",
+          "ad": "Yemen'in Habeşlilerden Alınması (Seyf b. Zîyezen) ve Sâsânî Hâkimiyeti",
+          "onem": "ana",
+          "tek_cumle": "Himyerli Seyf b. Zîyezen'in çağrısıyla Sâsânî komutanı Vehriz 570–578'de Yemen'den Habeşlileri çıkardı; Abdülmuttalib liderliğindeki Kureyş heyeti Seyf'i kutladı.",
+          "tarih": "570–578",
+          "tarih_guven": "yuksek",
+          "yer": "San'â / Gumdân, Yemen",
+          "koordinat": [
+            15.3694,
+            44.191
+          ],
+          "anlatim": "Ebrehe'nin oğulları Yeksûm ve Mesrûk'un ardından Himyer soylusu Seyf b. Zîyezen önce Bizans'tan, reddedilince Sâsânî hükümdarı I. Hüsrev'den (Enûşirvân) yardım istedi. General Vehriz komutasındaki İran birliği 570'te ve 575–578'deki ikinci seferde Habeş hâkimiyetine son verip Yemen'i Sâsânî eyaletine dönüştürdü (Bizanslı tarihçi Theophanes bu seferi çağdaş kaynakta kaydeder). İbn İshâk'a göre Abdülmuttalib Kureyş heyetiyle Yemen'e gidip Seyf'i tebrik etti. Yemen'deki İranlı garnizon ve yerel evliliklerden doğan 'Ebnâ' sınıfı, 628'de Bâzân liderliğinde İslâm'ı kabul edene dek Yemen'i yönetti.",
+          "kisiler": [
+            "Seyf b. Zîyezen",
+            "I. Hüsrev (Enûşirvân)",
+            "Vehriz",
+            "Mesrûk b. Ebrehe",
+            "Abdülmuttalib"
+          ],
+          "kaynak_ayriliklari": "Seyf b. Zîyezen'in dinî kimliği ve Abdülmuttalib'e torununun peygamberliğini müjdelediği rivayetleri (delâil edebiyatı) klasik Arap kaynaklarında genişlerken, çağdaş Bizans ve epigrafik veriler olayı Bizans–Sâsânî Kızıldeniz mücadelesi olarak belgeler.",
+          "eslesen_sistem_olaylari": []
+        },
+        {
+          "id": "O-574-575-sakk-i-sadr",
+          "donem_id": "D1-mekke-oncesi",
+          "ad": "Benî Sa'd Yurdunda Göğsün Yarılması (Şakk-ı Sadr) Olayı",
+          "onem": "ara",
+          "tek_cumle": "Çocukluğunda Benî Sa'd yurdunda iki meleğin gelip göğsünü açarak kalbini arındırdığı rivayet edilen olay üzerine Halîme, Hz. Muhammed'i annesine geri verdi.",
+          "tarih": "574–575 (4–5 yaşlarında)",
+          "tarih_guven": "dusuk",
+          "yer": "Benî Sa'd yurdu",
+          "koordinat": [
+            21.2703,
+            40.4158
+          ],
+          "anlatim": "Sahîh-i Müslim (Îmân 162, Enes b. Mâlik rivayeti) ve İbn İshâk'ta aktarılan bu rivayete göre Hz. Muhammed süt kardeşleriyle oynarken beyaz elbiseli iki kişi gelip göğsünü açmış, kalbinden siyah bir pıhtı çıkarıp yıkamıştır. Endişelenen Halîme çocuğu Mekke'ye, annesi Âmine'ye teslim etmiştir. Klasik tefsirlerin bir kısmı bu rivayeti İnşirâh 94:1 ('Senin göğsünü açıp genişletmedik mi?') ayetiyle ilişkilendirir.",
+          "kisiler": [
+            "Hz. Muhammed",
+            "Halîme",
+            "Enes b. Mâlik (râvî)"
+          ],
+          "kaynak_ayriliklari": "Olayın çocuklukta mı, ilk vahiyde mi yoksa İsrâ–Mi'râc gecesinde mi (veya birden fazla kez mi) gerçekleştiği ve İnşirâh 94:1'in maddi bir yarılma mı yoksa manevi ferahlık/inşirâh mı olduğu klasik tefsir ile modern araştırmalarda (Uri Rubin, Harris Birkeland) farklı yorumlanır.",
+          "eslesen_sistem_olaylari": []
+        },
+        {
+          "id": "O-576-amine-ebva-vefat",
+          "donem_id": "D1-mekke-oncesi",
+          "ad": "Yesrib Ziyareti ve Ebvâ'da Annesi Hz. Âmine'nin Vefatı",
+          "onem": "ana",
+          "tek_cumle": "Annesi Âmine ile birlikte Yesrib'deki akrabalarını ve babasının kabrini ziyaret eden altı yaşındaki Hz. Muhammed, dönüş yolunda Ebvâ'da annesini kaybetti.",
+          "tarih": "576 (6 yaşında)",
+          "tarih_guven": "yuksek",
+          "yer": "Yesrib → Ebvâ (Mekke–Medine yolu)",
+          "koordinat": [
+            23.105,
+            39.092
+          ],
+          "anlatim": "Hz. Âmine, altı yaşındaki oğlu Muhammed ve dadısı Ümmü Eymen (Bereke) ile birlikte hem Abdullah'ın kabrini ziyaret etmek hem de Yesrib'deki Neccâroğullarıyla görüşmek üzere Medine'ye gitti. Bir aylık ziyaretin ardından Mekke'ye dönerken Ebvâ mevkiinde hastalanıp vefat etti. Ümmü Eymen, hem yetim hem öksüz kalan çocuğu Mekke'ye getirip dedesi Abdülmuttalib'e teslim etti. Yıllar sonra Hudeybiye veya Fetih yolunda Ebvâ'dan geçerken annesinin kabri başında ağlaması sahih hadislerde (Müslim, Cenâiz 106) nakledilir.",
+          "kisiler": [
+            "Hz. Muhammed",
+            "Âmine bint Vehb",
+            "Ümmü Eymen (Bereke)"
+          ],
+          "kaynak_ayriliklari": "Ziyaretin kesin süresi ve Ümmü Eymen'in rolü tüm ana siyer kaynaklarında (İbn Hişâm, İbn Sa'd, Taberî) uyumludur.",
+          "eslesen_sistem_olaylari": []
+        },
+        {
+          "id": "O-576-578-abdulmuttalib-vefat",
+          "donem_id": "D1-mekke-oncesi",
+          "ad": "Abdülmuttalib'in Himayesi, Yağmur Duası ve Vefatı",
+          "onem": "ara",
+          "tek_cumle": "Annesinin ardından iki yıl boyunca dedesi Abdülmuttalib'in özel himayesinde büyüyen Hz. Muhammed, sekiz yaşında dedesini de kaybetti.",
+          "tarih": "576–578 (6–8 yaşlarında)",
+          "tarih_guven": "yuksek",
+          "yer": "Mekke (Kâbe)",
+          "koordinat": [
+            21.4225,
+            39.8262
+          ],
+          "anlatim": "Abdülmuttalib, Kâbe gölgesinde yalnızca kendisine serilen minderine torunu Muhammed'in oturmasına izin verir ve onu diğer çocuklarından ayrı bir şefkatle korurdu. Mekke'de şiddetli bir kuraklık yaşandığında Kureyş'in isteğiyle torununu yanına alıp yağmur duasına çıktığı rivayet edilir. Sekiz yaşına geldiğinde Abdülmuttalib vefat etti ve vasiyeti gereği torununun himayesini oğlu Ebû Tâlib üstlendi.",
+          "kisiler": [
+            "Hz. Muhammed",
+            "Abdülmuttalib",
+            "Ebû Tâlib",
+            "Ümmü Eymen"
+          ],
+          "kaynak_ayriliklari": "Abdülmuttalib'in vefat yaşı rivayetlerde 82 ile 120 arasında değişir.",
+          "eslesen_sistem_olaylari": []
+        },
+        {
+          "id": "O-578-585-cobanlik-cahiliye-korunma",
+          "donem_id": "D1-mekke-oncesi",
+          "ad": "Ebû Tâlib'in Himayesinde Çobanlık ve Câhiliye Geleneklerinden Korunması",
+          "onem": "ara",
+          "tek_cumle": "Geçimini sağlamak için Mekke çevresinde koyun güden genç Muhammed, Buvâne put bayramına ve düğün eğlencelerine katılmaktan uzak durdu.",
+          "tarih": "578–588 (gençlik yılları)",
+          "tarih_guven": "orta",
+          "yer": "Mekke (Karârît ve çevresi)",
+          "koordinat": [
+            21.4225,
+            39.8262
+          ],
+          "anlatim": "Kalabalık ve dar gelirli Ebû Tâlib ailesine yük olmamak için Mekke halkının koyunlarını cüzi bir ücretle (kîrât) güden Hz. Muhammed, peygamberlik yıllarında bunu gururla anarak 'Allah'ın gönderdiği her peygamber koyun gütmüştür' (Buhârî, İcâre 2) demiştir. Siyer kaynakları bu gençlik döneminde onun putlara kurban kesilen Buvâne bayramına katılmayı reddettiğini ve iki kez Mekke'deki gece eğlencelerine gitmek istediğinde uyuyakalarak bunlardan korunduğunu kaydeder.",
+          "kisiler": [
+            "Hz. Muhammed",
+            "Ebû Tâlib",
+            "Fâtıma bint Esed"
+          ],
+          "kaynak_ayriliklari": "Buvâne bayramı ve düğün eğlencesinde uyuyakalma rivayetleri ismet (peygamberlik öncesi korunmuşluk) kavramı çerçevesinde delâil ve siyer kaynaklarında aktarılır.",
+          "eslesen_sistem_olaylari": []
+        },
+        {
+          "id": "O-585-590-ficar-savaslari",
+          "donem_id": "D1-mekke-oncesi",
+          "ad": "Ficâr Savaşları",
+          "onem": "ara",
+          "tek_cumle": "Haram aylarda Kureyş–Kinâne ile Kays Aylân kabileleri arasında patlak veren Ficâr Savaşları'nda genç Muhammed amcalarına ok toplayarak bulundu.",
+          "tarih": "585–590 (14–20 yaş arası)",
+          "tarih_guven": "orta",
+          "yer": "Nahle ve Ukâz çevresi",
+          "koordinat": [
+            21.5,
+            40.4
+          ],
+          "anlatim": "Ukâz panayırı yolunda bir ticaret kervanına yapılan baskın üzerine haram ayların (Zilkade–Muharrem) dokunulmazlığı çiğnenerek başlayan ve bu yüzden 'Ficâr' (günah/ihlal) adı verilen savaşlar yıllarca sürdü. Hz. Muhammed, kabile dayanışması gereği amcalarıyla birlikte savaş alanında bulundu ancak bizzat kılıç kullanmayıp amcalarına atılan okları topladı. Savaşın yarattığı güvensizlik ve kan davaları, hemen ardından Hilfü'l-Fudûl barış ve adalet ittifakının kurulmasını tetikledi.",
+          "kisiler": [
+            "Hz. Muhammed",
+            "Ebû Tâlib",
+            "Zübeyr b. Abdülmuttalib",
+            "Harb b. Ümeyye"
+          ],
+          "kaynak_ayriliklari": "Hz. Muhammed'in Ficâr'daki yaşı rivayetlerde 14, 15 veya 20 olarak verilir.",
+          "eslesen_sistem_olaylari": []
+        },
+        {
+          "id": "O-585-595-ukaz-kus-b-saide",
+          "donem_id": "D1-mekke-oncesi",
+          "ad": "Ukâz Panayırı ve Kus b. Sâide'nin Tevhid Hutbesi",
+          "onem": "ara",
+          "tek_cumle": "Arap edebiyatı ve ticaretinin merkezi Ukâz panayırında Necranlı hatip Kus b. Sâide'nin ölüm, ahiret ve tek yaratıcı üzerine verdiği hutbe Hz. Muhammed'in hafızasında iz bıraktı.",
+          "tarih": "585–600",
+          "tarih_guven": "dusuk",
+          "yer": "Ukâz Panayırı (Mekke–Tâif arası)",
+          "koordinat": [
+            21.52,
+            40.66
+          ],
+          "anlatim": "Zilkade ayında kurulan Ukâz panayırı yalnızca ticaret değil, Muallaka şairlerinin yarıştığı ve kabile diplomasisinin yürütüldüğü merkezdi (TDV DİA, Elnure Azizova). Siyer ve edebiyat kaynakları, Hz. Muhammed'in gençliğinde Ukâz'da kızıl bir deve üzerinde İyâd kabilesinden Kus b. Sâide'nin 'Yaşayan ölür, ölen fena bulur... gökte haber, yerde ibret vardır' sözleriyle verdiği ünlü hutbeyi dinlediğini ve yıllar sonra Medine'de İyâd heyetine Kus'u sorduğunu aktarır.",
+          "kisiler": [
+            "Hz. Muhammed",
+            "Kus b. Sâide el-İyâdî"
+          ],
+          "kaynak_ayriliklari": "Kus b. Sâide'nin Hristiyan bir piskopos mu yoksa Arap bir hanîf/hakîm mi olduğu ve hutbenin lafızlarının ne ölçüde otantik olduğu hadis tenkidinde tartışılır.",
+          "eslesen_sistem_olaylari": []
+        },
+        {
+          "id": "O-590-595-saib-ticaret-elemin",
+          "donem_id": "D1-mekke-oncesi",
+          "ad": "Sâib b. Ebü's-Sâib ile Ticaret Ortaklığı ve 'el-Emîn' Lakabı",
+          "onem": "ara",
+          "tek_cumle": "Gençliğinde Sâib b. Ebü's-Sâib ile dürüst ticaret ortaklığı yapan Hz. Muhammed, sözüne sadakati sayesinde Mekke'de 'el-Emîn' (güvenilir) lakabıyla tanındı.",
+          "tarih": "590–595",
+          "tarih_guven": "orta",
+          "yer": "Mekke",
+          "koordinat": [
+            21.4225,
+            39.8262
+          ],
+          "anlatim": "Hz. Muhammed, peygamberlik öncesinde Sâib b. Ebü's-Sâib ile ticaret ortaklığı kurdu; Mekke'nin fethi gününde Sâib Müslüman olarak huzuruna geldiğinde onu 'Ne güzel ortaktın, ne çekişir ne de hile yapardın' sözleriyle övdü (Ebû Dâvûd, Edeb 19). Ayrıca bir ticari sözleşme gereği karşı taraf unuttuğu hâlde sözleştiği yerde üç gün beklediği rivayet edilir. Bu ticari güvenilirlik, Hz. Hatice'nin kervanını ona emanet etmesinin doğrudan sebebi oldu.",
+          "kisiler": [
+            "Hz. Muhammed",
+            "Sâib b. Ebü's-Sâib",
+            "Abdullah b. Ebü'l-Hamsâ"
+          ],
+          "kaynak_ayriliklari": "Üç gün bekleme rivayeti Ebû Dâvûd'da Abdullah b. Ebü'l-Hamsâ kanalıyla nakledilir.",
+          "eslesen_sistem_olaylari": []
+        },
+        {
+          "id": "O-595-hatice-kervani-meysere",
+          "donem_id": "D1-mekke-oncesi",
+          "ad": "Hz. Hatice'nin Kervanıyla Şam (Busrâ) Ticaret Yolculuğu",
+          "onem": "ana",
+          "tek_cumle": "Yirmi beş yaşındaki Hz. Muhammed, Hz. Hatice'nin sermayesi ve yardımcısı Meysere ile Busrâ'ya ticaret seferi düzenleyip yüksek kâr ve dürüstlükle döndü.",
+          "tarih": "595 (25 yaşında)",
+          "tarih_guven": "yuksek",
+          "yer": "Mekke → Busrâ (Suriye)",
+          "koordinat": [
+            32.5177,
+            36.4816
+          ],
+          "anlatim": "Mekke'nin saygın ve varlıklı tüccar kadınlarından Hatice bint Huveylid, dürüstlüğüyle tanınan Muhammed b. Abdullah'a Şam'a gidecek kervanının yönetimini teklif etti. Yardımcısı Meysere ile Busrâ'ya giden Hz. Muhammed, malları yüksek kazançla satıp Mekke'ye döndü. Meysere'nin yolculuk boyunca tanık olduğu üstün ahlâkı (ve Busrâ'da Rahip Nestûrâ ile ilgili rivayetleri) aktarması üzerine Hz. Hatice evlilik teklifinde bulundu.",
+          "kisiler": [
+            "Hz. Muhammed",
+            "Hz. Hatice",
+            "Meysere",
+            "Rahip Nestûrâ"
+          ],
+          "kaynak_ayriliklari": "Busrâ'daki Rahip Nestûrâ ve bulut gölgesi rivayetleri, çocukluktaki Bahîrâ anlatısının bir çeşitlemesi olarak değerlendirilir.",
+          "eslesen_sistem_olaylari": []
+        },
+        {
+          "id": "O-596-605-cocuklari-kasim-kizlari",
+          "donem_id": "D1-mekke-oncesi",
+          "ad": "Hz. Muhammed'in Çocuklarının Doğumu, Kâsım'ın Vefatı ve Aile Hayatı",
+          "onem": "ana",
+          "tek_cumle": "Hz. Hatice ile evliliğinden Kâsım, Zeyneb, Rukiyye, Ümmü Gülsüm, Fâtıma ve Abdullah dünyaya geldi; iki erkek çocuğu küçük yaşta vefat etti.",
+          "tarih": "596–609",
+          "tarih_guven": "orta",
+          "yer": "Mekke",
+          "koordinat": [
+            21.4225,
+            39.8262
+          ],
+          "anlatim": "Hz. Muhammed'in Medine'de doğan İbrâhim dışındaki tüm çocukları Hz. Hatice'den dünyaya geldi. İlk oğlu Kâsım sebebiyle 'Ebü'l-Kâsım' künyesini aldı; ancak Kâsım ve ardından Abdullah (Tâhir/Tayyib) küçük yaşta vefat etti. Büyük kızı Zeyneb peygamberlikten önce teyzesinin oğlu Ebü'l-Âs b. Rebî ile evlendi. Erkek çocuklarının erken ölümü, ileride peygamberliğin ilk yıllarında müşriklerin 'ebter' (soyu kesik) alayına ve Kevser Sûresi'nin (108) inmesine zemin oluşturdu.",
+          "kisiler": [
+            "Hz. Muhammed",
+            "Hz. Hatice",
+            "Kâsım",
+            "Abdullah",
+            "Zeyneb",
+            "Rukiyye",
+            "Ümmü Gülsüm",
+            "Hz. Fâtıma",
+            "Ebü'l-Âs b. Rebî"
+          ],
+          "kaynak_ayriliklari": "Hz. Fâtıma'nın doğum yılı (605 Kâbe tamiri yılı mı yoksa 609 mu) ve Abdullah'ın vahiy öncesi mi sonrası mı doğduğu kaynaklarda farklılık gösterir.",
+          "eslesen_sistem_olaylari": []
+        },
+        {
+          "id": "O-598-605-zeyd-b-harise",
+          "donem_id": "D1-mekke-oncesi",
+          "ad": "Zeyd b. Hârise'nin Azat Edilip Evlat Edinilmesi",
+          "onem": "ana",
+          "tek_cumle": "Hz. Hatice'nin hediye ettiği köle Zeyd b. Hârise, babasının onu geri almaya gelmesine rağmen Hz. Muhammed'i tercih etti; bunun üzerine azat edilip evlat edinildi.",
+          "tarih": "598–605",
+          "tarih_guven": "orta",
+          "yer": "Mekke (Kâbe / Hicr)",
+          "koordinat": [
+            21.4225,
+            39.8262
+          ],
+          "anlatim": "Kelb kabilesinden esir düşüp Ukâz'da satılan genç Zeyd b. Hârise, Hz. Hatice tarafından Hz. Muhammed'e hediye edildi. Yıllar sonra babası Hârise ve amcası Ka'b fidye verip oğullarını geri almak için Mekke'ye geldiklerinde, Hz. Muhammed seçimi tamamen Zeyd'e bıraktı. Zeyd'in 'Seni hiç kimseye tercih etmem' demesi üzerine Hz. Muhammed onu Kâbe'nin Hicr bölümünde azat ederek evlat edindi ve 'Zeyd b. Muhammed' diye anılmaya başlandı. Bu olay, Medine'de Ahzâb 33:4–5 ve 33:37 ile evlatlık hukukunun yeniden düzenlenmesine ve Kur'an'da adı açıkça geçen tek sahabî olmasına kadar uzanır.",
+          "kisiler": [
+            "Hz. Muhammed",
+            "Zeyd b. Hârise",
+            "Hz. Hatice",
+            "Hârise b. Şerâhîl"
+          ],
+          "kaynak_ayriliklari": "Tüm ana siyer ve hadis kaynakları (İbn Hişâm, İbn Sa'd, Taberî) olayın çekirdeğinde ittifak eder.",
+          "eslesen_sistem_olaylari": []
+        },
+        {
+          "id": "O-605-608-hz-ali-himaye",
+          "donem_id": "D1-mekke-oncesi",
+          "ad": "Mekke'de Kıtlık ve Hz. Ali'nin Küçük Yaşta Himayeye Alınması",
+          "onem": "ana",
+          "tek_cumle": "Mekke'de yaşanan kıtlıkta amcası Ebû Tâlib'in yükünü hafifletmek isteyen Hz. Muhammed, henüz beş–altı yaşlarındaki Hz. Ali'yi kendi evine alıp büyüttü.",
+          "tarih": "605–608",
+          "tarih_guven": "orta",
+          "yer": "Mekke",
+          "koordinat": [
+            21.4225,
+            39.8262
+          ],
+          "anlatim": "Kureyş'i sarsan şiddetli bir kıtlık yılında Hz. Muhammed, zengin amcası Abbas ile görüşerek kalabalık ailesiyle zorlanan Ebû Tâlib'in çocuklarından birer tanesini himayelerine almayı önerdi. Abbas Ca'fer'i, Hz. Muhammed ise küçük Ali'yi evine aldı. Böylece Hz. Ali putperest geleneklerden tamamen uzak, doğrudan Hz. Muhammed ve Hz. Hatice'nin evinde yetişti ve 610'da ilk vahyin hemen ardından İslâm'ı kabul eden ilk çocuk oldu.",
+          "kisiler": [
+            "Hz. Muhammed",
+            "Hz. Ali",
+            "Ebû Tâlib",
+            "Hz. Abbas",
+            "Ca'fer b. Ebî Tâlib"
+          ],
+          "kaynak_ayriliklari": "Hz. Ali'nin himayeye alındığı yaş (5–6 yaş) ve kıtlık yılının Kâbe tamiriyle ilişkisi kaynaklarda yakın tarihlerle verilir.",
+          "eslesen_sistem_olaylari": []
+        },
+        {
+          "id": "O-602-610-bizans-sasani-zikar",
+          "donem_id": "D1-mekke-oncesi",
+          "ad": "Bizans–Sâsânî Büyük Savaşı'nın Başlaması (602) ve Zîkâr Savaşı",
+          "onem": "ana",
+          "tek_cumle": "602'de Bizans ile Sâsânîler arasında son büyük savaş patlak verdi; aynı yıllarda II. Hüsrev'in Lahmî krallığını kaldırmasının ardından Arap kabileleri Zîkâr'da Sâsânî ordusunu yendi.",
+          "tarih": "602–610",
+          "tarih_guven": "yuksek",
+          "yer": "Mezopotamya, Hîre, Zîkâr ve Suriye sınırı",
+          "koordinat": [
+            31.05,
+            46.25
+          ],
+          "anlatim": "602'de Bizans İmparatoru Maurikios'un devrilmesini bahane eden Sâsânî hükümdarı II. Hüsrev (Pervîz), iki imparatorluğu 26 yıl boyunca tüketecek son büyük savaşı başlattı. Aynı dönemde Hîre'deki tampon Arap devleti Lahmîlerin son kralı III. Nu'mân'ı ortadan kaldırdı; bunun doğurduğu krizde Benî Bekir liderliğindeki Arap kabileleri Zîkâr'da (604–610 arası) düzenli Sâsânî birliklerini yenilgiye uğrattı. Bu jeopolitik kırılma, hem Kur'an'daki Rûm Sûresi'nin (30:1–5) arka planını hem de Arap yarımadasında yükselen yeni siyasi özgüveni açıklar.",
+          "kisiler": [
+            "II. Hüsrev (Pervîz)",
+            "Maurikios",
+            "Heraklius",
+            "III. Nu'mân",
+            "Benî Bekir"
+          ],
+          "kaynak_ayriliklari": "Zîkâr Savaşı'nın kesin yılı (604, 609 veya 611) klasik Arap tarihçileri ile modern Sâsânî uzmanları (Greg Fisher, James Howard-Johnston) arasında tartışılır.",
+          "eslesen_sistem_olaylari": []
+        },
+        {
+          "id": "O-605-610-zeyd-b-amr-beldah-yesrib",
+          "donem_id": "D1-mekke-oncesi",
+          "ad": "Hanîf Zeyd b. Amr ile Beldah Görüşmesi ve Yesrib'de Beklenen Peygamber Havası",
+          "onem": "ara",
+          "tek_cumle": "Vahiy öncesi Mekke dışındaki Beldah vadisinde Hanîf Zeyd b. Amr ile buluşan Hz. Muhammed putlara kesilen etten yemeyi reddetti; Yesrib'deki Yahudiler de yaklaşan bir peygamberden söz ediyordu.",
+          "tarih": "605–610",
+          "tarih_guven": "orta",
+          "yer": "Beldah (Mekke yakını) ve Yesrib",
+          "koordinat": [
+            21.46,
+            39.78
+          ],
+          "anlatim": "Sahîh-i Buhârî'de (Menâkıbü'l-Ensâr 24, 3826) aktarılan rivayete göre Hz. Muhammed, peygamberlik öncesinde Beldah vadisinde putları terk etmiş olan Hanîf Zeyd b. Amr b. Nüfeyl ile karşılaştı; Zeyd'in 'Putlar adına kesilen hiçbir şeyi yemem' ilkesi üzerine Hz. Muhammed de putlara adanan etten yemeyi kesin biçimde bıraktı. Aynı yıllarda Yesrib'de Şam'dan göç etmiş Yahudi bilgin İbnü'l-Heyyebân'ın ve yerel Yahudi komşuların yaklaşan bir peygamber ve ahiret hesabı üzerine konuşmaları (İbn İshâk), Hicaz'daki tevhidî beklenti ortamını yansıtır.",
+          "kisiler": [
+            "Hz. Muhammed",
+            "Zeyd b. Amr b. Nüfeyl",
+            "İbnü'l-Heyyebân",
+            "Seleme b. Selâme"
+          ],
+          "kaynak_ayriliklari": "Beldah buluşmasının farklı isnadlarında kimin kime yemek sunduğu (Hz. Muhammed'in mi yoksa Zeyd'in mi) rivayetlerde iki farklı biçimde geçer.",
+          "eslesen_sistem_olaylari": []
+        },
+        {
+          "id": "O-609-610-sadik-ruyalar",
+          "donem_id": "D1-mekke-oncesi",
+          "ad": "İlk Vahiy Öncesi Sadık Rüyalar (er-Rü'yâ es-Sâdıka) ve İnziva",
+          "onem": "ana",
+          "tek_cumle": "İlk vahiyden altı ay önce Hz. Muhammed'in gördüğü rüyalar sabah aydınlığı gibi aynen çıkmaya başladı ve kalbinde yalnızlık (Hira inzivası) sevgisi doğdu.",
+          "tarih": "609–610 (610 Ramazan öncesi 6 ay)",
+          "tarih_guven": "yuksek",
+          "yer": "Mekke ve Hira Dağı",
+          "koordinat": [
+            21.4575,
+            39.8594
+          ],
+          "anlatim": "Sahîh-i Buhârî'nin (Bed'ü'l-vahy 3) Hz. Âişe'den naklettiği temel rivayete göre vahyin başlangıcı altı ay süren 'sadık rüyalar' ile oldu. Bu süreçte Mekke'nin putperest ve adaletsiz ortamından uzaklaşma isteği yoğunlaşan Hz. Muhammed, yanına azık alarak Hira Mağarası'na çekiliyor, gecelerce ibadet ve tefekkürle (tahannüs) meşgul oluyordu. Böylece 610 Ramazan ayındaki ilk vahiy ânına doğrudan hazırlık evresi tamamlandı.",
+          "kisiler": [
+            "Hz. Muhammed",
+            "Hz. Hatice",
+            "Hz. Âişe (râvî)"
+          ],
+          "kaynak_ayriliklari": "Tahannüs kelimesinin anlamı (günahlardan arınma / Hanîf ibadeti / İbrâhimî inziva) filoloji ve siyer araştırmalarında (M. J. Kister) özel olarak incelenir.",
           "eslesen_sistem_olaylari": []
         }
       ],

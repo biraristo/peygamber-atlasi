@@ -1,27 +1,29 @@
-# Peygamber Atlası (Sıfırdan Kurulum + v2 Birleşik Bilgi Grafiği) — İlerleme ve Devir Durumu
+# Peygamber Atlası (v2 Birleşik Bilgi Grafiği) — İlerleme ve Devir Durumu
 
 Son güncelleyen: Gemini  
 Tarih: 2026-12-27  
-Aktif aşama: **v2 Birleşik Graf + DİA / Yabancı Akademi / Yeni Kıssa–Siyer Derinleştirmesi tamamlandı** — Claude ve ChatGPT için hazır.
+Aktif aşama: **Bölüm 1 (610'a Kadar Her Şey — 37 tam olay + 5 katman) TAMAMLANDI → Sıradaki: Bölüm 2 (610–613 İlk Vahiy ve Erken Mekke Tam Derinleştirme)**
 
-## Aşama Haritası
+## Bölümler ve İlerleme
 
-| Aşama | Kapsam | Durum | Özet / Çıktı |
+| Bölüm | Kapsam | Durum | Özet / Çıktı |
 |---|---|---|---|
-| **Aşama 0–6** | Sıfırdan 523–632 kronoloji, 114 sure, klasik/eski/akademik çekirdek | **tamamlandı** | 8 dönem, 114 sure, 36 çekirdek olay, 25 kıssa, 25 klasik, 27 eski, 29 akademik, 126 bağ. |
-| **Aşama 7** | Mevcut `sistem/` + `devam/` ile otomatik karşılaştırma ve hata denetimi | **tamamlandı** | `araclar/karsilastir.py` ve `karsilastirma/RAPOR.md` (0 pre-610 olay boşluğu, 107 `acilmadi`, Fil 552 vs 569–571, *Neṣḥānā* tarihleme). |
-| **v2 (Aşama 8–9 & 11)** | Birleşik 3 katmanlı olay ağacı + 60 sıralamalı sure motoru + 31 peygamber evrim matrisi + SQLite/FTS5 + önizleme | **tamamlandı** | `araclar/birlesik_derle.py`, `birlesik/*.json`, `birlesik/atlas.sqlite` (6.118 FTS5 belgesi), `onizleme/index.html`. |
-| **Derinleştirme Dalgası 1** | DİA maddeleri, yabancı akademi, yeni antik metinler ve 7 yeni kıssa–siyer köprüsü | **tamamlandı** | +7 kıssa (Kavm-i Tübba', Hz. Âdem–İblîs, Hz. Lût, Hz. Şuayb, Hz. Eyyûb, Hz. Mûsâ–Hızır, Hz. Lokmân), +6 birincil eski metin (*Life of Adam and Eve* / *Cave of Treasures*, Tekvin 18–19, Eyüp Kitabı, İskender Romanı / Yeşua b. Levi, Ahikar, Himyer Abū Karib yazıtları), +10 DİA & uluslararası akademi (Mustafa Fayda, Algül/Uslu/Azizova, Nebes/Sönmez, Robin 2020, Neuwirth 2021, Vicchio, Watt/Peters, Crone/Webb), +28 yeni çapraz bağ. |
-| **Sıradaki (Aşama 10)** | 107 `acilmadi` kaydın kapatılması (`v2/eski_yama.jsonl`) ve kalan olaylara tek tek DİA/makale genişletmesi | **sıradaki** | Prokopios, Babil Talmudu, Matta/Yuhanna, Süleyman Vasiyeti, Gılgamış birincil doğrulama yamaları. |
+| **Temel v1 + v2** | Mimari, 114 sure + 60 sıralama, 31 peygamber evrimi, SQLite/FTS5, karşılaştırma raporu (`RAPOR.md`), dünya kaynak haritası (`KAYNAK_HARITASI.md`), önizleme (`onizleme/index.html`) | **tamamlandı** | 0 hata (`dogrula.py` ve `sistem.py denetle`). |
+| **Bölüm 1 (610'a Kadar)** | **Blok 1A** (Kadim Arabistan & Kureyş öncesi, 14 olay) + **Blok 1B** (Fil, Doğum, Çocukluk, Gençlik, 13 olay) + **Blok 1C** (Hz. Hatice, Aile, Kâbe, Bizans–Sâsânî 602, Hanîfler, Sadık Rüyalar/Hira, 10 olay) = **37 tam derinlikli 610 öncesi olay** | **tamamlandı** | Me'rib `CIH 540/541` (`TUK_1259`), `Ry 506/508`, `Ja 1028`, `Murayghān 3`, Theophanes (Yemen Sâsânî fethi), Prokopios, Süryani metinler, DİA/SAMER/Peters/Bowersock/Robin/Rubin; `Sebe' 34`, `Duhân 44`, `Burûc 85`, `Fîl 105`, `Kureyş 106`, `Duhâ 93`, `İnşirâh 94`, `Rûm 30`, `Bakara 2:125–129` bağları. |
+| **Bölüm 2 (610–613)** | İlk Vahiy, Gizli Davet, İlk Müslümanların tek tek girişi, Dârü'l-Erkam, Erken Mekke sure ve kıssaları | **sıradaki** | `olaylar.md` içindeki 610–613 olaylarının tamamı + 5 katman kaynak + `Vahiy-` makale eşleştirmesi. |
+| **Bölüm 3 (613–619)** | Açık Davet, Baskı, Habeşistan 1–2, Hamza–Ömer, Boykot, Orta Mekke kıssaları | bekliyor | — |
+| **Bölüm 4 (619–622)** | Hüzün Yılı, Tâif, İsrâ–Mi'râc, Akabe, Geç Mekke kıssaları | bekliyor | — |
+| **Bölüm 5 (622–627)** | Hicret, Medine Vesikası, Kıble, Bedir, Uhud, Hendek, Yahudi kabileleri, gazveler/seriyyeler | bekliyor | — |
+| **Bölüm 6 (627–632)** | Hudeybiye, Hayber, Mektuplar, Mûte, Mekke Fethi, Huneyn, Tebük, Necran, Veda Haccı, Vefat | bekliyor | — |
 
 ## Toplam Doğrulanmış Kayıt Sayıları (`dogrula.py` = 0 hata)
 
 - Dönemler: 8 (`veri/donemler.json`)
 - Sureler: 114 (`veri/sureler.json` + 60 sıralamalı `birlesik/sure_matrisi.json`)
-- Çekirdek Olaylar: 36 (`veri/olaylar.jsonl`) + 56 sistem mikro olayı + 668 site olayı (`birlesik/olay_agaci.json`)
-- Kıssalar / Vahiy pasajları: 32 (`veri/kissalar.jsonl`) + 439 sistem pasajı (`birlesik/peygamber_evrimi.json`)
-- Klasik kaynaklar: 25 (`veri/klasik_kaynaklar.jsonl`) + 3.696 klasik tanık
-- Eski birincil kaynaklar: 33 (`veri/eski_kaynaklar.jsonl`) + 208 sistem eseri / 1.119 metin
-- Modern akademik & DİA kaynakları: 39 (`veri/akademik.jsonl`)
-- Çapraz bağlar: 154 (`veri/baglar.jsonl`)
-- FTS5 Tam Metin İndeksi: 6.118 belge (`birlesik/atlas.sqlite`)
+- Tam Derinlikli Olaylar: **64** (`veri/olaylar.jsonl`, bunun **37'si 610 öncesi**) + 56 sistem mikro olayı + 668 site olayı (`birlesik/olay_agaci.json`)
+- Kıssalar / Vahiy pasajları: **36** (`veri/kissalar.jsonl`) + 439 sistem pasajı
+- Klasik kaynaklar: **25** (`veri/klasik_kaynaklar.jsonl`) + 3.696 klasik tanık
+- Eski birincil kaynaklar: **35** (`veri/eski_kaynaklar.jsonl`) + 208 sistem eseri / 1.119 metin
+- Modern akademik & DİA kaynakları: **43** (`veri/akademik.jsonl`)
+- Çapraz bağlar: **180** (`veri/baglar.jsonl`)
+- FTS5 Tam Metin İndeksi: **6.156 belge** (`birlesik/atlas.sqlite`)

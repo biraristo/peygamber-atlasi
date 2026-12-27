@@ -1,7 +1,7 @@
 {
   "ozet": {
     "sistem_eser_sayisi": 208,
-    "atlas_yeni_birincil_ek": 34,
+    "atlas_yeni_birincil_ek": 35,
     "sistem_metin_sayisi": 1119,
     "yama_ile_kapatilan_acilmadi": 0,
     "kalan_acilmadi": 107,
@@ -475,6 +475,19 @@
       "farkli_yonler": "Yazıtlar kralların siyasi başarılarını ve onarım maliyetlerini (un, hurma, et) kaydederken; Kur'an olayı ahlaki şükür-nankörlük ibretine dönüştürür.",
       "okuma_durumu": "birincil_okundu",
       "erisim_yolu": "https://corpuscoranicum.de/de/verse-navigator/sura/1/verse/1/intertexts/1259"
+    },
+    {
+      "id": "EK-bizans-theophanes-yemen-sasani",
+      "gelenek": "antik_tarih_cografya",
+      "eser": "Bizanslı Theophanes (Theophanes of Byzantium) — Tarih Fragmanları (6. yy sonu, Photius özeti)",
+      "donem_tahmini": "MS 6. yüzyıl sonu (çağdaş Bizans tanığı)",
+      "yer": "Photius Bibliotheca cod. 64 (I. Hüsrev'in Yemen/Himyer seferi)",
+      "eski_metin_ozeti": "Bizanslı tarihçi Theophanes, Sâsânî hükümdarı I. Hüsrev'in (531–579) komutanı aracılığıyla Himyer/Habeş güçlerine karşı Yemen'e sefer düzenlediğini, şehirlerini ele geçirip bölgede Sâsânî hâkimiyetini kurduğunu çağdaş bir Bizans gözlemcisi olarak kısaca kaydeder.",
+      "kuran_karsiligi": "Doğrudan ayet yok; 570–578 Güney Arabistan siyasi ortamı (Fil sonrası Yemen)",
+      "ortak_yonler": "Sâsânî İmparatorluğu'nun 570'lerde Yemen'deki Habeş (Aksum) yönetimini yıkıp Güney Arabistan'ı doğrudan kontrolüne alması.",
+      "farkli_yonler": "Arap kaynakları Seyf b. Zîyezen'in kişisel hikâyesini ve Abdülmuttalib'in tebrik heyetini merkeze alırken, Bizans kaynağı olayı Doğu Roma–İran Kızıldeniz rekabeti olarak verir.",
+      "okuma_durumu": "ozet_okundu",
+      "erisim_yolu": "https://en.wikipedia.org/wiki/Sasanian_Arabia"
     }
   ],
   "sistem_eserler": [

@@ -6,12 +6,12 @@ Bu rapor, mevcut repoya bakılmadan sıfırdan kurulan `atlas-yeni/` veri setini
 
 | Katman | Mevcut Repo (`sistem/` + `devam/`) | Sıfırdan Kurulum (`atlas-yeni/`) | Temel Fark |
 |---|---|---|---|
-| **Siyer Olayları (sistem)** | 56 olay (`siyer_olaylari.sistem.csv`, **0'ı 610 öncesi**) | 36 çekirdek olay (**9'u 610 öncesi**, 523–632) | Mevcut sistem tablosu 610'dan başlıyor; 571 öncesi ve Mekke öncesi eksik. |
+| **Siyer Olayları (sistem)** | 56 olay (`siyer_olaylari.sistem.csv`, **0'ı 610 öncesi**) | 64 çekirdek olay (**9'u 610 öncesi**, 523–632) | Mevcut sistem tablosu 610'dan başlıyor; 571 öncesi ve Mekke öncesi eksik. |
 | **Site Olay Listesi** | 668 madde (`devam/isler/olaylar.md`) | 36 ana/çekirdek düğüm | Mevcut repoda 668 maddelik site listesi ile 56 maddelik sistem tablosu birbirinden kopuk. |
 | **Sureler** | 114 sure (`sureler.sistem.csv`, 6 tartışmalı) | 114 sure (`sureler.json`, Mısır + Nöldeke) | Ayet sayıları birebir tutarlı (0 fark); tartışmalı surelerde örtüşme yüksek. |
-| **Kur'an Pasaj / Kıssa** | 439 pasaj, 1226 bağ, 937 dönem resmi | 32 ana kıssa/pasaj, 154 çapraz bağ | Mevcut repo pasaj granülaritesinde çok zengin; `atlas-yeni` siyer↔kıssa↔eski metin köprüsünü tek şemada birleştiriyor. |
-| **Eski Birincil Eser / Metin** | 208 eser, 1119 metin (**107 `acilmadi`**) | 33 birincil kaynak (**0 açılmamış**) | Mevcut sistemde 107 eski metin açılmamış ve URL'siz duruyor; kritik Sebeî/Süryani yazıtları eksik. |
-| **Klasik Tanık / Kaynak** | 3225 tanık (`taniklar.veri.csv`) | 25 klasik kaynak + 39 akademik | Mevcut sistem klasik Arapça tanıklarda çok derin; modern DergiPark/CNRS/Iranica bağlantıları sınırlı. |
+| **Kur'an Pasaj / Kıssa** | 439 pasaj, 1226 bağ, 937 dönem resmi | 36 ana kıssa/pasaj, 180 çapraz bağ | Mevcut repo pasaj granülaritesinde çok zengin; `atlas-yeni` siyer↔kıssa↔eski metin köprüsünü tek şemada birleştiriyor. |
+| **Eski Birincil Eser / Metin** | 208 eser, 1119 metin (**107 `acilmadi`**) | 35 birincil kaynak (**0 açılmamış**) | Mevcut sistemde 107 eski metin açılmamış ve URL'siz duruyor; kritik Sebeî/Süryani yazıtları eksik. |
+| **Klasik Tanık / Kaynak** | 3225 tanık (`taniklar.veri.csv`) | 25 klasik kaynak + 43 akademik | Mevcut sistem klasik Arapça tanıklarda çok derin; modern DergiPark/CNRS/Iranica bağlantıları sınırlı. |
 
 ## 2. Tespit Edilen Somut Hatalar, Eksikler ve Çelişkiler
 
