@@ -5,6 +5,10 @@ Her oturumun başında DEVAM.md ile güncel uzak dalı ve varsa daha yeni `ara/`
 
 Önce `python3 devam/devir.py` çalıştır ve `devam/ortak-calisma.md` içindeki ortak devir düzenini uygula. `DEVAM.md` dosyasını oku: durum, kalan işler ve sıradaki adım orada. Sonra `vahiy-zaman-cizgisi-proje.md` ve `sistem/yontem/yontem.md`.
 
+## İş bölümü
+
+Proje sahibi 27 Aralık 2026'da işleri böldü: Gemini metin okur ve yazar, ChatGPT denetler, Claude arayüzü yapar. Kendi işini [iş listesinden](devam/isler/isler.csv) al, kuralları [devam/isler/README.md](devam/isler/README.md) içinde oku. Bu bölümdeki işler DEVAM.md başlığındaki tek yazıcı sırasını beklemez, çünkü dosyaları ayrıdır.
+
 ## Her adım siteye çıkar
 
 Proje sahibinin kalıcı isteği (27 Aralık 2026): Claude ve ChatGPT bitirdiği her adımı hemen `main` dalına alır. Proje sahibi gelişmeyi canlı sitede görür: https://peygamber-atlasi.bunyaminatalay07.workers.dev
