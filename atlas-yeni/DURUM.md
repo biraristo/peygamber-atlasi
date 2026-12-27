@@ -2,14 +2,14 @@
 
 Son güncelleyen: Gemini  
 Tarih: 2026-12-27  
-Aktif aşama: **Aşama 0 tamamlandı → Sıradaki: Aşama 1 (571 Öncesi ve Mekke Öncesi Dönem)**
+Aktif aşama: **Aşama 1 — Parça 1A tamamlandı → Sıradaki: Aşama 1 — Parça 1B (Doğum, Çocukluk, Gençlik, Hz. Hatice, Kâbe Hakemliği, Hira → 610)**
 
 ## Aşama Haritası
 
 | Aşama | Kapsam | Durum | Özet / Çıktı |
 |---|---|---|---|
 | **Aşama 0** | Temiz mimari, şema, yöntem, doğrulayıcı ve dönem omurgası | **tamamlandı** | `YONTEM.md`, `DURUM.md`, `sema.json`, `veri/donemler.json`, `araclar/dogrula.py` kuruldu ve doğrulandı. |
-| **Aşama 1** | 571 Öncesi ve Mekke Öncesi (Eski toplumlar, Necran/Zûnüvâs, Fil Olayı, Doğum → 610) | bekliyor | Olaylar, klasik siyer/tarih, eski birincil kaynaklar (Güney Arabistan yazıtları, Prokopios, Süryani kaynaklar), modern akademi ve ilk ayet bağları (Fîl 105, Kureyş 106, Burûc 85, Duhâ 93). |
+| **Aşama 1** | 571 Öncesi ve Mekke Öncesi (Eski toplumlar, Necran/Zûnüvâs, Fil Olayı, Doğum → 610) | **çalışılıyor (1A bitti)** | **1A bitti:** Necran/Ashâb-ı Uhdûd (523), Ebrehe/Fil Olayı (~552–571), Kusay/Hâşim Îlâf — 3 olay, 3 kıssa/sure pasajı, 7 klasik kaynak, 7 eski birincil kaynak (Ry 508, Ja 1028, Ry 507, CIH 541, Ry 506, Murayghān 3, Fa 74/3, Prokopios, Himyerîler Kitabı, Daniel 3, 3. Makabiler), 7 akademik çalışma, 23 çapraz bağ. **Sırada 1B:** Doğumdan Hira'ya (569/571–610). |
 | **Aşama 2** | İlk Vahiy ve Erken Mekke (610–613) | bekliyor | Hira, ilk vahiy, fetret, ilk müminler, Hz. Yûnus ("balık sahibi gibi olma" — Kalem 48), erken kıssalar (Âd, Semûd, Firavun, Mûsâ/İbrâhim ilk pasajları) ve Tevrat/Midraş/Süryani birincil karşılıkları. |
 | **Aşama 3** | Açık Davet, Baskı ve Orta Mekke (613–619) | bekliyor | Safâ, işkence, Habeşistan hicretleri, boykot; orta Mekke kıssaları (Mûsâ, Nûh, Âdem, İbrâhim, Lût, Hûd, Sâlih, Şuayb, Meryem/Îsâ) ve birincil eski kaynakları. |
 | **Aşama 4** | Hüzün Yılı, Tâif, İsrâ-Mi'râc, Akabe ve Geç Mekke (619–622) | bekliyor | Ebû Tâlib ve Hz. Hatice'nin vefatı, Tâif, İsrâ, Akabe; Yûsuf, Kehf (Zülkarneyn / Ye'cûc-Me'cûc — İskendername, Hezekiel, Süryani metinleri), Kasas, A'râf, Hûd, Avesta/Zerdüştlük paralelleri. |
@@ -20,17 +20,16 @@ Aktif aşama: **Aşama 0 tamamlandı → Sıradaki: Aşama 1 (571 Öncesi ve Mek
 ## Mevcut Kayıt Sayıları
 
 - Dönemler: 8 (`donemler.json`)
-- Olaylar: 0
+- Olaylar: 3 (`olaylar.jsonl`)
 - Sureler: 0
-- Kıssalar: 0
-- Klasik kaynaklar: 0
-- Eski birincil kaynaklar: 0
-- Modern akademik kaynaklar: 0
-- Çapraz bağlar: 0
+- Kıssalar: 3 (`kissalar.jsonl`)
+- Klasik kaynaklar: 7 (`klasik_kaynaklar.jsonl`)
+- Eski birincil kaynaklar: 7 (`eski_kaynaklar.jsonl`)
+- Modern akademik kaynaklar: 7 (`akademik.jsonl`)
+- Çapraz bağlar: 23 (`baglar.jsonl`)
 
 ## Sıradaki Somut Adım
 
-**Aşama 1 — Parça 1A:** 571 Öncesi kritik tarihî arka plan ve Fil Olayı (Necran/Ashâb-ı Uhdûd 523, Ebrehe'nin Arabistan seferleri ve Fil Olayı ~552–571, Kureyş'in ticaret antlaşmaları) için:
-1. Birincil eski kaynakları (Güney Arabistan yazıtları — Murayğan/Ry 506, Prokopios *Pers Savaşları*, Süryani *Himyerîler Kitabı* / Simeon of Beth Arsham) internetten açıp doğrulamak,
-2. Klasik İslâmî kaynakları (İbn Hişâm, Taberî, Ezrakî, Buhârî, Tefsirler) ve modern akademik çalışmaları (Corpus Coranicum, Christian Robin, Iwona Gajda, Ilkka Lindstedt, DergiPark vb.) tarayıp işlemek,
-3. `olaylar.jsonl`, `klasik_kaynaklar.jsonl`, `eski_kaynaklar.jsonl`, `akademik.jsonl` ve `baglar.jsonl` dosyalarına yazıp `dogrula.py` ile doğrulamak.
+**Aşama 1 — Parça 1B (569/571–610 Mekke Öncesi):**
+1. Hz. Muhammed'in doğumu, süt anne/çocukluk, annesi ve dedesinin vefatı, Ebû Tâlib'in himayesi, Şam yolculuğu, Ficâr ve Hilfü'l-Fudûl, Hz. Hatice ile evliliği, çocukları, Kâbe hakemliği ve Hira inzivası olaylarını sıfırdan klasik (İbn Hişâm, İbn Sa'd, Taberî, Buhârî, Müslim) ve modern (DergiPark, uluslararası siyer/kronoloji çalışmaları) kaynaklarla işlemek; Duhâ 93:6–8 ve ilgili ayet bağlarını eklemek.
+2. `python3 atlas-yeni/araclar/dogrula.py` ile doğrulayıp `main` dalına göndermek.
