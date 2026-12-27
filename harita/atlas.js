@@ -197,7 +197,7 @@ function donem(i){
 function pasaj(i){
  let r=D.ps[i],t=D.tarih[r.birim_id],ys=unique(r.ay.flatMap(k=>byPlace[k]||[])),bb=keys(D.b).filter(k=>D.b[k].pasaj_id===i),es=unique(bb.map(k=>D.b[k].olay_id).filter(Boolean));
  onMap(ys);
- return title(D.ad[r.peygamber]+' · Kıssa',span(r))+(i===konular[12].pasaj?dersLink(4):i===konular[28].pasaj?dersLink(3,'28'):'')+dosyaDurum(i,bb)+chip('s/'+i,'Siyerle karşılaştır',true)+chip('k/'+r.peygamber,'Tüm bölümler')+'<h2>'+esc(r.sahne)+'</h2>'+p(r.cerceve)+locations(ys)+
+ return title(D.ad[r.peygamber]+' · Kıssa',span(r))+(i===konular[12].pasaj?dersLink(4):i===konular[28].pasaj?dersLink(3,'28'):i==='028-047-051-musa'?dersLink(47,'28'):i==='028-076-082-musa'?dersLink(76,'28'):'')+dosyaDurum(i,bb)+chip('s/'+i,'Siyerle karşılaştır',true)+chip('k/'+r.peygamber,'Tüm bölümler')+'<h2>'+esc(r.sahne)+'</h2>'+p(r.cerceve)+locations(ys)+
  (t?detail('İniş aralığı · '+date(t)+' / '+tr(t.guven),p(t.gerekce)+small('Bu aralık vahiy dönemi için önerilmiştir. Kıssanın olay tarihi değildir.')):'')+
  detail('Pasajdaki ayetler · '+r.ay.length,aylinks(r.ay),r.ay.length<12)+
  '<h2>Kıssa ve siyer bağları</h2>'+bagYerleri(bb)+small('Başlıktaki sonuç her iddianın kendi değerlendirmesidir. Tarih ayrı incelenir.')+bb.sort((a,b)=>(D.b[b].duzey==='olay')-(D.b[a].duzey==='olay')).map(bag).join('')+
@@ -371,7 +371,7 @@ async function boot(){
   push('y/'+i,r.ad,names[r.grup]+' · Yer');
  }
  for(let [i,p] of pairs(D.ps))(byPerson[p.peygamber]??=[]).push(i);
- push('ders/28:23','Mûsâ · Medyen’den Tûr’a','Kasas 1–46 · Ders görünümü');
+ push('ders/28:23','Mûsâ · Medyen’den Kārûn’a','Kasas 1–88 · Ders görünümü');
  push('inis','İniş rivayetleri','748 ayet');
  push('ekler','Ek siyer olayları','256 olay');
  push('eserler','Olay kaynakları','Hadis, tefsir ve araştırma');

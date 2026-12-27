@@ -15,12 +15,13 @@ DERS_ADI = {
            ['Gömleğin izini sürün', [[18, 'Kan'], [25, 'Yırtık'], [93, 'Müjde']]],
            'Sa‘d b. Ebû Vakkās’a dayandırılan bir haberde, dinleyenlerin Peygamber’den bir kıssa istedikleri anlatılır. '
            'Derveze bu açıklamaya itiraz eder. Rivayet neden Yûsuf’un seçildiğini açıklamaz.', ['BG-yusuf-0008']],
-    '28': ['Mûsâ', 'Medyen’den Tûr’a', 'musa',
+    '28': ['Mûsâ', 'Medyen’den Kārûn’a', 'musa',
            ['Suyun izini sürün', [[7, 'Bebek'], [23, 'Medyen'], [40, 'Firavun']]],
            'Mûsâ’nın şehirden çıkışı ile Peygamber’in yurduna dönüşü arasında nasıl bir bağ kurulabilir? 7. ve 85. ayetlerdeki '
            'geri dönüş vaadini karşılaştırın. Bikāî iki anlatı arasında bağ kurar. Hicret yolculuğu hakkındaki rivayet ise '
-           '85. ayete ilişkindir. İlk 46 ayetin bu olay üzerine indiği gösterilemedi.',
-           ['BG-musa-0141', 'BG-musa-0142', 'BG-musa-0143']],
+           '85. ayete ilişkindir. İlk 46 ayetin bu olay üzerine indiği gösterilemedi. 47–88 arasında Mekkelilerin Mûsâ hakkındaki itirazı ile Kārûn örneği öne çıkar. İbn Âşûr Kārûn’u Mekke’nin varlıklı önderlerine örnek sayar.',
+           ['BG-musa-0141', 'BG-musa-0142', 'BG-musa-0143',
+            'BG-musa-0144', 'BG-musa-0145', 'BG-musa-0146']],
 }
 SONUC = {'ayakta': 'Dayanağı bulundu', 'gosterilemedi': 'Dayanağı gösterilemedi'}
 GUVEN = {'yuksek': 'güçlü', 'orta': 'orta', 'dusuk': 'zayıf'}

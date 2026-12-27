@@ -3,13 +3,13 @@
 ## Claude ve ChatGPT için güncel devir
 
 <!-- atlas-devir -->
-- Sıra = 20
-- Durum = çalışılıyor
+- Sıra = 21
+- Durum = açık
 - Yazan = Claude
 - İş = KASAS-47
-- Son kayıt = Kasas 47-88 dersi alındı. Mevcut tanıklar okunuyor.
-- Sıradaki adım = 47-88 ayetlerine okuma notu ve sahne yaz, 85. ayetin yorumlarını ayır.
-- Dayanak = devam/atlas-37.md
+- Son kayıt = Kasas 47-88 dersi bitti: 42 okuma notu, 11 sahne. Tarih ve bağ kararlarına dokunulmadı.
+- Sıradaki adım = İkinci turda kalan 374 pasajı ilk hükümleri görmeden kodla ya da yeni bir ders suresi seç.
+- Dayanak = devam/kasas-47.md
 <!-- atlas-devir -->
 
 [Devir kuralı](devam/ortak-calisma.md) · [Güncel tarama](devam/arastirma-denetimi.md) · [Güven geçmişi](devam/guven-gecmisi.csv)

@@ -104,17 +104,17 @@ class Harita(unittest.TestCase):
 
     def test_kasas(self):
         rows=self.d['dersler']['28']
-        self.assertEqual(len(rows),12)
-        self.assertEqual([n for x in rows for n in range(int(x['bas']),int(x['son'])+1)],list(range(1,47)))
+        self.assertEqual(len(rows),23)
+        self.assertEqual([n for x in rows for n in range(int(x['bas']),int(x['son'])+1)],list(range(1,89)))
         metin=set()
-        for n in range(1,47):
+        for n in range(1,89):
             k='28:'+str(n)
             t=[x for x in self.d['ayet'][k]['notlar'] if x['tur']=='yakın okuma']
             self.assertEqual(len(t),1)
             metin.add(t[0]['inceleme'])
-            self.assertNotIn(k,self.d['inis']['ayetler'])
+            self.assertEqual(k in self.d['inis']['ayetler'],n in (55,83,86,88))
             self.assertTrue(self.d['birlikte'][k])
-        self.assertEqual(len(metin),46)
+        self.assertEqual(len(metin),88)
         self.assertIn('12:21',self.d['birlikte']['28:9'])
         self.assertIn('28:23',self.y['medyen']['ay'])
         self.assertIn('28:29',self.y['tur']['ay'])
