@@ -28,7 +28,7 @@ Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kur
 | **010** | `curhum` | Cürhüm'ün Mekke'den çıkarılması | Doğumundan yüzyıllar önce | sırada (Gemini) | — | — | — |
 | **011** | `mutayyebin` | Kureyş'in ikiye ayrılması | Doğumundan birkaç kuşak önce | sırada (Gemini) | — | — | — |
 | **012** | `O-abdullah-amine-evlilik` | Abdullah ile Âmine’nin evliliği | Doğumdan önce, yıl belirsiz | **yazıldı (ChatGPT)** | [12 bölüm, 13 fiş](dosyalar/012-O-abdullah-amine-evlilik.md) | bağımsız denetçi bekleniyor | [önizleme](onizleme/olay-012-anababa.html), yayın bekliyor |
-| **013** | `O-569-abdullah-amine-vefat` | Abdullah’ın Yesrib’de vefatı | Doğumdan önce veya hemen sonra | çalışılıyor (ChatGPT) | `babaolum` · Paket 06, kaynak karşılaştırması | — | — |
+| **013** | `O-569-abdullah-amine-vefat` | Abdullah’ın Yesrib’de vefatı | Doğum öncesi veya ilk yıllar | çalışılıyor (ChatGPT) | [I–III](dosyalar/013-O-569-abdullah-amine-vefat.md) · sırada IV–XII ve fişler | — | — |
 
 012’nin HTML dosyası Mekke arazisini içinde taşır. İndirip tarayıcıda açın. 13 fişin aramada bulunduğu ve bölüm bağlantıları kontrol edildi. Harita ve filtre işlevleri benzetimde sınandı. Telefon ve masaüstünde görsel kontrol bekliyor. Hâkim ile İbn Hacer için açık kalan iki erişim XII. bölümde. İlk bağımsız inceleme tamamlanana kadar siteye alınmayacak.
 
