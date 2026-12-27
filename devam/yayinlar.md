@@ -23,7 +23,7 @@ Depo kökünde `python3 -I kaynak-taramasi/ham/araclar/build.py` yerel notlardan
 ## Olayların hadis, tefsir ve araştırma kaynakları
 
 - Sonuç ve kalan olayların listesi: `kaynak-taramasi/olaylar/OKU.md`. Veri aynı klasörde.
-- **Kalan:** Mekke yıllarına sonradan eklenen 65 kayıt taranmadı. Medine yılları bitti, 40 olayın karşılığı görülmedi (`kaynak-taramasi/olaylar/OKU.md`).
+- **Kalan:** yok. Bütün siyer olayları arandı, karşılığı görülmeyenler ve aranmayan 59 kıssa kaydı `kaynak-taramasi/olaylar/OKU.md` dosyasında.
 
 ## Yayınlardan çıkan sonuç
 

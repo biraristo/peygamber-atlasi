@@ -15,7 +15,7 @@ Kıssalar bölümünde **Mûsâ · Medyen’den Tûr’a** seçeneği Kasas 23�
 
 1. Ayetler → İniş rivayetleri. 748 ayette 1.343 ikincil özet var. [16 aday](../kaynak-taramasi/ayet-inis/OKU.md) ayrıca açıklanır. Sıhhat hükmünün boş olması, metin eşleşmesi veya tekrar sayısı doğruluk güvencesi vermez.
 2. Siyer → Ek olaylar. [256 kaydın](../kaynak-taramasi/siyer/yeni-olaylar/OKU.md) 202’si [yer adı eşlemesi](../harita/ek-yerler.csv) üzerinden mevcut harita işaretlerine bağlandı. 54 olayda işaret yok. Bunlar 56 çekirdek olaydan ayrı tutulur. 12 ek olaydaki 13 açık ayet bağlantısı iki yönde okunabilir. Kayıtlar yalnız adı eşleşti diye bir nüzûl sebebine dönüştürülmez.
-3. Siyer → Kaynaklar. [424 olay kodu](../kaynak-taramasi/olaylar/OKU.md) için 234 eserden 1.896 kayıt var. 1.890 kısmi okuma ve 6 ikincil aktarım ayrı etiketlenir. 389 kod mevcut 403 siyer dosyasıyla ortaktır. Geri kalanlar doğrudan kaynak dizininden okunur. Kısa örnek cümle olayın resmî adı sayılmaz. 27 Aralık 2026 taramasından sonra toplam 585 olay kodu, 235 eser ve 2.273 kayıttır, bu satırdaki öteki sayılar önceki sürüme aittir.
+3. Siyer → Kaynaklar. [424 olay kodu](../kaynak-taramasi/olaylar/OKU.md) için 234 eserden 1.896 kayıt var. 1.890 kısmi okuma ve 6 ikincil aktarım ayrı etiketlenir. 389 kod mevcut 403 siyer dosyasıyla ortaktır. Geri kalanlar doğrudan kaynak dizininden okunur. Kısa örnek cümle olayın resmî adı sayılmaz. 27 Aralık 2026 taramasından sonra toplam 635 olay kodu, 235 eser ve 2.387 kayıttır, bu satırdaki öteki sayılar önceki sürüme aittir.
 
 ## Doğrulama ve devir
 

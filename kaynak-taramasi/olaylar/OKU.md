@@ -4,11 +4,11 @@ Siyer olayları için hadis kitaplarında, tefsirlerde ve araştırmalarda bulun
 
 ## Sayılar
 
-- 2273 kayıt, 235 eser, 585 olay.
-- Tefsir: 901 kayıt
+- 2387 kayıt, 235 eser, 635 olay.
+- Tefsir: 945 kayıt
 - Modern araştırma: 267 kayıt
 - Eski Batı araştırması: 155 kayıt
-- Hadis: 950 kayıt
+- Hadis: 1020 kayıt
 
 ## Kaydın alanları
 
@@ -80,50 +80,27 @@ Sonradan eklenen 201 olay da aynı kitaplarda arandı. 161'inin karşılığı b
 
 Bir surenin kıssa bölümünü anlatan yedi Medine kaydı aranmadı: Allah sana yeter, Yalanlanan tek elçi sen değilsin, Sana da öncekiler gibi vahyedildi, Hadîd suresinde eski kavimler ve elçiler, Senden de elçilerin sözü alındı, Onların inkârına üzülme, Bu haber sana vahiyle geliyor.
 
-## Henüz taranmayanlar
+Mekke yıllarına ve öncesine sonradan eklenen 65 olay da arandı. 51'inin karşılığı bulundu, 14'ü görülmedi:
 
-Mekke yıllarında ve öncesinde 117 kaydın hadis ya da tefsir karşılığı yok. Bunların bir bölümü kıssa kaydıdır, bir bölümü sonradan eklenmiştir:
+- Şair A'şâ'nın yoldan çevrilmesi
+- Büreyde'nin yolda Müslüman olması
+- Buvâne bayramına katılmak istememesi
+- Cahş ailesinin evinin satılması
+- Dedesinin Mekke'ye getirilmesi
+- Ebû Bekir'in Kâbe'de dövülmesi
+- Ebû Seleme'nin dayısına sığınması
+- Esmâ'nın Mekke'de kalan ailesi
+- Ficâr savaşı
+- Vadide namaz kılanlara saldırı
+- Osman'ın amcasınca bağlanması
+- Sa'd b. Ubâde'nin yakalanması
+- Dedesinin Yemen kralını kutlaması
+- Ümmü Seleme'nin ailesinden ayrılması
 
-- Putların Mekke'ye getirilmesi (Doğumundan yüzyıllar önce)
-- Cürhüm'ün Mekke'den çıkarılması (Doğumundan yüzyıllar önce)
-- Necran'da ateş dolu hendek (523 dolayları)
-- Kusay'ın Kureyş'i Mekke'de toplaması (Doğumundan birkaç kuşak önce)
-- Kureyş'in ikiye ayrılması (Doğumundan birkaç kuşak önce)
-- Hâşim'in yaz ve kış kervanları (Doğumundan birkaç kuşak önce)
-- Dedesinin Mekke'ye getirilmesi (Doğumundan önce)
-- Zemzem'in yeniden bulunması (Doğumundan önce)
-- Babasının kurban edilmekten kurtulması (Doğumundan önce)
-- Anne ve babasının evlenmesi (Doğumundan kısa süre önce)
-- Babası Abdullah'ın ölümü (Doğumundan önce ya da hemen sonra)
-- Süveybe'nin onu emzirmesi (Doğduğu günler)
-- Yemen'in Habeşlilerden alınması (570'li yıllar)
-- Dedesinin Yemen kralını kutlaması (2 yaşlarında)
-- Süt annesi Halîme'nin yanında (İlk 4 ya da 5 yaş)
-- Dedesinin yağmur duası (Çocukluk yılları)
-- Ebû Tâlib'in yanına geçmesi (8 yaşında)
-- Buvâne bayramına katılmak istememesi (Gençliği)
-- Düğün eğlencesinde uyuyakalması (Gençliği)
-- Ficâr savaşı (14 ile 20 yaş arası)
-- Kus b. Sâide'nin Ukâz'daki konuşması (Peygamberlikten önce)
-- Hatice'nin kervanıyla Suriye'ye gitmesi (25 yaşlarında)
-- Sâib ile ticaret ortaklığı (610'dan önce)
-- Sözleştiği yerde üç gün beklemesi (610'dan önce)
-- Kızı Zeyneb'in evlenmesi (610'dan önce)
-- Ali'yi yanına alması (605-610)
-- Zeyd b. Amr ile yemeği (610'dan önce)
-- Yesrib'de beklenen peygamber (Peygamberlikten birkaç yıl önce)
-- Necâşî'nin çocukken satılması (Göçten önce, yılı bilinmiyor)
-- Yahudi komşunun ahireti anlatması (Peygamberlikten kısa süre önce)
-- Mekke'de bir taşın selam vermesi (610 dolayları)
-- Abdestin ve namazın öğretilmesi (610-613)
-- Afîf'in Kâbe'de gördüğü namaz (610-613)
-- Ebû Tâlib'in onları namazda görmesi (610-613)
-- Vadide namaz kılanlara saldırı (610-613)
-- İbn Mes'ûd'un koyunları (610-613)
-- Hâlid b. Saîd'in rüyası (610-613)
-- Amr b. Abese'nin gelişi (610-613)
-- Kâhin Sevâd'ın rüyaları (610 dolayları)
-- Mus'ab'ın ailesince hapsedilmesi (613-615)
+## Aranmayanlar
+
+Mekke yıllarındaki şu 52 kayıt siyer olayı değil, bir surenin kıssa bölümünü anlatır. Bu yüzden aranmadı:
+
 - Leyl suresinde erkek ve dişinin yaratılışı (İlk Mekke yılları)
 - Şems suresinde eski kavimler ve elçiler (İlk Mekke yılları)
 - A'lâ suresinde İbrâhim'in ve Mûsâ'nın sayfaları (İlk Mekke yılları)
@@ -136,14 +113,6 @@ Mekke yıllarında ve öncesinde 117 kaydın hadis ya da tefsir karşılığı y
 - Önceki elçiler daha azgın kavimler gördü (İlk Mekke yılları)
 - Mûsâ da azgın birine gönderildi (İlk Mekke yılları)
 - Hâkka suresinde eski kavimler ve elçiler (İlk Mekke yılları)
-- Uteybe'nin aslana yem olması (613-619)
-- Alay, “deli, şair, büyücü” sözleri (613-622)
-- Ebû Cehil'den alacağın alınması (613-622)
-- Yaralıyken ağacın yanına gelmesi (613-622)
-- Ebû Bekir ile Talha'nın bağlanması (610-615)
-- Osman'ın amcasınca bağlanması (610-613)
-- “Kaç tanrıya tapıyorsun?” sorusu (613-622)
-- Şair A'şâ'nın yoldan çevrilmesi (613-628)
 - Her elçiye “büyücü ya da deli” dendi (Orta Mekke yılları)
 - Tûr suresinde eski kavimler ve elçiler (Orta Mekke yılları)
 - Nûh da “Yenildim, yardım et” dedi (Orta Mekke yılları)
@@ -173,23 +142,6 @@ Mekke yıllarında ve öncesinde 117 kaydın hadis ya da tefsir karşılığı y
 - Mûsâ'yı da yurdundan sürmek istediler (Orta Mekke yılları)
 - Mûsâ'ya da kitap verildi, kuşku duyma (Orta Mekke yılları)
 - Lokmân suresinde Lokmân'ın öğüdü (Orta Mekke yılları)
-- Ebû Bekir'in Kâbe'de dövülmesi (613-615)
-- Necâşî'ye karşı ayaklanma (616 dolayları)
-- Osman b. Maz'ûn'un korumayı geri vermesi (615-616)
-- Ebû Seleme'nin dayısına sığınması (615-616)
-- Medine'de ilk cuma namazı (622, hicretten önce)
-- Berâ b. Ma'rûr'un Kâbe'ye dönmesi (622)
-- Câbir'in babasının Müslüman olması (622)
-- Sa'd b. Ubâde'nin yakalanması (622)
-- Amr b. Cemûh'un putu (622)
-- Cahş ailesinin evinin satılması (622-623)
-- Ümmü Seleme'nin ailesinden ayrılması (622)
-- Mekke'de tutulan Hişâm'ın kurtulması (622-624 arası)
-- Esmâ'nın Mekke'de kalan ailesi (622)
-- Hicret yolunda çobanın sütü (622)
-- Hicret yolunda beyaz giysiler (622)
-- Eslemlilerin deve ve kılavuz vermesi (622)
-- Büreyde'nin yolda Müslüman olması (622)
 - Rûm suresinde topraktan yaratılış (Son Mekke yılları)
 - Nûh gibi sabret, yüreğin pekişsin (Son Mekke yılları)
 - Gemi hazırlanırken Nûh'la alay edildi (Son Mekke yılları)
