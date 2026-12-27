@@ -31,6 +31,7 @@ Güncel kopyada `python3 devam/devir.py` çalıştır. [Tek devir kaydı](DEVAM.
 | `sistem/araclar/` | Denetim ve sınama araçları |
 | `siralama/` | İniş listelerinin raporu, karşılaştırma tablosu, betikleri |
 | `kaynak-taramasi/` | Kitap, makale ve site taraması, temin listesi |
+| `kaynak-taramasi/olaylar/` | Siyer olaylarının hadis, tefsir ve araştırma karşılıkları |
 | `veri/` | Kıssa envanterinin ek dosyaları ve çalışma betikleri |
 | `devam/` | Her iş kolunun kendi ayrıntılı devam notu |
 | `arsiv/` | Proje dosyasının ilk hâli |

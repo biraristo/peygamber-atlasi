@@ -20,6 +20,11 @@ Bu iş kitapları, makaleleri, tezleri ve araştırma sitelerini tarar. İşe ya
 
 Depo kökünde `python3 -I kaynak-taramasi/ham/araclar/build.py` yerel notlardan çalışır. Zellentin’in s. 40’taki beşikte konuşma değerlendirmesi ve s. 26 dipnot 17’nin konumu kontrol edildi. [Karşılaştırma](karsilastirma-01.md). İlk sürümün diğer betiklerindeki mutlak yolları çalıştırmadan önce kontrol et.
 
+## Olayların hadis, tefsir ve araştırma kaynakları
+
+- Sonuç ve kalan olayların listesi: `kaynak-taramasi/olaylar/OKU.md`. Veri aynı klasörde.
+- **Kalan:** olay listesine sonradan eklenen olaylar taranmadı.
+
 ## Yayınlardan çıkan sonuç
 
 - **Okunacak sonuç: `kaynak-taramasi/yayinlardan-sonuclar.md`.** Bütün peygamberler ve Lokmân için klasik ile modern görüş yan yana; dayanakları ve açılamayan eserler orada.
