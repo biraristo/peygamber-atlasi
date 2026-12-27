@@ -3,7 +3,7 @@ const AD5=["Mekke'nin ilk yılları","Mekke'nin orta yılları","Mekke'nin son y
 let gorunum="hayat",adres="hayat",Y,S,hepsiY=false;const yer={};
 const yaz=a=>{try{history.pushState(null,"","#"+a)}catch{}};
 const goster=(v,x,geri)=>{const a=v+(x!=null&&x!==""?"/"+x:"");if(a==adres&&v!="harita")return v=="hayat"||scrollTo({top:0,behavior:"instant"});
- yer[adres]=scrollY;const y=["harita","ara","kisi","kaynak","ayet","dunya","tablo","mimari","ders","gelisme"].includes(v)?"ic":v;adres=a;gorunum=v;
+ yer[adres]=scrollY;const y=["harita","ara","kisi","kaynak","ayet","dunya","tablo","mimari","ders","gelisme","hakkinda"].includes(v)?"ic":v;adres=a;gorunum=v;
  for(const i of["hayat","yol","sure","ic"])$(i).hidden=i!=y;
  if(v!="hayat")document.body.classList.remove("kapakta");
  document.querySelectorAll(".sekme button").forEach(b=>b.dataset.v==(v=="kisi"||v=="kaynak"||v=="ayet"||v=="tablo"?"ara":v=="ders"?"yol":v=="dunya"||v=="mimari"||v=="gelisme"?"hayat":v)?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
@@ -15,8 +15,8 @@ document.querySelector(".sekme").addEventListener("click",e=>{const b=e.target.c
 const oku=()=>{let[v,...x]=location.hash.slice(1).split("/");x=decodeURIComponent(x.join("/"));
  if(v=="olay"&&O.has(x))return git(x);
  if(v=="yol"&&x&&!V.ad[x]||v=="sure"&&x&&!V.sure[x]||v=="kisi"&&x&&!KI[x])x="";
- goster(["hayat","yol","sure","harita","ara","kisi","kaynak","ayet","dunya","tablo","mimari","ders","gelisme"].includes(v)?v:"hayat",v=="harita"||v=="mimari"||v=="ders"||v=="yol"||v=="sure"||v=="kisi"||v=="ayet"?x:"",1)};
-addEventListener("popstate",oku);
+ goster(["hayat","yol","sure","harita","ara","kisi","kaynak","ayet","dunya","tablo","mimari","ders","gelisme","hakkinda"].includes(v)?v:"hayat",v=="harita"||v=="mimari"||v=="ders"||v=="yol"||v=="sure"||v=="kisi"||v=="ayet"?x:"",1)};
+addEventListener("popstate",oku);new IntersectionObserver(x=>document.body.classList.toggle("kapakta",x.at(-1).isIntersecting&&gorunum=="hayat"),{rootMargin:"-70px 0px 0px 0px"}).observe(document.querySelector("header"));document.addEventListener("click",e=>{if(e.target.closest("[data-basla]"))$("ana").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"instant":"smooth"})});document.addEventListener("click",e=>e.target.closest("[data-mim]")&&goster("mimari"));document.addEventListener("click",e=>e.target.closest("[data-kay]")&&goster("kaynak"));
 const HATA=t=>`<div class="yb"><p>${t} yüklenemedi.</p><button class="oku" data-yenile>Yeniden dene</button></div>`;
 const MH={p:"Peygamber'e söylediği",k:"Karşı çıkanlara söylediği",m:"Müminlere söylediği",e:"Kitap ehline söylediği",i:"İkiyüzlülere söylediği",c:"Birden çok kesime söylediği",b:"Söylediği, kime olduğu belirsiz"};
 // eserler ve tanıklar
@@ -140,14 +140,7 @@ ${AR.n[n+":"+a]?`<h4>Bu ayet üzerine inceleme</h4>${AR.n[n+":"+a].map(z=>`<div 
 <h4>Bağlandığı olaylar</h4>${ol.length?ol.map(([o,z])=>`<div class="ao"><button class="sat" data-git="${o.id}" style="--n:${RENK[o.evre]}"><b><i></i>${esc(o.ad)}</b><span>${esc(o.yil||"Yılı bilinmiyor")}</span></button>${z[5]=="K"?`<p class="not">Kıssa bağı: ayet olayı kendisi anlatmıyor. İlgi, kıssanın bu olayla ilişkisinden kuruluyor.</p>`:""}${z[6]?`<p>${esc(z[6])}</p>`:""}${(k=>k?sv(k):"")(as(z,o))}</div>`).join(""):"<p>Bu ayeti bir olaya bağlayan kaydımız yok.</p>"}
 ${dkAyet(n,a)}${dersNot(n,a)}${ekYaz(n+":"+a)}
 <h4>Geçtiği kıssa</h4>${ks.length?ks.map(([p,z])=>{const ot=Y.p[p].st.filter(q=>q.s!=n&&uzun(q));return`<div class="ao"><p><b>${esc(ad(p))}.</b> ${z.k.filter(k=>ic1(k[0],k[1])).map(k=>esc(k[2])).join(". ")}</p>${z.m.filter(m=>m[3].some(r=>ic1(r[0],r[1]))).slice(0,3).map(m=>`<p><b>${MH[m[0]]}:</b> ${esc(m[1])} ${sv(m[2])}</p>`).join("")}${ot.length?`<h5>Aynı kıssanın uzun anlatımları</h5><div class="olb">${ot.map(q=>`<button data-ayt="${q.s}:${q.k.find(k=>k[3])[0]}">${esc(V.sure[q.s])} ${q.k.find(k=>k[3])[0]}</button>`).join("")}</div>`:""}${z.t?tanikDugme([p],n,z.t[0]>1?`${z.t[0]} eser bu suredeki kıssa için ne diyor`:"Kaynağı ne diyor"):""} <button class="oku" data-yol="${p}">${esc(ad(p))} kıssasını baştan izle</button></div>`}).join(""):"<p>Bu ayet, incelediğimiz peygamber kıssalarının içinde değil.</p>"}${(l=>l.length?`<h4>Önceki dinlerin metinlerinde</h4><p class="not">${ARN}</p>${l.map(arKart).join("")}`:"")(arYer(n,ic1))}</div>`};
-// açılıştan sonra: atlasta neler var
-{const n=OL.length,py=Object.values(V.pyn||{}).reduce((a,b)=>a+b,0),K=(a,f,b,t,c="")=>`<button class="kapi ${c}" ${a} style="--f:${f}"><b>${b}</b><span>${t}</span></button>`;
-$("icerik").innerHTML=`<div class="ick"><div><h2>Atlasta neler var</h2><p>${n} olay, ${Object.keys(V.ad).length} kıssa, 114 sure. Bir kapıdan girin ya da çizgiyi izleyerek aşağı inin.</p></div>
-<button class="gls" data-gor="gelisme" hidden></button>
-<button class="kapi hrk" data-gor="harita"><img src="harita/mekke-bolge.webp" alt="" loading="lazy"><div><b>Gerçek arazi haritası</b><span>${OL.filter(o=>o.yn?.length).length} olay ve peygamberlerin yaşadığı yerler. Mekke'nin mahallelerine kadar yaklaşın.</span></div></button>
-${K('data-gor="yol"',"#4a3f75","Peygamberler","Mûsâ, İbrâhim, Nûh, Yûsuf ve ötekiler. Kıssaları Peygamber'e ne zaman, neden anlatıldı.")}${K('data-gor="ders"',"#1f2a52","Dersler","Yûsuf ve Kasas sureleri sahne sahne, ayet ayet. Sınıfta tartışma sorularıyla.")}${K('data-gor="yol/musa/arka"',"#8a3b3a","Önceki dinlerde","Aynı kıssalar Tevrat'ta, İncil'de ve eski metinlerde nasıl anlatılıyor.")}${K('data-gor="sure"',"#2c6446","Sureler","114 sure iniş sırasıyla. Hangi olayın yanında indiler.")}${K('data-gor="tablo"',"#1c5560","Kim ne anlatıyor","Hangi olay hangi siyer, hadis ve tarih kitabında geçiyor.")}${K('data-gor="kaynak"',"#9c4f24","@@N@@ eser","Siyer, hadis, tefsir, tarih ve modern araştırmalar.")}${K('data-gor="dunya"',"#4b4a55","Aynı yıllarda dünya","Bizans, Sâsânî, Habeşistan ve Çin'de neler oluyordu.")}
-${K('data-gor="mimari"',"#171b38","Atlas nasıl kurulu?","Bir olayı kaynağından ayetine kadar izleyin.","kuc")}${K('data-gor="ara"',"#171b38","Ara","Kişi, yer, olay ya da ayet.","kuc")}</div>`;
-$("icerik").addEventListener("click",e=>{const d=e.target.closest("[data-gor]")?.dataset.gor;if(!d)return;const[v,x,b]=d.split("/");if(b)apm=b;goster(v,x||"")})}
+
 // atlasın kuruluşu: tek bir olay üzerinden bütün katmanlar
 const ORN=[["bedir","musa",8,52,54],["yoksul","nuh",26,111,115],["kible","ibrahim",2,124,134]];
 const mimariCiz=async x=>{const[id,p,n,b,e]=ORN.find(z=>z[0]==x)||ORN[0],o=O.get(id);let M,T;try{[M,Y,AR,HR,T]=await Promise.all([sure(n),Y||getir("yol.json"),AR||getir("arka.json"),HR||getir("harita.json"),(async()=>ES[o.evre]??=await getir(`eser/${o.evre}.json`))()])}catch{ic.innerHTML=HATA("Örnek");return}

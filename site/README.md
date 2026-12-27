@@ -11,7 +11,8 @@ Site depodaki verilerden kurulur: `python3 site/derle.py`. Çıktı `site/cikti/
 | `yolculuk.py`, `tanik.py` | Peygamber kıssaları, kaynakların sözleri, ayet kayıtları |
 | `ek.py` | `harita/` içindeki dersler, hadis ve yayın kayıtları |
 | `harita_yer.py`, `harita/` | Harita yerleri ve görselleri |
-| `sayfa/` | Arayüz. `arayuz.py`, `temel.html` ile `yol.js` dosyalarını birleştirir |
+| `sayfa/` | Arayüz: `index.html` iskelet, `stil.css`, `ana.js` ve `yol.js` davranış. `arayuz.py` bunları birleştirir. `sahne/` dönem manzaraları, `sahne_ciz.py` onları gerçek araziden çizer |
+| `kronoloji.py` | Olayların tarih başlıkları ve sırası. Öne çıkanlar `metin/one-cikan.txt`, açılış cümleleri `metin/cumle.txt`. Denetlenmiş metinler `devam/isler/metin/` klasöründen kendiliğinden gelir |
 
 `harita/derle.py` içindeki ders listesine (`yukle` işlevi) yeni bir ders eklenince site onu kendiliğinden gösterir. Başlık ve siyer notu `ek.py` içindeki `DERS_ADI` sözlüğüne yazılır.
 

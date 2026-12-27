@@ -1,0 +1,104 @@
+# Öne çıkan olayların açılış cümleleri. Olayın kendi kaydındaki bilgiden yazıldı, yeni bilgi içermez. Denetlenmiş metin gelince onun cümlesi kullanılır.
+adak | Dedesi, babası Abdullah'ı kurban etmek üzereyken onun yerine yüz deve kesti.
+fil | Ebrehe'nin ordusu Kâbe'yi yıkmak için geldi ve yok oldu.
+babaolum | Babası Abdullah, Gazze'den dönerken hastalandı ve Yesrib'de öldü.
+dogum | Hz. Muhammed, Rebîülevvel ayında bir pazartesi günü Mekke'de doğdu.
+suriye | Amcası Ebû Tâlib'le birlikte ticaret kervanıyla Suriye'ye gitti.
+nestura | Hatice'nin mallarını satmak için Meysere ile Suriye'ye gitti.
+hatice | Ticaretini yönettiği Hatice ile evlendi.
+zeydogul | Hatice'nin verdiği köle Zeyd'i azat edip yanına aldı.
+kabe | Kâbe onarılırken Hacerülesved'i kimin koyacağı tartışması onun önüne geldi.
+vahiy | Cebrâil Hira'da ona “Oku” dedi ve ilk vahiy geldi.
+varaka | Hatice onu, vahyi anlatması için Varaka b. Nevfel'e götürdü.
+fetret | Vahiy bir süre kesildi, sonra melek yeniden göründü.
+duha | Vahiy gecikince bir kadın “Şeytanın seni bırakmış” diyerek onunla alay etti.
+ebuzer | Gıfâr kabilesinden Ebû Zer onu aramak için Mekke'ye geldi.
+leheb | Amcası Ebû Leheb, çağrısına “Ellerin kurusun” diyerek karşı çıktı.
+kizlar | Ebû Leheb'in oğulları, onun kızlarıyla yaptıkları evlilik sözünü bozdu.
+iskence | Koruyacak kabilesi olmayan Müslümanlara işkence edildi.
+ammar | Ammâr'ın annesi Sümeyye ile babası Yâsir işkenceyle öldürüldü.
+yoksul | Kureyş önderleri, onu dinlemek için yoksul Müslümanları yanından uzaklaştırmasını istedi.
+tufeyl | Tufeyl b. Amr, Kureyş'in uyarısına rağmen onu dinledi ve Müslüman oldu.
+habes1 | On beş kadar Müslüman baskıdan kaçıp Habeşistan'a sığındı.
+omer | Onu öldürmeye çıkan Ömer, kız kardeşinin evinde Kur'an okuyunca Müslüman oldu.
+habes2 | Yetmişten fazla Müslüman ikinci kez Habeşistan'a göç etti.
+boykot | Kureyş, Hâşimoğullarıyla alışverişi ve evliliği kesti.
+boykotson | Mekke'nin birkaç önderi karşı çıkınca boykot sona erdi.
+haticeolum | Eşi ve ilk inananı Hz. Hatice öldü.
+ebutalibolum | Onu yıllarca koruyan amcası Ebû Tâlib öldü.
+taif | Destek istemek için Tâif'e gitti, oradan taşlanarak kovuldu.
+akabe0 | Yesrib'den gelen altı Hazrecli onu dinledi ve inandı.
+akabe1 | Yesrib'den gelen on iki kişi ona Akabe'de söz verdi.
+musab | Yesrib'de Kur'an öğretmesi için Mus'ab b. Umeyr'i gönderdi.
+akabe2 | Yetmişten fazla Medineli, onu kendi aileleri gibi koruyacağına söz verdi.
+suheyb | Suheyb, Kureyş yolunu kesince bütün malını bırakıp göç etti.
+plan | Kureyş önderleri Dârünnedve'de toplanıp onu öldürmeye karar verdi.
+cikis | Ali'yi yatağında bıraktı ve Ebû Bekir'le Mekke'den ayrıldı.
+magara | Ebû Bekir'le birlikte üç gün Sevr mağarasında saklandı.
+kuba | Kubâ'ya ulaştı, birkaç gün kaldı ve bir mescit yaptırdı.
+medine | Medine'ye girdi ve Ebû Eyyûb'un evine konuk oldu.
+mescit | Medine mescidini kendisi de taş taşıyarak yaptı.
+seriyye | Kureyş kervanlarına karşı ilk küçük birlikleri gönderdi.
+ebva | Kendisinin katıldığı ilk sefere, Ebvâ'ya çıktı.
+nahlebatn | Gönderdiği birlik, haram ay sayılan recepte bir Mekkeliyi öldürdü.
+kible | Namazda Kudüs yerine Kâbe'ye dönüldü.
+bedir | Üç yüz kadar Müslüman, Bedir'de sayısı üç katı bulan Kureyş ordusunu yendi.
+esir | Bedir'de alınan esirler fidye karşılığı bırakıldı.
+rukiye | Bedir günlerinde, Osman'la evli kızı Rukıyye öldü.
+kaynuka | Kaynukāoğulları kuşatılıp Medine'den çıkarıldı.
+uhud | Uhud'da okçular yerlerini bırakınca Müslümanlar bozuldu, yetmiş kadar kişi öldü.
+hamzaolum | Amcası Hamza Uhud'da öldürüldü.
+hamraulesed | Uhud'un ertesi günü yaralılarla Mekke ordusunun peşinden gitti.
+reci | Öğretmen diye çağrılan on kadar Müslüman Recî'de tuzağa düşürüldü.
+maune | Kur'an öğretmeye giden yetmiş kadar Müslüman öldürüldü.
+nadir | Nadîroğulları kuşatılıp Medine'den çıkarıldı.
+zeynebhuzeyme | Savaşlardan dul kalan iki kadınla evlendi.
+hasan | Kızı Fâtıma'nın oğulları Hasan ve Hüseyin doğdu.
+rika | Zâtürrikā' seferinde, düşman karşısında namaz nöbetleşe kılındı.
+hicab | Eşleriyle perde arkasından konuşulması bildirildi.
+bedir2 | Ebû Süfyân'la sözleştiği gibi Bedir'e gitti, Mekke ordusu gelmedi.
+icki | İçki adım adım yasaklandı.
+dume | Suriye yolundaki bir toplanmayı dağıtmak için kuzeye, Dûmetülcendel'e gitti.
+mureysi | Mustalikoğulları bir baskınla yenildi.
+ifk | Eşi Âişe seferden dönerken geride kaldı ve ona iftira edildi.
+hendek | On bin kişilik ordu Medine'yi kuşattı, Müslümanlar şehri hendek kazarak savundu.
+kurayza | Kurayzaoğulları, kuşatmada düşmanla anlaştıkları için kuşatıldı ve savaşçıları öldürüldü.
+saad | Hendek'te yaralanan Sa'd b. Muâz öldü.
+lihyan | Recî'de öldürülenler için Lihyân üzerine gitti.
+ebulas | Kureyş kervanı alınınca damadı Ebü'l-Âs, kızı Zeyneb'e sığındı.
+hudeybiye | Umreye giderken durduruldu ve Kureyş'le on yıllık barış yaptı.
+ridvan | Osman'ın öldürüldüğü haberi gelince bin dört yüz kadar kişi ölümüne söz verdi.
+mektup | Çevredeki hükümdarları mektupla İslam'a çağırdı.
+herakleios | Bizans kralı, mektubu alınca Ebû Süfyân'ı çağırıp ona Peygamber'i sordu.
+kisra | İran hükümdarı, gönderdiği mektubu yırttı.
+mariye | Mısır yöneticisi, hediyelerle birlikte Mâriye'yi gönderdi.
+ummuhabibe | Habeşistan'da dul kalan Ümmü Habîbe ile evlendi.
+hayber | Hayber kalelerini aldı.
+zehir | Hayber'de bir kadın ona zehirli et sundu.
+safiyye | Safiyye ile evlendi.
+fedek | Fedek halkı savaşmadan anlaşma yaptı.
+umre | Bir yıl önce engellenen umreyi yaptı ve üç gün Mekke'de kaldı.
+zeynebkiz | En büyük kızı Zeyneb öldü.
+mute | Mûte'de üç komutan art arda öldü, Hâlid orduyu geri çekti.
+selasil | Amr b. Âs'ı kuzeydeki kabilelere gönderdi.
+ebusufyan | Kureyş'in önderi Ebû Süfyân, Abbas'ın korumasında gelip Müslüman oldu.
+fetih | On bin kişiyle Mekke'ye girdi ve halkın çoğunu bağışladı.
+putlar | Kâbe'deki putları devirdi.
+huneyn | Huneyn'de önce bozulan Müslümanlar toparlanıp Hevâzin'i yendi.
+evtas | Huneyn'den kaçanların peşine düşen Ebû Âmir el-Eş'arî öldürüldü.
+taifkus | Tâif'i haftalarca kuşattı, şehir alınamadı.
+cirane | Huneyn ganimetinden, yeni Müslüman olan önderlere bol pay verdi.
+heyet | Arabistan'ın her yanından kabile temsilcileri Medine'ye geldi.
+tebuk | Sıcakta ve kıtlıkta Bizans'a karşı Tebük'e gitti, çatışma olmadı.
+ucler | Tebük'e katılmayan üç Müslümanla elli gün konuşulmadı, sonra bağışlandılar.
+sakif | Tâifliler putlarından vazgeçip Müslüman oldu.
+hac9 | Ebû Bekir'in yönettiği hacda, müşriklerin artık hacca gelemeyeceği duyuruldu.
+necran | Necran'dan gelen Hristiyan heyetiyle Îsâ üzerine tartıştı.
+muaz | Muâz'ı öğretmen ve yönetici olarak Yemen'e gönderdi.
+ibrahimolum | Küçük oğlu İbrâhim öldü.
+veda | Son haccını yaptı.
+hutbe | Arafat'ta canların ve malların dokunulmaz olduğunu duyurdu.
+hastalik | Son hastalığına yakalandı ve Âişe'nin odasında yattı.
+kirtas | Hastalığı ağırlaşınca yazı yazdırmak istedi, tartışma çıkınca vazgeçti.
+vefat | Hz. Muhammed, Âişe'nin yanında vefat etti.
+sakife | Müslümanlar Ebû Bekir'i önder seçti.

@@ -1,11 +1,11 @@
 kimlik,is,yapan,durum,biter,dosya
 C-LISTE,Ortak iş listesi ve başlangıç mesajları,Claude,bitti,Liste main dalında,devam/isler/isler.csv
-C-ANA,"Ana sayfa: renkli kutular, süzme düğmeleri ve alttaki açıklamalar kalkar. Lisans ve yöntem ayrı sayfaya taşınır",Claude,bekliyor,Site kronolojiyle biter,site/
-C-ISIK,Dağdan inen ışık bütün kronoloji boyunca çizgi olarak iner. Tarih çubuğu açılış ekranı bitince belirir,Claude,bekliyor,Işık açılıştan son olaya kesilmeden iner,site/
-C-DONEM,"Önce tarih, sonra o yılların olayları gelir. Her dönemin görünümü değişir",Claude,bekliyor,"Yılı bilinmeyenler vefattan sonra değil, ait oldukları dönemde durur",site/
-C-KART,"Kartta yalnız tarih, tek cümle ve yer kalır. “Ayet var” gibi etiketler kalkar. Önemli olaylar öne çıkar",Claude,bekliyor,Etiketler yalnız olayın ayrıntısında,site/
-C-AYRINTI,"Olaya dokununca eldeki her şey açılır: anlatım, ayetler, hadisler, kaynaklar, o günlerde örnek verilen peygamberler iniş sırasıyla",Claude,bekliyor,Ana olaylarda hiçbir kayıt dışarıda kalmaz,site/
-C-SURE,"Bant ve nokta gider, Vahiy++ sıralama sistemi gelir",Claude,bekliyor,Sureler Vahiy++ sıralamalarıyla dizilebilir,site/
+C-ANA,"Ana sayfa: renkli kutular, süzme düğmeleri ve alttaki açıklamalar kalkar. Lisans ve yöntem ayrı sayfaya taşınır",Claude,bitti,Site kronolojiyle biter,site/
+C-ISIK,Dağdan inen ışık bütün kronoloji boyunca çizgi olarak iner. Tarih çubuğu açılış ekranı bitince belirir,Claude,bitti,Işık açılıştan son olaya kesilmeden iner,site/
+C-DONEM,"Önce tarih, sonra o yılların olayları gelir. Her dönemin görünümü değişir",Claude,bitti,"Yılı bilinmeyenler vefattan sonra değil, ait oldukları dönemde durur",site/
+C-KART,"Kartta yalnız tarih, tek cümle ve yer kalır. “Ayet var” gibi etiketler kalkar. Önemli olaylar öne çıkar",Claude,bitti,Etiketler yalnız olayın ayrıntısında,site/
+C-AYRINTI,"Olaya dokununca eldeki her şey açılır: anlatım, ayetler, hadisler, kaynaklar, o günlerde örnek verilen peygamberler iniş sırasıyla",Claude,bitti,Ana olaylarda hiçbir kayıt dışarıda kalmaz,site/
+C-SURE,"Bant ve nokta gider, Vahiy++ sıralama sistemi gelir",Claude,çalışılıyor,Sureler Vahiy++ sıralamalarıyla dizilebilir,site/
 C-HARITA,"Harita daha çok uzaklaşır, daha geniş alan gösterir ve netleşir",Claude,bekliyor,Telefonda bulanıklık kalmaz,site/
 G-EKSIK,"Listede olmayan evlilik, çocuk, savaş ve kişi olaylarını bul",Gemini,bekliyor,Her eksik kaynağıyla yazılır,devam/isler/metin/eksik.md
 K-EKSIK,"Gemini’nin bulduğu eksik olayları kaynağından doğrula, listede olmadığını kontrol et",ChatGPT,bekliyor,Doğrulananlar tarihi ve kaynağıyla kayda girer,devam/isler/metin/eksik.md
