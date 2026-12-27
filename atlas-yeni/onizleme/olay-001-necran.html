@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peygamber Atlası · Dosya I: Necran 523 ve Ashâb-ı Uhdûd</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .font-editorial {
+      font-family: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, Cambria, serif;
+    }
+    .font-arabic {
+      font-family: "Amiri", "Scheherazade New", "Traditional Arabic", "Noto Naskh Arabic", serif;
+      direction: rtl;
+    }
+    .drop-cap::first-letter {
+      float: left;
+      font-family: "Iowan Old Style", Georgia, serif;
+      font-size: 3.4rem;
+      line-height: 0.85;
+      padding-right: 0.55rem;
+      padding-top: 0.25rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .editorial-body p {
+      font-family: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+      font-size: 1.08rem;
+      line-height: 1.88;
+      letter-spacing: 0.005em;
+    }
+    .sidenote {
+      font-size: 0.78rem;
+      line-height: 1.55;
+      color: var(--muted-foreground);
+      border-left: 2px solid var(--border);
+      padding-left: 0.85rem;
+    }
+    .ayah-row {
+      transition: background-color 0.18s ease, border-color 0.18s ease;
+      cursor: pointer;
+    }
+    .ayah-row[data-active="true"] {
+      background: var(--secondary);
+      border-color: var(--primary);
+    }
+    .map-node { cursor: pointer; transition: transform 0.2s ease; }
+    .map-node:hover { opacity: 0.88; }
+    .layer-btn[data-active="true"] {
+      background: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+    .chapter-link[data-active="true"] {
+      color: var(--primary);
+      font-weight: 700;
+    }
+    .chapter-link[data-active="true"]::before {
+      content: "◆ ";
+      font-size: 0.65rem;
+    }
+    .artifact-tab[data-active="true"] {
+      background: var(--primary);
+      color: var(--primary-foreground);
+      border-color: var(--primary);
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+
+  <!-- İnce Okuma İlerleme Çubuğu -->
+  <div class="fixed top-0 left-0 right-0 h-[3px] z-50 bg-transparent pointer-events-none">
+    <div id="read-progress" class="h-full bg-[var(--primary)] transition-all duration-150" style="width:0%"></div>
+  </div>
+
+  <!-- Minimalist Müze-Dergi Üst Çubuğu -->
+  <header class="sticky top-0 z-30 bg-[var(--background)]/92 backdrop-blur border-b border-[var(--border)]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 h-14 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3 min-w-0">
+        <span class="text-xs font-bold tracking-[0.22em] uppercase text-[var(--primary)] shrink-0">PEYGAMBER ATLASI</span>
+        <span class="text-[var(--muted-foreground)] hidden sm:inline">·</span>
+        <span class="text-xs text-[var(--muted-foreground)] truncate hidden sm:inline">Dosya I · Bölüm 1 (610 Öncesi) · MS 523</span>
+      </div>
+      <nav class="flex items-center gap-4 text-xs overflow-x-auto whitespace-nowrap">
+        <a href="#harita" class="hover:text-[var(--primary)] transition">Harita</a>
+        <a href="#anlati" class="hover:text-[var(--primary)] transition">Tarihî Anlatı</a>
+        <a href="#sefaria-buruc" class="hover:text-[var(--primary)] transition">Burûc 85 (Ayet Ayet)</a>
+        <a href="#vitrin" class="hover:text-[var(--primary)] transition">Yazıt & Belge Vitrini</a>
+        <a href="#sinoptik" class="hover:text-[var(--primary)] transition">Karşılaştırma</a>
+        <a href="#arsiv" class="hover:text-[var(--primary)] transition">15 Tanık</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- BÖLÜM 0: SİNEMATİK EDİTORYAL KAPAK (MÜZE-DERGİ AÇILIŞI)               -->
+  <!-- ===================================================================== -->
+  <section class="border-b border-[var(--border)] bg-[var(--card)]">
+    <div class="max-w-5xl mx-auto px-4 sm:px-8 py-12 sm:py-16 space-y-8">
+      <div class="flex flex-wrap items-center gap-3 text-xs tracking-[0.16em] uppercase text-[var(--muted-foreground)]">
+        <span class="text-[var(--primary)] font-bold">OLAY #001</span>
+        <span>•</span>
+        <span>EKİM–KASIM 523 MS</span>
+        <span>•</span>
+        <span>NECRAN (EL-UHDÛD), GÜNEY ARABİSTAN</span>
+        <span>•</span>
+        <span>7 KAYNAK KATMANI · 15 BİRİNCİL & AKADEMİK TANIK</span>
+      </div>
+
+      <div class="space-y-4">
+        <h1 class="font-editorial text-3xl sm:text-5xl font-bold tracking-tight leading-[1.12]">
+          Ateş Hendekleri, Kızıldeniz Savaşı ve Yüz Sekiz Yıllık Hafıza
+        </h1>
+        <p class="font-editorial text-lg sm:text-xl text-[var(--muted-foreground)] leading-relaxed max-w-3xl">
+          523 sonbaharında Himyer kralı <em>Yûsuf Es'ar Yes'ar</em>'ın (Zûnüvâs) Hristiyan Necran şehrini kuşatması; yalnızca Güney Arabistan'da taş yazıtlara kazınmış bir katliam değil, <strong>Fil Olayı</strong>'nı başlatan jeopolitik kırılma ve 90 yıl sonra Mekke'de işkence gören ilk Müslümanlara <strong>Burûc Suresi</strong> ile uzatılan en güçlü direniş aynasıydı.
+        </p>
+      </div>
+
+      <!-- 4 Katmanlı Kanıt Özeti (Journal of Digital History stili) -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 pt-2">
+        <a href="#sefaria-buruc" class="group p-4 rounded-xl border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] transition space-y-1">
+          <div class="text-xs uppercase tracking-wider text-[var(--muted-foreground)]">Vahiy Katmanı</div>
+          <div class="font-editorial text-lg font-bold group-hover:text-[var(--primary)]">Burûc 85:1–11</div>
+          <div class="text-xs text-[var(--muted-foreground)]">~614–615 Mekke · 5 tefsir görüşü</div>
+        </a>
+        <a href="#vitrin" class="group p-4 rounded-xl border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] transition space-y-1">
+          <div class="text-xs uppercase tracking-wider text-[var(--muted-foreground)]">Çağdaş Taş Yazıtı</div>
+          <div class="font-editorial text-lg font-bold group-hover:text-[var(--primary)]">Ja 1028 · Ry 508</div>
+          <div class="text-xs text-[var(--muted-foreground)]">Himyer 633 = Temmuz–Ağustos 523/4</div>
+        </a>
+        <a href="#vitrin" class="group p-4 rounded-xl border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] transition space-y-1">
+          <div class="text-xs uppercase tracking-wider text-[var(--muted-foreground)]">Görgü Tanığı Mektup</div>
+          <div class="font-editorial text-lg font-bold group-hover:text-[var(--primary)]">Şem'ûn (524 MS)</div>
+          <div class="text-xs text-[var(--muted-foreground)]">Hîre · el-Hâris, Ruhm, 4.000+ şehit</div>
+        </a>
+        <a href="#hadis-siyer" class="group p-4 rounded-xl border border-[var(--border)] bg-[var(--background)] hover:border-[var(--primary)] transition space-y-1">
+          <div class="text-xs uppercase tracking-wider text-[var(--muted-foreground)]">Hadis & Siyer</div>
+          <div class="font-editorial text-lg font-bold group-hover:text-[var(--primary)]">Müslim 3005</div>
+          <div class="text-xs text-[var(--muted-foreground)]">Suheyb · İbn İshâk · Taberî</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- BÖLÜM 1: İNTERAKTİF KIZILDENİZ & ARABİSTAN TARİHÎ HARİTASI            -->
+  <!-- ===================================================================== -->
+  <section id="harita" class="max-w-7xl mx-auto px-4 sm:px-8 py-10 space-y-5">
+    <div class="flex flex-wrap items-end justify-between gap-4">
+      <div class="space-y-1">
+        <div class="text-xs font-bold tracking-[0.18em] uppercase text-[var(--primary)]">I · MEKÂN VE JEOPOLİTİK ATLAS</div>
+        <h2 class="font-editorial text-2xl sm:text-3xl font-bold">Kızıldeniz Satrancı: 523'ten 631'e Dört Rota</h2>
+      </div>
+      <!-- Harita Katman Düğmeleri -->
+      <div class="flex flex-wrap gap-1.5 text-xs">
+        <button class="layer-btn px-3 py-1.5 rounded-full border border-[var(--border)] cursor-pointer transition" data-layer="523" data-active="true">523 Zûnüvâs Seferi</button>
+        <button class="layer-btn px-3 py-1.5 rounded-full border border-[var(--border)] cursor-pointer transition" data-layer="525" data-active="false">525 Aksum Çıkarması</button>
+        <button class="layer-btn px-3 py-1.5 rounded-full border border-[var(--border)] cursor-pointer transition" data-layer="614" data-active="false">614–631 Hicaz Bağı</button>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
+      <!-- ÖZEL İNTERAKTİF SVG HARİTA -->
+      <div class="lg:col-span-8 bg-[var(--card)] border border-[var(--border)] rounded-2xl p-4 sm:p-5 flex flex-col justify-between">
+        <svg viewBox="0 0 760 440" class="w-full h-auto rounded-xl bg-[var(--background)] border border-[var(--border)]" role="img" aria-label="6. Yüzyıl Kızıldeniz ve Arabistan Haritası">
+          <!-- Deniz & Kara Atmosferi -->
+          <defs>
+            <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
+              <path d="M 38 0 L 0 0 0 38" fill="none" stroke="currentColor" stroke-opacity="0.06" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <rect width="760" height="440" fill="url(#grid)" />
+
+          <!-- Afrika / Aksum Kıyısı (Sol Alt) -->
+          <path d="M 0,120 L 145,120 L 210,210 L 265,305 L 295,380 L 250,440 L 0,440 Z" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.18" stroke-width="1.2"/>
+          <!-- Arap Yarımadası (Sağ) -->
+          <path d="M 210,0 L 760,0 L 760,360 L 620,405 L 430,420 L 345,395 L 305,315 L 245,215 L 185,115 L 210,0 Z" fill="currentColor" fill-opacity="0.07" stroke="currentColor" stroke-opacity="0.22" stroke-width="1.4"/>
+
+          <!-- Deniz Etiketleri -->
+          <text x="215" y="295" font-size="11" fill="currentColor" fill-opacity="0.45" transform="rotate(56 215 295)" letter-spacing="3">KIZILDENİZ</text>
+          <text x="530" y="425" font-size="11" fill="currentColor" fill-opacity="0.4" letter-spacing="2">HİNT OKYANUSU / ADEN</text>
+          <text x="65" y="345" font-size="12" fill="currentColor" fill-opacity="0.45" font-weight="600">AKSUM (HABEŞİSTAN)</text>
+          <text x="545" y="130" font-size="12" fill="currentColor" fill-opacity="0.4" font-weight="600">ARAP YARIMADASI</text>
+
+          <!-- ROTA 523: Zafâr -> el-Muhâ -> Bâbü'l-Mendeb -> Bi'r Himâ -> Necran -> Hîre -->
+          <g id="route-523">
+            <path d="M 415,375 Q 360,382 340,380" fill="none" stroke="var(--primary)" stroke-width="2.5" stroke-dasharray="5,4"/>
+            <path d="M 415,375 Q 438,325 455,288" fill="none" stroke="var(--primary)" stroke-width="3"/>
+            <path d="M 455,288 Q 492,262 505,250" fill="none" stroke="var(--primary)" stroke-width="2" stroke-dasharray="4,3"/>
+            <path d="M 455,288 Q 550,180 610,75" fill="none" stroke="var(--primary)" stroke-width="1.6" stroke-dasharray="3,5" opacity="0.65"/>
+          </g>
+
+          <!-- ROTA 525: Aksum -> Bâbü'l-Mendeb -> Zafâr -> Mekke (Fil) -->
+          <g id="route-525" opacity="0.18">
+            <path d="M 190,340 Q 265,365 340,380" fill="none" stroke="var(--chart-2, #10b981)" stroke-width="3"/>
+            <path d="M 340,380 Q 385,375 415,375" fill="none" stroke="var(--chart-2, #10b981)" stroke-width="2.5"/>
+            <path d="M 415,375 Q 380,290 355,205" fill="none" stroke="var(--chart-2, #10b981)" stroke-width="2" stroke-dasharray="6,4"/>
+          </g>
+
+          <!-- ROTA 614-631: Necran -> Mekke (614 Burûc) -> Medine (631 Heyet) -->
+          <g id="route-614" opacity="0.18">
+            <path d="M 455,288 Q 395,245 355,205" fill="none" stroke="var(--chart-3, #f59e0b)" stroke-width="2.8" stroke-dasharray="4,3"/>
+            <path d="M 455,288 Q 375,200 325,135" fill="none" stroke="var(--chart-3, #f59e0b)" stroke-width="3"/>
+          </g>
+
+          <!-- ŞEHİR DÜĞÜMLERİ (TIKLANABİLİR) -->
+          <g class="map-node" data-place="necran">
+            <circle cx="455" cy="288" r="11" fill="var(--primary)" fill-opacity="0.22"/>
+            <circle cx="455" cy="288" r="5.5" fill="var(--primary)"/>
+            <text x="470" y="293" font-size="12" font-weight="700" fill="currentColor">Necran (el-Uhdûd)</text>
+          </g>
+          <g class="map-node" data-place="birhima">
+            <circle cx="505" cy="250" r="5" fill="var(--primary)"/>
+            <text x="515" y="254" font-size="11" fill="currentColor">Bi'r Himâ (Ja 1028)</text>
+          </g>
+          <g class="map-node" data-place="zafar">
+            <circle cx="415" cy="375" r="5.5" fill="var(--primary)"/>
+            <text x="425" y="380" font-size="11" font-weight="600" fill="currentColor">Zafâr (Himyer)</text>
+          </g>
+          <g class="map-node" data-place="muha">
+            <circle cx="340" cy="380" r="5" fill="currentColor"/>
+            <text x="275" y="400" font-size="11" fill="currentColor">el-Muhâ / Bâbü'l-Mendeb</text>
+          </g>
+          <g class="map-node" data-place="aksum">
+            <circle cx="190" cy="340" r="6" fill="currentColor"/>
+            <text x="122" y="328" font-size="11" font-weight="600" fill="currentColor">Aksum (Kral Kaleb)</text>
+          </g>
+          <g class="map-node" data-place="hire">
+            <circle cx="610" cy="75" r="5.5" fill="currentColor"/>
+            <text x="530" y="62" font-size="11" font-weight="600" fill="currentColor">Hîre (Şem'ûn 524)</text>
+          </g>
+          <g class="map-node" data-place="mekke">
+            <circle cx="355" cy="205" r="6" fill="currentColor"/>
+            <text x="292" y="208" font-size="12" font-weight="700" fill="currentColor">Mekke</text>
+          </g>
+          <g class="map-node" data-place="medine">
+            <circle cx="325" cy="135" r="6" fill="currentColor"/>
+            <text x="260" y="138" font-size="12" font-weight="700" fill="currentColor">Medine</text>
+          </g>
+        </svg>
+        <div class="text-xs text-[var(--muted-foreground)] mt-2.5 flex justify-between">
+          <span>Haritadaki şehir noktalarına tıklayarak o yerin 523–631 arasındaki rolünü incele.</span>
+          <span class="font-mono">17.47°K · 44.18°D</span>
+        </div>
+      </div>
+
+      <!-- HARİTA SAĞ DETAY KARTI -->
+      <div class="lg:col-span-4 bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 flex flex-col justify-between space-y-4">
+        <div id="map-info" class="space-y-3"></div>
+        <div class="pt-3 border-t border-[var(--border)] space-y-2">
+          <div class="text-xs font-bold uppercase tracking-wider text-[var(--muted-foreground)]">Hızlı Konum Seç</div>
+          <div class="flex flex-wrap gap-1.5 text-xs" id="place-pills"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- BÖLÜM 2: EDİTORYAL MONOGRAFİ + EDWARD TUFTE KENAR NOTLARI (SIDENOTES) -->
+  <!-- ===================================================================== -->
+  <section id="anlati" class="border-t border-[var(--border)] bg-[var(--card)]/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 py-12 space-y-12">
+
+      <!-- ALT BÖLÜM 2.1: JEOPOLİTİK VE TARİHSEL AKIŞ -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-8 editorial-body space-y-5">
+          <div class="space-y-1">
+            <div class="text-xs font-bold tracking-[0.18em] uppercase text-[var(--primary)]">II · UZUN TARİHÎ ANLATI</div>
+            <h2 class="font-editorial text-2xl sm:text-3xl font-bold">Kızıldeniz'in Kapısında İki İmparatorluk ve Bir Vaha</h2>
+          </div>
+
+          <p class="drop-cap">
+            Miladi 523 yılının sonbaharında Güney Arabistan'ın kuzey kapısı olan Necran vahasında yaşananlar, çoğu zaman yalnızca yerel bir dinî zulüm olarak hatırlanır. Oysa çağdaş taş yazıtları, Süryanice mektuplar ve Bizans kronikleri yan yana okunduğunda çok daha büyük bir tablo ortaya çıkar: Necran, 6. yüzyılda Doğu Akdeniz ile Hint Okyanusu arasındaki ipek ve baharat yollarını paylaşmaya çalışan <strong>Bizans İmparatorluğu</strong> ile <strong>Sâsânî İran'ı</strong> arasındaki küresel satrancın en hassas karesiydi.
+          </p>
+
+          <p>
+            Güney Arabistan'a hükmeden <strong>Himyer Krallığı</strong>, 4. yüzyılın son çeyreğinden itibaren (yaklaşık MS 380'lerden sonra) antik çok tanrılı Sebe/Himyer panteonunu resmen terk etmiş; taş yazıtlarda yalnızca tek Tanrı <strong>Rahmânân</strong> ("Merhametli, Göklerin ve Yerin Rabbi") adına yemin etmeye başlamıştı. Himyer aristokrasisi ve hanedanı, İran'a karşı bir denge unsuru olarak değil ama Bizans'ın Hristiyanlaştırıcı nüfuzuna karşı kendi bağımsız kimliğini korumak adına büyük ölçüde <strong>Yahudiliği</strong> (veya Yahudi etkisindeki resmî tek tanrıcılığı) benimsemişti.
+          </p>
+
+          <blockquote class="my-6 pl-5 border-l-4 border-[var(--primary)] font-editorial italic text-lg sm:text-xl text-[var(--foreground)]/90 leading-relaxed">
+            "Yûsuf Es'ar Yes'ar taş yazıtlarda kendisini asla 'putperest' olarak görmez; tek Tanrı Rahmânân'a inanan meşru bir hükümdar olarak yabancı destekli Hristiyan nüfuzunu tasfiye ettiğini ilan eder."
+          </blockquote>
+
+          <p>
+            Buna karşılık Kızıldeniz'in karşı kıyısındaki Hristiyan <strong>Aksum Krallığı</strong> (Habeşistan) ve Bizans İmparatoru <strong>I. Justinus</strong>, Yemen'deki ticaret koridorunu kontrol etmek için Himyer topraklarında Hristiyan garnizonlar ve kiliseler destekliyordu. <strong>Necran</strong>, hem verimli tarım vahası hem de Yemen'i Hicaz üzerinden Şam'a bağlayan kervan yolunun kilidi olarak 5. yüzyıldan itibaren güçlü bir Hristiyan (özellikle Süryani Ortodoks / Miyafizit) merkeze dönüşmüştü. İslam siyer kaynakları şehrin Hristiyanlaşmasını Suriyeli zâhid <strong>Feymiyûn</strong> ve Necranlı genç <strong>Abdullah b. Sâmir</strong> etrafında anlatırken; Süryani kaynakları 523 yılında şehrin başında Benî Hâris b. Ka'b kabilesinden yaşlı lider <strong>el-Hâris (Arethas)</strong>'ın bulunduğunu kaydeder.
+          </p>
+
+          <p>
+            Himyer tahtına çıkan <strong>Yûsuf Es'ar Yes'ar</strong> (İslam kaynaklarında <em>Zür'a / Yûsuf Zûnüvâs</em>), önce başkent <strong>Zafâr</strong>'daki Habeş kilisesini ve garnizonunu imha etti. Ardından Kızıldeniz kıyısındaki <strong>el-Muhâ (Mocha)</strong> limanında Aksum kuvvetlerini bozguna uğrattı ve <strong>Bâbü'l-Mendeb</strong> boğazını dev bir zincirle kapatarak Aksum'dan gelecek deniz yardımını kesti. Son hamlesi ise kuzeydeki müstahkem <strong>Necran</strong> üzerine oldu.
+          </p>
+
+          <p>
+            Olaydan yalnızca aylar sonra, 524 yılında Hîre'deki Lahmî ordugâhında kaleme alınan <strong>Beyt Erşamlı Şem'ûn</strong>'un mektuplarına göre Kral Yûsuf, kuşatma altındaki Necranlılara <strong>Tevrat</strong> üzerine yemin ederek can güvenliği (eman) verdi. Ancak şehir kapıları açıldığında sözünden dönerek ileri gelenleri tutukladı. Yaşlı önder <strong>el-Hâris (Arethas)</strong> dininden dönmeyi reddedince başı vurularak idam edildi; soylu kadın <strong>Ruhm</strong>, kızları ve torunlarıyla birlikte inancından vazgeçmeyince gözlerinin önünde kızları öldürüldü, ardından kendisi de şehit edildi. Kiliseler ateşe verildi, binlerce kişi kılıçtan geçirildi veya yakıldı.
+          </p>
+        </div>
+
+        <!-- SAĞ KENAR: EDWARD TUFTE TARZI CANLI SIDENOTES -->
+        <aside class="lg:col-span-4 space-y-5 lg:pt-12">
+          <div class="sidenote space-y-1">
+            <div class="font-bold text-[var(--foreground)]">① İki Aşamalı Zulüm Kanıtı (≤521 MS)</div>
+            <p>521 yılında vefat eden Suruçlu Yakub'un <em>Himyerlilere Mektubu</em> (Mektup 18), 523'teki büyük katliamdan önce de Yemen'de Hristiyanlara yönelik ağır bir baskı dalgası (518–521) yaşandığını kesin olarak kanıtlar.</p>
+          </div>
+          <div class="sidenote space-y-1">
+            <div class="font-bold text-[var(--foreground)]">② Rahmânân ve Tek Tanrıcılık</div>
+            <p>Christian Robin (CNRS) ve Iwona Gajda'nın epigrafi çalışmalarına göre <em>Rahmânân</em> adı, 4. yy sonundan 6. yy ortasına kadar Güney Arabistan'da hem Yahudi Himyer kralları (<code>Ja 1028</code>) hem Hristiyan Ebrehe (<code>CIH 541</code>) tarafından ortak tek Tanrı adı olarak kullanılmıştır.</p>
+          </div>
+          <div class="sidenote space-y-1">
+            <div class="font-bold text-[var(--foreground)]">③ Şehitlerin İncil Alıntıları (Şem'ûn 524)</div>
+            <p>Beyt Erşamlı Şem'ûn'un mektuplarında Necranlı şehitlerin direniş konuşmalarında Yeni Ahit'ten <strong>1. Yuhanna 2:4</strong> ve <strong>2. Korintliler 3:8</strong> ayetlerine doğrudan atıf yaptıkları kaydedilir (Zenodo <code>12573162</code>).</p>
+          </div>
+          <div class="sidenote space-y-1">
+            <div class="font-bold text-[var(--foreground)]">④ 525 Aksum Müdahalesi → Fil Olayı</div>
+            <p>Katliamdan kurtulan <strong>Devsu Zû Sa'lebân</strong> Bizans İmparatoru I. Justinus'a ulaştı. Justinus'un 60 gemilik lojistik desteğiyle Aksum Kralı <strong>Kaleb</strong> 525'te Yemen'i fethetti (<code>RIE 191/195</code>). Bu ordunun komutanlarından <strong>Ebrehe</strong>, daha sonra Kâbe'ye yürüyecek olan (Fil Olayı) Yemen hâkimi oldu.</p>
+          </div>
+        </aside>
+      </div>
+
+      <!-- ALT BÖLÜM 2.2: HADİS VE SİYER ANLATISI -->
+      <div id="hadis-siyer" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start pt-8 border-t border-[var(--border)]">
+        <div class="lg:col-span-8 editorial-body space-y-5">
+          <div class="space-y-1">
+            <div class="text-xs font-bold tracking-[0.18em] uppercase text-[var(--primary)]">III · HADİS VE KLASİK SİYER HAFIZASI</div>
+            <h2 class="font-editorial text-2xl sm:text-3xl font-bold">Gencin Rabbi, Ateş Hendekleri ve Konuşan Bebek</h2>
+          </div>
+
+          <p>
+            İslam geleneğinde bu olay iki ana damar üzerinden taşınır: Biri Hz. Peygamber'den doğrudan merfû olarak nakledilen <strong>Sahîh-i Müslim 3005</strong> (Suheyb b. Sinân er-Rûmî) hadisi; diğeri ise <strong>İbn İshâk / İbn Hişâm</strong> ve <strong>Taberî</strong>'nin Yemen tarihi içinde aktardığı Zûnüvâs–Necran kroniğidir.
+          </p>
+
+          <p>
+            <strong>Sahîh-i Müslim 3005</strong> mekân veya kral adı vermeksizin, iman ve zorbalık arasındaki mücadeleyi altı çarpıcı sahneyle kurar: Eski bir kralın yaşlanan sihirbazı ilmini devredeceği zeki bir genç (<em>ğulâm</em>) ister. Genç sihirbaza giderken yol üstünde bir <strong>rahip</strong> ile tanışır ve tevhidi benimser. Yolu kesen dev bir hayvanı tek taşla <em>"Allah'ım, rahibin işi senin katında daha sevimliyse bunu öldür"</em> duasıyla öldürdükten sonra doğuştan körleri ve alacalıları iyileştirmeye başlar. Kralın kör nedimi (<em>celîs</em>) iman edip gözleri açılınca sarayda fırtına kopar: Kral rahibi ve nedimi başlarından testereyle ikiye biçtirir; genci dağdan attırır (dağ sarsılır), denizde boğdurmak ister (gemi devrilir), ama genç her seferinde sağ döner.
+          </p>
+
+          <p>
+            Sonunda genç krala kendi ölümünün tek yolunu söyler: <em>"Bütün halkı bir meydanda topla, beni bir hurma kütüğüne bağla, kendi ok kuburumdan bir ok al ve <strong>'Bismillâhi Rabbi'l-ğulâm' (Gencin Rabbi Allah'ın adıyla)</strong> diyerek at."</em> Ok gencin şakağına saplanıp genç şehit olduğunda, bu mucizeye tanık olan bütün halk tek sesle <strong>"Âmennâ bi-Rabbi'l-ğulâm!"</strong> diye haykırır. Öfkeden deliye dönen kral yol başlarına ateş dolu hendekler (<em>uhdûd</em>) kazdırır. Sıra kucağında emzikli bebeğiyle bir an duraksayan anneye geldiğinde, bebek dile gelerek: <strong>"Anneciğim sabret! Çünkü sen hak üzeresin."</strong> der.
+          </p>
+
+          <p>
+            <strong>İbn İshâk / İbn Hişâm</strong> (*es-Sîre*) ve <strong>Taberî</strong> (*Târîh*, c. I) ise bu kıssayı somut Güney Arabistan siyasetine bağlar: Şamlı zâhid <strong>Feymiyûn</strong> ve genç <strong>Abdullah b. Sâmir</strong> ile Hristiyanlaşan Necran'a, Yahudiliği benimseyen Himyer kralı <strong>Zûnüvâs</strong> yürür ve bir sabah ~20.000 kişiyi katleder. Kurtulan tek kişi olan <strong>Devsu Zû Sa'lebân</strong> yanmış bir İncil'le Kayser'e ulaşır; Kayser Necaşî'ye yazar; <strong>Eryât ve Ebrehe</strong> Yemen'i alır, Zûnüvâs atını Kızıldeniz'e sürüp boğulur. Taberî ayrıca Hz. Ömer döneminde Necran'da açılan bir mezarda şehit Abdullah b. Sâmir'in çürümemiş cesedinin, parmağında <em>"Rabbim Allah'tır"</em> yazılı yüzükle bulunduğu menkıbesini de kaydeder.
+          </p>
+        </div>
+
+        <aside class="lg:col-span-4 space-y-5 lg:pt-12">
+          <div class="sidenote space-y-1">
+            <div class="font-bold text-[var(--foreground)]">Sahîh-i Müslim 3005 İsnadı</div>
+            <p>Suheyb b. Sinân er-Rûmî (ö. 38/659) → Abdurrahman b. Ebî Leylâ → Sâbit el-Bünânî → Hammâd b. Seleme. (Paraleller: Tirmizî 3340, Ahmed b. Hanbel VI/16–17.)</p>
+          </div>
+          <div class="sidenote space-y-1">
+            <div class="font-bold text-[var(--foreground)]">Buhârî: Habbâb b. Eret Paraleli</div>
+            <p>Mekke'de işkencelerden bunalan Habbâb Kâbe gölgesinde Hz. Peygamber'e yakınınca, Peygamber yüzü kızararak <em>"Sizden öncekilerden biri için çukur kazılır, başına testere konup ikiye biçilirdi de dininden dönmezdi"</em> buyurmuştur.</p>
+          </div>
+          <div class="sidenote space-y-1">
+            <div class="font-bold text-[var(--foreground)]">İbn Kesîr'in Uzlaştırması</div>
+            <p>İbn Kesîr (<em>el-Bidâye & Tefsîr</em>), Müslim 3005'teki genç kıssasının Necran'daki Abdullah b. Sâmir veya daha önceki bir melik zamanına ait olabileceğini; ancak <strong>en güçlü tarihî uhdûd vakasının Zûnüvâs'ın Necran katliamı</strong> olduğunu belirtir.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- BÖLÜM 3: SEFARİA TARZI AYET-ÜZERİNE-TIKLA KUR'AN & TEFSİR PANELİ      -->
+  <!-- ===================================================================== -->
+  <section id="sefaria-buruc" class="max-w-7xl mx-auto px-4 sm:px-8 py-12 space-y-5">
+    <div class="space-y-1">
+      <div class="text-xs font-bold tracking-[0.18em] uppercase text-[var(--primary)]">IV · VAHİY VE TEFSİR İNCELEMESİ (SEFARİA MODELİ)</div>
+      <h2 class="font-editorial text-2xl sm:text-3xl font-bold">Burûc Suresi (85:1–11) — Ayete Tıkla, Tefsir ve Tarihî Bağlamı Gör</h2>
+      <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">Mekkî (~614–615, Mısır Nüzul 27.) · Soldaki herhangi bir ayete tıkladığında sağ panelde o ayete özel sahabe/tâbiîn ihtilafları ve siyer bağlantısı açılır.</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+      <!-- SOL: TIKLANABİLİR AYET LİSTESİ -->
+      <div class="lg:col-span-7 bg-[var(--card)] border border-[var(--border)] rounded-2xl divide-y divide-[var(--border)] overflow-hidden" id="ayah-list"></div>
+
+      <!-- SAĞ: CANLI TEFSİR & BAĞLAM PANELİ -->
+      <aside class="lg:col-span-5 bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 sticky top-20 space-y-4">
+        <div id="ayah-commentary"></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- BÖLÜM 4: TAŞ YAZITI & ANTİK BELGE MÜZE VİTRİNİ                        -->
+  <!-- ===================================================================== -->
+  <section id="vitrin" class="border-t border-[var(--border)] bg-[var(--card)]/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 py-12 space-y-6">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div class="space-y-1">
+          <div class="text-xs font-bold tracking-[0.18em] uppercase text-[var(--primary)]">V · BİRİNCİL BELGE VE EPİGRAFİ VİTRİNİ</div>
+          <h2 class="font-editorial text-2xl sm:text-3xl font-bold">523–525 Yıllarından Günümüze Kalan 5 Birincil Tanık</h2>
+        </div>
+        <div class="flex flex-wrap gap-1.5 text-xs" id="artifact-tabs">
+          <button class="artifact-tab px-3 py-1.5 rounded-lg border border-[var(--border)] cursor-pointer transition" data-art="ja1028" data-active="true">Ja 1028 (523)</button>
+          <button class="artifact-tab px-3 py-1.5 rounded-lg border border-[var(--border)] cursor-pointer transition" data-art="ry508" data-active="false">Ry 507–508 (523/4)</button>
+          <button class="artifact-tab px-3 py-1.5 rounded-lg border border-[var(--border)] cursor-pointer transition" data-art="rie191" data-active="false">RIE 191–195 (525)</button>
+          <button class="artifact-tab px-3 py-1.5 rounded-lg border border-[var(--border)] cursor-pointer transition" data-art="semun" data-active="false">Şem'ûn Mektubu (524)</button>
+          <button class="artifact-tab px-3 py-1.5 rounded-lg border border-[var(--border)] cursor-pointer transition" data-art="daniel" data-active="false">Daniel 3 (Tipoloji)</button>
+        </div>
+      </div>
+
+      <div id="artifact-stage" class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-6 sm:p-8"></div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- BÖLÜM 5: SİNOPTİK KARŞILAŞTIRMA + KURBAN SAYISI GRAFİĞİ               -->
+  <!-- ===================================================================== -->
+  <section id="sinoptik" class="max-w-7xl mx-auto px-4 sm:px-8 py-12 space-y-6">
+    <div class="space-y-1">
+      <div class="text-xs font-bold tracking-[0.18em] uppercase text-[var(--primary)]">VI · SİNOPTİK KARŞILAŞTIRMA & VERİ ANALİZİ</div>
+      <h2 class="font-editorial text-2xl sm:text-3xl font-bold">Aynı Olay, Üç Farklı Göz: İslam vs. Epigrafi vs. Süryani/Bizans</h2>
+    </div>
+
+    <!-- Görsel Kurban Sayısı & Kronoloji Kıyas Kartı -->
+    <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 space-y-4">
+      <div class="text-sm font-bold">Kaynaklara Göre Kayıp / Kurban Sayısı Karşılaştırması</div>
+      <div class="space-y-3 text-xs sm:text-sm">
+        <div class="space-y-1">
+          <div class="flex justify-between"><span><strong>İbn İshâk / İbn Hişâm</strong> (8–9. yy Siyer — bir sabah Necran'da)</span><span class="font-mono font-bold">~20.000</span></div>
+          <div class="h-2.5 rounded-full bg-[var(--background)] overflow-hidden"><div class="h-full bg-[var(--primary)] rounded-full" style="width:100%"></div></div>
+        </div>
+        <div class="space-y-1">
+          <div class="flex justify-between"><span><strong>Ja 1028 Taş Yazıtı</strong> (Temmuz 523 — Zafâr, el-Muhâ ve tüm sefer toplamı)</span><span class="font-mono font-bold">12.500–13.000 ölü (+11.000 esir)</span></div>
+          <div class="h-2.5 rounded-full bg-[var(--background)] overflow-hidden"><div class="h-full bg-[var(--chart-2, #10b981)] rounded-full" style="width:65%"></div></div>
+        </div>
+        <div class="space-y-1">
+          <div class="flex justify-between"><span><strong>Beyt Erşamlı Şem'ûn</strong> (524 MS Hîre Mektubu — Necran şehitleri)</span><span class="font-mono font-bold">4.000+</span></div>
+          <div class="h-2.5 rounded-full bg-[var(--background)] overflow-hidden"><div class="h-full bg-[var(--chart-3, #f59e0b)] rounded-full" style="width:22%"></div></div>
+        </div>
+      </div>
+      <p class="text-xs text-[var(--muted-foreground)]">
+        <strong>Akademik Not (Nebes, Robin):</strong> Antik ve ortaçağ rakamları ya tüm seferin toplamını (<code>Ja 1028</code>) ya da sözlü aktarımın yuvarlamasını yansıtır; ancak üç bağımsız kaynağın da doğruladığı kesin gerçek, katliamın binlerce kişiyi etkileyen kitlesel bir kırım olduğudur.
+      </p>
+    </div>
+
+    <!-- 3 Sütunlu Tablo -->
+    <div class="bg-[var(--card)] border border-[var(--border)] rounded-2xl p-5 sm:p-6 overflow-x-auto">
+      <table class="w-full text-left border-collapse text-xs sm:text-sm min-w-[680px]">
+        <thead>
+          <tr class="border-b-2 border-[var(--border)]">
+            <th class="py-3 pr-3 w-32 text-[var(--muted-foreground)]">Boyut</th>
+            <th class="py-3 px-4 bg-[var(--background)] rounded-tl-xl font-bold">İslam Kaynakları<br/><span class="font-normal text-xs text-[var(--muted-foreground)]">Burûc 85 · Müslim 3005 · İbn İshâk</span></th>
+            <th class="py-3 px-4 font-bold">523–525 Taş Yazıtları<br/><span class="font-normal text-xs text-[var(--muted-foreground)]">Ja 1028 · Ry 507/508 · RIE 191</span></th>
+            <th class="py-3 pl-4 bg-[var(--background)] rounded-tr-xl font-bold">Süryani & Bizans<br/><span class="font-normal text-xs text-[var(--muted-foreground)]">Şem'ûn 524 · Yakub · Arethas</span></th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-[var(--border)] align-top">
+          <tr>
+            <td class="py-3.5 pr-3 font-bold">Tarihleme</td>
+            <td class="py-3.5 px-4 bg-[var(--background)]">Siyasal zincir: Zûnüvâs → Eryât/Ebrehe → Fil Olayı → Doğum.</td>
+            <td class="py-3.5 px-4"><strong>Himyer 633 = Temmuz–Ağustos 523/524 MS</strong>; Aksum fethi ~525 MS.</td>
+            <td class="py-3.5 pl-4 bg-[var(--background)]"><strong>Selevkos 835 = Ekim–Kasım 523 MS</strong>; Yakub (≤521) erken fazı kanıtlar.</td>
+          </tr>
+          <tr>
+            <td class="py-3.5 pr-3 font-bold">İnfaz Biçimi</td>
+            <td class="py-3.5 px-4 bg-[var(--background)]">Yol başlarında <strong>ateş dolu hendeklere (uhdûd)</strong> atma ve kılıç.</td>
+            <td class="py-3.5 px-4">Zafâr kilisesini yakma, askerî çarpışma, kuşatma ve 500 rehine.</td>
+            <td class="py-3.5 pl-4 bg-[var(--background)]">Kiliselere doldurup yakma ve ileri gelenlerin (el-Hâris, Ruhm) başını vurma.</td>
+          </tr>
+          <tr>
+            <td class="py-3.5 pr-3 font-bold">Teolojik Dil</td>
+            <td class="py-3.5 px-4 bg-[var(--background)]">Mezhep adı yok: <strong>"Azîz ve Hamîd olan Allah'a iman eden müminler"</strong> (evrensel tevhid).</td>
+            <td class="py-3.5 px-4"><strong>Rahmânân</strong>'a hamd ve İsrail/Yehûd adına Habeş nüfuzunu kırma.</td>
+            <td class="py-3.5 pl-4 bg-[var(--background)]"><strong>Miyafizit (Süryani Ortodoks)</strong> şehitlik; 1. Yuhanna 2:4 & 2. Korintliler 3:8.</td>
+          </tr>
+          <tr>
+            <td class="py-3.5 pr-3 font-bold">Kralın Sonu</td>
+            <td class="py-3.5 px-4 bg-[var(--background)]">Devsu Zû Sa'lebân → Kayser → Necaşî; Zûnüvâs <strong>atını denize sürüp boğuldu</strong>.</td>
+            <td class="py-3.5 px-4"><code>RIE 191/195</code>: Kral Kaleb Kızıldeniz'i aştı, Yûsuf'u devirdi.</td>
+            <td class="py-3.5 pl-4 bg-[var(--background)]">I. Justinus'un 60 gemilik desteğiyle Kaleb çıktı; Yûsuf <strong>sahil savaşında öldü</strong>.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- BÖLÜM 6: 15 YAPILANDIRILMIŞ TANIK ARŞİVİ                              -->
+  <!-- ===================================================================== -->
+  <section id="arsiv" class="border-t border-[var(--border)] bg-[var(--card)]/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-8 py-12 space-y-5">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div class="space-y-1">
+          <div class="text-xs font-bold tracking-[0.18em] uppercase text-[var(--primary)]">VII · KAYNAK VE TANIK ARŞİVİ</div>
+          <h2 class="font-editorial text-2xl sm:text-3xl font-bold">Doğrulanmış 15 Birincil & Akademik Tanık</h2>
+        </div>
+        <input id="tanik-search" type="search" placeholder="Kaynaklarda ara (ör. Ja 1028, Suheyb, Nebes, DİA)..." class="px-3.5 py-2 rounded-xl border border-[var(--border)] bg-[var(--background)] text-xs w-full sm:w-72" />
+      </div>
+      <div class="flex flex-wrap gap-1.5 text-xs" id="tanik-filters">
+        <button class="layer-btn px-3 py-1 rounded-full border border-[var(--border)] cursor-pointer" data-katman="all" data-active="true">Tümü (15)</button>
+        <button class="layer-btn px-3 py-1 rounded-full border border-[var(--border)] cursor-pointer" data-katman="kuran">Kur'an (1)</button>
+        <button class="layer-btn px-3 py-1 rounded-full border border-[var(--border)] cursor-pointer" data-katman="hadis">Hadis (1)</button>
+        <button class="layer-btn px-3 py-1 rounded-full border border-[var(--border)] cursor-pointer" data-katman="siyer_tarih">Siyer/Tarih (2)</button>
+        <button class="layer-btn px-3 py-1 rounded-full border border-[var(--border)] cursor-pointer" data-katman="tefsir">Tefsir (1)</button>
+        <button class="layer-btn px-3 py-1 rounded-full border border-[var(--border)] cursor-pointer" data-katman="epigrafi">Epigrafi (3)</button>
+        <button class="layer-btn px-3 py-1 rounded-full border border-[var(--border)] cursor-pointer" data-katman="eski_metin">Eski Metin (4)</button>
+        <button class="layer-btn px-3 py-1 rounded-full border border-[var(--border)] cursor-pointer" data-katman="akademi">Akademi (3)</button>
+      </div>
+      <div id="tanik-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </div>
+  </section>
+
+  <footer class="border-t border-[var(--border)] py-6 px-4 sm:px-8 text-center text-xs text-[var(--muted-foreground)]">
+    Peygamber Atlası · Dosya #001 (`O-523-necran`) · Sıradaki Dosya: #002 Me'rib Seddi ve Arim Seli (`CIH 540/541`, `Sebe' 34:15–19`)
+  </footer>
+
+  <script>
+    // 1. Okuma ilerleme çubuğu
+    window.addEventListener('scroll', () => {
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      document.getElementById('read-progress').style.width = (h > 0 ? Math.min(100, (window.scrollY / h) * 100) : 0) + '%';
+    });
+
+    // 2. Harita verileri ve etkileşimi
+    const PLACES = {
+      necran: { ad:"Necran (el-Uhdûd)", yil:"523 MS & 631 MS", ozet:"Kervan yolunun kilit vahası. 523 sonbaharında Yûsuf Zûnüvâs tarafından kuşatıldı; el-Hâris (Arethas), Ruhm ve binlerce Hristiyan şehit edildi. Philby ve CNRS kazılarında 6. yy yanık tabakaları bulundu. 108 yıl sonra aynı topluluk 631'de Medine'ye heyet gönderdi.", kaynak:"Ja 1028 · Şem'ûn 524 · İbn İshâk · Âl-i İmrân 3:61" },
+      birhima: { ad:"Bi'r Himâ Kayalıkları", yil:"Temmuz–Ağustos 523/524 MS", ozet:"Necran'ın ~100 km kuzeydoğusundaki stratejik su kuyusu ve geçit. Komutan Şarah'îl, Himyer yılı 633 tarihli Ja 1028, Ry 507 ve Ry 508 zafer yazıtlarını bizzat buradaki kayalara kazıttı.", kaynak:"Ja 1028 · Ry 507 · Ry 508 (Sabîce/Musned)" },
+      zafar: { ad:"Zafâr (Himyer Başkenti)", yil:"523 MS", ozet:"Himyer Krallığı'nın başkenti. Kral Yûsuf ayaklanmayı buradaki Aksum (Habeş) kilisesini ve garnizonunu yakarak başlattı.", kaynak:"Ja 1028 · Book of the Himyarites" },
+      muha: { ad:"el-Muhâ & Bâbü'l-Mendeb", yil:"523 & 525 MS", ozet:"Kızıldeniz'in dar kapısı (Maddabān). Yûsuf 523'te Aksum yardımını kesmek için boğazı zincirle kapattı; 525'te Kral Kaleb'in donanması buradan çıkarma yaparak Yûsuf'u devirdi.", kaynak:"Ry 508 · RIE 191 · İbn İshâk" },
+      aksum: { ad:"Aksum (Habeşistan)", yil:"525 MS", ozet:"Kral Kaleb (Ella Asbeha), Bizans İmparatoru I. Justinus'un 60 gemilik desteğiyle buradan Yemen'e geçti. Komutanlarından Ebrehe daha sonra Yemen'de yönetimi alıp Kâbe'ye yürüdü.", kaynak:"RIE 191 · RIE 195 · Martyrium of Arethas" },
+      hire: { ad:"Hîre (Lahmî Ordugâhı)", yil:"524 MS", ozet:"Beyt Erşamlı Şem'ûn, Lahmî kralı III. Münzir'in burada kurduğu diplomatik ordugâhta Yûsuf'un elçisiyle ve Necranlı mültecilerle görüşerek 524 tarihli ünlü mektuplarını yazdı.", kaynak:"Şem'ûn I. ve II. Mektup (Süryanice)" },
+      mekke: { ad:"Mekke (Burûc Nüzulü)", yil:"~614–615 MS", ozet:"Bilâl, Habbâb ve Yâsir ailesi işkence altındayken Burûc Suresi indi; 90 yıl önceki ateş hendeği hafızası ilk Müslümanlara sabır ve şahitlik bilinci verdi.", kaynak:"Burûc 85:1–11 · Sahîh-i Müslim 3005 · Buhârî" },
+      medine: { ad:"Medine (Necran Heyeti)", yil:"631 MS", ozet:"523 katliamından sağ kurtulup yeniden toparlanan Necran Hristiyanlarının 60 kişilik heyeti 108 yıl sonra Mescid-i Nebevî'de Hz. Peygamber'le görüştü ve Necran Antlaşması imzalandı.", kaynak:"Âl-i İmrân 3:61 · İbn İshâk" }
+    };
+
+    const mapInfoEl = document.getElementById('map-info');
+    const placePillsEl = document.getElementById('place-pills');
+    function selectPlace(key) {
+      const p = PLACES[key];
+      mapInfoEl.innerHTML = `
+        <div class="text-xs font-bold uppercase tracking-wider text-[var(--primary)]">${p.yil}</div>
+        <h3 class="font-editorial text-xl font-bold">${p.ad}</h3>
+        <p class="text-xs sm:text-sm leading-relaxed text-[var(--foreground)]/90">${p.ozet}</p>
+        <div class="p-3 rounded-xl bg-[var(--background)] border border-[var(--border)] text-xs text-[var(--muted-foreground)]">
+          <strong class="text-[var(--foreground)] block mb-0.5">Doğrudan Kaynaklar</strong>${p.kaynak}
+        </div>
+      `;
+      document.querySelectorAll('#place-pills button').forEach(b => b.dataset.active = (b.dataset.place === key ? "true" : "false"));
+    }
+    Object.keys(PLACES).forEach(k => {
+      const btn = document.createElement('button');
+      btn.className = "layer-btn px-2.5 py-1 rounded-full border border-[var(--border)] cursor-pointer transition";
+      btn.dataset.place = k;
+      btn.textContent = PLACES[k].ad.split(' ')[0];
+      btn.addEventListener('click', () => selectPlace(k));
+      placePillsEl.appendChild(btn);
+    });
+    document.querySelectorAll('.map-node').forEach(n => n.addEventListener('click', () => selectPlace(n.dataset.place)));
+    selectPlace('necran');
+
+    // Harita rota katmanı seçici
+    document.querySelectorAll('[data-layer]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const l = btn.dataset.layer;
+        document.querySelectorAll('[data-layer]').forEach(b => b.dataset.active = (b.dataset.layer === l ? "true" : "false"));
+        ['523', '525', '614'].forEach(r => {
+          document.getElementById('route-' + r).setAttribute('opacity', r === l ? '1' : '0.15');
+        });
+        if (l === '523') selectPlace('necran');
+        if (l === '525') selectPlace('aksum');
+        if (l === '614') selectPlace('mekke');
+      });
+    });
+
+    // 3. Sefaria Tarzı Ayet-Üzerine-Tıkla Tefsir Paneli
+    const AYAHS = [
+      { no:"85:1–3", ar:"وَٱلسَّمَآءِ ذَاتِ ٱلْبُرُوجِ ﴿١﴾ وَٱلْيَوْمِ ٱلْمَوْعُودِ ﴿٢﴾ وَشَاهِدٍۢ وَمَشْهُودٍۢ ﴿٣﴾", tr:"Burçlarla dolu göğe, vadedilen güne, şahit olana ve şahitlik edilene andolsun ki;", baslik:"Kozmik Yemin ve Şahitlik Çerçevesi", tefsir:"<strong>İbn Abbâs, Mücâhid, Dahhâk, Hasan-ı Basrî ve Katâde</strong> <em>el-burûc</em> kelimesini göğün büyük yıldızları ve burçları olarak tefsir eder. Ebû Hüreyre'den gelen rivayette <em>şâhid</em> Cuma günü, <em>meşhûd</em> ise Arefe günüdür. Surenin hemen başında 'şahitlik' kavramı öne çıkarılır çünkü 7. ve 9. ayette zalimlerin 'şahitliği' ile Allah'ın mutlak 'şahitliği' karşı karşıya getirilecektir." },
+      { no:"85:4–5", ar:"قُتِلَ أَصْحَـٰبُ ٱلْأُخْدُودِ ﴿٤﴾ ٱلنَّارِ ذَاتِ ٱلْوَقُودِ ﴿٥﴾", tr:"Kahrolsun o hendek (uhdûd) sahipleri! Tutuşturulmuş, yakıtı bol ateşle dolu hendeğin...", baslik:"Ashâbü'l-Uhdûd Kimlerdir? (5 Klasik Görüş)", tefsir:"<strong>(1) 523 Necran / Zûnüvâs (Çoğunluk):</strong> İbn İshâk, Taberî, Kurtubî, Râzî, İbn Kesîr ve TDV DİA. <br/><strong>(2) Müslim 3005 Genç & Rahip:</strong> Suheyb b. Sinân rivayeti (çoğu âlim 1. görüşle birleştirir). <br/><strong>(3) Fars/Mecûsî Kralı:</strong> Hz. Ali'den nakledilen rivayet. <br/><strong>(4) Bâbil / Daniel 3:</strong> İbn Abbâs ve Dahhâk'tan bir nakil. <br/><strong>(5) Çoklu Uhdûd:</strong> Mukâtil ve Kurtubî (Yemen, Şam, Fars). <em>Modern epigrafide</em> C. J. Robin, kelimenin hem ateş hendeği hem de Necran'daki antik <em>el-Uhdûd</em> yer adıyla ilişkili olabileceğini tartışır." },
+      { no:"85:6–7", ar:"إِذْ هُمْ عَلَيْهَا قُعُودٌۭ ﴿٦﴾ وَهُمْ عَلَىٰ مَا يَفْعَلُونَ بِٱلْمُؤْمِنِينَ شُهُودٌۭ ﴿٧﴾", tr:"Hani onlar hendeğin başına oturmuş, müminlere yaptıklarını seyrediyorlardı.", baslik:"Soğukkanlı Şiddet ve Görgü Tanıklığı", tefsir:"Zalimlerin ateşe atma eylemini öfkeyle bir anda değil, <em>hendek kenarına oturup seyrederek</em> (<code>ku'ûd</code> / <code>şuhûd</code>) yürütmeleri, sistemli bir devlet terörünü tasvir eder. Beyt Erşamlı Şem'ûn'un 524 mektubundaki sahneyle (Kral Yûsuf'un huzurunda Ruhm'un gözleri önünde kızlarının idam edilmesi) çarpıcı bir atmosfer benzerliği taşır." },
+      { no:"85:8–9", ar:"وَمَا نَقَمُوا۟ مِنْهُمْ إِلَّآ أَن يُؤْمِنُوا۟ بِٱللَّهِ ٱلْعَزِيزِ ٱلْحَمِيدِ ﴿٨﴾ ٱلَّذِى لَهُۥ مُلْكُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ وَٱللَّهُ عَلَىٰ كُلِّ شَىْءٍۢ شَهِيدٌۭ ﴿٩﴾", tr:"Onlardan öç almalarının tek sebebi, göklerin ve yerin mülkü kendisine ait olan Azîz ve Hamîd Allah'a iman etmeleriydi. Allah her şeye şahittir.", baslik:"Mezhep Üstü Tevhid Çerçevesi", tefsir:"Süryani metinleri kurbanları <em>Miyafizit Hristiyan</em> şehitler olarak anarken, Kur'an bilerek hiçbir mezhep veya etnik ad kullanmaz; onları yalnızca <strong>Azîz ve Hamîd olan Allah'a iman eden müminler</strong> olarak niteler. Aynı zamanda <em>'göklerin ve yerin mülkü O'nundur'</em> ifadesi, Himyer yazıtlarındaki <em>'Göklerin ve Yerin Rabbi Rahmânân'</em> formülüyle aynı Güney Arabistan tevhid dilini paylaşır." },
+      { no:"85:10–11", ar:"إِنَّ ٱلَّذِينَ فَتَنُوا۟ ٱلْمُؤْمِنِينَ وَٱلْمُؤْمِنَـٰتِ ثُمَّ لَمْ يَتُوبُوا۟ فَلَهُمْ عَذَابُ جَهَنَّمَ وَلَهُمْ عَذَابُ ٱلْحَرِيقِ ﴿١٠﴾ إِنَّ ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ لَهُمْ جَنَّـٰتٌ تَجْرِى مِن تَحْتِهَا ٱلْأَنْهَـٰرُ ۚ ذَٰلِكَ ٱلْفَوْزُ ٱلْكَبِيرُ ﴿١١﴾", tr:"Mümin erkeklere ve kadınlara işkence edip sonra da tövbe etmeyenlere cehennem ve yangın azabı vardır. İman edip salih amel işleyenlere ise altından ırmaklar akan cennetler vardır; büyük kurtuluş budur.", baslik:"Hasan-ı Basrî'nin Rahmet Yorumu & Mekke Tesellisi", tefsir:"<strong>Hasan-ı Basrî</strong> <em>'sonra da tövbe etmeyenler'</em> kaydına dikkat çekerek: <em>'Allah'ın keremine bak; kendi dostlarını ateşlerde yakanlara bile hâlâ tövbe kapısını açık bırakıyor'</em> demiştir. Mekke'de Sümeyye, Yâsir, Bilâl ve Habbâb işkence görürken inen bu ayetler, <strong>'mümin erkekler ve mümin kadınlar'</strong> diyerek (Şem'ûn'daki Ruhm ve Mekke'deki Sümeyye gibi) kadın direnişçileri açıkça onurlandırır." }
+    ];
+
+    const ayahListEl = document.getElementById('ayah-list');
+    const ayahCommEl = document.getElementById('ayah-commentary');
+    function selectAyah(idx) {
+      document.querySelectorAll('.ayah-row').forEach((el, i) => el.dataset.active = (i === idx ? "true" : "false"));
+      const a = AYAHS[idx];
+      ayahCommEl.innerHTML = `
+        <div class="text-xs font-bold uppercase tracking-wider text-[var(--primary)]">Burûc ${a.no} · Tefsir & Tarih Notu</div>
+        <h3 class="font-editorial text-xl font-bold">${a.baslik}</h3>
+        <div class="p-3.5 rounded-xl bg-[var(--background)] border border-[var(--border)] text-xs sm:text-sm italic text-[var(--muted-foreground)]">"${a.tr}"</div>
+        <p class="text-xs sm:text-sm leading-relaxed">${a.tefsir}</p>
+      `;
+    }
+    AYAHS.forEach((a, idx) => {
+      const div = document.createElement('div');
+      div.className = "ayah-row p-4 sm:p-5 border-l-4 border-transparent space-y-2";
+      div.innerHTML = `
+        <div class="flex items-center justify-between text-xs text-[var(--muted-foreground)]">
+          <span class="font-mono font-bold text-[var(--primary)]">Burûc ${a.no}</span>
+          <span>Tefsir için tıkla →</span>
+        </div>
+        <div class="font-arabic text-xl sm:text-2xl text-right leading-[2.2]">${a.ar}</div>
+        <div class="text-xs sm:text-sm text-[var(--muted-foreground)] leading-relaxed">${a.tr}</div>
+      `;
+      div.addEventListener('click', () => selectAyah(idx));
+      ayahListEl.appendChild(div);
+    });
+    selectAyah(1);
+
+    // 4. Taş Yazıtı & Belge Vitrini
+    const ARTIFACTS = {
+      ja1028: { kicker:"SABÎCE (MUSNED) KAYA YAZITI · Bİ'R HİMÂ", title:"Ja 1028 — Kral Yûsuf'un Sefer Raporu", meta:"Tarih: Himyer 633, Zü'l-Mezra'ân = Temmuz 523 MS · Yazdıran: Komutan Şarah'îl Yaqbul Zû Yaz'an", body:"Necran'ın ~100 km kuzeydoğusundaki Bi'r Himâ kayalıklarına kazınan bu yazıt, olayın bizzat fail tarafının bıraktığı en erken çağdaş belgedir. Kral Yûsuf Es'ar Yes'ar'ın başkent Zafâr'daki Habeş kilisesini ateşe verdiğini, el-Muhâ'da Aksum garnizonunu yendiğini, <strong>12.500–13.000 düşman öldürüp 11.000 esir ve 290.000 deve/sığır/koyun ganimet aldığını</strong> ve Necran'ı kuşattığını kaydeder. Yazıtın sonunda <em>'Göklerin ve Yerin Rabbi Rahmânân'</em>a hamd edilir ve <em>Yehûd / İsrail halkı</em> anılır.", note:"Akademik Kaynak: Norbert Nebes (Brill 2010, s. 27–59); Christian Robin (CNRS); DASI veritabanı." },
+      ry508: { kicker:"SABÎCE (MUSNED) KAYA YAZITI · Bİ'R HİMÂ / KAWKAB", title:"Ry 507 & Ry 508 — Deniz Ablukası ve Rehineler", meta:"Tarih: Himyer 633, Zü'l-Kıyâz = Ağustos 523/524 MS · Yazdıran: Komutan Şarah'îl Yaqbul Zû Yaz'an", body:"Aynı komutanın bıraktığı bu iki yazıt, Necran kuşatmasının lojistiğini ve Kızıldeniz'in dar boğazı <strong>Bâbü'l-Mendeb'de (Maddabān)</strong> Aksum donanmasının çıkmasını önlemek için deniz geçişinin zincirle kapatıldığını belgeler. Ayrıca Necran'dan yaklaşık <strong>500 rehine</strong> alındığını kaydeder.", note:"Tarihleme Çevirisi: Himyer takvimi başlangıcı MÖ 110 → 633 - 110 = 523 MS (ay farkıyla 523 sonu / 524 yazı)." },
+      rie191: { kicker:"GE'EZ (HABEŞÇE) ZAFER YAZITI · AKSUM / MARİB", title:"RIE 191 & RIE 195 — Kral Kaleb'in 525 İntikam Seferi", meta:"Tarih: ~525 MS · Yazdıran: Aksum Kralı Kaleb (Ella Asbeha)", body:"Necran katliamından hemen sonra Kızıldeniz'i aşarak Himyer'i fetheden, Kral Yûsuf'u deviren ve yıkılan kiliseleri yeniden inşa eden Aksum seferinin bizzat kraliyet yazıtlarıdır. İbn İshâk'taki <em>'Necaşî'nin Eryât ve Ebrehe komutasındaki orduyu Yemen'e göndermesi'</em> anlatısını çağdaş arkeolojik belgeyle doğrular.", note:"Bu zaferin ardından Yemen'de yaklaşık 70 yıl sürecek Aksum dönemi ve Ebrehe'nin Kâbe seferi (Fil Olayı) süreci başladı." },
+      semun: { kicker:"SÜRYANİCE ÇAĞDAŞ MEKTUP · HÎRE ORDUĞÂHI", title:"Beyt Erşamlı Şem'ûn — I. ve II. Mektup", meta:"Tarih: 524 MS (Olaydan aylar sonra) · Dil: Süryanice · Yayım: Guidi 1881 & Irfan Shahîd 1971", body:"Lahmî kralı III. Münzir'in Hîre'deki ordugâhında bulunan Süryani Ortodoks piskopos Şem'ûn, Kral Yûsuf'un elçisinin mektubuna ve Necranlı mültecilerin ifadelerine dayanarak katliamı günü gününe kaydeder: Yûsuf'un <strong>Tevrat</strong> üzerine yemin ederek eman verip sözünden dönmesi, yaşlı lider <strong>el-Hâris (Arethas)</strong>'ın şehadeti, soylu kadın <strong>Ruhm</strong>'un kızlarının gözleri önünde idam edilmesi, <strong>4.000+ kurban</strong> ve şehitlerin <strong>1. Yuhanna 2:4</strong> ile <strong>2. Korintliler 3:8</strong> ayetlerine atıf yapması bu mektuplarda yer alır.", note:"Suruçlu Yakub'un ≤521 tarihli Mektup 18'i ile birlikte okunduğunda 518–523 iki aşamalı zulüm tablosu tamamlanır." },
+      daniel: { kicker:"ESKİ AHİT TİPOLOJİSİ · BÂBİL", title:"Daniel 3:1–30 — Kızgın Ateş Fırını", meta:"Tarih: MÖ 2. yy · Dil: İbranice / Aramice", body:"Bâbil kralı Nebukadnezar'ın altın heykeline secde etmeyi reddeden üç genç (Şadrak, Meşak, Abed-Nego) yedi kat harlanmış kızgın ateş fırınına atılır; ancak inançlarında sebat ettikleri için kurtulurlar. Bu anlatı hem 6. yüzyıl Süryani şehadet edebiyatında hem de <strong>İbn Abbâs ve Dahhâk</strong> kaynaklı klasik İslam tefsiri kanadında <em>Ashâbü'l-uhdûd</em> motifinin kadim tipolojik paraleli olarak anılmıştır.", note:"Kur'an ve Necran arasındaki fark: Daniel 3'te mucizevî kurtuluş vardır; Burûc 85'te ise müminler ateşte şehit olur ama asıl zafer (el-fevzü'l-kebîr) ahirette ilan edilir." }
+    };
+
+    const stageEl = document.getElementById('artifact-stage');
+    function selectArtifact(key) {
+      document.querySelectorAll('.artifact-tab').forEach(b => b.dataset.active = (b.dataset.art === key ? "true" : "false"));
+      const a = ARTIFACTS[key];
+      stageEl.innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <div class="lg:col-span-8 space-y-3">
+            <div class="text-xs font-bold tracking-[0.16em] uppercase text-[var(--primary)]">${a.kicker}</div>
+            <h3 class="font-editorial text-2xl font-bold">${a.title}</h3>
+            <div class="text-xs text-[var(--muted-foreground)] font-mono">${a.meta}</div>
+            <p class="font-editorial text-base leading-relaxed pt-1">${a.body}</p>
+          </div>
+          <div class="lg:col-span-4 p-4 rounded-xl bg-[var(--background)] border border-[var(--border)] text-xs leading-relaxed text-[var(--muted-foreground)] space-y-2">
+            <div class="font-bold text-[var(--foreground)] uppercase tracking-wider">Tarihsel & Filolojik Not</div>
+            <p>${a.note}</p>
+          </div>
+        </div>
+      `;
+    }
+    document.querySelectorAll('.artifact-tab').forEach(b => b.addEventListener('click', () => selectArtifact(b.dataset.art)));
+    selectArtifact('ja1028');
+
+    // 5. 15 Tanık Arşivi
+    const TANIKLAR = [
+      { id:"T-523-necran-01", katman:"kuran", etiket:"Kur'an", ad:"Burûc Suresi (85:1–11)", yazar:"Vahiy (Mekkî)", yer:"85:1–11", tarih:"614–615 MS", durum:"birincil_okundu", ozet:"Ateş dolu hendeklerin başına oturup müminlere işkence edenlerin lanetlenmesi ve Mekke'deki işkence gören müminlere teselli." },
+      { id:"T-523-necran-02", katman:"hadis", etiket:"Hadis", ad:"Sahîh-i Müslim — Kitâbü'z-Zühd", yazar:"Suheyb b. Sinân er-Rûmî", yer:"Hadis No: 3005", tarih:"M. 9. yy", durum:"ceviri_okundu", ozet:"Kral, sihirbaz, rahip, genç (ğulâm), 'Bismillâhi Rabbi'l-ğulâm', ateş hendekleri ve konuşan bebek kıssası." },
+      { id:"T-523-necran-03", katman:"siyer_tarih", etiket:"Siyer/Tarih", ad:"es-Sîretü'n-Nebeviyye", yazar:"İbn İshâk / İbn Hişâm", yer:"Yemen & Necran faslı", tarih:"M. 8–9. yy", durum:"ozet_okundu", ozet:"Feymiyûn, Abdullah b. Sâmir, Zûnüvâs'ın ~20.000 kişilik katliamı, Devsu Zû Sa'lebân, Kayser, Necaşî ve Eryât/Ebrehe." },
+      { id:"T-523-necran-04", katman:"siyer_tarih", etiket:"Siyer/Tarih", ad:"Târîhu'r-Rusül ve'l-Mülûk", yazar:"Taberî (İbn İshâk & İbnü'l-Kelbî)", yer:"Târîh, c. I", tarih:"M. 10. yy", durum:"ikincil_aktarim", ozet:"Çift isnadlı Zûnüvâs kroniği ve Hz. Ömer döneminde Necran'da çürümemiş olarak bulunan şehit rivayeti." },
+      { id:"T-523-necran-05", katman:"tefsir", etiket:"Tefsir", ad:"Câmiu'l-beyân & Tefsîru İbn Kesîr", yazar:"Taberî; İbn Kesîr", yer:"Burûc 85:1–10", tarih:"M. 10–14. yy", durum:"ceviri_okundu", ozet:"Ashâb-ı Uhdûd hakkındaki 5 klasik görüş (Necran, Müslim 3005, Hz. Ali/Fars, İbn Abbâs/Bâbil, Çoklu uhdûd)." },
+      { id:"T-523-necran-06", katman:"epigrafi", etiket:"Epigrafi", ad:"Bi'r Himâ Yazıtı — Ja 1028", yazar:"Komutan Şarah'îl Zû Yaz'an", yer:"Himyer 633 = Tem. 523", tarih:"523 MS", durum:"ikincil_aktarim", ozet:"Zafâr kilisesinin yakılması, el-Muhâ zaferi, 12.500–13.000 ölü, 11.000 esir, Necran kuşatması ve Rahmânân hamdi." },
+      { id:"T-523-necran-07", katman:"epigrafi", etiket:"Epigrafi", ad:"Bi'r Himâ Yazıtları — Ry 507 & 508", yazar:"Komutan Şarah'îl Zû Yaz'an", yer:"Himyer 633 = Ağu. 523/4", tarih:"523–524 MS", durum:"ikincil_aktarim", ozet:"Bâbü'l-Mendeb'in zincirle kapatılması ve Necran'dan ~500 rehine alınması." },
+      { id:"T-523-necran-08", katman:"epigrafi", etiket:"Epigrafi", ad:"Aksum Zafer Yazıtları — RIE 191 & 195", yazar:"Aksum Kralı Kaleb", yer:"Ge'ez yazıtları", tarih:"~525 MS", durum:"ikincil_aktarim", ozet:"Kaleb'in Kızıldeniz'i aşarak Himyer'i fethi, Yûsuf'u devirmesi ve kiliseleri yeniden kurması." },
+      { id:"T-523-necran-09", katman:"eski_metin", etiket:"Eski Metin", ad:"Himyer Şehitleri Mektupları (I & II)", yazar:"Beyt Erşamlı Şem'ûn", yer:"Hîre (ed. Guidi & Shahîd)", tarih:"524 MS", durum:"ozet_okundu", ozet:"el-Hâris, Ruhm ve 4.000+ şehit; Tevrat yemini; 1. Yuhanna 2:4 ve 2. Korintliler 3:8 alıntıları." },
+      { id:"T-523-necran-10", katman:"eski_metin", etiket:"Eski Metin", ad:"Himyerlilere Mektup (Mektup 18)", yazar:"Suruçlu Yakub (ö. 521)", yer:"Epistulae 18", tarih:"≤521 MS", durum:"ikincil_aktarim", ozet:"523 öncesinde de (518–521) Yemen'de Hristiyanlara yönelik bir zulüm dalgası yaşandığının kanıtı." },
+      { id:"T-523-necran-11", katman:"eski_metin", etiket:"Eski Metin", ad:"Himyerliler Kitabı & Martyrium of Arethas", yazar:"Anonim Süryani & Yunanca", yer:"Moberg 1924; Sel. 835", tarih:"6. yy MS", durum:"ozet_okundu", ozet:"İki aşamalı zulüm, I. Justinus'un 60 gemilik desteği ve Yûsuf'un sahil çatışmasında ölümü." },
+      { id:"T-523-necran-12", katman:"eski_metin", etiket:"Eski Metin", ad:"Eski Ahit — Daniel 3", yazar:"Kitab-ı Mukaddes", yer:"Daniel 3:1–30", tarih:"MÖ 2. yy", durum:"ozet_okundu", ozet:"Nebukadnezar'ın kızgın ateş fırınına atılan üç genç (Süryani ve İbn Abbâs tefsir paraleli)." },
+      { id:"T-523-necran-13", katman:"akademi", etiket:"Akademi", ad:"The Qurʾān in Context (Brill)", yazar:"Norbert Nebes", yer:"2010, s. 27–59", tarih:"2010", durum:"ozet_okundu", ozet:"Epigrafi ile Süryani ve İslam kaynaklarını eşleştiren temel tarih çalışması." },
+      { id:"T-523-necran-14", katman:"akademi", etiket:"Akademi", ad:"The Throne of Adulis & CNRS Himyer", yazar:"Bowersock; Robin; Gajda", yer:"Oxford 2013; CNRS 2015", tarih:"2009–2015", durum:"ozet_okundu", ozet:"Bizans–Sâsânî Kızıldeniz rekabeti, Rahmânân monoteizmi ve el-Uhdûd toponimisi." },
+      { id:"T-523-necran-15", katman:"akademi", etiket:"Akademi", ad:"TDV İslâm Ansiklopedisi (DİA)", yazar:"M. Eroğlu; R. Paret (EI²)", yer:"c. 3, s. 471–472", tarih:"1991", durum:"ozet_okundu", ozet:"Kur'an, Müslim 3005, İbn İshâk ve Necran meşhedi (Hamîdullah I, 287) sentezi." }
+    ];
+
+    let activeK = 'all';
+    const gridEl = document.getElementById('tanik-grid');
+    const searchEl = document.getElementById('tanik-search');
+    function renderTaniklar() {
+      const q = (searchEl.value || '').toLowerCase().trim();
+      const rows = TANIKLAR.filter(t => (activeK === 'all' || t.katman === activeK) && (!q || (t.ad + t.yazar + t.yer + t.ozet).toLowerCase().includes(q)));
+      gridEl.innerHTML = rows.map(t => `
+        <article class="p-4 rounded-xl bg-[var(--card)] border border-[var(--border)] space-y-1.5">
+          <div class="flex items-center justify-between text-xs">
+            <span class="font-bold text-[var(--primary)]">${t.etiket}</span>
+            <span class="font-mono text-[var(--muted-foreground)]">${t.tarih}</span>
+          </div>
+          <h4 class="font-editorial font-bold text-base">${t.ad}</h4>
+          <div class="text-xs text-[var(--muted-foreground)]">${t.yazar} · ${t.yer}</div>
+          <p class="text-xs leading-relaxed pt-1">${t.ozet}</p>
+        </article>
+      `).join('');
+    }
+    document.querySelectorAll('#tanik-filters button').forEach(b => {
+      b.addEventListener('click', () => {
+        document.querySelectorAll('#tanik-filters button').forEach(x => x.dataset.active = "false");
+        b.dataset.active = "true";
+        activeK = b.dataset.katman;
+        renderTaniklar();
+      });
+    });
+    searchEl.addEventListener('input', renderTaniklar);
+    renderTaniklar();
+  </script>
+</body>
+</html>
