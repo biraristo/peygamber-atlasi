@@ -149,7 +149,7 @@ assert [o['id'] for o in out if o['tur']!='K']==SR_
 OI_={o['id']:o for o in out}
 # hadis ve tefsirde aranmayan (1) ve aranıp görülmeyen (2) olaylar: kaynak-taramasi/olaylar/OKU.md
 for x in json.load(open('taranmayan.json')):OI_[x]['hy']=1
-for x in('asma','ebuafek','fadale','bahran','hariskab'):OI_[x]['hy']=2
+for x in json.load(open('gorulmeyen.json')):OI_[x]['hy']=2
 # yeni olayların komşuları: yılı bilinmeyenler atlanır, eski komşular da yeni olaya bağlanır; açıklaması yazılmış bağlara dokunulmaz
 for x,e in YO_.items():
     if 'zi' not in OI_[x]:continue
