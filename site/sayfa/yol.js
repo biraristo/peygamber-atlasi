@@ -3,9 +3,9 @@ const AD5=["Mekke'nin ilk yılları","Mekke'nin orta yılları","Mekke'nin son y
 let gorunum="hayat",adres="hayat",Y,S,hepsiY=false;const yer={};
 const yaz=a=>{try{history.pushState(null,"","#"+a)}catch{}};
 const goster=(v,x,geri)=>{const a=v+(x!=null&&x!==""?"/"+x:"");if(a==adres&&v!="harita")return v=="hayat"||scrollTo({top:0,behavior:"instant"});
- yer[adres]=scrollY;const y=["harita","ara","kisi","kaynak","ayet","dunya","tablo","mimari","ders"].includes(v)?"ic":v;adres=a;gorunum=v;
+ yer[adres]=scrollY;const y=["harita","ara","kisi","kaynak","ayet","dunya","tablo","mimari","ders","gelisme"].includes(v)?"ic":v;adres=a;gorunum=v;
  for(const i of["hayat","yol","sure","ic"])$(i).hidden=i!=y;
- document.querySelectorAll(".sekme button").forEach(b=>b.dataset.v==(v=="kisi"||v=="kaynak"||v=="ayet"||v=="tablo"?"ara":v=="ders"?"yol":v=="dunya"||v=="mimari"?"hayat":v)?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
+ document.querySelectorAll(".sekme button").forEach(b=>b.dataset.v==(v=="kisi"||v=="kaynak"||v=="ayet"||v=="tablo"?"ara":v=="ders"?"yol":v=="dunya"||v=="mimari"||v=="gelisme"?"hayat":v)?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
  if(!geri)yaz(a);if(v!="harita")hkapat();
  const son=()=>adres==a&&scrollTo({top:geri||v=="hayat"?yer[a]||0:0,behavior:"instant"});
  if(y=="ic")cizAra(v,x);
@@ -13,7 +13,7 @@ const goster=(v,x,geri)=>{const a=v+(x!=null&&x!==""?"/"+x:"");if(a==adres&&v!="
 document.querySelector(".sekme").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;b.dataset.v=="hayat"&&gorunum=="hayat"?scrollTo({top:0,behavior:"smooth"}):goster(b.dataset.v)});
 const oku=()=>{let[v,...x]=location.hash.slice(1).split("/");x=decodeURIComponent(x.join("/"));
  if(v=="yol"&&x&&!V.ad[x]||v=="sure"&&x&&!V.sure[x]||v=="kisi"&&x&&!KI[x])x="";
- goster(["hayat","yol","sure","harita","ara","kisi","kaynak","ayet","dunya","tablo","mimari","ders"].includes(v)?v:"hayat",v=="harita"||v=="mimari"||v=="ders"||v=="yol"||v=="sure"||v=="kisi"||v=="ayet"?x:"",1)};
+ goster(["hayat","yol","sure","harita","ara","kisi","kaynak","ayet","dunya","tablo","mimari","ders","gelisme"].includes(v)?v:"hayat",v=="harita"||v=="mimari"||v=="ders"||v=="yol"||v=="sure"||v=="kisi"||v=="ayet"?x:"",1)};
 addEventListener("popstate",oku);
 const HATA=t=>`<div class="yb"><p>${t} yüklenemedi.</p><button class="oku" data-yenile>Yeniden dene</button></div>`;
 const MH={p:"Peygamber'e söylediği",k:"Karşı çıkanlara söylediği",m:"Müminlere söylediği",e:"Kitap ehline söylediği",i:"İkiyüzlülere söylediği",c:"Birden çok kesime söylediği",b:"Söylediği, kime olduğu belirsiz"};
@@ -85,6 +85,13 @@ ${k.b?`<h5>Ortak olan</h5><p>${esc(k.b)}</p>`:""}${k.f?`<p class="fark"><b>Farkl
 <h5>Kur'an'daki yerleri</h5><div class="olb">${yr.map(y=>`<button data-ayt="${y[0]}:${y[1]}">${esc(ref(...y))}</button>`).join("")}</div></article>`};
 const arListe=l=>`<details class="apd"><summary>Önceki dinlerin metinlerinde (${l.length})</summary><p class="not">${ARN}</p>${l.map(arKart).join("")}</details>`;
 const arSayfa=x=>{const o=AR.p[x],l=Object.keys(AR.k).filter(i=>AR.k[i].p.includes(x));return`<div class="yb aps">${o?`<p>${esc(o[0])}</p>${o[1].length?`<h3>Ortak olan</h3><ul>${o[1].map(z=>`<li>${esc(z)}</li>`).join("")}</ul>`:""}${o[2].length?`<h3>Kur'an'da farklı olan</h3><ul>${o[2].map(z=>`<li>${esc(z)}</li>`).join("")}</ul>`:""}`:""}<p class="not" style="margin-top:20px">${ARN} Tarih, eldeki yazılı metnin tahmini tarihidir. Benzerliğin güveni, aktarımın kanıtı değildir.</p>${l.map(arKart).join("")||"<p>Bu ad için eski metinlerde kayıt bulmadık.</p>"}</div>`};
+// son gelişmeler ve yeni sürüm haberi
+let GL;const glZaman=z=>{const[t,s]=z.split(" "),[y,a,g]=t.split("-").map(Number);return`${g} ${"Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım Aralık".split(" ")[a-1]} ${y}, ${s}`};
+const gelismeCiz=async()=>{try{GL??=await getir("gelisme.json")}catch{ic.innerHTML=HATA("Gelişmeler");return}
+ ic.innerHTML=`<div class="pad"><h2>Son gelişmeler</h2><p style="margin-top:10px">Claude ve ChatGPT'nin atlasa eklediği adımlar, en yenisi üstte.</p><ol class="gll">${GL.map(g=>`<li><small>${glZaman(g[0])}, ${esc(g[1])}</small><b>${esc(g[2])}</b><p>${esc(g[3])}</p>${g[4]&&g[4]!="gelisme"?`<a class="dugme" href="#${esc(g[4])}">Sitede gör</a>`:""}</li>`).join("")}</ol></div>`};
+getir("gelisme.json").then(g=>{GL=g;const b=document.querySelector(".gls");if(b&&g[0]){b.innerHTML=`<small>Son gelişme, ${glZaman(g[0][0])}</small><b>${esc(g[0][2])}</b>`;b.hidden=false}}).catch(()=>{});
+{let ilk;const bak=async()=>{if(document.hidden)return;try{const s=await fetch("surum.json",{cache:"no-store"}).then(r=>r.ok?r.json():0);if(!s)return;ilk??=s;if(s!=ilk&&!document.querySelector(".yns")){const d=document.createElement("div");d.className="yns";d.setAttribute("role","status");d.innerHTML="<span>Yeni içerik geldi.</span><button>Yenile</button>";d.querySelector("button").onclick=()=>location.reload();document.body.append(d)}}catch{}};
+bak();setInterval(bak,60000);document.addEventListener("visibilitychange",bak)}
 // dersler: bir sureyi sahne sahne okuma
 const DERSP={yusuf:"12",musa:"28"},DUY="Okuma notları ve sorular bir tefsir uzmanına gösterilmedi. Meal değildir.";
 const dersSahne=(s,a)=>DR[s]?.s.findIndex(z=>a>=z[0]&&a<=z[1])??-1,benzer=l=>l.length?`<details class="apd"><summary>Birlikte okuyun (${l.length})</summary><div class="olb">${l.map(k=>`<button data-ayt="${k}">${esc(V.sure[k.split(":")[0]])} ${k.split(":")[1]}</button>`).join("")}</div></details>`:"";
@@ -124,6 +131,7 @@ ${dersNot(n,a)}${ekYaz(n+":"+a)}
 // açılıştan sonra: atlasta neler var
 {const n=OL.length,py=Object.values(V.pyn||{}).reduce((a,b)=>a+b,0),K=(a,f,b,t,c="")=>`<button class="kapi ${c}" ${a} style="--f:${f}"><b>${b}</b><span>${t}</span></button>`;
 $("icerik").innerHTML=`<div class="ick"><div><h2>Atlasta neler var</h2><p>${n} olay, ${Object.keys(V.ad).length} kıssa, 114 sure. Bir kapıdan girin ya da çizgiyi izleyerek aşağı inin.</p></div>
+<button class="gls" data-gor="gelisme" hidden></button>
 <button class="kapi hrk" data-gor="harita"><img src="harita/mekke-bolge.webp" alt="" loading="lazy"><div><b>Gerçek arazi haritası</b><span>${OL.filter(o=>o.yn?.length).length} olay ve peygamberlerin yaşadığı yerler. Mekke'nin mahallelerine kadar yaklaşın.</span></div></button>
 ${K('data-gor="yol"',"#4a3f75","Peygamberler","Mûsâ, İbrâhim, Nûh, Yûsuf ve ötekiler. Kıssaları Peygamber'e ne zaman, neden anlatıldı.")}${K('data-gor="ders"',"#1f2a52","Dersler","Yûsuf ve Kasas sureleri sahne sahne, ayet ayet. Sınıfta tartışma sorularıyla.")}${K('data-gor="yol/musa/arka"',"#8a3b3a","Önceki dinlerde","Aynı kıssalar Tevrat'ta, İncil'de ve eski metinlerde nasıl anlatılıyor.")}${K('data-gor="sure"',"#2c6446","Sureler","114 sure iniş sırasıyla. Hangi olayın yanında indiler.")}${K('data-gor="tablo"',"#1c5560","Kim ne anlatıyor","Hangi olay hangi siyer, hadis ve tarih kitabında geçiyor.")}${K('data-gor="kaynak"',"#9c4f24","@@N@@ eser","Siyer, hadis, tefsir, tarih ve modern araştırmalar.")}${K('data-gor="dunya"',"#4b4a55","Aynı yıllarda dünya","Bizans, Sâsânî, Habeşistan ve Çin'de neler oluyordu.")}
 ${K('data-gor="mimari"',"#171b38","Atlas nasıl kurulu?","Bir olayı kaynağından ayetine kadar izleyin.","kuc")}${K('data-gor="ara"',"#171b38","Ara","Kişi, yer, olay ya da ayet.","kuc")}</div>`;

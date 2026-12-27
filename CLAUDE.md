@@ -5,6 +5,12 @@ Her oturumun başında DEVAM.md ile güncel uzak dalı ve varsa daha yeni `ara/`
 
 Önce `python3 devam/devir.py` çalıştır ve `devam/ortak-calisma.md` içindeki ortak devir düzenini uygula. `DEVAM.md` dosyasını oku: durum, kalan işler ve sıradaki adım orada. Sonra `vahiy-zaman-cizgisi-proje.md` ve `sistem/yontem/yontem.md`.
 
+## Her adım siteye çıkar
+
+Proje sahibinin kalıcı isteği (27 Aralık 2026): Claude ve ChatGPT bitirdiği her adımı hemen `main` dalına alır. Proje sahibi gelişmeyi canlı sitede görür: https://peygamber-atlasi.bunyaminatalay07.workers.dev
+
+Adımları [site yayını kuralında](devam/ortak-calisma.md#site-yayini) oku ve uygula.
+
 ## Proje
 
 Bu projede Kur'an'daki peygamber kıssalarını iniş sırasına göre inceliyoruz. Amaç, her kıssanın indiği dönemde kime ne söylediğini bulmak ve aynı peygamberin farklı yıllardaki anlatımlarını karşılaştırmak.
@@ -16,7 +22,7 @@ Bu projede Kur'an'daki peygamber kıssalarını iniş sırasına göre inceliyor
 - Makalelerin kullandığı kaynaklar da araştırma verisi sayılır, kaynakçaları incele.
 - Bütün içerik Türkçe olacak. Sade ve kısa yaz.
 - Konuyla ilgili kitapları okuyup yararlı olanı sisteme ekle. Eksik kitapları proje sahibinden isteme, onda yok ve satın alamıyor. Yasal açık kopyalarını sen ara. Sci-Hub gibi yasal olmayan yollar kullanılmaz.
-- O istemeden tasarıma veya siteye geçme.
+- Site onun isteğiyle yayında. Bitirilen her içerik adımı siteye çıkar. Görünümü o istemeden değiştirme.
 
 ## Araştırma kuralları
 

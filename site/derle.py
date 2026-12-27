@@ -2,9 +2,12 @@
 
 Yalnız Python 3 gerekir. Cloudflare her güncellemede bunu kendisi çalıştırır (wrangler.jsonc).
 """
-import os, runpy, shutil, subprocess, sys
+import hashlib, json, os, runpy, shutil, subprocess, sys
 from ortam import C, G, K, S, oku
 
+# Hatalı kayıt siteye çıkmaz: denetim geçmezse kurulum durur, yayındaki site olduğu gibi kalır
+if subprocess.run([sys.executable, K + 'sistem/araclar/sistem.py', 'denetle'], stdout=subprocess.DEVNULL).returncode:
+    sys.exit('Veri denetimi hatalı. Ayrıntı: python3 sistem/araclar/sistem.py denetle')
 os.makedirs(G, exist_ok=True)
 shutil.rmtree(C, ignore_errors=True)
 for d in ('ayet', 'eser', 'tanik', 'harita'):
@@ -22,4 +25,12 @@ for f in ('dik', 'yatay'):
 for no, ad in (('12', 'gece'), ('28', 'vadi')):
     shutil.copy(f'{K}harita/{ad}.svg', f'{C}ders-{no}.svg')
 olay = [o for o in oku(C + 'veri.json')['olay'] if o['tur'] != 'K']
+# Açık sayfalar bu özete bakıp yeni sürümü haber verir
+ozet = hashlib.sha256()
+for d, _, adlar in sorted(os.walk(C)):
+    for ad in sorted(adlar):
+        with open(os.path.join(d, ad), 'rb') as f:
+            ozet.update(ad.encode() + f.read())
+with open(C + 'surum.json', 'w') as f:
+    json.dump(ozet.hexdigest()[:16], f)
 print(f"Site hazır: {len(olay)} olay, {sum(len(x) for _, _, x in os.walk(C))} dosya")

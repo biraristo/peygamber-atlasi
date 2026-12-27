@@ -2,7 +2,8 @@
 
 Yeni bir ders harita/derle.py içindeki listeye eklenince kendiliğinden gelir. Başlığı DERS_ADI içinde yoksa sure adı kullanılır.
 """
-import json, sys
+import csv, json, sys
+from datetime import datetime
 from ortam import C, K, oku
 
 sys.path.insert(0, K + 'harita')
@@ -65,4 +66,13 @@ for k, r in v['ayet'].items():
     if h or y:
         ayet[k] = [h, y]
 yaz('ek.json', dict(h=hadis, y=yayin, a=ayet))
+# Son gelişmeler: iki asistan da her adımda devam/gelismeler.csv dosyasına bir satır ekler
+with open(K + 'devam/gelismeler.csv', encoding='utf-8', newline='') as f:
+    gelisme = list(csv.DictReader(f))
+for x in gelisme:
+    datetime.strptime(x['zaman'], '%Y-%m-%d %H:%M')
+    if None in x or not all((x[a] or '').strip() for a in ('yapan', 'baslik', 'aciklama')):
+        raise SystemExit('devam/gelismeler.csv: eksik ya da fazla sütun: ' + str(x))
+gelisme.sort(key=lambda x: x['zaman'], reverse=True)
+yaz('gelisme.json', [[x['zaman'], x['yapan'], x['baslik'], x['aciklama'], x['adres'] or ''] for x in gelisme])
 print('ders', {k: x['son'] for k, x in dersler.items()}, 'ek kayıtlı ayet', len(ayet))
