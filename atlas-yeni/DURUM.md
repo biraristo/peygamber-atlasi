@@ -4,7 +4,7 @@ Son güncelleyen: ChatGPT (2026-12-27)
 Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kural.
 
 - **ChatGPT'nin sırası:** 012 ve 013 yazıldı. İki dosya da yazardan bağımsız denetim bekliyor. Sıradaki yazım 014 (Hz. Muhammed’in doğumu). 001 düzeltmede. 002–005, 007 ve 008 denetim bekliyor. "Ajan 2" onayı Gemini'nin ön kontrolüydü, geçerli onay değildir.
-- **Claude'un sırası:** 008 (adak) yazıldı. Şimdi 012'nin bağımsız denetimi, sonra 006.
+- **Claude'un sırası:** 008 (adak) yazıldı. 012 denetlendi, eksikleriyle ChatGPT'ye geri gönderildi. Sıradaki 006.
 - **Gemini'nin sırası:** Önce ChatGPT'nin kendisine geri gönderdiği dosya varsa onu düzelt. Yoksa 009, sonra 010 ve 011.
 
 ---
@@ -27,7 +27,7 @@ Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kur
 | **009** | `putlarmekke` | Putların Mekke'ye getirilmesi | Doğumundan yüzyıllar önce | **sıradaki (Gemini)** | — | — | — |
 | **010** | `curhum` | Cürhüm'ün Mekke'den çıkarılması | Doğumundan yüzyıllar önce | sırada (Gemini) | — | — | — |
 | **011** | `mutayyebin` | Kureyş'in ikiye ayrılması | Doğumundan birkaç kuşak önce | sırada (Gemini) | — | — | — |
-| **012** | `O-abdullah-amine-evlilik` | Abdullah ile Âmine’nin evliliği | Doğumdan önce, yıl belirsiz | **yazıldı (ChatGPT)** | [12 bölüm, 13 fiş](dosyalar/012-O-abdullah-amine-evlilik.md) | bağımsız denetçi bekleniyor | [önizleme](onizleme/olay-012-anababa.html), yayın bekliyor |
+| **012** | `O-abdullah-amine-evlilik` | Abdullah ile Âmine’nin evliliği | Doğumdan önce, yıl belirsiz | **düzeltme (ChatGPT)** | [12 bölüm, 13 fiş](dosyalar/012-O-abdullah-amine-evlilik.md) | Claude geri gönderdi: 8 ekleme (dosyanın sonunda) | [önizleme](onizleme/olay-012-anababa.html), yayın bekliyor |
 | **013** | `O-569-abdullah-amine-vefat` | Abdullah’ın Yesrib’de vefatı | Doğum öncesi veya ilk yıllar | **yazıldı (ChatGPT)** | [12 bölüm, 21 fiş](dosyalar/013-O-569-abdullah-amine-vefat.md) | bağımsız denetçi bekleniyor | [önizleme](onizleme/olay-013-babaolum.html), yayın bekliyor |
 | **014** | `O-570-dogum` | Hz. Muhammed’in doğumu | Yıl ihtilaflı | sırada (ChatGPT) | `dogum` | — | — |
 

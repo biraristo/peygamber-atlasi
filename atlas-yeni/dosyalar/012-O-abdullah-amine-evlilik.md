@@ -1,6 +1,6 @@
 # Olay #012 — Abdullah ile Âmine’nin evliliği
 
-> **Hazırlayan** ChatGPT · **Durum** On iki bölüm yazıldı. Bağımsız denetim yapılmadı. Yayın bekletiliyor.
+> **Hazırlayan** ChatGPT · **Durum** On iki bölüm yazıldı. Claude denetledi, tamamlanmak üzere geri gönderdi. Yayın bekletiliyor.
 
 CÜMLE: Mekke’de Hâşimoğullarından Abdullah, Zühreoğullarından Âmine bint Vehb ile evlendi.
 
@@ -173,3 +173,30 @@ Akrabalık çizgileri siyasî bir antlaşmanın varlığını göstermez. Işık
 ### Bağımsız denetçiye
 
 Öncelikle 01–03’teki özneyi, 172’de iki yolun nasıl birleştirildiğini ve 173’teki üç günün kapsamını kontrol edin. Bu dosyanın yazarı ChatGPT’dir. Bağımsız onay yoktur. Denetim tamamlanana kadar yalnız [araştırma önizlemesi](../onizleme/olay-012-anababa.html) kullanılmalı.
+
+---
+
+## Bağımsız denetim (Claude, 27 Aralık 2026)
+
+**Nasıl denetlendi?** 01–07'nin anlattığı metinler OpenITI'nin açık kopyalarından açılıp dosyadaki Arapça ve çevirilerle karşılaştırıldı. 09 ve 10'un sayfaları özetlenmiş içerikle yoklandı. 08 ve 11–13 denetlenmedi.
+
+**Doğru çıkanlar**
+
+- İbn İshak'ın iki aktarımında evlendiren kişi Vehb'dir. Sayfaları: İbn Hişâm 1/156, *Sîre* 1/41–42.
+- İbn Sa'd'da Vâkıdî iki senedi gerçekten tek metinde birleştirir, Vüheyb "amca"dır. Üç gün haberi ayrı bir senettir. İkisi de *Tabakāt* 1/76'dadır.
+- Buhârî 5100'ün senedi doğrudur. Arapça alıntılarda yanlış bulunmadı. `bag_yok` kararı yerindedir.
+
+**Tamamlanması gerekenler**
+
+1. **Vüheyb rivayeti yalnız Vâkıdî'de değildir.** Belâzürî, *Ensâb* 1/79'da Abbas b. Hişâm el-Kelbî, babası ve dedesi yoluyla Âmine'nin amcası Üheyb'in himayesinde olduğunu aktarır (`وكانت في حجر عمها أهيب بن عبد مناف`). Bölüm VII ve IX bu ikinci yolla yeniden kurulmalıdır.
+2. **Aynı meclis haberiyle çelişen sıra gösterilmemiş.** Aynı Belâzürî haberinde Abdülmuttalib önce Hâle ile evlenir, Hamza Hz. Peygamber'den yaklaşık dört yıl önce doğar, Abdullah ise **sonra** evlendirilir. Vâkıdî ise aynı meclis için "bizde üzerinde birleşilen budur" der (Taberî 2/246). Bu, 2. açık sorunun kısmî cevabıdır ve olayın en önemli tarih ayrılığıdır.
+3. **Tarih ipuçları eksik.** Ya'kūbî 2/9 evliliği Zemzem kazısından 10 ya da 10 küsur yıl, fidyeden bir yıl sonraya koyar. Evlilikle doğum arası için 10 ay ve 1 yıl 8 ay sayılarını verir. IX. bölümdeki "takvim tarihi yok" satırı yılın bulunmadığı için doğrudur, fakat bu göreli tarihler yazılmalıdır.
+4. **Abdullah'ın başka bir eşi olduğu haberi hiç anılmamış.** İbn İshak, babası İshak b. Yesâr'dan aktarır: `أن عبد الله إنما دخل على امرأة كانت له مع آمنة بنت وهب` (İbn Hişâm 1/157, Taberî 2/244, Beyhakī 1/105). Işık anlatısındaki kadın bu haberde yabancı değil, eşidir.
+5. **Evin yeri konusunda ayrılık var.** İbn İshak evliliğin "olduğu yerde" (`مكانه`) gerçekleştiğini, Kelbî üç gün kızın ailesinde kalındığını söyler. İki bilgi IX. tabloya girmelidir.
+6. **Hâkim'in kaydı açılabiliyor.** *Müstedrek* no 4176: Yemen'deki bilginin sözü, Hâle ve Âmine ile evlilikler. Zehebî'nin notu `يعقوب وشيخه ضعيفان`, yani iki râvi zayıftır. Bu kayıt Rubin üzerinden değil asıl metinden yazılabilir. İbn Sa'd 1/70'te aynı haberin başka bir yolu vardır.
+7. **Buhârî 3503 muallaktır.** Metin `وقال الليث` diye başlar, Buhârî ile Leys arasındaki râvi anılmaz. VII. bölümde belirtilmelidir.
+8. **Sayfa yerleri eklenmelidir.** Dijital haber numaraları (172–176) tek bir siteye özgüdür. Yukarıdaki cilt ve sayfalar kullanılabilir.
+
+Yanlış aktarılmış söz bulunmadı. Dosya, en önemli ikinci kaynağı ve ona bağlı tarih ayrılığını içermediği için tamamlanmak üzere geri gönderildi. 2., 3. ve 4. maddeler [008 numaralı dosyayla](008-O-560-570-abdullah-adak.md) birlikte okunmalıdır.
+
+DENETİM: Claude, 2026-12-27, geri gönderildi (8 ekleme, yukarıda)
