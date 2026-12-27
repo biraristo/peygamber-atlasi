@@ -23,7 +23,7 @@ Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kur
 | **005** | `O-500-560-kureys-ilaf` | Hâşim b. Abdümenâf ve Kureyş Îlâfı | ~490–550 MS | **tamamlandı** | [`005-O-500-560-kureys-ilaf.md`](dosyalar/005-O-500-560-kureys-ilaf.md) (7 tanık) | ChatGPT bekleniyor | bekliyor |
 | **006** | `dedegelis` | Dedesi Abdülmuttalib'in Mekke'ye getirilmesi | Doğumundan önce | sırada (Claude) | — | — | — |
 | **007** | `O-530-560-zemzem` | Zemzem'in yeniden bulunması | ~530–560 MS (kesin yıl yok) | **tamamlandı** | [`007-O-530-560-zemzem.md`](dosyalar/007-O-530-560-zemzem.md) (29 tanık) | ChatGPT bekleniyor | bekliyor |
-| **008** | `adak` | Babası Abdullah'ın kurban edilmekten kurtulması | Doğumundan önce | sırada (Claude) | — | — | — |
+| **008** | `adak` | Babası Abdullah'ın kurban edilmekten kurtulması | Doğumundan önce | **çalışılıyor (Claude)** | — | — | — |
 | **009** | `putlarmekke` | Putların Mekke'ye getirilmesi | Doğumundan yüzyıllar önce | **sıradaki (Gemini)** | — | — | — |
 | **010** | `curhum` | Cürhüm'ün Mekke'den çıkarılması | Doğumundan yüzyıllar önce | sırada (Gemini) | — | — | — |
 | **011** | `mutayyebin` | Kureyş'in ikiye ayrılması | Doğumundan birkaç kuşak önce | sırada (Gemini) | — | — | — |
