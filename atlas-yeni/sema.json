@@ -26,6 +26,15 @@
       "eski_paralel",
       "tarihi_arka_plan",
       "elestiri_ayrilik"
+    ],
+    "tanik_katman": [
+      "kuran",
+      "hadis",
+      "siyer_tarih",
+      "tefsir",
+      "epigrafi",
+      "eski_metin",
+      "akademi"
     ]
   },
   "zorunlu_alanlar": {
@@ -99,6 +108,18 @@
       "bag_turu",
       "guven",
       "gerekce"
+    ],
+    "taniklar": [
+      "id",
+      "olay_id",
+      "katman",
+      "kaynak_adi",
+      "yazar_ravi",
+      "yer_no",
+      "tarih_tabakasi",
+      "dil",
+      "ozet_ve_alinti",
+      "okuma_durumu"
     ]
   }
 }

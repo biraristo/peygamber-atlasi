@@ -60,6 +60,7 @@ def ana() -> int:
         ("eski_kaynaklar", "eski_kaynaklar.jsonl"),
         ("akademik", "akademik.jsonl"),
         ("baglar", "baglar.jsonl"),
+        ("taniklar", "taniklar.jsonl"),
     ]
     kimlikler: dict[str, set[str]] = {"donem": donem_idler}
     sayim: dict[str, int] = {"donemler": len(donemler)}
@@ -72,6 +73,7 @@ def ana() -> int:
         "eski_kaynaklar": "eski_kaynak",
         "akademik": "akademik",
         "baglar": "bag",
+        "taniklar": "tanik",
     }
 
     for ad, dosya in tablolar:
@@ -145,6 +147,14 @@ def ana() -> int:
                 hatalar.append(f"baglar.jsonl:{no}: geçersiz {rol}_tip '{tip}'")
             elif tip != "ayet" and hid not in kimlikler.get(tip, set()):
                 hatalar.append(f"baglar.jsonl:{no}: bulunamayan {rol} '{tip}:{hid}'")
+
+    for no, k in veriler["taniklar"]:
+        if k.get("olay_id") not in kimlikler.get("olay", set()):
+            hatalar.append(f"taniklar.jsonl:{no}: bulunamayan olay_id '{k.get('olay_id')}'")
+        if k.get("katman") not in enumlar["tanik_katman"]:
+            hatalar.append(f"taniklar.jsonl:{no}: geçersiz katman '{k.get('katman')}'")
+        if k.get("okuma_durumu") not in enumlar["okuma_durumu"]:
+            hatalar.append(f"taniklar.jsonl:{no}: geçersiz okuma_durumu '{k.get('okuma_durumu')}'")
 
     ozet = ", ".join(f"{k}={v}" for k, v in sayim.items())
     if hatalar:

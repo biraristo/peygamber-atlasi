@@ -386,7 +386,7 @@ def build_ancient_unified(y_eski, s_eserler, s_metinler, yama_records):
     }
 
 
-def build_sqlite(db_path: Path, y_donemler, y_olaylar, y_kissalar, y_klasik, y_eski, y_akademik, y_baglar, sure_matrisi, event_tree, s_pasajlar, s_taniklar, ancient_unified):
+def build_sqlite(db_path: Path, y_donemler, y_olaylar, y_kissalar, y_klasik, y_eski, y_akademik, y_baglar, y_taniklar, sure_matrisi, event_tree, s_pasajlar, s_taniklar, ancient_unified):
     if db_path.exists():
         db_path.unlink()
     conn = sqlite3.connect(db_path)
@@ -415,6 +415,11 @@ def build_sqlite(db_path: Path, y_donemler, y_olaylar, y_kissalar, y_klasik, y_e
     CREATE TABLE taniklar (
         tanik_id TEXT PRIMARY KEY, pasaj_id TEXT, kaynak_id TEXT, yer TEXT,
         asil_metin TEXT, turkce TEXT, soz_kimin TEXT, katman TEXT
+    );
+    CREATE TABLE olay_taniklari (
+        id TEXT PRIMARY KEY, olay_id TEXT, katman TEXT, kaynak_adi TEXT,
+        yazar_ravi TEXT, yer_no TEXT, tarih_tabakasi TEXT, dil TEXT,
+        ozet_ve_alinti TEXT, ihtilaf_notu TEXT, okuma_durumu TEXT, baglanti TEXT
     );
     CREATE TABLE eski_kaynaklar (
         id TEXT PRIMARY KEY, kaynak_koku TEXT, gelenek TEXT, eser TEXT,
@@ -525,6 +530,21 @@ def build_sqlite(db_path: Path, y_donemler, y_olaylar, y_kissalar, y_klasik, y_e
             (b["id"], b["kaynak_tip"], b["kaynak_id"], b["hedef_tip"], b["hedef_id"], b["bag_turu"], b["guven"], b["gerekce"]),
         )
 
+    # Derin olay taniklari (atlas-yeni/veri/taniklar.jsonl)
+    for ot in y_taniklar:
+        cur.execute(
+            "INSERT INTO olay_taniklari VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+            (
+                ot["id"], ot["olay_id"], ot["katman"], ot["kaynak_adi"],
+                ot["yazar_ravi"], ot["yer_no"], ot["tarih_tabakasi"], ot["dil"],
+                ot["ozet_ve_alinti"], ot.get("ihtilaf_notu", ""), ot["okuma_durumu"], ot.get("baglanti", ""),
+            ),
+        )
+        fts_rows.append((
+            "olay_tanik", ot["id"], f"{ot['olay_id']} | {ot['kaynak_adi']} ({ot['yer_no']})",
+            f"{ot['yazar_ravi']} {ot['ozet_ve_alinti']} {ot.get('ihtilaf_notu', '')}",
+        ))
+
     cur.executemany("INSERT INTO arama_fts VALUES (?,?,?,?)", fts_rows)
     conn.commit()
     conn.close()
@@ -542,6 +562,7 @@ def main():
     y_eski = load_jsonl(YENI / "eski_kaynaklar.jsonl")
     y_akademik = load_jsonl(YENI / "akademik.jsonl")
     y_baglar = load_jsonl(YENI / "baglar.jsonl")
+    y_taniklar = load_jsonl(YENI / "taniklar.jsonl")
 
     s_siyer = load_csv(SISTEM / "siyer_olaylari.sistem.csv")
     s_siralamalar = load_csv(SISTEM / "siralamalar.siralama.csv")
@@ -575,7 +596,7 @@ def main():
 
     fts_count = build_sqlite(
         OUT / "atlas.sqlite", y_donemler, y_olaylar, y_kissalar, y_klasik,
-        y_eski, y_akademik, y_baglar, sure_matrisi, event_tree,
+        y_eski, y_akademik, y_baglar, y_taniklar, sure_matrisi, event_tree,
         s_pasajlar, s_taniklar, ancient_unified
     )
 
@@ -593,6 +614,7 @@ def main():
         },
         "eski_kaynaklar": ancient_unified["ozet"],
         "tanik_sayisi": len(s_taniklar),
+        "derin_olay_tanik_sayisi": len(y_taniklar),
         "fts5_indekslenen_belge": fts_count,
     }
     (OUT / "ozet_graf.json").write_text(json.dumps(ozet, ensure_ascii=False, indent=2), encoding="utf-8")
