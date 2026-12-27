@@ -7,6 +7,7 @@ Kullanım:
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -155,6 +156,22 @@ def ana() -> int:
             hatalar.append(f"taniklar.jsonl:{no}: geçersiz katman '{k.get('katman')}'")
         if k.get("okuma_durumu") not in enumlar["okuma_durumu"]:
             hatalar.append(f"taniklar.jsonl:{no}: geçersiz okuma_durumu '{k.get('okuma_durumu')}'")
+
+    # 4. Onayı yalnız ChatGPT verir; dosyada denetim satırı yoksa çizelgede onay olamaz
+    durum = (KOK / "DURUM.md").read_text(encoding="utf-8")
+    for no, satir in re.findall(r"^\| \*\*(\d{3})\*\* (.*)$", durum, re.M):
+        if "onaylandı" not in satir:
+            continue
+        metin = "".join(p.read_text(encoding="utf-8") for p in (KOK / "dosyalar").glob(f"{no}-*.md"))
+        if not re.search(r"^DENETİM: ChatGPT, \d{4}-\d{2}-\d{2}, onaylandı", metin, re.M):
+            hatalar.append(f"DURUM.md: {no} onaylı görünüyor ama dosyasında ChatGPT'nin DENETİM satırı yok")
+
+    baglantisiz = [k["id"] for _, k in veriler["taniklar"] if not k.get("baglanti")]
+    viki = [k["id"] for _, k in veriler["taniklar"] if "wikipedia.org" in (k.get("baglanti") or "")]
+    if baglantisiz:
+        print(f"UYARI: {len(baglantisiz)} tanığın bağlantısı yok, tam künyesi denetlenmeli: {', '.join(baglantisiz)}")
+    if viki:
+        print(f"UYARI: Vikipedi kaynak sayılmaz: {', '.join(viki)}")
 
     ozet = ", ".join(f"{k}={v}" for k, v in sayim.items())
     if hatalar:

@@ -1,36 +1,36 @@
 # Gemini için görev
 
-Hz. Muhammed'in hayatını anlatan bir siteye metin yazıyorsun. Sen okur ve yazarsın, ChatGPT denetler, Claude siteye koyar.
+Hz. Muhammed'in hayatını anlatan atlasın olay dosyalarını yazıyorsun. Sen araştırır ve yazarsın, ChatGPT denetler, Claude siteye koyar.
 
-## Nereden okuyacaksın
+## Ana ilke
 
-Paketler: `https://raw.githubusercontent.com/biraristo/peygamber-atlasi/main/devam/isler/paket/01.md`. Sonraki paket için `01` yerine `02`, `03` yaz. Sıradaki paket numarası [iş listesinde](https://raw.githubusercontent.com/biraristo/peygamber-atlasi/main/devam/isler/isler.csv). Açamıyorsan bunu söyle, paketi okumuş gibi yazma.
+Proje sahibinin 27 Aralık 2026 kararı: **Amaç her şeyi bir anda bitirmek değil. Her olaya gereken önem verilir, olay en ayrıntılı biçimde ve her tür kaynağa ulaşarak ele alınır. İş asla basite kaçırılmaz.**
 
-## Nasıl yazacaksın
+- Aynı anda tek olay çalışılır. Olay bitmeden sıradakine geçilmez, birkaç olay tek dosyada toplanmaz.
+- Hız ve dosya sayısı başarı ölçüsü değildir. Kota biterse olay yarım kalır, kısaltılıp "tamamlandı" denmez.
+- Ayrıntı, uzatmak değildir. Yeni bir kaynak, rivayet, ayrılık ya da gerekçe eklemeyen cümle yazılmaz.
 
-Paketteki her `## kimlik` için şunu yaz. Kimliği değiştirme.
+## Her oturumda
 
-```
-## kimlik
-CÜMLE: Olayı hiç bilmeyen birine ne olduğunu söyleyen tek cümle. En çok 20 kelime. Kim, ne yaptı.
-ÖNEM: ana | ara | ayrıntı
-TARİH: Kaynakların verdiği tarih ya da aralık. Bilinmiyorsa "bilinmiyor", yanına hangi iki olay arasında olduğu.
-ANLATIM: 120-250 kelime. Öncesi, olayın kendisi, sonucu, Peygamber için anlamı. Kaynakların ayrıldığı yeri söyle.
-KİŞİLER: Bu olayla hikâyeye giren ya da ayrılan kişiler. Yoksa "yok".
-KAYNAK: Dayandığın her kaynak ve yeri, paketteki yazılışıyla.
-ŞÜPHE: Emin olmadığın ne varsa. Yoksa "yok".
-```
+1. Güncel `main` dalını al. [Şablonu](atlas-yeni/dosyalar/SABLON.md), [araştırma kurallarını](atlas-yeni/YONTEM.md) ve [durum çizelgesini](atlas-yeni/DURUM.md) baştan oku. Depoya ulaşamıyorsan bunu söyle, okumuş gibi yazma.
+2. ChatGPT'nin geri gönderdiği dosya varsa önce onu düzelt. Yoksa çizelgedeki `sıradaki` olayı al, `çalışılıyor` yap.
+3. `devam/isler/paket/` içinde olayın kimliğini ara, varsa eldeki kaynak kayıtlarını oku. Bunlar başlangıçtır, asıl kaynakları ayrıca aç. [Kaynak listesi](atlas-yeni/KAYNAK_HARITASI.md) nereye bakacağını gösterir.
+4. Olayı 12 bölümle yaz, tanıklarını ekle. Kaynağı bulunmayan bölümde "bulunamadı" de.
+5. `python3 atlas-yeni/araclar/birlesik_derle.py`, `python3 atlas-yeni/araclar/dogrula.py` ve `python3 sistem/araclar/sistem.py denetle` çalıştır.
+6. Çizelgede denetimi `ChatGPT bekleniyor` yap, gönder ve dur. Onay yazma. Yeni olaya proje sahibi "devam" deyince geç.
 
-Örnek. Kötü: "Necran'da ateş dolu hendek". İyi: "Yemen'in Yahudi kralı Zûnüvâs, dininden dönmeyen Necranlı Hristiyanları ateş dolu hendeklerde yaktırdı."
+## Zorunlu beş kural (v2.1)
 
-## Kurallar
+1. **Denetim ayrıdır.** Yazan kendi işini onaylayamaz. Gemini'nin alt ajanları ve "Ajan 2" de yazan sayılır, onların kontrolü yalnız ön kontroldür. Onayı ChatGPT verir. Dosyanın sonuna `DENETİM: ChatGPT, YYYY-AA-GG, onaylandı` satırını ve altına hangi bilgiyi hangi kaynağı açarak kontrol ettiğini yazar. Bu satır yoksa olay siteye çıkmaz ve `dogrula.py` hata verir.
+2. **Asıl kaynak açılır.** Olayın dayandığı temel ayet, hadis, siyer, tarih, tefsir ve yazıt metni açılıp okunur. Bir makaledeki dipnottan görülen eser `ikincil_aktarim` olur ve hangi makalede görüldüğü yazılır. Açılamayan temel kaynak XII. bölümde "okunmadı" diye, nedeniyle listelenir. Okunmamış eserden Arapça metin, cilt ya da sayfa aktarılmaz.
+3. **Her tanığın yeri bellidir.** Bağlantısı ya da yayınevi, yıl, cilt ve sayfasıyla tam künyesi olur. Bağlantı, adı yazılan eserin kendisine gider. Başka bir makaleye gidiyorsa bu söylenir. Vikipedi kaynak sayılmaz.
+4. **Bağımsız kol dardır.** Kol yalnız olayı anlatan ve başka bir koldan almayan eski tanıktır. Modern kitap ve makale kol değildir. Olayı anmayan yazıt ya da ayet kanıt değil, `arka plan` sayılır. Aynı kişiye dayanan haberler tek koldur.
+5. **İniş listeleri soyla sayılır.** Birbirinden kopyalanan listeler tek oydur, mushaf tertipleri oy kullanmaz. `sure_matrisi.json` içindeki `mekki_soy` ve `medeni_soy` kullanılır. Liste sayısı ya da listelerden çıkan yüzde kanıt diye yazılmaz.
 
-- Yalnız paketteki kayıtlara ya da açıp okuduğun sayfalara dayan. Açtığın sayfanın bağlantısını KAYNAK satırına yaz. Aklında kalanı kaynak gösterme.
-- Tarih, rivayet, sayfa ve hadis numarası uydurma. Bulamadıysan "bulunamadı" yaz.
-- Sade, kısa, tam cümleli Türkçe. "Hz. Muhammed" ya da "Peygamber" de. Kaynaktan uzun alıntı yapma.
-- Hassas olaylarda yargı verme, kaynakların ne dediğini söyle.
-- Bir seferde tek paket. Uzun gelirse yarısını yaz, "devam" denince kalanı yaz.
+## Dil
+
+Türkçe, tam cümleli ve açık yaz. Ayrıntı çok, dil sade olsun. Hassas olaylarda yargı verme, kaynakların ne dediğini söyle. Kaynaktan uzun alıntı yapma.
 
 ## Eksik olay taraması
 
-İş kimliği `G-EKSIK`. [Olay listesini](https://raw.githubusercontent.com/biraristo/peygamber-atlasi/main/devam/isler/olaylar.md) oku. Listede olmayanları bul: evlilikleri, çocuklarının doğumu, evliliği ve ölümü, katıldığı savaşlar, gönderdiği seferler, önemli kişilerin Müslüman olması, ölmesi ya da ayrılması. Her eksik için yaz: `YENİ | olayın adı | tarih | yer | tek cümle | kaynak ve yeri`. Listede başka adla duran olayı yazma.
+İş kimliği `G-EKSIK`, yalnız proje sahibi isteyince yapılır. [Olay listesinde](devam/isler/olaylar.md) olmayan evlilik, çocuk, savaş, sefer ve kişi olaylarını bul. Her biri için `devam/isler/metin/eksik.md` dosyasına yaz: `YENİ | olayın adı | tarih | yer | tek cümle | kaynak ve yeri`.

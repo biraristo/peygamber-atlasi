@@ -1,8 +1,26 @@
-# Peygamber Atlası — Olay Bazlı Altın Standart Kural ve Şablon Anayasası (v2.0)
+# Peygamber Atlası — Olay Bazlı Altın Standart Kural ve Şablon Anayasası (v2.1)
 
-> **Statü:** Zorunlu Proje Anayasası (Proje Sahibi Onaylı — 27 Aralık 2026)  
+> **Statü:** Zorunlu Proje Anayasası (Proje sahibi 27 Aralık 2026'da bu düzeni seçti. v2.1 ana ilkeyi ve beş kuralı ekler.)  
 > **Kapsam:** 610 öncesi arka plandan 632 vefatına kadar (`Bölüm 1` – `Bölüm 6`) her tekil tarihî olayın araştırılması, yazılması, doğrulanması, veri tabanına işlenmesi ve canlı sitede sunulması.  
 > **Geçerlilik:** Gemini (Araştırma & Yazım), ChatGPT (Kaynak & Rivayet Denetimi), Claude (Canlı Site & Arayüz Uygulaması).
+
+---
+
+## Ana ilke
+
+Proje sahibinin 27 Aralık 2026 kararı: **Amaç her şeyi bir anda bitirmek değil. Her olaya gereken önem verilir, olay en ayrıntılı biçimde ve her tür kaynağa ulaşarak ele alınır. İş asla basite kaçırılmaz.**
+
+- Aynı anda tek olay çalışılır. Olay bitmeden sıradakine geçilmez, birkaç olay tek dosyada toplanmaz.
+- Hız ve dosya sayısı başarı ölçüsü değildir. Kota biterse olay yarım kalır, kısaltılıp "tamamlandı" denmez.
+- Ayrıntı, uzatmak değildir. Yeni bir kaynak, rivayet, ayrılık ya da gerekçe eklemeyen cümle yazılmaz.
+
+## Zorunlu beş kural (v2.1)
+
+1. **Denetim ayrıdır.** Yazan kendi işini onaylayamaz. Gemini'nin alt ajanları ve "Ajan 2" de yazan sayılır, onların kontrolü yalnız ön kontroldür. Onayı ChatGPT verir. Dosyanın sonuna `DENETİM: ChatGPT, YYYY-AA-GG, onaylandı` satırını ve altına hangi bilgiyi hangi kaynağı açarak kontrol ettiğini yazar. Bu satır yoksa olay siteye çıkmaz ve `dogrula.py` hata verir.
+2. **Asıl kaynak açılır.** Olayın dayandığı temel ayet, hadis, siyer, tarih, tefsir ve yazıt metni açılıp okunur. Bir makaledeki dipnottan görülen eser `ikincil_aktarim` olur ve hangi makalede görüldüğü yazılır. Açılamayan temel kaynak XII. bölümde "okunmadı" diye, nedeniyle listelenir. Okunmamış eserden Arapça metin, cilt ya da sayfa aktarılmaz.
+3. **Her tanığın yeri bellidir.** Bağlantısı ya da yayınevi, yıl, cilt ve sayfasıyla tam künyesi olur. Bağlantı, adı yazılan eserin kendisine gider. Başka bir makaleye gidiyorsa bu söylenir. Vikipedi kaynak sayılmaz.
+4. **Bağımsız kol dardır.** Kol yalnız olayı anlatan ve başka bir koldan almayan eski tanıktır. Modern kitap ve makale kol değildir. Olayı anmayan yazıt ya da ayet kanıt değil, `arka plan` sayılır. Aynı kişiye dayanan haberler tek koldur.
+5. **İniş listeleri soyla sayılır.** Birbirinden kopyalanan listeler tek oydur, mushaf tertipleri oy kullanmaz. `sure_matrisi.json` içindeki `mekki_soy` ve `medeni_soy` kullanılır. Liste sayısı ya da listelerden çıkan yüzde kanıt diye yazılmaz.
 
 ---
 
@@ -41,6 +59,7 @@ Bir olay tamamlandığında şu **3 çıktı** üretilir ve doğrulanıp `origin
 Aşağıdaki 12 modül, hem `.md` monografi dosyasının hem de canlı site olay sayfasının standart iskeletidir. Altın Standart pilot örneği: [`001-O-523-necran.md`](001-O-523-necran.md) ve [`../onizleme/olay-001-necran.html`](../onizleme/olay-001-necran.html).
 
 ### Modül I — Kimlik, Tarihleme Analizi ve Takvim Çevirisi
+- **Site satırları:** `CÜMLE:` olayı hiç bilmeyene ne olduğunu söyleyen tek cümle, en çok 20 kelime. `SİTE KİMLİĞİ:` [`olaylar.md`](../../devam/isler/olaylar.md) içindeki kimlik, yoksa `yeni`.
 - **Zorunlu Alanlar:** `olay_id`, `donem_id`, olay başlığı, kesin veya aralık tarih, güven derecesi (`yuksek` | `orta` | `dusuk`), coğrafi koordinat (`lat`, `lon`).
 - **Tarihleme Çatışması Kuralı:** Olayın birden fazla tarihlemesi varsa (ör. Himyer 633 vs. Selevkos 835; Fil 552 vs. 570; Bedir Ramazan H. 2) hepsi delilleriyle yan yana verilir.
 - **Takvim Çevirisi:** İlgili takvimler (Miladi, Hicrî / HÖ, Himyer, Selevkos) eşleştirilir.
@@ -66,7 +85,7 @@ Aşağıdaki 12 modül, hem `.md` monografi dosyasının hem de canlı site olay
 ### Modül V — Kur'an Bağlantısı (Sefaria Modeli + 60 Nüzul Sıralaması Bandı)
 - **Ayet Metni:** İlgili pasajın doğrulanmış **Arapça tam metni** + **sade Türkçe anlamı**.
 - **Sefaria Etkileşimi:** Okuyucu her ayet grubuna tıkladığında, o ayete özel sahabe/tâbiîn tefsir ihtilafları ve siyer bağlamı yan panelde açılır.
-- **60 Nüzul Sıralaması Bandı:** [`atlas-yeni/birlesik/sure_matrisi.json`](../birlesik/sure_matrisi.json) verisinden ilgili surenin gerçek istatistikleri çekilir: gözlem sayısı, Mekkî/Medenî uzlaşma oranı, Mısır sırası, medyan sıra, en erken–en geç sıra, Nöldeke dönemi.
+- **60 Nüzul Sıralaması Bandı:** [`atlas-yeni/birlesik/sure_matrisi.json`](../birlesik/sure_matrisi.json) verisinden ilgili surenin gerçek istatistikleri çekilir: soylara göre Mekkî/Medenî sayısı (`mekki_soy`, `medeni_soy`), Mısır sırası, medyan sıra, en erken–en geç sıra, Nöldeke dönemi.
 - **Bağlantı Derecesi:** `dogrudan` (açık nüzul sebebi) | `telmih` (güçlü işaret) | `ihtilafli` | `bag_yok` (Kur'an'da geçmeyen saf tarihî olay).
 
 ### Modül VI — Klasik Hadis, Siyer, Tarih ve Tabakât (Orijinal Metin + Türkçe)
@@ -74,9 +93,9 @@ Aşağıdaki 12 modül, hem `.md` monografi dosyasının hem de canlı site olay
 - **Siyer & Tarih:** İbn İshâk / İbn Hişâm (*es-Sîre*), Taberî (*Târîh*), İbn Sa'd (*et-Tabakât*), Vâkıdî (*el-Meğâzî*), Belâzürî (*Ensâb*/*Fütûh*), Ezrakî (*Ahbâru Mekke*), Süheylî (*er-Ravdu'l-Ünüf*), İbn Kesîr (*el-Bidâye*).
 - **Tefsir İhtilafları:** Mukâtil, Taberî (*Câmiu'l-beyân*), Vâhidî (*Esbâbü'n-nüzûl*), Zemahşerî, Râzî, Kurtubî, İbn Kesîr'deki tüm sahabe/tâbiîn görüş ayrılıkları listelenir.
 
-### Modül VII — 4 (veya N) Bağımsız Aktarım ve İsnad Ağacı (Transmission Graph)
+### Modül VII — N Bağımsız Aktarım ve İsnad Ağacı (Transmission Graph)
 - Olayın bize kaç bağımsız koldan ulaştığını gösteren görsel şecere (ör. Taş Yazıtı / İslam Dışı Çağdaş Metin / Merfû Hadis Senedi / Klasik Siyer-Tarih Râvîleri).
-- Amaç: Tek bir rivayete mi, yoksa birbirinden bağımsız 3–4 farklı kola mı dayandığını tek bakışta göstermek.
+- Amaç: Tek bir rivayete mi, yoksa birbirinden bağımsız birkaç kola mı dayandığını tek bakışta göstermek.
 
 ### Modül VIII — Çağdaş Epigrafi, Arkeoloji ve Birincil Eski Metinler Vitrini
 - **Epigrafi & Arkeoloji:** DASI, OCIANA, CIH, Ry, Ja, RIE, Murayghān, Nemâre, el-Uhdûd, Me'rib vb. katalog kodları, tarihleri, dilleri ve transliterasyon anahtar kelimeleri.
@@ -129,13 +148,14 @@ Her kayıt tek satır JSON olarak yazılır ve `python3 atlas-yeni/araclar/dogru
 
 1. **Gemini (Araştırma & Monografi Yazımı):**
    - [`atlas-yeni/DURUM.md`](../DURUM.md) içindeki `sıradaki` olayı alır.
+   - Olayın `devam/isler/paket/` içindeki kaynak kayıtlarını başlangıç olarak okur, onlarla yetinmez.
    - Birincil kaynakları (Kur'an, hadis, siyer, tefsir, epigrafi, eski metinler, DİA/DergiPark, uluslararası akademi) doğrular.
    - `<NNN>-<olay_id>.md` + `taniklar.jsonl` kayıtlarını yazar.
    - `python3 atlas-yeni/araclar/dogrula.py`, `python3 atlas-yeni/araclar/birlesik_derle.py` ve `python3 sistem/araclar/sistem.py denetle` çalıştırır (hepsi 0 hata).
-   - `DURUM.md` çizelgesini günceller ve hemen `origin/main` dalına push eder.
+   - `DURUM.md` çizelgesinde denetimi `ChatGPT bekleniyor` yapar, onay yazmaz ve hemen `origin/main` dalına push eder.
 2. **ChatGPT (Kaynak & Rivayet Denetimi):**
-   - `DURUM.md`'de `Denetim: bekliyor` olan olayı alır.
-   - Arapça harekeleri, hadis numaralarını, isnadları, cilt/sayfa künyelerini ve `okuma_durumu` dürüstlüğünü denetler; hata varsa düzeltir ve `Denetim: onaylandı` yapar.
+   - `DURUM.md`'de `ChatGPT bekleniyor` olan en küçük numaralı olayı alır.
+   - Arapça harekeleri, hadis numaralarını, isnadları, cilt/sayfa künyelerini ve `okuma_durumu` dürüstlüğünü denetler; hata varsa düzeltir. Dosyanın sonuna birinci kuraldaki `DENETİM:` satırını yazar, çizelgeyi `onaylandı (ChatGPT)` yapar. Doğrulanamıyorsa `geri gönderildi: neden` yazar, Gemini önce onu düzeltir.
 3. **Claude (Canlı Site & Arayüz Uygulaması):**
-   - `Arayüz: bekliyor` olan olayı alır; [`../onizleme/olay-001-necran.html`](../onizleme/olay-001-necran.html) Altın Standart tasarımını ve `site/harita/` haritasını kullanarak canlı Cloudflare Workers sitesine (`https://peygamber-atlasi.bunyaminatalay07.workers.dev`) entegre eder.
-4. **Kota Kesintisi Kuralı:** Her tekil olay tamamlandığında beklenmeden `origin/main`'e gönderilir. Sıradaki asistan `git pull` sonrası `atlas-yeni/DURUM.md` tablosuna bakarak tam kaldığı olay numarasından devam eder.
+   - ChatGPT'nin onayladığı ve `Arayüz: bekliyor` olan olayı alır; [`../onizleme/olay-001-necran.html`](../onizleme/olay-001-necran.html) Altın Standart tasarımını ve `site/harita/` haritasını kullanarak canlı Cloudflare Workers sitesine (`https://peygamber-atlasi.bunyaminatalay07.workers.dev`) entegre eder.
+4. **Kota Kesintisi Kuralı:** Yarım kalan olay `çalışılıyor` diye, hangi bölümde kalındığı yazılarak gönderilir. Her tekil olay tamamlandığında beklenmeden `origin/main`'e gönderilir. Sıradaki asistan `git pull` sonrası `atlas-yeni/DURUM.md` tablosuna bakarak tam kaldığı olay numarasından devam eder.

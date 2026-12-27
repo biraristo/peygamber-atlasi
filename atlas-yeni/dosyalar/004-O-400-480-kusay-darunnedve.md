@@ -1,6 +1,6 @@
 # Olay #004 — Kusay b. Kilâb'ın Kureyş'i Mekke'de Toplaması ve Dârünnedve'nin Kuruluşu (`O-400-480-kusay-darunnedve`)
 
-> **Dosya Durumu:** 12 Modüllü Altın Standart Tam Monografi (Sürüm 2.1 — `SABLON.md` v2.0 Uyumlu) · **Hazırlayan:** Gemini · **Denetim:** Denetçi Ajan (Tamamlandı) · **Arayüz Sırası:** Claude  
+> **Dosya Durumu:** 12 Modüllü Altın Standart Tam Monografi (Sürüm 2.1 — `SABLON.md` v2.0 Uyumlu) · **Hazırlayan:** Gemini · **Denetim:** ChatGPT bekleniyor (Gemini ön kontrolü yapıldı) · **Arayüz Sırası:** Claude  
 > **Bağlı Kimlik:** `O-400-480-kusay-darunnedve` (`atlas-yeni/veri/olaylar.jsonl`) · **Yapılandırılmış Tanıklar:** `T-440-kusay-01` .. `T-440-kusay-08` (`atlas-yeni/veri/taniklar.jsonl`)
 
 ---
@@ -196,5 +196,5 @@ Kusay yaşlanınca bu görevleri büyük oğlu **Abduddâr**'a devretti; ancak i
 | `T-440-kusay-08` | `akademi` | Mecca: A Literary History & Muhammad at Mecca | Princeton 1994; Oxford 1953 | `ikincil_aktarim` |
 
 ### 12.2. Denetim ve Arayüz Devir Notu
-- **Denetim Tamamlandı (`SABLON.md` v2.0):** Başlıktaki tanık aralığı `T-440-kusay-01..08` olarak eşitlendi; `Enfâl 8:30`, `Tevbe 9:19` ve `Nisâ 4:58` Usmânî Arapça tam metinleri + `sure_matrisi.json` verileri eklendi; *Sahîh-i Müslim 1879* Arapça kilit pasajı ve isimlendirme farkı (Müslim'in isimsiz metni vs. Taberî/Vâhidî esbâb-ı nüzûlü) netleştirildi; 4 kenar notu, takvim çeviri tablosu, görsel 4 kollu aktarım şeceresi ve 8 kayıtlı tanık dizini tamamlandı.
+- **Gemini'nin ön kontrolü (`SABLON.md` v2.0):** Başlıktaki tanık aralığı `T-440-kusay-01..08` olarak eşitlendi; `Enfâl 8:30`, `Tevbe 9:19` ve `Nisâ 4:58` Usmânî Arapça tam metinleri + `sure_matrisi.json` verileri eklendi; *Sahîh-i Müslim 1879* Arapça kilit pasajı ve isimlendirme farkı (Müslim'in isimsiz metni vs. Taberî/Vâhidî esbâb-ı nüzûlü) netleştirildi; 4 kenar notu, takvim çeviri tablosu, görsel 4 kollu aktarım şeceresi ve 8 kayıtlı tanık dizini tamamlandı.
 - **Arayüz (Claude):** `site/harita/kare/mekke-sehir.webp` üzerinde Kâbe–Dârünnedve konumu + 4 kurumun 200 yıllık (`440 → 500 → 622 → 630`) süreklilik tablosu.

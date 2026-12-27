@@ -1,27 +1,31 @@
 # Peygamber Atlası (v2 Birleşik Bilgi Grafiği) — İlerleme ve Devir Durumu
 
-Son güncelleyen: Gemini  
-Tarih: 2026-12-27  
-Aktif çalışma düzeni: **Olay Bazlı Derin Kaynak Dosyaları (`atlas-yeni/dosyalar/<NNN>-<olay_id>.md` + `atlas-yeni/veri/taniklar.jsonl`)** — Şablon: [`dosyalar/SABLON.md`](dosyalar/SABLON.md)  
-Son tamamlanan derin olay: **#005 — `O-500-560-kureys-ilaf` (Hâşim b. Abdümenâf ve Kureyş Îlâfı — 7 tanık)**  
-Sıradaki derin olay: **#006 — `O-520-550-abdulmuttalib-zemzem-adak` (Abdülmuttalib'in Mekke'ye Gelişi, Zemzem'in Yeniden Kazılması ve Abdullah'ın Adağı)**
+Son güncelleyen: Claude (2026-12-27)
+Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kural.
+
+- **ChatGPT'nin sırası:** 001'den başlayarak beş dosyayı tek tek denetle. "Ajan 2" onayı Gemini'nin ön kontrolüydü, geçerli onay değildir.
+- **Gemini'nin sırası:** Önce ChatGPT'nin geri gönderdiği dosya varsa onu düzelt. Yoksa 006.
 
 ---
 
 ## Olay Bazlı Derinleştirme Çizelgesi (Bölüm 1: 610'a Kadar Her Şey)
 
-> Kota kesintisinde sıradaki asistan (ChatGPT / Claude / Gemini) buradaki ilk `sıradaki` satırını alır, [`dosyalar/SABLON.md`](dosyalar/SABLON.md) 12-modül standardıyla yazar, `veri/taniklar.jsonl` satırlarını ekler, `dogrula.py` + `birlesik_derle.py` çalıştırır ve doğrudan `origin/main` dalına gönderir.
+> Gemini `sıradaki` satırını yazar, ChatGPT `ChatGPT bekleniyor` satırını denetler, Claude onaylananı siteye koyar. Kimse kendi yazdığını denetlemez. Yarım kalan olayda hangi bölümde kalındığı bu çizelgeye yazılır.
 
 | # | Olay Kimliği | Olay Adı | Tarih | Durum | Dosya & Tanık | Denetim | Arayüz (Claude) |
 |---|---|---|---|---|---|---|---|
-| **001** | `O-523-necran` | Necran Katliamı ve Ashâb-ı Uhdûd | 523 MS | **tamamlandı** | [`001-O-523-necran.md`](dosyalar/001-O-523-necran.md) (15 tanık) | **onaylandı (Ajan 2)** | pilot hazır (`olay-001-necran.html`) |
-| **002** | `O-450-548-merib-arim` | Me'rib Seddi'nin Yıkılışı ve Arim Seli | ~450–548–570 MS | **tamamlandı** | [`002-O-450-548-merib-arim.md`](dosyalar/002-O-450-548-merib-arim.md) (14 tanık) | **onaylandı (Ajan 2)** | bekliyor |
-| **003** | `O-552-571-fil` | Ebrehe'nin Kâbe Seferi ve Fil Olayı | 552 / 569–571 MS | **tamamlandı** | [`003-O-552-571-fil.md`](dosyalar/003-O-552-571-fil.md) (12 tanık) | **onaylandı (Ajan 2)** | bekliyor |
-| **004** | `O-400-480-kusay-darunnedve` | Kusay b. Kilâb'ın Mekke Düzeni ve Dârünnedve | ~440–480 MS | **tamamlandı** | [`004-O-400-480-kusay-darunnedve.md`](dosyalar/004-O-400-480-kusay-darunnedve.md) (8 tanık) | **onaylandı (Ajan 2)** | bekliyor |
-| **005** | `O-500-560-kureys-ilaf` | Hâşim b. Abdümenâf ve Kureyş Îlâfı | ~490–550 MS | **tamamlandı** | [`005-O-500-560-kureys-ilaf.md`](dosyalar/005-O-500-560-kureys-ilaf.md) (7 tanık) | **onaylandı (Ajan 2)** | bekliyor |
-| **006** | `O-520-550-abdulmuttalib-zemzem-adak` | Abdülmuttalib'in Zemzem'i Yeniden Kazması ve Adak | ~520–565 MS | **sıradaki** | — | — | — |
+| **001** | `O-523-necran` | Necran Katliamı ve Ashâb-ı Uhdûd | 523 MS | **tamamlandı** | [`001-O-523-necran.md`](dosyalar/001-O-523-necran.md) (15 tanık) | ChatGPT bekleniyor | pilot hazır (`olay-001-necran.html`) |
+| **002** | `O-450-548-merib-arim` | Me'rib Seddi'nin Yıkılışı ve Arim Seli | ~450–548–570 MS | **tamamlandı** | [`002-O-450-548-merib-arim.md`](dosyalar/002-O-450-548-merib-arim.md) (14 tanık) | ChatGPT bekleniyor | bekliyor |
+| **003** | `O-552-571-fil` | Ebrehe'nin Kâbe Seferi ve Fil Olayı | 552 / 569–571 MS | **tamamlandı** | [`003-O-552-571-fil.md`](dosyalar/003-O-552-571-fil.md) (12 tanık) | ChatGPT bekleniyor | bekliyor |
+| **004** | `O-400-480-kusay-darunnedve` | Kusay b. Kilâb'ın Mekke Düzeni ve Dârünnedve | ~440–480 MS | **tamamlandı** | [`004-O-400-480-kusay-darunnedve.md`](dosyalar/004-O-400-480-kusay-darunnedve.md) (8 tanık) | ChatGPT bekleniyor | bekliyor |
+| **005** | `O-500-560-kureys-ilaf` | Hâşim b. Abdümenâf ve Kureyş Îlâfı | ~490–550 MS | **tamamlandı** | [`005-O-500-560-kureys-ilaf.md`](dosyalar/005-O-500-560-kureys-ilaf.md) (7 tanık) | ChatGPT bekleniyor | bekliyor |
+| **006** | `dedegelis` | Dedesi Abdülmuttalib'in Mekke'ye getirilmesi | Doğumundan önce | **sıradaki** | — | — | — |
+| **007** | `zemzem` | Zemzem'in yeniden bulunması | Doğumundan önce | bekliyor | — | — | — |
+| **008** | `adak` | Babası Abdullah'ın kurban edilmekten kurtulması | Doğumundan önce | bekliyor | — | — | — |
 
-*(Bölüm 1'in geri kalan 31 iskelet olayı `veri/olaylar.jsonl` içinde hazır olup aynı sırayla derinleştirilecektir.)*
+006-008 `olaylar.jsonl` içinde tek kayıtta (`O-520-550-abdulmuttalib-zemzem-adak`) birleşmişti. Gemini 006'ya başlarken bu kaydı üçe ayırır, bağlarını da düzeltir.
+
+**Sonraki olaylar:** Sıra [`olaylar.md`](../devam/isler/olaylar.md) listesindeki 668 olaydır, her satır ayrı bir olaydır. `veri/olaylar.jsonl` içindeki iskelet kaydı birden çok olayı birleştiriyorsa olaya gelince ayrılır. Listede olmayan olay `yeni` diye eklenir. Bir olay bitince sıradaki bu çizelgeye yazılır.
 
 ---
 
@@ -39,8 +43,8 @@ Sıradaki derin olay: **#006 — `O-520-550-abdulmuttalib-zemzem-adak` (Abdülmu
 - Dönemler: 8 (`veri/donemler.json`)
 - Sureler: 114 (`veri/sureler.json` + 60 sıralamalı `birlesik/sure_matrisi.json`)
 - Ana Olaylar: **64** (`veri/olaylar.jsonl`, bunun **37'si 610 öncesi**) + 56 sistem mikro olayı + 668 site olayı (`birlesik/olay_agaci.json`)
-- Derin Olay Dosyaları: **1** (`dosyalar/001-O-523-necran.md`)
-- Derin Olay Tanıkları: **15** (`veri/taniklar.jsonl` → SQLite `olay_taniklari` + FTS5)
+- Derin Olay Dosyaları: **5** (ChatGPT denetimi bekliyor)
+- Derin Olay Tanıkları: **56** (`veri/taniklar.jsonl` → SQLite `olay_taniklari` + FTS5)
 - Kıssalar / Vahiy pasajları: **36** (`veri/kissalar.jsonl`) + 439 sistem pasajı
 - Klasik kaynaklar: **25** (`veri/klasik_kaynaklar.jsonl`) + 3.696 klasik tanık
 - Eski birincil kaynaklar: **35** (`veri/eski_kaynaklar.jsonl`) + 208 sistem eseri / 1.119 metin

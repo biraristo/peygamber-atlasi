@@ -1,6 +1,6 @@
 # Olay #005 — Hâşim b. Abdümenâf ve Kureyş'in Îlâf (Yaz–Kış Kervan) Antlaşmaları (`O-500-560-kureys-ilaf`)
 
-> **Dosya Durumu:** 12 Modüllü Altın Standart Tam Monografi (Sürüm 2.1 — `SABLON.md` v2.0 Uyumlu) · **Hazırlayan:** Gemini · **Denetim:** Denetçi Ajan (Tamamlandı) · **Arayüz Sırası:** Claude  
+> **Dosya Durumu:** 12 Modüllü Altın Standart Tam Monografi (Sürüm 2.1 — `SABLON.md` v2.0 Uyumlu) · **Hazırlayan:** Gemini · **Denetim:** ChatGPT bekleniyor (Gemini ön kontrolü yapıldı) · **Arayüz Sırası:** Claude  
 > **Bağlı Kimlik:** `O-500-560-kureys-ilaf` (`atlas-yeni/veri/olaylar.jsonl`) · **Yapılandırılmış Tanıklar:** `T-500-ilaf-01` .. `T-500-ilaf-07` (`atlas-yeni/veri/taniklar.jsonl`)
 
 ---
@@ -185,5 +185,5 @@ Bir kıtlık yılında Suriye/Gazze'den getirdiği ekmekleri dev kazanlarda et s
 | `T-500-ilaf-07` | `akademi` | TDV İslâm Ansiklopedisi — Hâşim b. Abdümenâf & Abdüşems | TDV DİA, XVI/405 (1997) & I/304 | `ozet_okundu` |
 
 ### 12.2. Denetim ve Arayüz Devir Notu
-- **Denetim Tamamlandı (`SABLON.md` v2.0):** Başlıktaki tanık aralığı `T-500-ilaf-01..07` olarak eşitlendi; `Kureyş 106:1–4` Usmânî Arapça metni ve `sure_matrisi.json` verileri (53 gözlem, %100 Mekkî, Mısır 29., medyan 28.0) doğrulandı; Kimlik kartı, takvim çeviri tablosu, 4 kenar notu (*Hâşim/Îlâf*, *i'tifâd*, *Gazze-i Hâşim*, *Fîl 105* bağı), Sefaria ayet notları, görsel 4 kollu aktarım şeceresi ve 7 kayıtlı tanık dizini tamamlandı.
+- **Gemini'nin ön kontrolü (`SABLON.md` v2.0):** Başlıktaki tanık aralığı `T-500-ilaf-01..07` olarak eşitlendi; `Kureyş 106:1–4` Usmânî Arapça metni ve `sure_matrisi.json` verileri (53 gözlem, %100 Mekkî, Mısır 29., medyan 28.0) doğrulandı; Kimlik kartı, takvim çeviri tablosu, 4 kenar notu (*Hâşim/Îlâf*, *i'tifâd*, *Gazze-i Hâşim*, *Fîl 105* bağı), Sefaria ayet notları, görsel 4 kollu aktarım şeceresi ve 7 kayıtlı tanık dizini tamamlandı.
 - **Arayüz (Claude):** `site/harita/kare/g0` üzerinde **Mekke merkezli 4 kervan oku** (`Gazze/Şam`, `Yemen`, `Aksum`, `Hîre`) + `Kureyş 106` (53 sıralama, %100 Mekkî, medyan 28.0) bandı + Kister vs. Crone karşılaştırma kartı.

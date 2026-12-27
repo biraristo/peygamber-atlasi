@@ -9,6 +9,18 @@ Amaç:
 
 ---
 
+## Ana ilke
+
+Proje sahibinin 27 Aralık 2026 kararı: **Amaç her şeyi bir anda bitirmek değil. Her olaya gereken önem verilir, olay en ayrıntılı biçimde ve her tür kaynağa ulaşarak ele alınır. İş asla basite kaçırılmaz.**
+
+- Aynı anda tek olay çalışılır. Olay bitmeden sıradakine geçilmez, birkaç olay tek dosyada toplanmaz.
+- Hız ve dosya sayısı başarı ölçüsü değildir. Kota biterse olay yarım kalır, kısaltılıp "tamamlandı" denmez.
+- Ayrıntı, uzatmak değildir. Yeni bir kaynak, rivayet, ayrılık ya da gerekçe eklemeyen cümle yazılmaz.
+
+Zorunlu beş kural [şablonun başında](dosyalar/SABLON.md).
+
+---
+
 ## 1. Veri Mimarisi (6 Birbirine Bağlı Katman)
 
 Tüm veri dosyaları `atlas-yeni/veri/` altında UTF-8 JSON / JSONL biçimindedir. Her kayıt benzersiz bir kimliğe (`id`) sahiptir ve katmanlar birbirine bu kimliklerle bağlanır:
@@ -45,7 +57,7 @@ Herhangi bir asistan (Gemini, Claude veya ChatGPT) bu çalışmayı kaldığı y
 1. `git pull --rebase` ile güncel `main` dalını al.
 2. `atlas-yeni/DURUM.md` dosyasını oku: en son tamamlanan aşamayı, aktif aşamadaki kalan kaynakları ve sıradaki somut adımı gör.
 3. `python3 atlas-yeni/araclar/dogrula.py` çalıştır ve mevcut verinin 0 hata verdiğini doğrula.
-4. Yalnızca **tek bir küçük, kendi içinde tamamlanan parçayı** (örneğin bir dönemin tek bir kaynak grubunu veya bir olay kümesini) işle.
+4. Yalnızca **tek bir olayı** işle. Bitmeden sıradakine geçme.
 5. İş bittiğinde:
    - `python3 atlas-yeni/araclar/dogrula.py` ile doğrula,
    - `atlas-yeni/DURUM.md` dosyasını (tamamlanan iş, eklenen kayıt sayıları, sıradaki adım) güncelle,

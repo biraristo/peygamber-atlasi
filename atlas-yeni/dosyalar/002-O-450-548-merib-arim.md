@@ -1,6 +1,6 @@
 # Olay #002 — Me'rib Seddi'nin Yıkılışı, Arim Seli ve Yemen Kabilelerinin Göçü (`O-450-548-merib-arim`)
 
-> **Dosya Durumu:** 12 Modüllü Altın Standart Tam Monografi (Sürüm 2.1 — `SABLON.md` v2.0 Uyumlu) · **Hazırlayan:** Gemini · **Denetim:** Denetçi Ajan (Tamamlandı) · **Arayüz Sırası:** Claude  
+> **Dosya Durumu:** 12 Modüllü Altın Standart Tam Monografi (Sürüm 2.1 — `SABLON.md` v2.0 Uyumlu) · **Hazırlayan:** Gemini · **Denetim:** ChatGPT bekleniyor (Gemini ön kontrolü yapıldı) · **Arayüz Sırası:** Claude  
 > **Bağlı Kimlik:** `O-450-548-merib-arim` (`atlas-yeni/veri/olaylar.jsonl`) · **Yapılandırılmış Tanıklar:** `T-548-merib-01` .. `T-548-merib-14` (`atlas-yeni/veri/taniklar.jsonl`)
 
 ---
@@ -254,5 +254,5 @@ Taberî (XXII, 80–83), Zemahşerî (III, 256), İbn Atıyye (IV, 414–415), K
 | `T-548-merib-14` | `akademi` | TDV İslâm Ansiklopedisi & Diyanet Kur'an Yolu | Sebe' 34:15-17; İA VII, 322-340 | `birincil_okundu` |
 
 ### 12.2. Denetim ve Arayüz Devir Notu
-- **Denetim Tamamlandı (`SABLON.md` v2.0):** `Sebe' 34:15–19` Arapça metni tek tip Usmânî Mushaf yazımına standardize edildi; *Tirmizî 3222* Arapça kilit pasajı ve `Ebû Dâvûd 3988` paraleli eklendi; HÖ 74 güneş (~76 kamerî) takvim hesabı ile MÖ 115 vs. MÖ 110 (`CIH 540`: 454–455 MS; `CIH 541`: 548 MS) farkı netleştirildi; Sabîce transliterasyon tablosu, arkeoloji/müze kataloğu, kenar notları, 4 kollu aktarım şeceresi ve 14 kayıtlı tanık dizini eklendi.
+- **Gemini'nin ön kontrolü (`SABLON.md` v2.0):** `Sebe' 34:15–19` Arapça metni tek tip Usmânî Mushaf yazımına standardize edildi; *Tirmizî 3222* Arapça kilit pasajı ve `Ebû Dâvûd 3988` paraleli eklendi; HÖ 74 güneş (~76 kamerî) takvim hesabı ile MÖ 115 vs. MÖ 110 (`CIH 540`: 454–455 MS; `CIH 541`: 548 MS) farkı netleştirildi; Sabîce transliterasyon tablosu, arkeoloji/müze kataloğu, kenar notları, 4 kollu aktarım şeceresi ve 14 kayıtlı tanık dizini eklendi.
 - **Claude Arayüzü:** `site/harita/kare/g0` üzerinde **Me'rib → Yesrib (Evs/Hazrec) · Mekke (Huzâa) · Şam (Gassân) · Hîre (Lahm) · Umman** 5 kollu göç haritası + `CIH 540 (455)` vs. `CIH 541 (548)` lojistik kıyas çubuğu + `Sebe' 34` (50 sıralama, %100 Mekkî, medyan 57.0) bandı.
