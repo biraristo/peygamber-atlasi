@@ -1,0 +1,6566 @@
+{
+"fil|105:1-5": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"fil|106:1-4": {
+"ok": [
+"mevsua",
+"kesir",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"gogus|94:1-1": {
+"ok": [
+"mevsua",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"oksuz|93:6-6": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ebutalib|93:6-6": {
+"ok": [
+"cevzi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hatice|93:8-8": {
+"ok": [
+"kesir"
+],
+"gor": [
+"kesir",
+"cevzi",
+"begavi"
+]
+},
+"zeydogul|33:5-5": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hums|2:199-199": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"vahiy|96:1-5": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"vahiy|97:1-1": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"vahiy|2:185-185": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"vahiy|44:3-3": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"sihab|72:8-9": {
+"ok": [
+"mevsua"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"varaka|96:1-5": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"fetret|74:1-7": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"fetret|73:1-4": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"ezber|75:16-19": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ezber|20:114-114": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ezber|87:6-6": {
+"ok": [
+"mevsua",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"duha|93:1-3": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ilkler|39:17-18": {
+"ok": [
+"mevsua",
+"begavi"
+],
+"gor": [
+"mevsua",
+"begavi"
+]
+},
+"gece|73:1-4": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"gece|73:20-20": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"velid|74:11-26": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"velid|43:31-31": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"velid|68:10-15": {
+"ok": [
+"mevsua",
+"cevzi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"begavi"
+]
+},
+"yakinlar|26:214-214": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"leheb|111:1-5": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"acikdavet|15:94-95": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"alay|52:29-31": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"alay|69:41-42": {
+"ok": [],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"alay|15:6-6": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"begavi"
+]
+},
+"alay|37:36-36": {
+"ok": [],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"alay|21:5-5": {
+"ok": [],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"alay|38:4-4": {
+"ok": [],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"alaycilar|15:95-95": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"alaycilar|25:41-41": {
+"ok": [
+"mevsua",
+"begavi"
+],
+"gor": [
+"mevsua",
+"begavi"
+]
+},
+"alaycilar|21:36-36": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"azap|8:32-33": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"azap|70:1-2": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"humeze|104:1-3": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"maun|107:1-3": {
+"ok": [
+"mevsua",
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"begavi"
+]
+},
+"duhan|44:49-49": {
+"ok": [
+"mevsua",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+]
+},
+"duhan|75:34-35": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"adi|75:3-3": {
+"ok": [
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"begavi"
+]
+},
+"ahnes2|11:5-5": {
+"ok": [
+"mevsua",
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"begavi"
+]
+},
+"gizlisoz|41:22-23": {
+"ok": [
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"tekasur|102:1-2": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ebter|108:1-3": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"begavi"
+]
+},
+"namaz|96:9-19": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"boguldu|40:28-28": {
+"ok": [
+"cevzi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ukbe|25:27-29": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kemik|36:77-79": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kemik|16:4-4": {
+"ok": [
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"begavi"
+]
+},
+"kemik|19:66-66": {
+"ok": [
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"habbab|19:77-80": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"iskence|29:2-3": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"iskence|16:110-110": {
+"ok": [
+"mevsua",
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"begavi"
+]
+},
+"iskence|85:10-10": {
+"ok": [],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"eziyetgoc|28:57-57": {
+"ok": [
+"mevsua",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+]
+},
+"omersabir|45:14-14": {
+"ok": [
+"mevsua",
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"begavi"
+]
+},
+"omersabir|17:53-53": {
+"ok": [
+"mevsua",
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"begavi"
+]
+},
+"ammar|16:106-106": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"bilal|92:5-7": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"bilal|92:17-21": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"sadanne|29:8-8": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"sadanne|31:14-15": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ebubekiranne|46:15-15": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"osmanb|16:90-90": {
+"ok": [],
+"gor": [
+"mevsua",
+"kesir",
+"durr"
+]
+},
+"ummi|80:1-10": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"yoksul|6:52-53": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"yoksul|18:28-28": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ahnes|6:33-33": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"gizlidinle|17:47-47": {
+"ok": [
+"cevzi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+]
+},
+"gizlidinle|6:25-25": {
+"ok": [
+"mevsua",
+"begavi"
+],
+"gor": [
+"mevsua",
+"begavi"
+]
+},
+"utbe|41:1-5": {
+"ok": [
+"mevsua",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr"
+]
+},
+"kafirun|109:1-6": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kafirun|39:64-64": {
+"ok": [
+"mevsua",
+"kesir",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"mucize|17:90-93": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"mucize|25:7-8": {
+"ok": [
+"mevsua"
+],
+"gor": [
+"mevsua",
+"durr"
+]
+},
+"mucize|6:7-8": {
+"ok": [
+"mevsua",
+"begavi"
+],
+"gor": [
+"mevsua",
+"begavi"
+]
+},
+"melekelci|10:2-2": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"melekelci|16:43-43": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"melekelci|17:94-94": {
+"ok": [
+"mevsua",
+"kesir",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"begavi"
+]
+},
+"baskakuran|10:15-15": {
+"ok": [
+"mevsua",
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"velidelci|43:31-32": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"velidelci|28:68-68": {
+"ok": [
+"cevzi",
+"begavi"
+],
+"gor": [
+"cevzi",
+"begavi"
+]
+},
+"itiraf|6:19-19": {
+"ok": [
+"mevsua",
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"begavi"
+]
+},
+"safa|17:59-59": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+]
+},
+"safa|6:109-109": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"dag|13:31-31": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ay|54:1-2": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"nadr|31:6-6": {
+"ok": [
+"mevsua",
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"begavi"
+]
+},
+"nadr|25:5-5": {
+"ok": [
+"mevsua"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"nadr|83:13-13": {
+"ok": [
+"mevsua"
+],
+"gor": [
+"mevsua"
+]
+},
+"kole|16:103-103": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"vahsiumut|39:53-53": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"vahsiumut|25:68-70": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"zakkum|17:60-60": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"zakkum|44:43-46": {
+"ok": [
+"mevsua",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"zakkum|37:62-65": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ondokuz|74:30-31": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"zibara|21:98-101": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"zibara|43:57-59": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi"
+]
+},
+"sova|6:108-108": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ihlas|112:1-4": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kader|54:47-49": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"saat|7:187-187": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"saat|79:42-44": {
+"ok": [
+"mevsua"
+],
+"gor": [
+"mevsua",
+"cevzi"
+]
+},
+"rahman|17:110-110": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"rahman|25:60-60": {
+"ok": [
+"mevsua",
+"kesir",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"sesli|17:110-110": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"sesli|41:26-26": {
+"ok": [
+"mevsua",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"tartisma|6:121-121": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"nurun|16:38-38": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr"
+]
+},
+"nesih|16:101-101": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"begavi"
+]
+},
+"velidnecm|53:33-35": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"rum|30:1-6": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hamzaebucehil|28:61-61": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kitlik|44:10-16": {
+"ok": [
+"mevsua",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kitlik|23:76-76": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kissaistegi|12:3-3": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"kissaistegi|39:23-23": {
+"ok": [
+"mevsua",
+"durr"
+],
+"gor": [
+"mevsua",
+"durr"
+]
+},
+"darlik|20:131-131": {
+"ok": [
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"darlik|3:196-196": {
+"ok": [
+"begavi"
+],
+"gor": [
+"begavi"
+]
+},
+"yesrib|18:1-1": {
+"ok": [
+"mevsua",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+]
+},
+"yesrib|18:9-26": {
+"ok": [
+"mevsua"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr"
+]
+},
+"yesrib|18:83-83": {
+"ok": [
+"mevsua",
+"kesir",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr"
+]
+},
+"yesrib|17:85-85": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"insallah|18:23-24": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"insallah|19:64-64": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"tavaf|7:31-32": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"tavaf|7:26-28": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"yol|16:24-25": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr"
+]
+},
+"yol|15:90-91": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"nazar|68:51-52": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"garanik|53:19-23": {
+"ok": [
+"mevsua"
+],
+"gor": [
+"mevsua",
+"kesir"
+]
+},
+"garanik|53:62-62": {
+"ok": [
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"garanik|22:52-52": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"habes1|16:41-41": {
+"ok": [
+"mevsua",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"habes1|39:10-10": {
+"ok": [
+"begavi"
+],
+"gor": [
+"begavi"
+]
+},
+"hamza|6:122-122": {
+"ok": [
+"mevsua",
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"begavi"
+]
+},
+"hamza|39:22-22": {
+"ok": [
+"mevsua",
+"cevzi"
+],
+"gor": [
+"mevsua",
+"cevzi"
+]
+},
+"omer|8:64-64": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"omer|20:1-8": {
+"ok": [
+"mevsua",
+"kesir",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"begavi"
+]
+},
+"habesheyet|28:52-55": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"habes2|5:82-85": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"habes2|3:199-199": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"habeselci|3:68-68": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"sikayet|38:1-8": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ebutalibolum|28:56-56": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ebutalibolum|9:113-113": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ebutalibolum|6:26-26": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"nahle|46:29-32": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"nahle|72:1-2": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"isra|17:1-1": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"isra|53:1-18": {
+"ok": [
+"mevsua",
+"kesir",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"isra|17:60-60": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"buas|3:103-103": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"akabe1|60:12-12": {
+"ok": [],
+"gor": [
+"mevsua",
+"kesir",
+"begavi"
+]
+},
+"akabe2|9:111-111": {
+"ok": [
+"kesir"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"akabe2|5:7-7": {
+"ok": [],
+"gor": [
+"mevsua",
+"cevzi"
+]
+},
+"medinegoc|16:41-41": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"medinegoc|29:56-56": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"medinegoc|4:97-99": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"damre|4:100-100": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"suheyb|2:207-207": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ayyas|39:53-53": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ayyas|29:10-10": {
+"ok": [
+"mevsua",
+"cevzi"
+],
+"gor": [
+"mevsua",
+"cevzi"
+]
+},
+"plan|8:30-30": {
+"ok": [
+"mevsua",
+"kesir",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"plan|36:9-9": {
+"ok": [],
+"gor": [
+"mevsua",
+"durr"
+]
+},
+"plan|17:76-76": {
+"ok": [
+"mevsua"
+],
+"gor": [
+"mevsua"
+]
+},
+"cikis|47:13-13": {
+"ok": [
+"mevsua",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"cikis|17:80-80": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"cikis|28:85-85": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"magara|9:40-40": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kuba|9:108-108": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"selam|46:10-10": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"selam|3:113-114": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"selam|3:199-199": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"selman|2:62-62": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kardeslik|8:72-72": {
+"ok": [
+"mevsua",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kardeslik|8:75-75": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+]
+},
+"kardeslik|33:6-6": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"kardeslik|59:9-9": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kardeslik|4:33-33": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"suffe|2:273-273": {
+"ok": [
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"suffe|42:27-27": {
+"ok": [
+"mevsua",
+"durr"
+],
+"gor": [
+"mevsua",
+"durr"
+]
+},
+"ezan|5:58-58": {
+"ok": [
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ezan|62:9-9": {
+"ok": [
+"mevsua",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"tarti|83:1-3": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"yahudi|2:40-44": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"yahudi|2:89-91": {
+"ok": [
+"mevsua",
+"kesir",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"yahudi|2:97-98": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"yahudi|2:80-80": {
+"ok": [
+"mevsua",
+"kesir",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"yahudi|2:135-135": {
+"ok": [
+"kesir",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"begavi"
+]
+},
+"yahudi|3:23-23": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"yahudi|3:183-183": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"yahudi|4:153-153": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"gizletme|2:159-159": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"gizletme|2:174-174": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"gizletme|3:187-187": {
+"ok": [
+"mevsua",
+"durr"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr"
+]
+},
+"recm|3:72-72": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"tevrathaber|2:102-102": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"yemin|3:77-77": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"muslumandonme|2:109-109": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"muslumandonme|3:69-69": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"muslumandonme|3:111-111": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hukumfitne|5:49-49": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"cimrilik|4:37-37": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"munafik|2:8-20": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"munafik|2:14-14": {
+"ok": [
+"mevsua",
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"munafik|4:60-61": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"munafik|63:1-4": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"nebtel|9:61-61": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"nebtel|58:14-14": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"bisr|24:48-50": {
+"ok": [
+"kesir",
+"cevzi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"dostluk|3:118-118": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"dostluk|3:28-28": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"fitne|3:100-103": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"finhas|3:181-181": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"izin|22:39-40": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"nahlebatn|2:217-218": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kible|2:142-150": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kible|2:115-115": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kible|2:177-177": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"kible|3:96-96": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"oruc|2:183-185": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"oruc|2:187-187": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"safamerve|2:158-158": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"bedir|3:123-127": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"bedir|8:5-19": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"bedir|8:41-48": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"bedir|22:19-19": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"bedir|54:45-45": {
+"ok": [
+"mevsua",
+"kesir",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"bedir|4:97-97": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"bedirmucadele|22:19-19": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ganimet|8:1-1": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ganimet|8:41-41": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ganimet|3:161-161": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"esir|8:67-71": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"esir|9:19-19": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kaynuka|3:12-13": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"kaynuka|5:51-52": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kab|3:186-186": {
+"ok": [
+"mevsua",
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"onder|4:51-54": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"gatafan|5:11-11": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+]
+},
+"uhudayril|3:166-167": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"uhudayril|3:122-122": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"uhud|3:121-122": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"uhud|3:139-143": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"uhud|3:152-155": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"uhud|3:165-168": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"uhud|4:88-88": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"okculat|3:128-128": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"olduhaberi|3:144-144": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hamzaolum|16:126-128": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"enes|33:23-23": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"sehitler|3:169-171": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"sehitler|2:154-154": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hamraulesed|3:172-174": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hamraulesed|4:104-104": {
+"ok": [
+"mevsua"
+],
+"gor": [
+"mevsua",
+"begavi"
+]
+},
+"hamraulesed|3:151-151": {
+"ok": [
+"mevsua",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"miras|4:11-11": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"miras|4:7-7": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"miras|4:3-3": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"yetimmal|4:2-2": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"yetimmal|4:10-10": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"yetimmal|4:127-127": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"yetimmal|4:6-6": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"yetimmal|2:220-220": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"reci|2:204-207": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"maune|3:128-128": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"maune|3:169-169": {
+"ok": [
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"nadirplan|5:11-11": {
+"ok": [
+"mevsua",
+"kesir",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"nadir|59:2-7": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"nadir|59:11-12": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"nadir|2:256-256": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"hurma|59:5-5": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"duldahhak|2:232-232": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"bedir2|3:173-174": {
+"ok": [
+"mevsua",
+"kesir",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"bedir2|4:84-84": {
+"ok": [
+"cevzi",
+"begavi"
+],
+"gor": [
+"cevzi",
+"begavi"
+]
+},
+"icki|2:219-219": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"icki|4:43-43": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"icki|5:90-91": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"icki|5:93-93": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"tume|4:105-113": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"rika|4:101-102": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"gavres|5:11-11": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+]
+},
+"mureysi|49:6-6": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ubeysoz|63:5-8": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ifk|24:11-20": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ifk|24:22-22": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"teyemmum|5:6-6": {
+"ok": [
+"mevsua",
+"kesir",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"teyemmum|4:43-43": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"zeyneb|33:37-40": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"zeyneb|33:4-5": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"zeyneb|33:69-69": {
+"ok": [],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi"
+]
+},
+"zeyneb|33:36-36": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hicab|33:53-53": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hicab|33:59-59": {
+"ok": [
+"mevsua",
+"kesir",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"izinev|24:27-27": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"izinev|24:58-58": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ortu|33:59-59": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ortu|33:58-58": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hendek|33:9-25": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hendek|2:214-214": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hendek|24:62-62": {
+"ok": [
+"mevsua",
+"durr"
+],
+"gor": [
+"mevsua",
+"durr"
+]
+},
+"cabir|3:26-26": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kurayza|33:26-27": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kurayza|8:27-27": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kurayza|8:56-58": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ebululabe|8:27-27": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ebululabe|9:102-102": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"zihar|58:1-4": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"zihar|33:4-4": {
+"ok": [
+"cevzi"
+],
+"gor": [
+"mevsua",
+"cevzi"
+]
+},
+"secme|33:28-29": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"siraesler|33:51-51": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"siraesler|4:128-128": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"evhalki|33:33-33": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"gizli|58:8-8": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ureyne|5:33-33": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hudeybiye|48:1-3": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hudeybiye|48:24-27": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hudeybiye|2:196-196": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"hudeybiye|13:30-30": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kabucre|2:196-196": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"elciler|48:24-24": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ridvan|48:10-10": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ridvan|48:18-19": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hicretkadin|60:10-11": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"mektup|3:64-64": {
+"ok": [
+"mevsua",
+"kesir",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"ummuhabibe|60:7-7": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+]
+},
+"hayber|48:15-15": {
+"ok": [
+"mevsua"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hayber|48:18-21": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"fedek|59:6-6": {
+"ok": [
+"durr"
+],
+"gor": [
+"mevsua",
+"durr",
+"begavi"
+]
+},
+"bedevi|4:94-94": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"umre|48:27-27": {
+"ok": [
+"kesir",
+"cevzi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"umre|2:194-194": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"meymune|33:50-50": {
+"ok": [
+"mevsua",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"habat|5:96-96": {
+"ok": [],
+"gor": [
+"kesir"
+]
+},
+"bozma|9:12-14": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hatib|60:1-3": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hatib|60:4-6": {
+"ok": [
+"durr"
+],
+"gor": [
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"fetih|110:1-3": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"fetih|57:10-10": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"fetih|17:81-81": {
+"ok": [
+"cevzi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"putlar|17:81-81": {
+"ok": [],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"putlar|34:49-49": {
+"ok": [],
+"gor": [
+"kesir",
+"cevzi",
+"begavi"
+]
+},
+"oldurulecek|6:93-93": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"anahtar|4:58-58": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ezanfetih|49:13-13": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kadinbiat|60:12-12": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"huneyn|9:25-27": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"huneyn|4:24-24": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"cirane|9:58-60": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ila|66:1-5": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"adih|9:31-31": {
+"ok": [],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"heyet|49:14-17": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"heyet|110:2-2": {
+"ok": [
+"kesir"
+],
+"gor": [
+"kesir"
+]
+},
+"amirerbed|13:13-13": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"temim|49:1-5": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"velidukbe|49:6-6": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kavga|49:9-9": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"tebuk|9:38-42": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"tebuk|9:81-81": {
+"ok": [
+"mevsua",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"tebuk|9:117-117": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"necasi|3:199-199": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"aglayanlar|9:92-92": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ced|9:49-49": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ced|9:90-90": {
+"ok": [],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"sadaka|9:79-79": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"yolalay|9:65-66": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"yolalay|9:74-74": {
+"ok": [
+"mevsua",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hicr|15:80-84": {
+"ok": [
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"dirar|9:107-110": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ucler|9:118-118": {
+"ok": [
+"mevsua",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+]
+},
+"ucler|9:106-106": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ucler|9:102-102": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"salebe|9:75-77": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ubeyolum|9:84-84": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"ubeyolum|9:80-80": {
+"ok": [
+"mevsua",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"hac9|9:1-5": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hac9|9:28-28": {
+"ok": [
+"mevsua",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"sakif|17:73-73": {
+"ok": [
+"mevsua",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"necran|3:59-64": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"necran|3:1-4": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"necran|2:113-113": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"museylime|6:93-93": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"esved|6:93-93": {
+"ok": [
+"mevsua",
+"cevzi",
+"begavi"
+],
+"gor": [
+"mevsua",
+"cevzi",
+"begavi"
+]
+},
+"veda|5:3-3": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"veda|2:199-199": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hutbe|5:3-3": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"gadir|5:67-67": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"sonayet|2:281-281": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"sonayet|4:176-176": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"sonayet|2:278-278": {
+"ok": [
+"kesir",
+"begavi"
+],
+"gor": [
+"kesir",
+"begavi"
+]
+},
+"sonayet|9:128-128": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"vefat|3:144-144": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"vefat|39:30-30": {
+"ok": [
+"cevzi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"begavi"
+]
+},
+"dava|5:41-45": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"istigfar|9:113-114": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"makam|2:125-125": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"sevgili|61:1-4": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"minber|5:101-101": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"lakap|49:11-11": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"zubeyr|4:65-65": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"sevban|4:69-69": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"buyruk|4:59-59": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+]
+},
+"rahip|5:87-87": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"agirayet|2:284-286": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"savasistek|4:77-77": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"koradam|4:95-95": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"dehnamaz|11:114-114": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"evkapi|2:189-189": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"acoruc|2:189-189": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"avkopek|5:4-4": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"temimdari|5:106-108": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hutam|5:2-2": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"esmaanne|60:8-8": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"cocukgoc|64:14-14": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"selime|36:12-12": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"yahudikabza|39:67-67": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"bedevisart|22:11-11": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"irtidat|3:86-89": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"gaybbes|31:34-34": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"unlem|33:56-56": {
+"ok": [
+"mevsua",
+"kesir",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"onaylama|5:55-55": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kervan|62:11-11": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hanimlar|33:35-35": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hanimlar|3:195-195": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hanimlar|4:32-32": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"lian|24:6-9": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"mersed|24:3-3": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"ubeycariye|24:33-33": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hayiz|2:222-222": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"hayiz|2:223-223": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"bosama|2:229-229": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+]
+},
+"ibnomer|65:1-1": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"avfmalik|65:2-3": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"sadrebi|4:34-34": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"zorlamiras|4:19-19": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"zorlamiras|4:22-22": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"misafir|59:9-9": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"infak|3:92-92": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"dahdah|2:245-245": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr"
+]
+},
+"kotuhurma|2:267-267": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"insandan|76:8-9": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"necva|58:12-13": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"meclis|58:11-11": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"selamlama|2:104-104": {
+"ok": [
+"mevsua",
+"kesir",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"selamlama|4:46-46": {
+"ok": [
+"durr"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kitaplilar|4:123-125": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"kitaplilar|22:19-19": {
+"ok": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"buyu|113:1-5": {
+"ok": [
+"mevsua",
+"cevzi",
+"durr",
+"begavi"
+],
+"gor": [
+"mevsua",
+"kesir",
+"cevzi",
+"durr",
+"begavi"
+]
+},
+"buyu|114:1-6": {
+"ok": [],
+"gor": []
+}
+}

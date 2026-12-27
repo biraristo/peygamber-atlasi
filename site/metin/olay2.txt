@@ -1,0 +1,127 @@
+#medine1
+kuba|Eylül 622|Kubâ|Kubâ'ya varış ve ilk mescit|Kubâ'da birkaç gün kaldı ve mescit yaptırdı.|9:108 R|قباء
+medine|Eylül 622|Medine|Medine'ye giriş ve ilk cuma|Yolda ilk cuma namazını kıldırdı, Ebû Eyyûb'un evine konuk oldu.||
+mescit|622-623|Medine|Mescidin yapılması|Mescidi kendisi de taş taşıyarak yaptı. Yanına eşleri için odalar eklendi.||
+selam|622-623|Medine|Abdullah b. Selâm'ın Müslüman olması|Medineli Yahudi bilgini Abdullah b. Selâm ona inandı, kavmi ise onu yalanladı.|46:10 R;3:113-114 R;3:199 R|عبد الله بن سلام
+kardeslik|622-623|Medine|Muhacir ile ensarın kardeşliği|Göç edenlerle Medinelileri ikişer ikişer kardeş yaptı. Önce birbirlerine mirasçı da oldular.|8:72 R;8:75 R;33:6 R;59:9 R;4:33 R|آخى|المؤاخاة|الأنصار
+sozlesme|622-624|Medine|Medine sözleşmesi|Müslümanlar, Yahudiler ve öbür Medineliler için ortak kuralları yazdırdı.||
+humma|622-623|Medine|Medine humması|Göç edenler hastalandı ve Mekke'yi özledi. Medine'yi sevdirmesi için dua etti.||
+ezan|622-624|Medine|Ezanın başlaması|Namaza çağrı için ezan kararlaştırıldı. Bilâl okudu, kimileri bununla alay etti.|5:58 R;62:9 T|نادى|النداء|الأذان|المؤذن|مؤذن
+aise|623|Medine|Hz. Âişe ile evliliği|Âişe ile evliliği Medine'de gerçekleşti. Yaşı için kaynaklar ayrılır.||
+tarti|622-623|Medine|Ölçü ve tartıda hile|Medine'ye geldiğinde ölçüde hile yaygındı. Uyarı gelince düzeldi.|83:1-3 R|المدينة|كيلا
+yahudi|622-627|Medine|Medine Yahudileriyle tartışma|Tevrat'ı bilen komşularıyla kitap, peygamberlik ve İbrâhim üzerine yüz yüze tartıştı.|2:40-44 A;2:89-91 A;2:97-98 R;2:80 R;2:135 R;3:23 R;3:183 R;4:153 R|اليهود|يهود
+munafik|622-631|Medine|İkiyüzlülerin ortaya çıkması|Abdullah b. Übey ve çevresi inanmış göründü, ama gizlice karşı durdu.|2:8-20 A;2:14 R;4:60-61 R;63:1-4 A|المنافق
+fitne|622-624|Medine|Evs ile Hazrec'i birbirine düşürme|Yaşlı bir Yahudi eski savaşları hatırlattı, iki kabile silaha davrandı. Peygamber yetişip onları yatıştırdı.|3:100-103 R|الأوس|شاس
+finhas|622-625|Medine|“Allah yoksul, biz zenginiz” sözü|Finhâs bu sözü söyledi, Ebû Bekir ona vurdu.|3:181 R|فنحاص
+izin|623|Medine|Savaşa izin verilmesi|Yurtlarından çıkarılan Müslümanlara karşı koyma izni geldi.|22:39-40 A|أذن|أول آية
+seriyye|Mart-Mayıs 623|Medine çevresi|İlk seriyyeler|Hamza, Ubeyde b. Hâris ve Sa'd, Kureyş kervanlarına karşı küçük birliklerle gönderildi. Tarihler Vâkıdî'nindir.||
+ebva|Ağustos 623|Ebvâ|Ebvâ seferi|Kendisinin katıldığı ilk sefer. Çatışma olmadı, Benî Damre ile anlaşma yapıldı.||
+buvat|Eylül-Aralık 623|Medine çevresi|Buvât, Safevân ve Uşeyre seferleri|Kervanları izlemek için üç sefere daha çıktı. Çatışma olmadı.||
+nahlebatn|Ocak 624|Nahle|Abdullah b. Cahş seriyyesi|Birlik, haram ay olan recepte bir Mekkeliyi öldürdü. Mekkeliler bunu dillerine doladı.|2:217-218 R|جحش|الحضرمي
+kible|Ocak-Şubat 624|Medine|Kıblenin Kâbe'ye dönmesi|On altı on yedi ay Kudüs'e dönüldü, sonra Kâbe'ye dönüldü. İtiraz edenler oldu.|2:142-150 A;2:115 R;2:177 R;3:96 R|القبلة|قبلة|بيت المقدس
+oruc|Şubat 624|Medine|Ramazan orucunun farz kılınması|Ramazan orucu farz oldu.|2:183-185 A;2:187 R|رمضان|الصيام|الصوم
+safamerve|622-632|Mekke|Safâ ile Merve arasında yürüme|Müslümanlar, eskiden putlar bulunduğu için orada yürümekten çekindi.|2:158 R|أساف|إساف|مناة|الجاهلية
+bedir|13 Mart 624|Bedir|Bedir savaşı|Üç yüz kadar Müslüman, sayısı üç katı bulan Kureyş ordusunu yendi.|3:123-127 A;8:5-19 A;8:41-48 A;22:19 R;54:45 R;4:97 R|بدر
+bedirmucadele|13 Mart 624|Bedir|Savaş öncesi teke tek dövüş|Hamza, Ali ve Ubeyde, Kureyş'ten Utbe, Şeybe ve Velîd'le dövüştü.|22:19 R|حمزة|عتبة
+ganimet|Mart 624|Bedir|Bedir ganimetinin paylaşılması|Ganimet üzerine anlaşmazlık çıktı. Beşte birinin nasıl dağıtılacağı bildirildi.|8:1 A;8:41 A;3:161 R|بدر|القطيفة|قطيفة
+esir|Mart 624|Medine|Bedir esirleri|Esirler fidye karşılığı bırakıldı. Bunun üzerine uyarı geldi. Amcası Abbas da esirdi.|8:67-71 A;9:19 R|الأسارى|الأسرى|أسارى|العباس|الفداء
+rukiye|Mart 624|Medine|Kızı Rukıyye'nin ölümü|Bedir günlerinde Osman'ın eşi olan kızı Rukıyye öldü.||
+umeyr|624|Medine|Umeyr b. Vehb'in suikast girişimi|Onu öldürmek için Medine'ye geldi, niyeti yüzüne söylenince Müslüman oldu.||
+kaynuka|Nisan 624|Medine|Kaynukāoğullarının çıkarılması|Onları çarşılarında uyardı. Meydan okudular, sonra kuşatılıp Medine'den çıkarıldılar.|3:12-13 R;5:51-52 R|قينقاع|عبادة بن الصامت
+fatima|624|Medine|Fâtıma ile Ali'nin evlenmesi|Kızı Fâtıma'yı Ali ile evlendirdi.||
+sevik|Mayıs-Haziran 624|Medine çevresi|Sevîk seferi|Ebû Süfyân Medine kıyısına baskın yapıp kaçtı. Peygamber peşinden gitti.||
+kab|Eylül 624|Medine|Kâ'b b. Eşref'in öldürülmesi|Şiirleriyle onu yeren ve Kureyş'i savaşa çağıran Kâ'b öldürüldü.|3:186 R|كعب بن الأشرف
+gatafan|Eylül 624|Necid|Gatafân seferi|Baskına hazırlanan kabileler üzerine gitti. Uyurken üzerine kılıçla gelen bir bedevîyi bağışladığı anlatılır.|5:11 R|غورث|دعثور|الأعرابي|أعرابي
+hafsa|625|Medine|Hafsa ile evliliği|Ömer'in dul kalan kızı Hafsa ile evlendi.||
+uhud|23 Mart 625|Uhud|Uhud savaşı|Okçular yerlerini bırakınca Müslümanlar arkadan vuruldu. Yetmiş kadar kişi öldü.|3:121-122 A;3:139-143 A;3:152-155 A;3:165-168 A;4:88 R|أحد
+okculat|23 Mart 625|Uhud|Peygamber'in yaralanması|Dişi kırıldı, yüzü kanadı. “Bir kavim peygamberine bunu yaparsa nasıl kurtulur?” dedi.|3:128 R|رباعيته|شج
+olduhaberi|23 Mart 625|Uhud|“Muhammed öldürüldü” haberi|Haber yayılınca kimi Müslüman dağıldı, kimi savaşı sürdürdü.|3:144 R|قتل محمد|محمدا? قد قتل|قد قتل
+hamzaolum|23 Mart 625|Uhud|Hamza'nın öldürülmesi|Amcası Hamza öldürüldü ve cesedi parçalandı. Peygamber misilleme yemini etti, sonra vazgeçti.|16:126-128 R|حمزة|مثل
+enes|23 Mart 625|Uhud|Enes b. Nadr'ın sözünü tutması|Bedir'i kaçıran Enes “Bir daha olursa görürsünüz” demişti. Uhud'da seksenden çok yarayla öldü.|33:23 R|أنس بن النضر|النضر
+sehitler|625|Uhud|Uhud şehitleri|Şehitlerin geride kalanları üzüldü. Onların diri olduğu bildirildi.|3:169-171 R;2:154 T|أحد|بدر
+hamraulesed|24 Mart 625|Hamrâülesed|Hamrâülesed takibi|Yaralılarla birlikte ertesi gün Mekke ordusunun peşinden gitti.|3:172-174 R;4:104 R;3:151 R|حمراء الأسد|أبا سفيان|أبو سفيان
+miras|625|Medine|Uhud'dan sonra miras kuralları|Uhud'da ölen Sa'd'ın kardeşi bütün malı aldı. Eşi, kızları için Peygamber'e başvurdu.|4:11 R;4:7 R;4:3 R|سعد بن الربيع|كجة|كحة|أوس|يتيمة|اليتيمة
+reci|Temmuz 625|Recî'|Recî' olayı|Öğretmen diye çağrılan on kadar Müslüman tuzağa düşürüldü. Hubeyb Mekke'de asıldı.|2:204-207 R|الرجيع|خبيب
+maune|Temmuz 625|Bi'rimaûne|Bi'rimaûne olayı|Kur'an öğretmeye giden yetmiş kadar kişi öldürüldü. Bir ay boyunca öldürenlere beddua etti.|3:128 R;3:169 R|معونة|رعل|عصية
+nadirplan|625|Medine|Nadîroğullarının öldürme girişimi|Bir duvarın dibinde otururken üstüne taş atmayı planladılar. Haber alıp kalktı.|5:11 R|النضير
+nadir|Ağustos 625|Medine|Nadîroğullarının sürülmesi|Kuşatılıp Medine'den çıkarıldılar. Hurmalıklarının bir kısmı kesildi.|59:2-7 A;59:11-12 A;2:256 R|النضير
+bedir2|Nisan 626|Bedir|Sözleşilen Bedir|Ebû Süfyân'la bir yıl önce sözleşilen yere gitti. Mekke ordusu gelmedi.|3:173-174 R;4:84 R|الموعد|موعد|الصغرى|أبا سفيان|أبو سفيان
+icki|625-630|Medine|İçkinin yasaklanması|Yasak adım adım geldi. Son ayet gelince içkiler sokağa döküldü.|2:219 A;4:43 R;5:90-91 A;5:93 R|الخمر
+zeynebhuzeyme|625-626|Medine|Zeyneb bint Huzeyme ve Ümmü Seleme|Uhud'dan ve sonraki yaralanmalardan dul kalan iki kadınla evlendi.||
+tume|625-627|Medine|Tu'me'nin hırsızlığı|Bir Müslüman zırh çaldı ve suçu bir Yahudiye attı. Peygamber onu savunacakken uyarıldı.|4:105-113 R|طعمة|أبيرق
+rika|625 ya da 626|Necid|Zâtürrikā' seferi ve korku namazı|Düşman karşısında namaz nöbetleşe kılındı. Tarihi için kaynaklar ayrılır.|4:101-102 A|الخوف|عسفان|ذات الرقاع|الرقاع
+dume|Ağustos 626|Dûmetülcendel|Dûmetülcendel seferi|Suriye yolundaki toplanmayı dağıtmak için kuzeye gitti. Çatışma olmadı.||
+mureysi|627|Müreysî'|Mustalikoğulları seferi|Baskınla yenildiler. Peygamber esirlerden Cüveyriye ile evlendi, esirlerin çoğu bırakıldı.|49:6 R|المصطلق
+ubeysoz|627|Müreysî'|“Üstün olan aşağı olanı çıkaracak” sözü|Su başındaki kavgada Abdullah b. Übey bu sözü söyledi. Zeyd b. Erkam haber verdi, sonra ayet onu doğruladı.|63:5-8 A|زيد بن أرقم|المريسيع|المصطلق|أبي
+ifk|627|Medine|İfk olayı|Eşi Âişe seferden dönerken geride kaldı ve ona iftira edildi. Bir ay sonra temize çıktı.|24:11-20 A;24:22 R|الإفك|عائشة|مسطح
+teyemmum|626-627|Yol|Teyemmümün gelmesi|Âişe'nin gerdanlığı kayboldu, susuz bir yerde sabahlandı. Toprakla temizlenme izni geldi.|5:6 R;4:43 R|عقد|قلادة|التيمم|عائشة
+zeyneb|625-627|Medine|Zeyneb bint Cahş ile evliliği|Evlatlığı Zeyd'in boşadığı Zeyneb'le evlendi. Evlatlığın gerçek oğul olmadığı bildirildi.|33:37-40 A;33:4-5 R;33:69 T;33:36 R|زينب|زيد
+hicab|625-627|Medine|Düğün yemeği ve perde ayeti|Zeyneb'in düğününde konuklar uzun süre kalkmadı. Eşleriyle perde arkasından konuşulması bildirildi.|33:53 A;33:59 R|زينب|الحجاب|وليمة|عمر
+hendek|Mart-Nisan 627|Medine|Hendek kuşatması|Kureyş ve ortakları on bin kişiyle geldi. Müslümanlar hendek kazdı, soğuk ve rüzgâr kuşatmayı bitirdi.|33:9-25 A;2:214 R;24:62 R|الخندق|الأحزاب
+kurayza|Nisan-Mayıs 627|Medine|Kurayzaoğulları|Kuşatmada düşmanla anlaştıkları için kuşatıldılar. Sa'd b. Muâz'ın hükmüyle savaşçıları öldürüldü.|33:26-27 A;8:27 R;8:56-58 R|قريظة
+zihar|626-629|Medine|Havle'nin kocasını şikâyeti|Kocası onu “annem gibisin” diyerek kendine haram etti. Havle Peygamber'le tartıştı.|58:1-4 A;33:4 T|خولة|خويلة|أوس بن الصامت
+secme|627-631|Medine|Eşlerin iki seçenek arasında bırakılması|Eşleri daha çok geçim isteyince, dünya ile Peygamber arasında seçim yapmaları istendi.|33:28-29 A|يخير|خير|التخيير
+gizli|622-630|Medine|Gizli fısıltılar|Bazı Yahudiler ve ikiyüzlüler aralarında fısıldaşıyor, ona selam yerine “ölüm sana” diyordu.|58:8 R|السام
+#medine2
+lihyan|Temmuz 627|Usfân|Lihyân ve Gābe seferleri|Recî' için Lihyân üzerine gitti. Ardından develerini kaçıranların peşine düştü.||
+ureyne|628|Medine|Ureyneliler olayı|Müslüman görünen birkaç kişi çobanı öldürüp develeri kaçırdı ve cezalandırıldı.|5:33 R|عرينة|عكل
+hudeybiye|Mart 628|Hudeybiye|Hudeybiye anlaşması|Umre için yola çıktı, Kureyş izin vermedi. On yıllık barış yapıldı, çoğu Müslüman üzüldü.|48:1-3 A;48:24-27 A;2:196 R;13:30 R|الحديبية
+ridvan|Mart 628|Hudeybiye|Ağaç altındaki söz|Osman'ın öldürüldüğü haberi gelince bin dört yüz kadar kişi ölümüne söz verdi.|48:10 A;48:18-19 A|الشجرة|بيعة الرضوان|الحديبية
+hicretkadin|628|Medine|Göç eden kadınlar|Barıştan sonra Mekke'den kaçıp gelen inanmış kadınlar geri verilmedi.|60:10-11 A|الحديبية|أم كلثوم|سبيعة
+mektup|628-629|Medine|Hükümdarlara mektuplar|Bizans, İran, Mısır ve Habeşistan hükümdarlarını İslam'a çağırdı.|3:64 T|هرقل
+hayber|628|Hayber|Hayber seferi|Kaleleri aldı, toprağı işletmeleri için halkına bıraktı.|48:15 R;48:18-21 R|خيبر
+zehir|628|Hayber|Zehirli et|Bir kadın ona zehirli koyun eti sundu. İlk lokmada anladı, yanındaki sahabi öldü.||
+safiyye|628|Hayber|Safiyye ile evliliği ve Habeşistan'dan dönenler|Safiyye ile evlendi. Ca'fer ve yanındakiler yıllar sonra Habeşistan'dan geldi.||
+bedevi|628-631|Medine|Selam veren adamın öldürülmesi|Bir seriyyede selam veren biri malı için öldürüldü. Peygamber buna çok üzüldü.|4:94 R|أسامة|محلم|غنيمة|السلام عليكم
+umre|Mart 629|Mekke|Kaza umresi|Bir yıl önce alıkonan umreyi yaptı ve üç gün Mekke'de kaldı.|48:27 R;2:194 R|عمرة القضا|القضاء|القضية|العام المقبل|العام القابل|القابل
+mute|Eylül 629|Mûte|Mûte savaşı|Zeyd, Ca'fer ve Abdullah b. Revâha art arda öldü. Hâlid orduyu geri çekti.||
+selasil|Ekim 629|Zâtüsselâsil|Zâtüsselâsil seferi|Amr b. Âs kuzeydeki kabilelere gönderildi.||
+bozma|629-630|Mekke|Kureyş'in anlaşmayı bozması|Kureyş'in ortağı Benî Bekir, Müslümanların ortağı Huzâa'ya saldırdı.|9:12-14 R|خزاعة
+hatib|Ocak 630|Medine|Hâtıb'ın gizli mektubu|Mekke'deki yakınlarını korumak için sefer haberini Kureyş'e yazdı. Mektup yolda ele geçti.|60:1-3 R;60:4-6 R|حاطب
+fetih|11 Ocak 630|Mekke|Mekke'nin fethi|On bin kişiyle girdi ve halkın çoğunu bağışladı.|110:1-3 R;57:10 R;17:81 R|فتح مكة|الفتح|فتح
+putlar|11 Ocak 630|Kâbe|Kâbe'nin putlardan temizlenmesi|“Hak geldi, batıl yok oldu” diyerek putları devirdi.|17:81 R;34:49 R|صنما|الأصنام|نصبا
+anahtar|11 Ocak 630|Kâbe|Kâbe'nin anahtarı|Anahtarı aldı, içeri girdi ve yine Osman b. Talha'ya verdi.|4:58 R|عثمان بن طلحة|المفتاح|مفتاح
+ezanfetih|11 Ocak 630|Kâbe|Bilâl'in Kâbe'de ezan okuması|Bilâl Kâbe'nin üstünde ezan okudu, kimi Mekkeli onu rengi yüzünden küçümsedi.|49:13 R|بلال
+kadinbiat|Ocak 630|Mekke|Kadınların söz vermesi|Mekkeli kadınlar, aralarında Hind, ona söz verdi.|60:12 A|هند|بايع|يبايع
+cezime|Ocak 630|Mekke çevresi|Hâlid'in Benî Cezîme'yi öldürmesi|Hâlid onlarla haksız yere savaştı. Peygamber bundan uzak olduğunu söyledi ve diyet ödedi.||
+huneyn|Şubat 630|Huneyn|Huneyn savaşı|Sayılarına güvenen Müslümanlar önce bozuldu, sonra toparlanıp Hevâzin'i yendi.|9:25-27 A;4:24 R|حنين|أوطاس
+taifkus|Şubat 630|Tâif|Tâif kuşatması|Kent haftalarca kuşatıldı, alınamadı.||
+cirane|Mart 630|Ci'râne|Huneyn ganimetinin dağıtılması|Yeni Müslüman olan önderlere bol pay verdi. Medineliler gücendi, konuşup gönüllerini aldı. Bir adam “Adil ol” dedi.|9:58-60 R|الخويصرة|حنين|المؤلفة
+ibrahim|Mart-Nisan 630|Medine|Oğlu İbrâhim'in doğumu|Mâriye'den oğlu İbrâhim doğdu.||
+ila|627-632|Medine|Eşlerinden bir ay ayrı durması|İki eşi bir sır yüzünden ona karşı birlik oldu. Bir ay eşlerinden uzak durdu.|66:1-5 A|حفصة|عائشة|مارية|العسل|عسلا
+heyet|630-632|Medine|Heyetler yılı|Arabistan'ın her yanından kabile temsilcileri geldi.|49:14-17 R;110:2 T|أسد|الوفود|وفد
+temim|630|Medine|Temîm heyetinin seslenmesi|Temîmliler odaların dışından “Muhammed, çık!” diye bağırdı. Ebû Bekir ile Ömer de yanında seslerini yükseltti.|49:1-5 R|تميم|الأقرع|ثابت بن قيس
+velidukbe|630 dolayları|Medine|Velîd b. Ukbe'nin yanlış haberi|Zekât toplamaya gitti, korkup döndü ve “Beni öldüreceklerdi” dedi.|49:6 R|الوليد
+kavga|622-632|Medine|İki kesimin kavgası|Abdullah b. Übey'in sözü üzerine iki Medineli grup birbirine girdi.|49:9 R|الأوس|الأنصار|حمار
+tebuk|Ekim-Aralık 630|Tebük|Tebük seferi|Sıcakta ve kıtlıkta Bizans'a karşı yola çıktı. Çatışma olmadı.|9:38-42 A;9:81 A;9:117 A|تبوك
+aglayanlar|Ekim 630|Medine|Binek bulamayıp ağlayanlar|Yoksul yedi kişi binek istedi, bulunamayınca ağlayarak döndü.|9:92 R|البكائين|البكاءون|البكاؤون|سبعة|معقل
+ced|Ekim 630|Medine|İzin isteyip geride kalanlar|Ced b. Kays “Rum kadınlarına kapılırım” diye izin istedi.|9:49 R;9:90 R|الجد بن قيس|جد بن قيس|الأعراب
+sadaka|Ekim 630|Medine|Yardım verenlerle alay|Çok verene “gösteriş”, az verene “Allah'ın buna ihtiyacı yok” dediler.|9:79 R|صاع|عبد الرحمن بن عوف
+yolalay|Ekim-Aralık 630|Tebük yolu|Yolda alay edenler|Bazıları yolda onunla ve arkadaşlarıyla alay etti. Sorulunca “Şakalaşıyorduk” dediler.|9:65-66 R;9:74 R|تبوك
+hicr|Ekim-Aralık 630|Hicr|Semûd'un yıkıntılarından geçmesi|Askerlerine oraya ağlayarak girmelerini, suyundan içmemelerini söyledi.|15:80-84 T|الحجر|تبوك
+dirar|Aralık 630|Kubâ|Zararlı mescidin yıktırılması|İkiyüzlülerin ayrılık için yaptığı mescidi yıktırdı.|9:107-110 A|الضرار|قباء|أبو عامر
+ucler|Aralık 630|Medine|Geride kalan üç kişi|Kâ'b b. Mâlik ve iki arkadaşıyla elli gün konuşulmadı. Sonra bağışlandılar.|9:118 A;9:106 R;9:102 R|كعب بن مالك|أبو لبابة|أبي لبابة|لبابة
+ubeyolum|631|Medine|Abdullah b. Übey'in ölümü|Oğlunun isteğiyle gömleğini verdi ve namazını kıldırdı. Sonra bunu yapmaması bildirildi.|9:84 R;9:80 R|أبي
+hac9|Mart 631|Mekke|Ebû Bekir'in yönettiği hac|Ali, Tevbe suresinin başını okudu. Müşriklerin haccı ve çıplak tavaf yasaklandı.|9:1-5 A;9:28 A|أبا بكر|أبو بكر|أبي بكر
+sakif|631|Medine|Sakîf heyeti|Tâifliler putlarının bir süre bırakılmasını istedi. Kabul etmedi, sonra Müslüman oldular.|17:73 R|ثقيف
+necran|Yaygın görüşe göre 631|Medine|Necran heyeti|Hristiyan heyetiyle Îsâ üzerine tartıştı. Lanetleşmeye çağırdı, onlar çekindi.|3:59-64 R;3:1-4 R;2:113 R|نجران
+museylime|631-632|Yemâme|Müseylime'nin peygamberlik iddiası|Müseylime ona mektup yazıp yeryüzünü paylaşmayı önerdi.|6:93 R|مسيلمة
+ibrahimolum|Ocak 632|Medine|Oğlu İbrâhim'in ölümü|Küçük oğlu İbrâhim öldü, ağladı. O gün güneş tutuldu, bunun ölümle ilgisi olmadığını söyledi.||
+veda|Şubat-Mart 632|Mekke, Arafat|Vedâ haccı|Son haccını yaptı, Arafat'ta herkesin can ve mal dokunulmazlığını duyurdu.|5:3 R;2:199 R|عرفة|حجة الوداع
+gadir|Mart 632|Gadîrihum|Gadîrihum konuşması|Dönüş yolunda Ali için “Ben kimin dostuysam Ali de onun dostudur” dedi. Sözün anlamı mezheplerce farklı yorumlanır.|5:67 R|غدير|علي
+sonayet|632|Medine|Son inen ayetler|Hangi ayetin en son indiği konusunda birkaç rivayet var.|2:281 R;4:176 R;2:278 R;9:128 R|آخر (آية|ما نزل|القرآن|سورة|شيء)|آخر آية
+usame|Mayıs 632|Medine|Üsâme ordusunun hazırlanması|Genç Üsâme'yi Suriye yönüne gidecek orduya komutan yaptı.||
+hastalik|Mayıs-Haziran 632|Medine|Son hastalığı|Âişe'nin odasında yattı, namazı Ebû Bekir'in kıldırmasını istedi.||
+vefat|8 Haziran 632|Medine|Vefatı|Âişe'nin yanında vefat etti. Ebû Bekir, inanmak istemeyenlere “Muhammed yalnız bir elçidir” ayetini okudu.|3:144 T;39:30 T|أب[يوا] بكر|موت
+#belirsiz
+dava|622-632|Medine|Yahudi zina davası|Yahudiler iki kişi için ondan hüküm istedi. Tevrat'taki cezayı gizlemeye çalıştılar.|5:41-45 R|الرجم|زنى|زنيا|زنا
+istigfar|610-632|Yeri bilinmiyor|Müşrik ana baba için dua|Bir Müslüman, müşrik ana babası için bağışlanma diledi ve İbrâhim'i örnek gösterdi.|9:113-114 R|يستغفر لأبويه|أبويه|أستغفر
+makam|610-632|Mekke|Makâm-ı İbrâhîm'de namaz|Ömer, İbrâhim'in makamında namaz kılınmasını istedi.|2:125 R|عمر
+sevgili|622-629|Medine|“Allah'a en sevgili iş hangisi?”|Birkaç sahabi, en sevilen işi bilselerdi onu yapacaklarını konuştu.|61:1-4 R|أحب|الأعمال
+minber|622-632|Medine|Minberde soruları cevaplaması|Soruya boğulunca minbere çıktı. Biri “Babam kim?” diye sordu.|5:101 R|حذافة|من أبي|أبوك
+kervan|622-632|Medine|Cuma hutbesinde kervana koşulması|Kervan gelince cemaatin çoğu dışarı çıktı, yanında on iki kişi kaldı.|62:11 A|عير|دحية
+hanimlar|622-632|Medine|Kadınların “Bizi anmıyor” sorusu|Ümmü Seleme ya da başka kadınlar, Kur'an'da niçin yalnız erkeklerin anıldığını sordu.|33:35 R;3:195 R;4:32 R|أم سلمة|النساء
+misafir|622-632|Medine|Konuğunu aç kalarak doyuran aile|Medineli bir aile çocuklarını uyutup yemeği konuğa verdi.|59:9 R|ضيف
+selamlama|622-632|Medine|“Bizi dinle” sözünün değiştirilmesi|Kimi Yahudi “râinâ” sözünü hakaret gibi kullanıyordu. Müslümanlara başka söz öğretildi.|2:104 R;4:46 R|راعنا
+kitaplilar|622-632|Medine|“Hangimiz üstünüz?” tartışması|Müslümanlarla Kitap ehli, kimin daha üstün olduğu üzerine tartıştı.|4:123-125 R;22:19 R|أهل الكتاب|افتخر|تفاخر
+buyu|628 dolayları|Medine|Büyü rivayeti|Lebîd b. A'sam'ın ona büyü yaptığı ve bir kuyudan çıkarıldığı anlatılır. Rivayet Buhârî'dedir, kabul etmeyen âlimler de vardır.|113:1-5 R;114:1-6 R|لبيد|سحر

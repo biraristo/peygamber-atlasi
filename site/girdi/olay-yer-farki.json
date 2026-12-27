@@ -1,0 +1,42 @@
+[
+{
+"olay": "elciler",
+"yer_35": "mekke",
+"ad_35": "Mekke",
+"sonuc": "farkli",
+"site_yerleri": "Hudeybiye",
+"km": "22.4"
+},
+{
+"olay": "esir",
+"yer_35": "bedir",
+"ad_35": "Bedir",
+"sonuc": "farkli",
+"site_yerleri": "Medine",
+"km": "112.9"
+},
+{
+"olay": "kible",
+"yer_35": "kudus",
+"ad_35": "Kudüs",
+"sonuc": "farkli",
+"site_yerleri": "Mescid-i Nebevî;Kıbleteyn",
+"km": "905.4"
+},
+{
+"olay": "kible",
+"yer_35": "mekke.kabe",
+"ad_35": "Kâbe",
+"sonuc": "farkli",
+"site_yerleri": "Mescid-i Nebevî;Kıbleteyn",
+"km": "337.5"
+},
+{
+"olay": "ucler",
+"yer_35": "tebuk",
+"ad_35": "Tebük",
+"sonuc": "farkli",
+"site_yerleri": "Medine",
+"km": "526.5"
+}
+]

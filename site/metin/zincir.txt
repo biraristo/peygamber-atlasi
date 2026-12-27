@@ -1,0 +1,137 @@
+dogum|fil|sutanne|Fil olayından sonra doğdu. Babası ölmüştü, süt anneye verildi.
+sutanne|dogum|oksuz|Çöldeki bu yıllardan sonra annesine döndü. Kısa süre sonra onu da kaybetti.
+suriye|ebutalib|coban|Amcasının yanında büyürken onun kervanına katıldı.
+coban|ebutalib|hatice|Amcasının evinde geçimine yardım etti. Sonra ticarete geçti.
+ficar|ebutalib|hilf|Bu savaşın ardından Mekkeliler haksızlığa karşı söz verdi.
+hilf|ficar|hatice|Ficâr savaşlarının ardından gelir. Peygamberlikten sonra da bu sözü övdü.
+kasim|hatice|haticeolum|Hatice ile evliliğinden doğdular.
+kabe|hatice|hira|Beş yıl sonra ilk vahiy geldi. Kâbe'nin bu yapısı kıble değişiminde yöneldiği yapıdır.
+aliyanina|ebutalib|ilkler|Kendisini büyüten amcasının yükünü hafifletti. Ali sonra ilk inananlardan oldu.
+hira|kabe|vahiy|Bu yalnızlık günlerinden birinde ilk vahiy geldi.
+hanifler|kabe|varaka|Bu arayış içindeki kişilerden biri Varaka'ydı.
+ebuzer|ilkler|erkam|Mekke dışından ilk inananlardandı. Çağrı o sırada gizliydi.
+erkam|ilkler|acikdavet|İlk Müslümanlar bu evde toplandı. Açık davetten sonra da ev bir süre kullanıldı.
+kizlar|leheb|haticeolum|Ebû Leheb ailesiyle kopuşun sonucudur.
+irasi|namaz|boguldu|Ebû Cehil'in güçsüzlere tutumunu gösteren olaylardandır.
+iskembe|namaz|boguldu|Kâbe'de namaz kılmasını engelleme girişimlerinden biridir. Adını andığı kişilerin çoğu Bedir'de öldü.
+dimad|alay|tufeyl|“Deli” sözü yayılmıştı, Dımâd onu iyileştirmeye geldi.
+tufeyl|yol|hayber|Kureyş onu Peygamber'i dinlememesi için uyarmıştı. Yıllar sonra kavmiyle Hayber'de geldi.
+rukane|acikdavet|mucize|Mekke'de çağrısını kişilere tek tek anlattığı dönemdendir.
+ibnmesud|sesli|iskence|Kureyş'in önünde açıkça okuyan ilk kişi oldu ve dövüldü.
+osmanhimaye|habes1|habes2|Habeşistan'dan dönünce bir müşriğin korumasına girmişti. Arkadaşları eziyet görürken bunu istemedi.
+ibndugunne|habes1|medinegoc|Habeşistan'a gitmek için yola çıkmıştı. Kalıcı göçü Medine'ye oldu.
+umare|sikayet|boykot|Ebû Tâlib'e yapılan başvurular sonuç vermeyince bu teklif geldi, ardından boykot.
+boykot|habeselci|boykotson|Habeşistan'dan eli boş dönen ve Ömer'in inanmasıyla sarsılan Kureyş, baskıyı bütün aileye yaydı.
+boykotson|boykot|haticeolum|Yıllarca süren darlık bitti. Hatice ile Ebû Tâlib'in ölümü kısa süre sonradır.
+haticeolum|boykotson|ebutalibolum|Aynı yıl amcasını da kaybetti. Bu yıla “hüzün yılı” denir.
+sevde|haticeolum|aise|Hatice'nin ölümünden sonraki evliliğidir.
+taif|ebutalibolum|nahle|Koruyucusu ölünce Mekke dışında destek aradı. Geri çevrilip Nahle'ye vardı.
+mutim|taif|kabileler|Tâif'ten dönünce Mekke'ye korumasız giremedi.
+kabileler|mutim|akabe0|Hac mevsimlerinde sürdürdüğü bu arayış Yesriblilere ulaştı.
+suveyd|kabileler|akabe0|Yesrib'den onu dinleyen ilk kişilerdendir.
+iyas|suveyd|buas|Buâs savaşından önce Mekke'ye destek aramaya gelenlerin arasındaydı.
+akabe0|buas|akabe1|Savaştan yorulan Yesriblilerdi. Ertesi yıl daha çok kişiyle geldiler.
+musab|akabe1|akabe2|Bir yıl boyunca Kur'an öğretti. Sonraki hac mevsiminde yetmişten fazla kişi geldi.
+sadubade|akabe2|medinegoc|Biat duyulunca Kureyş Medinelilerin peşine düştü.
+amrput|akabe2|medinegoc|Biat edip dönen gençler Medine'de çağrıyı evlerine taşıdı.
+ummuseleme|akabe2|zeynebhuzeyme|Medine'ye göç edenlerin ilklerindendi. Eşi öldükten sonra Peygamber'le evlendi.
+ummumabed|magara|suraka|Mağaradan çıkıp Medine'ye giderken uğradılar.
+suraka|magara|kuba|Başlarına konan ödül için peşlerine düştü. Yolculuk Kubâ'da bitti.
+medine|kuba|mescit|Kubâ'dan sonra asıl yerleşeceği yere vardı.
+mescit|medine|ezan|Devesinin çöktüğü yere yapıldı. Kalabalık artınca namaza çağrı gerekti.
+kutuk|mescit|vefat|Mescitte önce bir hurma kütüğüne yaslanarak konuşurdu.
+esad|akabe2|sozlesme|Akabe'de söz verenlerin ve Medine'deki ilk Müslümanların önderlerindendi.
+abdullahzubeyr|medinegoc|humma|Göç edenlerin Medine'de çocuğu olmaz denirken doğdu.
+sozlesme|kardeslik|yahudi|Kardeşlik Müslümanları, bu belge bütün Medine'yi düzenledi. Sonraki çatışmalarda bu belgeye uyulup uyulmadığı konuşuldu.
+humma|medinegoc|kardeslik|Göç edenler yeni yurdun havasına alışamadı.
+aise|sevde|ifk|Nikâhı Mekke'de kıyılmıştı, evlilik Medine'de başladı.
+seriyye|izin|ebva|Savaş izninden sonra Kureyş kervanlarına yönelen ilk birliklerdir.
+ebva|seriyye|buvat|Kendisinin katıldığı ilk seferdir.
+buvat|ebva|nahlebatn|Uşeyre'de kaçan kervanın dönüşü Bedir'e yol açtı.
+ebuleheb|bedir|zeynebgoc|Bedir'e gitmemişti. Yenilgi haberinden az sonra öldü.
+zeynebgoc|esir|ebulas|Eşi Ebü'l-Âs Bedir'de esir düştü, Zeyneb'i göndermek üzere bırakıldı.
+rukiye|bedir|ummukulsum|Osman ona baktığı için Bedir'e gidemedi. Osman sonra kardeşiyle evlendi.
+umeyr|bedir|esir|Bedir'de esir düşen oğlunu bahane ederek geldi.
+asma|bedir|ebuafek|Bedir'den sonraki gerginlikte anlatılır.
+ebuafek|asma|kaynuka|Bedir'den sonraki gerginlikte anlatılır.
+fatima|bedir|hasan|Bedir'den sonra evlendiler. Hasan ile Hüseyin bu evlilikten doğdu.
+sevik|bedir|uhud|Ebû Süfyân'ın Bedir'e karşılık verme girişimidir.
+kudr|bedir|gatafan|Bedir'den sonra çevredeki kabilelerin toplanmasına karşı yapıldı.
+muhayyisa|kab|onder|Kâ'b'ın öldürülmesinden sonraki günlere konur.
+hafsa|bedir|ila|Eşi Bedir'den sonra ölmüştü.
+bahran|gatafan|karde|Uhud'dan önceki seferlerdendir.
+karde|bedir|uhud|Bedir'den sonra Kureyş kervan yolunu değiştirdi. Bu kervanın alınması Uhud'a gidişi hızlandırdı.
+ummukulsum|rukiye|ummukulsumolum|Ablası Rukıyye ölünce Osman onunla evlendi.
+katan|uhud|zeynebhuzeyme|Uhud'dan sonra saldırıya hazırlanan Esed kabilesine karşı gönderildi. Komutanı Ebû Seleme'nin yarası bu seferde açıldı.
+sufyanhalid|uhud|reci|Lihyân kabilesinin Recî' tuzağı, onun öldürülmesine karşılık diye anlatılır.
+amrumeyye|reci|nadirplan|Recî' olayından sonra, Hubeyb'in asılmasına karşılık diye anlatılır.
+rafi|kab|hendek|Hendek'te kabileleri toplayanlardandı. Bazı kaynaklar bu yüzden onu Hendek'ten sonraya koyar.
+zeynebhuzeyme|uhud|cabir|İkisi de Uhud'dan sonra dul kalmıştı.
+hasan|fatima|evhalki|Fâtıma ile Ali'nin çocuklarıdır.
+dume|bedir2|mureysi|Kuzeye yapılan ilk seferdir. Yıllar sonra Tebük'le yeniden kuzeye yönelindi.
+cuveyriye|mureysi|ubeysoz|Bu seferde esir düşmüştü. Evlenince arkadaşları esirleri bıraktı.
+nuaym|hendek|kurayza|Kuşatanlarla Kurayza'nın birbirine güvenini sarstı.
+aliamr|hendek|nuaym|Hendeği aşan az sayıdaki atlıyla yapılan dövüştür.
+safiyyehala|hendek|kurayza|Erkekler hendekteyken kadınlar ve çocuklar kalelerdeydi.
+saad|kurayza|lihyan|Hendek'te yaralanmıştı. Kurayza hakkında hüküm verdikten sonra yarası açıldı.
+lihyan|reci|hudeybiye|Recî'de öldürülenler için çıktı. Gābe ise dönüşünden hemen sonradır.
+gamr|lihyan|zulkassa|Hendek'ten sonra çevre kabilelere gönderilen birliklerdendir.
+zulkassa|gamr|zeydseri|Aynı yılın birliklerindendir.
+zeydseri|zulkassa|ebulas|Bu birliklerden biri Ebü'l-Âs'ın kervanını aldı.
+ebulas|zeynebgoc|zeynebkiz|Malı geri verilince Mekke'de borçlarını ödedi ve Medine'ye dönüp Müslüman oldu.
+avf|dume|hudeybiye|Dûmetülcendel'e gönderildi. Halkının bir bölümü Müslüman oldu.
+fedekali|hendek|hayber|Hayber'e yardım toplayan Sa'd kabilesi üzerine gönderildi.
+ummukirfe|zeydseri|useyr|Zeyd'in kervanına saldıran kabileye karşı yapıldı.
+useyr|rafi|hayber|Ebû Râfi'den sonra Hayber'in başına geçmişti.
+sumame|gamr|hanife|Yakalanıp bırakıldı, sonra Mekke'ye giden tahılı kesti. Kabilesinin heyeti yıllar sonra geldi.
+ebucendel|hudeybiye|ebubasir|Antlaşmadaki geri verme şartının ilk uygulanışıdır.
+ebubasir|ebucendel|bozma|Aynı şart yüzünden geri verildi, kaçıp kıyıya yerleşti. Kureyş sonunda bu şarttan vazgeçti.
+kisra|mektup|esved|Gönderilen mektuplardan birine verilen karşılıktır. Kisrâ'nın Yemen valisi sonra Müslüman oldu.
+mariye|mektup|ibrahim|Mısır yöneticisi mektuba hediyelerle karşılık verdi.
+merhab|hayber|safiyye|Hayber'in dirençli kalesi önünde oldu.
+haccac|hayber|umre|Hayber haberi Mekke'ye varmadan alacaklarını topladı.
+zehir|hayber|hastalik|Hayber alındıktan sonra oldu. Son hastalığında bu etin acısını andığı aktarılır.
+safiyye|hayber|fedek|Hayber'de esir düşmüştü. Habeşistan'dan dönenler de o günlerde geldi.
+serriye7|hayber|umre|Hayber ile kaza umresi arasında çevre kabilelere gönderildi.
+halid|umre|mute|Kaza umresinden sonra Medine'ye geldiler. Hâlid birkaç ay sonra Mûte'deydi.
+zeynebkiz|ebulas|mute|Mekke'den ayrılırken düşürülmüştü, hastalığı buna bağlanır.
+serriye8|umre|mute|Mûte'den önceki küçük birliklerdir.
+mute|mektup|selasil|Busrâ yöneticisine gönderilen elçi öldürülmüştü.
+selasil|mute|habat|Mûte'den sonra kuzeydeki kabileler toplanıyordu.
+hadira|habat|bozma|Mekke'nin fethinden önceki son birliklerdendir.
+ebusufyanelci|bozma|hatib|Kureyş, antlaşmayı bozduğunu anlayıp yenilemek istedi.
+ebusufyan|ebusufyanelci|fetih|Ordu Mekke'ye yaklaşırken geldi. Evi güvenli yer sayıldı.
+uzza|putlar|cezime|Kâbe'den sonra çevredeki tapınaklar yıkıldı.
+fadale|fetih|anahtar|Fetih günlerinde, Kâbe'yi dolaşırken oldu.
+safvan|oldurulecek|huneyn|Fetihten kaçmışlardı, güvence alıp döndüler. Safvân Huneyn için zırh verdi.
+cezime|uzza|huneyn|Fetihten sonra Hâlid çağrı için gönderilmişti, savaş için değil.
+taifkus|huneyn|cirane|Huneyn'den kaçanlar Tâif kalelerine sığındı.
+sima|huneyn|cirane|Huneyn'de esir alınanların arasındaydı.
+ensarkirgin|cirane|attab|Huneyn ganimetinin paylaşımı onları kırmıştı.
+attab|fetih|hac9|Medine'ye dönerken Mekke'yi ona bıraktı.
+kabzuheyr|oldurulecek|heyet|Onu yeren şiirleri vardı, fetihten sonra gelip bağışlandı.
+ibrahim|mariye|ibrahimolum|Mâriye'den doğdu.
+fuls|uzza|adih|Bu birlik Adî'nin kız kardeşini esir aldı. Bırakılınca Adî'yi gelmeye o ikna etti.
+dimam|heyet|abdulkays|Kabilesinin elçisiydi, dönünce kabilesi Müslüman oldu.
+abdulkays|heyet|tay|Gelen heyetlerdendir.
+tay|fuls|adih|Putları yıkıldıktan sonra kabilenin önderleri geldi.
+kinde|heyet|muaz|Gelen heyetlerdendir. Ardından Yemen'e öğretmenler gönderildi.
+himyer|kinde|muaz|Yemen'deki yöneticilerin Müslüman olduğunu bildirir.
+fervecuzami|mute|usame|Bizans adına yöneticilik yaparken Müslüman olmuştu.
+ummukulsumolum|ummukulsum|ubeyolum|Osman'ın ikinci eşi, Peygamber'in kızıydı.
+ekidir|tebuk|hicr|Tebük'teyken Hâlid'i Dûmetülcendel'e gönderdi.
+urve|taifkus|sakif|Tâifliler kendi önderlerini öldürdü. Bir süre sonra heyet gönderdiler.
+muaz|himyer|aliyemen|Müslüman olan Yemen'e öğretmen ve yönetici olarak gittiler.
+aliyemen|muaz|veda|Yemen'den dönüp Vedâ haccında Peygamber'e katıldı.
+hariskab|necran|aliyemen|Necran'daki Hâris kabilesine gönderildi.
+zulhalasa|uzza|usame|Kalan son büyük tapınaklardandı.
+hanife|heyet|museylime|Müseylime bu heyetle gelmişti.
+ibrahimolum|ibrahim|veda|On altı on sekiz aylıkken öldü.
+usame|mute|hastalik|Babası Zeyd Mûte'de öldürülmüştü. Ordu, hastalık yüzünden vefattan sonra yola çıktı.
+hastalik|usame|kirtas|Vedâ haccından birkaç ay sonra başladı.
+kirtas|hastalik|imamet|Vefatından dört gün önce, hastalığı ağırken oldu.
+imamet|hastalik|vefat|Namaza çıkamaz olunca yerine onu görevlendirdi.
+defin|sakife|usame|Ebû Bekir'e söz verildikten sonra gömüldü.
+sakife|vefat|defin|Vefat haberiyle birlikte kimin yöneteceği konuşuldu.
+hums|kabe|veda|Bu âdet yıllarca sürdü. Peygamber Vedâ haccında Arafat'a giderek onu fiilen bitirdi.
+tavaf|hums|hac9|Aynı ayrıcalığın öteki yüzüdür. Çıplak tavaf, Ebû Bekir'in yönettiği hacda yasaklandı.

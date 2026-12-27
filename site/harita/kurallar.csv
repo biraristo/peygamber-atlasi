@@ -1,0 +1,110 @@
+olay;beklenen_yer;yerler;bag;anahtar;not
+fil;Mekke;Muhassir;tartismali;fil Mekke yönüne yürümedi;Ordunun durduğu yer olarak Muhassir gösterilir. TDV bunu rivayet diye verir.
+dogum;Mekke;Doğum yeri;cikarim;doğdu;Metinde ev adı yok. Gelenekte gösterilen yer işaretlendi.
+ficar;Mekke;Ukâz;cikarim;Ukâz;Metin savaşı Ukâz'a giden kervana bağlar. Çarpışmaların hepsi burada olmadı.
+hilf;Mekke;İbn Cüd'ân'ın evi;acik;Cüd'ân'ın evinde;
+haticeolum;Mekke;Hacûn;acik;Hacûn;Ölüm yeri değil, gömüldüğü yer.
+zeydogul;Mekke;Hicr;acik;Hicr;
+kabe;Mekke;Hacerülesved;acik;Hacerülesved;
+hums;Mekke;Müzdelife+Arafat;acik;Müzdelife;
+ebuzer;Mekke;Kâbe;acik;Kâbe;
+alaycilar;Mekke;Kâbe;acik;Kâbe;
+gizlisoz;Mekke;Kâbe;acik;örtüsü;
+irasi;Mekke;Kâbe;acik;Kâbe;
+kafirun;Mekke;Kâbe;acik;tavaf;
+mucize;Mekke;Kâbe;acik;Kâbe;
+tufeyl;Mekke;Kâbe;acik;Kâbe;
+osmanhimaye;Mekke;Kâbe;acik;Kâbe;
+habesheyet;Mekke;Kâbe;acik;Kâbe;
+boguldu;Kâbe;Hicr;acik;Hicr;
+ibnmesud;Kâbe;Makâm-ı İbrâhîm;acik;Makām;
+makam;Mekke;Makâm-ı İbrâhîm;acik;Makām|Makâm;
+erkam;Mekke;Erkam'ın evi;acik;Erkam;
+omer;Mekke;Erkam'ın evi;acik;Erkam;Müslüman olduğu yer. Olay kız kardeşinin evinde başlar.
+hamza;Mekke;Safâ+Kâbe;acik;Safâ;
+kadinbiat;Mekke;Safâ;acik;Safâ;
+safamerve;Mekke;Safâ+Merve;acik;Merve;
+ay;Mekke;Minâ;acik;Minâ;İbn Mes'ûd rivayetine göre.
+kole;Mekke;Merve;acik;Merve;
+boykot;Mekke;Ebû Tâlib mahallesi;acik;Ebû Tâlib'in vadisi;
+boykotson;Mekke;Kâbe;acik;Kâbe;
+mutim;Mekke;Kâbe;acik;Kâbe;
+kabileler;Mekke;Ukâz+Mecenne+Zülmecâz+Minâ;acik;Mecenne;
+plan;Mekke;Dârünnedve;acik;Dârünnedve;
+habes1;Habeşistan;Şuaybe+Habeşistan;cikarim;kıyı;Gemiye bindikleri kıyı olarak Şuaybe İbn Sa'd'a dayanır.
+haccac;Mekke;Kâbe;acik;Kâbe;
+amrumeyye;Mekke;Kâbe;acik;Kâbe;
+oldurulecek;Mekke;Kâbe;acik;Kâbe;
+fetih;Mekke;Merruzzahrân+Kâbe;acik;Merruzzahrân;
+hac9;Mekke;Minâ;acik;Minâ;
+veda;Mekke, Arafat;Zülhuleyfe+Kâbe+Arafat+Minâ;cikarim;Arafat;Yolculuğun duraklarının bir bölümü TDV “Vedâ Haccı” maddesindendir.
+ummumabed;Mekke-Medine yolu;Kudeyd;acik;.;
+taif;Tâif;Tâif bağı;acik;bağ;
+taifkus;Tâif;Tâif ordugâhı+Tâif surları;acik;kuşat;
+uzza;Nahle ve çevresi;Nahle+Kudeyd;acik;Müşellel;Müşellel Kudeyd'e bakan sırttır. Süvâ'ın yerini metin vermiyor.
+hudeybiye;Hudeybiye;Hudeybiye anlaşma yeri;acik;anlaş;
+ebucendel;Hudeybiye;Hudeybiye anlaşma yeri;acik;.;
+ridvan;Hudeybiye;Rıdvân ağacı;acik;ağa[cç];
+kabucre;Hudeybiye;Hudeybiye konak yeri;cikarim;.;
+umeyr;Medine;Hicr+Mescid-i Nebevî;cikarim;Hicr;Plan Hicr'de kuruldu, Medine'deki görüşme mescitte geçer.
+medine;Medine;Ebû Eyyûb'un evi;acik;Eyyûb;
+mescit;Medine;Mescid-i Nebevî;acik;[Mm]esci;
+kutuk;Medine;Mescid-i Nebevî;acik;[Mm]inber;
+ezan;Medine;Mescid-i Nebevî;acik;mescid;
+suffe;Medine;Suffe;acik;[Mm]escid;
+esad;Medine;Bakī';acik;Bakī;Gömüldüğü yer.
+ibrahimolum;Medine;Bakī';acik;Bakī;Gömüldüğü yer.
+ebululabe;Medine;Mescid-i Nebevî;acik;mesci[dt];
+saad;Medine;Mescid-i Nebevî;acik;Mescitte;
+imamet;Medine;Mescid-i Nebevî;acik;[Mm]escid;
+minber;Medine;Mescid-i Nebevî;acik;minber;
+kervan;Medine;Mescid-i Nebevî;acik;Mescitte;
+kotuhurma;Medine;Mescid-i Nebevî;acik;mescid;
+heyet;Medine;Mescid-i Nebevî;acik;mescitte;
+necran;Medine;Mescid-i Nebevî;acik;mescid;
+ebusufyanelci;Medine;Mescid-i Nebevî;acik;mescitte;
+hendek;Medine;Hendek;acik;[Hh]endek;
+cabir;Medine;Hendek;acik;[Hh]ende;
+aliamr;Medine;Hendek;acik;[Hh]ende;
+kaynuka;Medine;Medine çarşısı;cikarim;çarşı;Kaynukā çarşısının kendi yeri ayrıdır, nokta Medine çarşısını gösterir.
+hicab;Medine;Peygamber'in odaları;acik;.;
+secme;Medine;Peygamber'in odaları;cikarim;.;
+ila;Medine;Peygamber'in odaları;acik;.;
+temim;Medine;Peygamber'in odaları;acik;oda;
+hastalik;Medine;Peygamber'in odaları;acik;.;
+vefat;Medine;Peygamber'in odaları;acik;.;
+defin;Medine;Peygamber'in odaları;acik;.;
+evhalki;Medine;Peygamber'in odaları;cikarim;.;
+sakife;Medine;Benî Sâide gölgeliği;cikarim;Ubâde;Yer adı TDV “Benî Sâide Sakîfesi” maddesindendir, metinde geçmez.
+infak;Medine;Beyruhâ bahçesi;acik;bahçe;
+selime;Medine;Selimeoğulları mahallesi;acik;Selimeoğulları;
+amrput;Yesrib;Selimeoğulları mahallesi;cikarim;.;Amr, Selimeoğullarındandı.
+kible;Medine;Mescid-i Nebevî+Kıbleteyn;tartismali;.;Değişikliğin hangi mescitte geldiği rivayetlerde ayrılır.
+mariye;Medine;Avâlî;acik;.;
+ced;Medine;Seniyyetülvedâ;acik;.;
+uhud;Uhud;Uhud+Okçular Tepesi;acik;okçu;
+fedek;Fedek, Vâdilkurâ;Fedek+Vâdilkurâ;acik;.;
+cirane;Ci'râne;Ci'râne;acik;.;
+lihyan;Usfân;Gurân+Usfân;acik;Usfân;
+seriyye;Medine çevresi;Râbiğ+Îs;acik;Râbiğ;
+buvat;Medine çevresi;Buvât+Uşeyre;acik;Uşeyre;Safevân Bedir yakınındadır, ayrı işaretlenmedi.
+zeydseri;Medine çevresi;Îs+Vâdilkurâ;acik;Vâdilkurâ;Cemûm, Taraf ve Hismâ için güvenilir nokta bulunamadı.
+serriye7;Medine çevresi;Fedek;acik;Fedek;Türebe, Meyfaa ve Süleym için nokta konmadı.
+rika;Necid;Zâtürrikā';acik;.;
+gavres;Necid;Zâtürrikā';cikarim;.;
+hicr;Hicr;Hicr (Semûd);acik;Semûd;
+coban;Mekke;Ecyâd;acik;Ecyâd;
+ummuseleme;Mekke;Ten'îm+Kubâ;acik;Ten'îm;Yola tek başına çıktı, Osman b. Talha onu Ten'îm'den Kubâ'ya götürdü.
+damre;Mekke;Ten'îm;acik;Ten'îm;Öldüğü yer. Başka rivayet Gıfâroğulları suyunu söyler.
+isra;Mekke, Kudüs;Hicr+Kudüs;acik;Hicr;Vâkıdî Hicr'de uyurken başladığını aktarır. Evinde olduğunu söyleyen rivayetler de vardır.
+abdullahzubeyr;Medine;Kubâ;acik;Kubâ;
+safa;Mekke;Safâ;cikarim;Safâ tepesi;İstenen şey bu tepeyle ilgilidir. Konuşmanın nerede geçtiği yazılmaz.
+kurayza;Medine;Kurayza yurdu;acik;Kurayza;
+nuaym;Medine;Hendek+Kurayza yurdu;cikarim;Kurayza;Nuaym iki taraf arasında gidip geldi.
+nadir;Medine;Nadîr yurdu;acik;Kuşat;
+nadirplan;Medine;Nadîr yurdu;acik;duvar;
+kab;Medine;Nadîr yurdu;cikarim;Kâ'b;Kâ'b'ın kalesi Nadîr yurdu çevresinde gösterilir. Kalıntının ona ait olduğu kesin değildir.
+buyu;Medine;Zervân kuyusu;acik;Zervân;
+buas;Yesrib;Buâs;acik;Buâs;
+safiyyehala;Medine;Medine;acik;kale;Vâkıdî kaleyi Hassân'ın Fâri' kalesi diye anar. Ölçülebilir bir yer veren kaynak bulunamadı, bu yüzden şehirde bırakıldı.
+zeynebgoc;Mekke'den Medine'ye;Zûtuvâ+Medine;acik;Zûtuvâ;Kureyş onu Zûtuvâ'da yakaladı, sonra Medine'ye ulaştı.

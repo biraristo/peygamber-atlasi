@@ -7,3 +7,7 @@ sistem/atlas.sqlite
 ham-metin/
 # Bağımsız sayfa kaynaklardan üretilir
 harita/index.html
+# Site kaynaklardan üretilir: python3 site/derle.py
+site/cikti/
+site/.gecici/
+.wrangler/

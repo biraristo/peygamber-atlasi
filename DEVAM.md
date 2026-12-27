@@ -32,7 +32,7 @@ Güncel durum [3.7 kullanım ve devir notunda](devam/atlas-37.md). Kaynakların 
 | Yayın taraması | Corpus Coranicum'un kalan sureleri okundu, bütün peygamberler için klasik ve modern görüşler karşılaştırıldı. Güncel sayılar ve açılamayan eserler notta | `devam/yayinlar.md`, `kaynak-taramasi/yayinlardan-sonuclar.md` |
 | Önceki dinlerin arka planı | İlk tarama bitti. 436 kayıt, 114 surenin hepsinde. Açılamayan 107 metin ve görülmeyen ayetler sırada | `devam/arka-plan.md`, `sistem/arka-plan/OKU.md` |
 | Uzman kontrolü | Başlamadı. Bir tefsir uzmanı gerekli | |
-| Site | Başlamadı. Proje sahibi istemeden başlanmaz | |
+| Site | Proje sahibinin isteğiyle kuruldu. `main` her güncellendiğinde Cloudflare yeniden yayınlar. Arayüzü Claude yazar | `site/README.md` |
 
 ## Sıradaki adımlar
 
@@ -73,7 +73,7 @@ Makale bir tefsiri aktarıyorsa önce `taniklar.veri.csv` içinde aynı ayet ve 
 
 ## Ayetlerin iniş sebepleri
 
-`kaynak-taramasi/ayet-inis/` klasöründe, siyer olaylarına bağlanmamış 748 ayet için 1.343 kısa rivayet notu var. Her notta ilk söyleyen, kitap, yer ve varsa hadis hükmü yazılı. Kapsamı ve denetimi `OKU.md` içinde. Siteye henüz eklenmedi.
+`kaynak-taramasi/ayet-inis/` klasöründe, siyer olaylarına bağlanmamış 748 ayet için 1.343 kısa rivayet notu var. Her notta ilk söyleyen, kitap, yer ve varsa hadis hükmü yazılı. Kapsamı ve denetimi `OKU.md` içinde. Sitede ayet sayfalarında gösteriliyor.
 
 ## Kitap arayışı
 

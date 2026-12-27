@@ -1,0 +1,97 @@
+#once
+fil|569-571|Mekke|Fil olayı|Ebrehe'nin ordusu Kâbe'yi yıkmak için geldi ve yok oldu. Peygamber'in doğumu bu olaydan kısa süre sonrasına konur.|105:1-5 A;106:1-4 T|الفيل|أبرهة
+dogum|569 ya da 571|Mekke|Doğumu|Rebîülevvel ayında, bir pazartesi günü doğdu. Babası Abdullah o doğmadan ölmüştü.||
+sutanne|İlk 4 ya da 5 yaş|Benî Sa'd yurdu|Süt annesi Halîme'nin yanında|İlk çocukluğunu Mekke dışında, süt annesi Halîme'nin yanında geçirdi.||
+gogus|Yaşı tartışmalı|Benî Sa'd yurdu|Göğsünün açılması|Çocukken göğsünün açılıp kalbinin yıkandığı anlatılır. Kimi rivayet bunu Mi'râc gecesine koyar.|94:1 R|شق|شرح.{0,30}صدر
+oksuz|6 yaşında|Ebvâ|Annesini kaybetmesi|Annesi Âmine, Yesrib'den dönüş yolunda Ebvâ'da öldü. Ona dedesi Abdülmuttalib baktı.|93:6 A|أمه|اليتم|يتيم
+ebutalib|8 yaşında|Mekke|Ebû Tâlib'in yanına geçmesi|Dedesi de ölünce bakımını amcası Ebû Tâlib üstlendi.|93:6 A|أب[يوا] طالب
+suriye|9 ya da 12 yaşında|Busrâ|Suriye yolculuğu|Amcasıyla ticaret kervanına katıldı. Rahip Bahîrâ ile karşılaştığı anlatılır, ama rivayet tartışmalıdır.||
+coban|Gençliği|Mekke|Koyun gütmesi|Mekkelilerin koyunlarını güttüğünü kendisi anlattı ve her peygamberin çobanlık ettiğini söyledi.||
+ficar|14 ile 20 yaş arası|Mekke|Ficâr savaşı|Kureyş'in girdiği Ficâr savaşında amcalarının yanında bulundu. Yaşı için kaynaklar ayrılır.||
+hilf|20 yaşlarında|Mekke|Hilfü'l-fudûl|Haksızlığa uğrayanı korumak için kurulan sözleşmeye katıldı. Sonradan bunu övgüyle andı.||
+hatice|25 yaşlarında|Mekke|Hz. Hatice ile evlenmesi|Hatice'nin ticaretini yönetti, sonra onunla evlendi. Rızkının genişlemesi Duhâ suresinde anılır.|93:8 T|خديجة
+kabe|605|Mekke|Kâbe hakemliği|Kâbe onarılırken Hacerülesved'i kimin koyacağı tartışıldı. O hakem oldu ve kavgayı önledi.||
+hira|610'dan önceki yıllar|Hira|Hira'da yalnız kalması|Ramazan aylarında Hira mağarasına çekilip ibadet etti.||
+#baslangic
+vahiy|610, Ramazan|Hira|İlk vahiy|Cebrâil ona “Oku” dedi. Korkuyla eve döndü, Hatice onu yatıştırdı.|96:1-5 A;97:1 A;2:185 A;44:3 T|حراء|أول ما (نزل|بدئ)|غار|بدء الوحي|ليلة القدر|رمضان
+varaka|610|Mekke|Varaka ile görüşmesi|Hatice onu Varaka b. Nevfel'e götürdü. Varaka “Sana gelen, Mûsâ'ya gelen Nâmus'tur. Kavmin seni yurdundan çıkaracak” dedi.|96:1-5 R|ورقة
+fetret|610-613|Mekke|Vahyin kesilmesi ve yeniden gelmesi|Vahiy bir süre kesildi. Sonra meleği yeniden gördü, eve dönüp “Beni örtün” dedi.|74:1-7 A;73:1-4 R|فتر|زملوني|دثروني
+duha|610-613|Mekke|“Rabbin seni bıraktı” sözü|Vahiy gecikince bir kadın “Şeytanın seni bırakmış” dedi. Kadın çoğunlukla Ebû Leheb'in karısı diye anılır.|93:1-3 A|أبطأ|ودعك|تركك|احتبس
+ilkler|610-613|Mekke|İlk Müslümanlar|Hatice, Ali, Zeyd ve Ebû Bekir ona ilk inananlar oldu. Ebû Bekir'in çağrısıyla başkaları da katıldı.|39:17-18 R|أب[يوا] بكر
+gece|610-613|Mekke|Gece namazı|Geceleri uzun uzun namaz kıldı, yanındakiler de ona katıldı. Bir yıl sonra bu yük hafifletildi.|73:1-4 A;73:20 A|قيام الليل|قام.{0,40}(حول|سنة)
+velid|610-615|Mekke|Velîd b. Mugīre'nin “büyü” demesi|Velîd Kur'an'ı dinleyip etkilendi. Kureyş kınayınca “Bu aktarılan bir büyüdür” dedi.|74:11-26 A;43:31 R;68:10-15 R|الوليد بن المغيرة
+erkam|613 dolayları|Mekke|Erkam'ın evi|Müslümanlar gizlice Erkam'ın evinde toplandı.||
+#baski
+yakinlar|613-614|Safâ|En yakınlarını uyarması|“En yakın akrabanı uyar” buyruğu üzerine Safâ tepesine çıkıp Kureyş'e seslendi.|26:214 A|الصفا|عشيرتك
+leheb|613-614|Safâ|Ebû Leheb'in lanetlemesi|Amcası Ebû Leheb “Bizi bunun için mi topladın? Ellerin kurusun” dedi. Karısı da yoluna diken attı.|111:1-5 A|أب[يوا] لهب
+acikdavet|613-614|Mekke|Açık davet|Çağrısını herkese duyurmaya başladı.|15:94-95 A|مستخفي|جهر|المستهزئين
+alay|613-622|Mekke|Alay, “deli, şair, büyücü” sözleri|Kureyş önderleri onu deli, şair, kâhin ve büyücü diye andı. Bu tutum hicrete kadar sürdü.|52:29-31 A;69:41-42 A;15:6 A;37:36 A;21:5 A;38:4 A|شاعر|مجنون|ساحر|كاهن
+alaycilar|613-622|Mekke|Alaycı önderler|Âs b. Vâil, Velîd, Esved ve başkaları onunla açıkça alay etti.|15:95 R;25:41 R;21:36 R|المستهزئ|أبي جهل|أبو جهل
+ebter|613-622|Mekke|“Soyu kesik” sözü|Oğlu ölünce Âs b. Vâil onun için “Soyu kesik” dedi.|108:1-3 R|العاص بن وائل
+namaz|613-622|Kâbe|Ebû Cehil'in namazı engellemesi|Ebû Cehil onu Kâbe'de namaz kılarken engellemeye ve boynuna basmaya kalkıştı.|96:9-19 A|أب[يوا] جهل
+iskembe|613-622|Kâbe|Secdede üzerine deve işkembesi atılması|Secdedeyken sırtına deve işkembesi koydular. Kızı Fâtıma gelip temizledi.||
+boguldu|613-622|Kâbe|Kâbe'de boğazının sıkılması|Ukbe b. Ebû Muayt boğazını sıktı. Ebû Bekir “Rabbim Allah'tır dediği için bir adamı öldürecek misiniz?” dedi.|40:28 R|عقبة بن أبي معيط|أبو بكر
+ukbe|613-622|Mekke|Ukbe ile Übey'in dostluğu|Ukbe onu dinlemeye başladı. Dostu Übey b. Halef yüzünden geri döndü ve ona hakaret etti.|25:27-29 R|عقبة|أبي بن خلف
+kemik|613-622|Mekke|Çürümüş kemik|Übey b. Halef çürümüş bir kemiği ufalayıp “Allah bunu mu diriltecek?” dedi.|36:77-79 R;16:4 R;19:66 R|أبي بن خلف|العاص بن وائل|رميم
+habbab|613-622|Mekke|Habbâb'ın alacağı|Âs b. Vâil, Habbâb'a borcunu ödemek için “Muhammed'i inkâr et” dedi.|19:77-80 R|خباب
+iskence|613-617|Mekke|Güçsüz Müslümanlara işkence|Kabilesi korumayan Müslümanlara işkence edildi. Bilâl kızgın kuma yatırıldı.|29:2-3 R;16:110 R;85:10 T|بلال|عمار|عذب
+ammar|613-617|Mekke|Ammâr ve ailesi|Yâsir ile Sümeyye işkenceyle öldürüldü. Oğulları Ammâr zorla inkâr sözü söyledi, ama kalbi değişmedi.|16:106 R|عمار
+bilal|613-617|Mekke|Bilâl'in azat edilmesi|Ebû Bekir, Bilâl'i ve başka köleleri satın alıp azat etti.|92:5-7 R;92:17-21 R|بلال|أبي بكر|أبو بكر
+sadanne|610-622|Mekke|Sa'd'ın annesinin açlık yemini|Annesi, Sa'd dininden dönene kadar yememeye yemin etti. Sa'd dönmedi.|29:8 R;31:14-15 R|سعد
+ummi|613-622|Mekke|Görmeyen adama yüzünü ekşitmesi|Kureyş önderleriyle konuşurken yanına gelen İbn Ümmü Mektûm'a yüzünü ekşitti ve uyarıldı.|80:1-10 A|أم مكتوم
+yoksul|613-622|Mekke|Yoksulları kovma isteği|Önderler, Bilâl ve Ammâr gibi yoksulları yanından uzaklaştırırsa onu dinleyeceklerini söyledi.|6:52-53 R;18:28 R|بلال|خباب|عيينة|صهيب
+ahnes|613-622|Mekke|Ebû Cehil'in itirafı|Ebû Cehil, onun yalancı olmadığını, ama kabile yarışı yüzünden inanmayacağını söyledi.|6:33 R|أب[يوا] جهل
+utbe|613-622|Mekke|Utbe'nin teklifi|Kureyş adına mal, önderlik ve hükümdarlık önerdi. Peygamber ona Fussilet'in başını okudu.|41:1-5 R|عتبة
+kafirun|613-622|Mekke|“Bir yıl sen, bir yıl biz” teklifi|Önderler, bir yıl onların tanrılarına, bir yıl onun tanrısına tapmayı önerdi.|109:1-6 R;39:64 R|سنة|عاما|دين آبا|آلهتهم|آلهتنا
+mucize|613-622|Mekke|Pınar, bahçe ve melek isteği|Kureyş önderleri inanmak için yerden pınar fışkırtmasını, göğe çıkmasını ve kitap indirmesini istedi.|17:90-93 A;25:7-8 R;6:7-8 R|عتبة|ينبوع|عبد الله بن أبي أمية|عبد الله بن أمية
+safa|613-622|Mekke|“Safâ'yı altın yap” isteği|Safâ tepesini altına çevirmesini istediler. O, beklemeyi seçti.|17:59 R;6:109 R|الصفا
+dag|613-622|Mekke|Dağları yürütme isteği|Dağları kaldırıp yol ve tarla açmasını, ölüleri konuşturmasını istediler.|13:31 R|الجبال
+ay|Hicretten önce|Mekke|Ayın yarılması|Mekkelilerin mucize istediği ve ayın ikiye ayrıldığı anlatılır. Kureyş “büyü” dedi.|54:1-2 R|انشق
+nadr|613-622|Mekke|Nadr'ın İran öyküleri|Nadr b. Hâris “Muhammed size Âd ve Semûd'u anlatıyor, ben de Rüstem'i anlatayım” dedi.|31:6 R;25:5 R;83:13 R|النضر
+kole|613-622|Mekke|“Ona bir insan öğretiyor” sözü|Kureyş, Kur'an'ı ona yabancı bir kölenin öğrettiğini ileri sürdü.|16:103 A|بلعام|جبر|يعيش|غلام
+zakkum|613-622|Mekke|Zakkum ile alay|Ebû Cehil cehennemdeki zakkum ağacını hurmayla kaymak diye alaya aldı.|17:60 R;44:43-46 R;37:62-65 R|أب[يوا] جهل|الزقوم
+ondokuz|613-622|Mekke|On dokuz melek ile alay|Cehennemin on dokuz görevlisi olduğu söylenince Ebû Cehil “Onunuz birini yakalayamaz mı?” dedi.|74:30-31 R|أب[يوا] جهل
+zibara|613-622|Mekke|“Îsâ da mı ateşte?” itirazı|İbnü'z-Zibârâ, tapılanların ateşe gireceği sözüne Îsâ, Üzeyr ve melekleri örnek vererek itiraz etti.|21:98-101 R;43:57-59 R|الزبعرى
+sova|613-622|Mekke|Putlara sövmeyin buyruğu|Kureyş “Ya tanrılarımıza dil uzatmayı bırak ya da biz de senin Rabbine söveriz” dedi.|6:108 R|سب|آلهتنا
+ihlas|613-622|Mekke|“Rabbini bize anlat” sorusu|Müşrikler ona Rabbinin soyunu sordu. Kimi rivayet soranların Yahudiler olduğunu söyler.|112:1-4 R|انسب|نسب
+kader|613-622|Mekke|Kader tartışması|Kureyş müşrikleri gelip onunla kader üzerine tartıştı.|54:47-49 R|القدر
+rahman|613-622|Mekke|“Rahmân da kim?” itirazı|Onun Allah'a “Rahmân” diye de seslendiğini duyunca iki tanrı çağırıyor dediler.|17:110 R;25:60 R|الرحمن
+sesli|613-622|Mekke|Kur'an'ı yüksek sesle okuması|Yüksek sesle okuyunca müşrikler Kur'an'a sövdü. Ne çok yüksek ne çok alçak okuması söylendi.|17:110 R;41:26 R|صوته|يجهر|اللغو|صفير
+ibnmesud|613-622|Kâbe|İbn Mes'ûd'un Kâbe'de Kur'an okuması|Kâbe'de açıktan Kur'an okuyan ilk sahabi oldu ve dövüldü.||
+tartisma|613-622|Mekke|Ölü hayvan tartışması|Müşrikler “Kendi öldürdüğünüzü yiyor, Allah'ın öldürdüğünü yemiyorsunuz” dedi.|6:121 R|الميتة|ذبح|قتل
+nurun|613-622|Mekke|Diriliş yemini|Bir müşrik, ölülerin dirilmeyeceğine Allah adına yemin etti.|16:38 R|دين|رجل
+rum|614-622|Mekke|Bizans'ın yenilgisi ve bahis|Bizans Sâsânîlere yenildi, müşrikler sevindi. Ebû Bekir, Bizans'ın yeneceğine bahse girdi.|30:1-6 A|الروم|فارس
+kitlik|613-624|Mekke|Mekke'de kıtlık|Peygamber “Yûsuf'un yedi yılı gibi” diye dua etti. Mekkeliler kemik yiyecek kadar aç kaldı.|44:10-16 R;23:76 R|العظام|الجوع|سني[ن]? يوسف|قحط
+kissaistegi|610-622|Mekke|Müslümanların kıssa istemesi|Yanındakiler “Bize bir kıssa anlatsan” dedi.|12:3 R;39:23 R|قصصت علينا|لو حدثتنا|لو قصصت
+yesrib|613-622|Mekke|Yahudilere sordurulan üç soru|Kureyş iki kişi gönderip Medine Yahudilerine danıştı. Mağara gençleri, dünyayı dolaşan adam ve ruh soruldu.|18:1 R;18:9-26 T;18:83 R;17:85 R|أحبار (اليهود|يهود)|اليهود|يهود
+insallah|613-622|Mekke|“Yarın söylerim” demesi|Sorulara “Yarın” dedi, ama Allah dilerse demedi. Vahiy günlerce gelmedi.|18:23-24 R;19:64 R|غدا|أبطأ|احتبس
+tavaf|610-631|Kâbe|Kâbe'nin çıplak tavaf edilmesi|Kureyş'in töresinden olmayanlar kendi giysileriyle tavaf edemezdi. Hicretin dokuzuncu yılında yasaklandı.|7:31-32 R;7:26-28 R|عراة|عريان
+yol|613-622|Mekke|Gelenlerin yolunun kesilmesi|Kureyş, dışarıdan gelenleri uyarmak için hac yollarına adamlar koydu.|16:24-25 R;15:90-91 R|المواسم|الموسم|عقاب مكة|طرق مكة|أعقاب مكة|المقتسم
+nazar|613-622|Mekke|Göz değdirme girişimi|Kureyş'in, gözü değen bir adam bulup ona baktırdığı anlatılır.|68:51-52 R|العين|يعين|يصيب
+garanik|613-622|Mekke|Secde olayı|Necm suresini okudu, dinleyen müşrikler de secde etti. Okurken araya putları öven söz karıştığı rivayetini âlimlerin çoğu kabul etmez.|53:19-23 T;53:62 R;22:52 R|الغرانيق|سجد
+#kayip
+habes1|615|Habeşistan|Habeşistan'a birinci göç|Baskıdan kaçan on beş kadar Müslüman Habeşistan'a sığındı.|16:41 R;39:10 R|الحبشة
+hamza|612 ya da 616|Mekke|Hamza'nın Müslüman olması|Ebû Cehil'in Peygamber'e hakaret ettiğini duyan Hamza ona vurdu ve Müslüman oldu.|6:122 R;39:22 R|حمزة
+omer|616|Mekke|Ömer'in Müslüman olması|Onu öldürmeye çıktı, kız kardeşinin evinde Kur'an okuyunca yumuşadı.|8:64 R;20:1-8 T|عمر
+habes2|616|Habeşistan|Habeşistan'a ikinci göç|Yetmişten fazla kişi göç etti. Ca'fer b. Ebû Tâlib, hükümdara Meryem suresinin başını okudu.|5:82-85 R;3:199 R|النجاشي
+habeselci|616 dolayları|Habeşistan|Kureyş'in Necâşî'ye elçi göndermesi|Kureyş, göç edenleri geri istemek için Amr b. Âs'ı hediyelerle gönderdi. Necâşî geri vermedi.|3:68 R|النجاشي|عمرو بن العاص
+sikayet|613-620|Mekke|Ebû Tâlib'e başvuru|Kureyş önderleri amcasından onu susturmasını istedi. Peygamber tek bir söz istediğini söyledi: “Allah'tan başka tanrı yoktur.”|38:1-8 R|أب[يوا] طالب
+boykot|616-619|Mekke|Boykot|Kureyş, Hâşimoğullarıyla alışverişi ve evliliği kesti. Üç yıl kadar bir mahallede kuşatıldılar.||
+haticeolum|619-620|Mekke|Hz. Hatice'nin ölümü|Yirmi beş yıla yakın eşi ve ilk inananı olan Hatice öldü.||
+ebutalibolum|619-620|Mekke|Ebû Tâlib'in ölümü|Ölüm döşeğindeki amcasından iman sözünü istedi. Amcası atalarının dininde öldü.|28:56 R;9:113 R;6:26 R|أب[يوا] طالب
+sevde|620 dolayları|Mekke|Sevde ile evlenmesi|Hatice'nin ölümünden sonra Sevde ile evlendi.||
+taif|619-620|Tâif|Tâif yolculuğu|Sakîf'ten destek istedi. Kovdular ve ayakları kanayana kadar taşladılar.||
+nahle|619-620|Nahle|Cinlerin Kur'an dinlemesi|Nahle'de namaz kılarken bir grup cinin Kur'an'ı dinlediği anlatılır. Kimi rivayet bunu daha erken yıllara koyar.|46:29-32 A;72:1-2 A|نخلة|عكاظ|الجن
+mutim|619-620|Mekke|Mut'im'in korumasıyla Mekke'ye girmesi|Tâif'ten dönünce Mekke'ye ancak Mut'im b. Adî'nin korumasıyla girebildi.||
+kabileler|619-622|Mekke|Kabilelere çağrı|Hac günlerinde kabileleri tek tek dolaşıp korunma istedi. Çoğu reddetti.||
+isra|619-621|Mekke, Kudüs|İsrâ ve Mi'râc|Bir gece Mescid-i Aksâ'ya götürüldü, oradan göğe çıkarıldı. Mekkeliler inanmadı. Beş vakit namaz bu geceye bağlanır.|17:1 A;53:1-18 T;17:60 R|أسري|المعراج|الإسراء|بيت المقدس
+akabe0|620|Akabe|Yesriblilerle ilk görüşme|Hazrec'ten altı kişi onu dinledi ve inandı.||
+akabe1|621|Akabe|Birinci Akabe biatı|On iki kişi ona söz verdi. Mus'ab, Kur'an öğretmek için Yesrib'e gönderildi.|60:12 T|العقبة|بيعة النساء
+akabe2|622|Akabe|İkinci Akabe biatı|Yetmişten fazla Medineli, onu kendi aileleri gibi koruyacağına söz verdi.|9:111 R;5:7 R|العقبة
+medinegoc|622|Mekke, Medine|Müslümanların Medine'ye göçü|Müslümanlar küçük gruplarla yola çıktı. Mallarına el kondu, kimi yolda durduruldu.|16:41 R;29:56 R;4:97-99 R|هاجر|الهجرة|المدينة
+suheyb|622|Mekke, Medine|Suheyb'in malını bırakıp göçmesi|Kureyş yolunu kesti. Suheyb bütün malını bırakıp yola devam etti.|2:207 R|صهيب
+ayyas|622|Medine, Mekke|Ayyâş'ın kandırılıp geri götürülmesi|Ebû Cehil onu annesiyle kandırıp Mekke'ye götürdü ve bağladı.|39:53 R;29:10 R|عياش
+plan|622|Mekke|Öldürme planı|Kureyş Dârünnedve'de toplandı. Onu hapsetmeyi, sürmeyi, sonunda da öldürmeyi kararlaştırdı.|8:30 A;36:9 R;17:76 T|دار الندوة|ليثبتوك|يقتلو
+cikis|622|Mekke|Mekke'den ayrılması|Ali'yi yatağında bıraktı, Ebû Bekir'le yola çıktı. Mekke'ye bakıp “Çıkarılmasaydım çıkmazdım” dedi.|47:13 R;17:80 R;28:85 R|خرج.{0,60}مكة|الغار|الجحفة
+magara|622|Sevr|Sevr mağarası|Üç gün mağarada saklandılar. Ebû Bekir'e “Üzülme, Allah bizimle” dedi.|9:40 A|الغار
+suraka|622|Yol|Sürâka'nın takibi|Ödül için peşlerine düşen Sürâka'nın atı kuma battı. Sürâka vazgeçti.||

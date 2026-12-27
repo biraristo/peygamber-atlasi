@@ -1,0 +1,67 @@
+Medine|24.468|39.611|k
+Mekke|21.4225|39.826|k
+Kâbe|=Mekke
+Safâ|=Mekke
+Yesrib|=Medine
+Medine çevresi|=Medine
+Mekke çevresi|=Mekke
+Uhud|24.503|39.612|k
+Uhud yolu|=Uhud
+Kubâ|24.439|39.617|k
+Bedir|23.780|38.790|k
+Hayber|25.700|39.290|k
+Hudeybiye|21.443|39.624|k
+Habeşistan|14.13|38.72|b|Aksum çevresi. Göçenlerin kaldığı yer bilinmiyor.
+Tâif|21.272|40.416|k
+Akabe|21.420|39.874|k
+Necid|25.2|41.8|b|Geniş bir bölge. Nokta, Medine'nin doğusunda bir yeri gösterir.
+Dûmetülcendel|29.812|39.868|k
+Ci'râne|21.556|39.951|k
+Yemen|15.35|44.20|b|Nokta San'a'dadır.
+Benî Sa'd yurdu|21.0|40.6|b|Tâif'in güneyindeki kabile toprağı.
+Ebvâ|23.10|39.10|y
+Hira|21.4575|39.859|k
+Sevr|21.377|39.850|k
+Nahle|21.62|40.13|y
+Nahle ve çevresi|=Nahle
+Müreysî'|22.45|39.30|y
+Îs|25.07|38.11|y
+Busrâ|32.518|36.482|k
+Kudüs|31.776|35.235|k
+Kudr|24.0|40.7|y
+Bahrân|23.35|39.75|y
+Karde|25.4|42.9|y
+Hamrâülesed|24.36|39.56|y
+Katan|25.9|42.1|y
+Urene|21.36|39.94|y
+Recî'|21.95|39.55|y
+Bi'rimaûne|23.9|41.1|y
+Usfân|21.92|39.36|k
+Gamr|26.7|42.4|y
+Zülkassa|24.62|40.05|y
+Fedek|25.99|40.47|k
+Vâdilkurâ|26.61|37.92|k
+Serif|21.54|39.77|y
+Kedîd|22.15|39.40|y
+Zâtüatlâh|30.0|36.3|y
+Mûte|31.09|35.70|k
+Zâtüsselâsil|27.6|37.0|y
+Kızıldeniz kıyısı|24.6|37.5|y
+Hadıra|24.6|42.6|y
+Merruzzahrân|21.62|39.70|k
+Cidde|21.485|39.19|k
+Huneyn|21.48|40.08|y
+Tay yurdu|27.5|41.7|b|Hâil çevresi.
+Meân|30.19|35.73|k
+Tebük|28.38|36.57|k
+Tebük yolu|=Tebük
+Hicr|26.79|37.95|k
+Necran|17.49|44.13|k
+Yemâme|24.2|47.0|b|Bugünkü Riyad ile Harc çevresi.
+Yemen yolu|20.0|42.3|y|Zülhalasa'nın yeri, Tebâle çevresi.
+Arafat|21.355|39.984|k
+Gadîrihum|22.74|39.20|y
+Mekke-Medine yolu|22.6|39.4|y|Kudeyd çevresi.
+Yol|-
+Yeri bilinmiyor|-
+Mekke'den Medine'ye|=Mekke, Medine
