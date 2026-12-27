@@ -4,11 +4,11 @@ Siyer olayları için hadis kitaplarında, tefsirlerde ve araştırmalarda bulun
 
 ## Sayılar
 
-- 1896 kayıt, 234 eser, 424 olay.
-- Tefsir: 772 kayıt
+- 2273 kayıt, 235 eser, 585 olay.
+- Tefsir: 901 kayıt
 - Modern araştırma: 267 kayıt
 - Eski Batı araştırması: 155 kayıt
-- Hadis: 702 kayıt
+- Hadis: 950 kayıt
 
 ## Kaydın alanları
 
@@ -35,213 +35,52 @@ Siyer olayları için hadis kitaplarında, tefsirlerde ve araştırmalarda bulun
 
 Medine yıllarında arandı ama okunan metinlerde karşılığı görülmedi: Asmâ'nın öldürülmesi, Ebû Afek'in öldürülmesi, Fadâle'nin öldürme düşüncesi, Bahrân seferi, Hâlid'in Necran'a gönderilmesi.
 
+Sonradan eklenen 201 olay da aynı kitaplarda arandı. 161'inin karşılığı bulundu, 40'ı görülmedi. Bunların çoğu yalnız İbn Sa'd'ın anlattığı kabile heyetleridir:
+
+- Sehl b. Huneyf'in putları kırması
+- Safiyye'nin babasını dinlemesi
+- Abs kabilesinden dokuz kişi
+- Zübâb'ın Firâz putunu kırması
+- Kelb ve Cerm'den gelenler
+- Eslem heyeti
+- Abd b. Adî heyeti
+- Hacca gidenin rehin alınması
+- Eşca' kabilesiyle barış
+- Hayber'deki çoban Esved
+- Şücâ'ın Sî seferi
+- İbn Ebû Hadred'in üç kişilik seferi
+- Kays b. Nüşeybe ve Süleym kabilesi
+- Süvâ' putunun yıkılması
+- Sa'lebe kabilesinden dört elçi
+- Bâhile kabilesinden iki elçi
+- Sümâle ve Huddân heyeti
+- Uman, Mehre ve Gāfik heyetleri
+- Surad b. Abdullah ve Cüreş kuşatması
+- Cu'fî heyeti ve yenmeyen yürek
+- Selâmân heyeti
+- Havlân heyeti ve Ammü Enes putu
+- Üç Gassânlının gizlediği iman
+- Rehâlıların armağan atı
+- Uzre heyeti
+- Belî heyeti
+- Gāmid heyeti
+- Sadif heyeti ve selam
+- Mürre heyeti
+- Dahhâk'ın Kilâb seferi
+- Kilâb heyeti ve şair Lebîd
+- Bekkâ'dan yüz yaşındaki Muâviye
+- Amr b. Mâlik'in pişmanlığı
+- Tücîb heyetindeki genç
+- Behrâ heyeti
+- Sa'd Hüzeym heyeti
+- Âmir b. Sa'saa kollarına verilen topraklar
+- Has'am heyeti
+- Muhârib heyeti
+- Neha' heyeti
+
 Bir surenin kıssa bölümünü anlatan yedi Medine kaydı aranmadı: Allah sana yeter, Yalanlanan tek elçi sen değilsin, Sana da öncekiler gibi vahyedildi, Hadîd suresinde eski kavimler ve elçiler, Senden de elçilerin sözü alındı, Onların inkârına üzülme, Bu haber sana vahiyle geliyor.
 
 ## Henüz taranmayanlar
-
-Medine yıllarına bu taramanın listesi çıkarıldıktan sonra eklenen 201 olay hadis ve tefsirde aranmadı:
-
-- Sehl b. Huneyf'in putları kırması (622)
-- Safiyye'nin babasını dinlemesi (622)
-- Medine'deki ilk konuşması (622)
-- Yaşlı şair Ebû Kays Sırma (622)
-- Külsûm b. Hidm'in ölümü (622)
-- Ebû Eyyûb'un evindeki günler (622)
-- Ailesinin Mekke'den getirilmesi (622-623)
-- Enes'in hizmete verilmesi (622)
-- Rûme kuyusunun alınması (Medine dönemi, yılı bilinmiyor)
-- Abs kabilesinden dokuz kişi (Medine dönemi, yılı bilinmiyor)
-- Cüheyne'den gelenler ve ad değişiklikleri (622-630)
-- Bilâl b. Hâris'e verilen arazi (Medine dönemi, yılı bilinmiyor)
-- Ansli konuk (Medine dönemi, yılı bilinmiyor)
-- Mescide işeyen bedevî (Medine dönemi, yılı bilinmiyor)
-- Cibrîl'in iman ve İslam'ı sorması (Medine dönemi, yılı bilinmiyor)
-- İbn Sayyâd'la konuşma (Medine dönemi, yılı bilinmiyor)
-- Medine'de gece korkusu (Medine dönemi, yılı bilinmiyor)
-- Mescidi süpüren kişinin kabri (Medine dönemi, yılı bilinmiyor)
-- Hasta Yahudi genci ziyaret (Medine dönemi, yılı bilinmiyor)
-- Bayramda şarkı ve mızrak oyunu (Medine dönemi, yılı bilinmiyor)
-- Zeyd b. Sa'ne'nin sınaması (Medine dönemi, yılı bilinmiyor)
-- Mâiz'in itirafı (Medine dönemi, yılı bilinmiyor)
-- Gāmidli kadının tövbesi (Medine dönemi, yılı bilinmiyor)
-- Hurma aşılama (Medine dönemi, yılı bilinmiyor)
-- Zülyedeyn'in sorusu (Medine dönemi, yılı bilinmiyor)
-- Berîre'nin özgürlüğü ve kararı (Medine dönemi, yılı bilinmiyor)
-- Namazda konuşan Muâviye b. Hakem (Medine dönemi, yılı bilinmiyor)
-- “Dön, yeniden kıl” (Medine dönemi, yılı bilinmiyor)
-- Cüleybîb'in aranması (Medine dönemi, yılı bilinmiyor)
-- Selmân'ın Ebü'd-Derdâ'ya öğüdü (Medine dönemi, yılı bilinmiyor)
-- Ebû Hüreyre'nin yakaladığı hırsız (Medine dönemi, yılı bilinmiyor)
-- Üç kişinin aşırı ibadet kararı (Medine dönemi, yılı bilinmiyor)
-- Yoksul Mudarlılar için yardım (Medine dönemi, yılı bilinmiyor)
-- Ümmü Süleym'in ekmeği (Medine dönemi, yılı bilinmiyor)
-- Hanzale'nin “münafık oldum” demesi (Medine dönemi, yılı bilinmiyor)
-- Ebû Umeyr'in kuşu (Medine dönemi, yılı bilinmiyor)
-- Tufeyl b. Sahbere'nin rüyası (Medine dönemi, yılı bilinmiyor)
-- Zübâb'ın Firâz putunu kırması (Medine dönemi, yılı bilinmiyor)
-- Kelb ve Cerm'den gelenler (Medine dönemi, yılı bilinmiyor)
-- Hemdanlı Kays'ın Mekke'ye gelişi (Mekke dönemi, yılı bilinmiyor)
-- Eslem heyeti (Medine dönemi, yılı bilinmiyor)
-- Abd b. Adî heyeti (Medine dönemi, yılı bilinmiyor)
-- Ceyşân heyetinin içki sorusu (Medine dönemi, yılı bilinmiyor)
-- Namazın dört rekâta çıkması (622-623)
-- Zeyd b. Sâbit'in Yahudi yazısını öğrenmesi (622-626)
-- Rahip Ebû Âmir'in Mekke'ye gitmesi (622-625)
-- Hamza'nın sahil seferi (623)
-- Ubeyde'nin Râbiğ seferi (623)
-- Sa'd'ın Harrâr seferi (623)
-- Fitre ve bayram namazları (624)
-- Âtike'nin rüyası ve Mekke'ye gelen haber (624)
-- Huzeyfe ile babasının sözü (624)
-- Zühre oğullarının Bedir'den dönmesi (624)
-- Sevâd b. Gaziyye'nin kısas istemesi (624)
-- Umeyr b. Humâm'ın hurmaları (624)
-- Ebû Cehil'in ölümü (624)
-- Ümeyye b. Halef'in ölümü (624)
-- Bedir haberinin Medine'ye ulaşması (624)
-- Süheyl b. Amr'ın esareti (624)
-- Hacca gidenin rehin alınması (624)
-- Osman b. Maz'ûn'un ölümü (Bedir'den sonra)
-- Ebû Üzeyhir'in öldürülmesi (624 dolayları)
-- Mekke'de yas yasağı (624)
-- Hamza'nın Ali'nin develerini kesmesi (624-625)
-- Uhud'a gelen çocuklar (625)
-- Ebû Dücâne'nin kılıcı (625)
-- Hanzale'nin şehit olması (625)
-- Topal Amr b. Cemûh'un katılması (625)
-- Yemân'ın yanlışlıkla öldürülmesi (625)
-- Hiç namaz kılmadan şehit olan Usayrim (625)
-- Kuzmân'ın sonu (625)
-- Yahudi Muhayrîk'in Uhud'da ölmesi (625)
-- Sa'd b. Rebî'nin son sözü (625)
-- Mücezzer'in öldürülmesi (625)
-- Katâde'nin gözü (625)
-- Şair Ebû Azze'nin sözünü bozması (625)
-- Câbir'in babasının borcu (625)
-- Ebû Seleme'nin ölümü (625)
-- Torunu Abdullah'ın ölümü (625)
-- Fâtıma bint Esed'in ölümü (Medine dönemi, yılı bilinmiyor)
-- Sa'd'ın annesi için kuyu (626 dolayları)
-- Müzeyne'den dört yüz kişinin gelişi (Kasım-Aralık 626)
-- Müreysî' dönüşünde rüzgâr (627)
-- Gatafân'a hurma önerisi (627)
-- Nevfel'in cesedi (627)
-- Huzeyfe'nin düşman kampına girmesi (627)
-- Eşca' kabilesiyle barış (627)
-- Sözünü tutan Amr b. Su'dâ (627)
-- Sâbit b. Kays'ın iyilik borcu (627)
-- Reyhâne (627)
-- Muhammed b. Mesleme'nin Kuratâ seferi (627)
-- Zeyd'in Cemûm seferi (627)
-- Zeyd'in Taraf seferi (627)
-- Dihye'nin soyulması ve Hismâ seferi (627)
-- Hudeybiye'de suyun çoğalması (628)
-- Rifâa b. Zeyd'in gelişi (628)
-- Ebû Sa'lebe el-Huşenî ve Huşen heyeti (628)
-- Herakleios'un Ebû Süfyân'a soruları (628-629)
-- Gassân yöneticisine giden elçi (628-629)
-- Yemâme yöneticisi Hevze'nin cevabı (628-630)
-- Ebû Hüreyre'nin gelişi (628)
-- Eş'arîlerin gemiyle gelişi (628)
-- Ümmü Hâlid'in giysisi (628-632)
-- Âmir b. Ekva'ın ölümü (628)
-- Hayber'deki çoban Esved (628)
-- Kinâne b. Rebî'in cezası (628)
-- Sabah namazına uyanamamaları (628)
-- Mid'am'ın aldığı örtü (628)
-- Hayber'de öldürülen Abdullah b. Sehl (628-629)
-- Medinelilerin hurmalıklarının iadesi (628)
-- Ömer'in Türebe seferi (628)
-- Ebû Bekir'in Necid seferi (628)
-- Beşîr b. Sa'd'ın Fedek seferi (628)
-- Gālib'in Meyfaa seferi (629)
-- Beşîr'in Cinâb seferi (629)
-- İbn Ebü'l-Avcâ'nın Süleym seferi (629)
-- Gālib'in Kedîd baskını (629)
-- Gālib'in Fedek seferi (629)
-- Şücâ'ın Sî seferi (629)
-- Zâtüatlâh'ta öldürülen birlik (629)
-- İbn Ebû Hadred'in üç kişilik seferi (629)
-- Ebû Süfyân b. Hâris'in bağışlanması (630)
-- Kays b. Nüşeybe ve Süleym kabilesi (630 öncesi)
-- Ebû Kuhâfe'nin Müslüman olması (630)
-- Ümmü Hânî'nin iki kişiyi koruması (630)
-- Fethin ertesi günkü konuşma (630)
-- Hırsızlık yapan Mahzûmlu kadın (630)
-- Süvâ' putunun yıkılması (630)
-- Menât putunun yıkılması (630)
-- Safvân'dan ödünç alınan zırhlar (630)
-- “Bize de bir ağaç belirle” isteği (630)
-- Şeybe'nin Huneyn'deki niyeti (630)
-- Ebû Katâde'nin hakkı (630)
-- Evtâs ve Ebû Âmir'in ölümü (630)
-- Zülkeffeyn putunun yıkılması (630)
-- Uman kardeşlerinin Müslüman olması (630)
-- Ebû Mahzûre'nin müezzin olması (630)
-- Mâlik b. Avf'ın gelişi (630)
-- Ci'râne umresi (630)
-- Sa'lebe kabilesinden dört elçi (630)
-- Sudâ heyeti ve geri çağrılan ordu (630)
-- Bâhile kabilesinden iki elçi (630 sonrası)
-- Sümâle ve Huddân heyeti (630 sonrası)
-- Bahreyn yöneticisi Münzir b. Sâvâ (630)
-- Uman, Mehre ve Gāfik heyetleri (630-632)
-- Zekât görevlilerinin gönderilmesi (630)
-- Esed heyeti ve başa kakma (630)
-- Surad b. Abdullah ve Cüreş kuşatması (631)
-- Cu'fî heyeti ve yenmeyen yürek (630-632)
-- Selâmân heyeti (631-632)
-- Havlân heyeti ve Ammü Enes putu (Kasım 631)
-- Üç Gassânlının gizlediği iman (Aralık 631)
-- Rehâlıların armağan atı (631-632)
-- Uzre heyeti (Mayıs-Haziran 630)
-- Belî heyeti (Haziran-Temmuz 630)
-- Gāmid heyeti (Ramazan, 630 ya da 631)
-- Kutbe'nin Has'am seferi (630)
-- Hadramut'tan Vâil b. Hucr (631-632)
-- Sadif heyeti ve selam (631-632)
-- Vâsile'nin Tebük'e yetişmesi (630)
-- Fezâre heyeti ve yağmur duası (630-631)
-- Mürre heyeti (630-631)
-- Dârîlerin gelişi (630-631)
-- Dahhâk'ın Kilâb seferi (Haziran-Temmuz 630)
-- Kilâb heyeti ve şair Lebîd (630-631)
-- Temîm ed-Dârî'nin ada anlatımı (630-632)
-- Bekkâ'dan yüz yaşındaki Muâviye (630-631)
-- Amr b. Mâlik'in pişmanlığı (630-632)
-- Tücîb heyetindeki genç (630-631)
-- Behrâ heyeti (630-631)
-- Sa'd Hüzeym heyeti (630-631)
-- Hilâl heyeti ve borç altındaki Kabîsa (630-632)
-- Âmir b. Sa'saa kollarına verilen topraklar (630-632)
-- Lakīt b. Âmir'in soruları (630-632)
-- Bekir b. Vâil heyeti (630-632)
-- Tağlib heyeti (630-632)
-- Kayle bint Mahreme'nin Dehnâ itirazı (630-632)
-- Ebû Hayseme'nin yetişmesi (630)
-- Ebû Zer'in yalnız yürümesi (630)
-- Kaybolan deve (630)
-- Eyle halkına verilen yazı (630)
-- Zülbicâdeyn'in gömülmesi (630)
-- Abdurrahman b. Avf'ın namaz kıldırması (630)
-- Tebük dönüşünde geçitteki saldırı (630)
-- Tebük dönüşünde karşılama (630)
-- Lât putunun yıkılması (630-631)
-- Cerîr b. Abdullah'ın gelişi (631-632)
-- Has'am heyeti (631-632)
-- Ebû Bekir'in oğlu Muhammed'in doğumu (632)
-- Muhârib heyeti (Şubat-Mart 632)
-- Neha' heyeti (631-632)
-- Sa'd'ın hastalığı ve vasiyeti (632)
-- Âişe'nin Ten'îm'den umresi (632)
-- Hastayken ilaç içirilmesi (632)
-- Ensar için son konuşması (632)
-- “Kabrimi tapınak yapmayın” uyarısı (632)
-- Son dinarların dağıtılması (632)
-- Son misvak ve son sözleri (632)
-- Geride bıraktıkları (632)
-- Cuma hutbesinde yağmur duası (Medine dönemi, yılı bilinmiyor)
-- Medine'de at yarışları (Medine dönemi, yılı bilinmiyor)
 
 Mekke yıllarında ve öncesinde 117 kaydın hadis ya da tefsir karşılığı yok. Bunların bir bölümü kıssa kaydıdır, bir bölümü sonradan eklenmiştir:
 
