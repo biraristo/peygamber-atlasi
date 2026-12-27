@@ -20,9 +20,23 @@ ZINCIR = {'kesintisiz': 'zinciri kesintisiz', 'kesik': 'zinciri kopuk', 'zincirs
 
 pasaj = {x['pasaj_id']: x for x in tablo('pasajlar.veri')}
 birim = {x['birim_id']: x for x in tablo('nuzul_birimleri.veri')}
+dil = {x['kaynak_id']: x['dil'] for x in tablolar('kaynaklar', 'veri', 'sistem', 'yayin', 'siralama')}
 eser = {x['kaynak_id']: ', '.join(filter(None, (x['yazar'], x['ad']))) for x in tablolar('kaynaklar', 'veri', 'sistem', 'yayin', 'siralama')}
 tanik = tablolar('taniklar', 'veri', 'sistem', 'yayin')
-sureler = {n: dict(b=[], r=[], t=[], l=[]) for n in range(1, 115)}
+sureler = {n: dict(b=[], r=[], t=[], s=[], l=[]) for n in range(1, 115)}
+
+
+# Tanığı olmayan rivayetlerden yalnız suresi ya da ayeti kaydında açıkça yazanlar
+YER = {'R-musa-0007': (87, 1, 19), 'R-musa-0010': (87, 14, 15), 'R-musa-0015': (54, 45, 45), 'R-sistem-0018': (6, 52, 52)}
+asil = defaultdict(dict)
+
+
+def ekle(n, tur, satir, x, d):
+    """Satırın sonuna aslının dilini yazar. Aslı ayrı dosyadadır, yalnız istenince iner."""
+    if x['asil_metin'] and x['asil_metin'] != x.get('turkce'):
+        asil[n][f"{tur}.{len(sureler[n][tur])}"] = x['asil_metin']
+        satir.append(d)
+    sureler[n][tur].append(satir)
 
 
 def yer(x):
@@ -44,13 +58,15 @@ konum = defaultdict(set)
 for x in tanik:
     if x['kok'] in rivayet:
         konum[x['kok']].add(yer(x))
-    if x['katman'] == 'tarih':
+    if x['katman'] == 'tarih' or not x['pasaj_id']:
         n, b, e = yer(x)
-        sureler[n]['t'].append([b, e, eser[x['kaynak_id']], x['yer'], x['turkce']])
+        ekle(n, 't' if x['katman'] == 'tarih' else 's', [b, e, eser[x['kaynak_id']], x['yer'], x['turkce']], x, dil[x['kaynak_id']])
+for i, y in YER.items():
+    konum[i].add(y)
 for i, x in rivayet.items():
     hukum = ', '.join(filter(None, (SIHHAT[x['sihhat']], ZINCIR.get(x['isnad']))))
     for n, b, e in sorted(konum[i]):
-        sureler[n]['r'].append([b, e, x['ozet'], x['ilk_soyleyen'], hukum, x['hukmu_veren']])
+        ekle(n, 'r', [b, e, x['ozet'], x['ilk_soyleyen'], hukum, x['hukmu_veren']], x, 'ar')
 
 liste = {x['siralama_id']: x for x in tablo('siralamalar.siralama')}
 sira = defaultdict(list)
@@ -64,4 +80,7 @@ for n, x in sureler.items():
     x['l'].sort(key=lambda z: z[2])
     with open(f'{C}kayit/{n}.json', 'w', encoding='utf-8') as f:
         json.dump(x, f, ensure_ascii=False, separators=(',', ':'))
-print('kayıt:', {k: sum(len(x[k]) for x in sureler.values()) for k in 'brtl'}, 'yeri bulunmayan rivayet', [i for i in rivayet if not konum[i]])
+for n, x in asil.items():
+    with open(f'{C}asil/k{n}.json', 'w', encoding='utf-8') as f:
+        json.dump(x, f, ensure_ascii=False, separators=(',', ':'))
+print('kayıt:', {k: sum(len(x[k]) for x in sureler.values()) for k in 'brtsl'}, 'yeri bulunmayan rivayet', [i for i in rivayet if not konum[i]])

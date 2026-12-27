@@ -20,14 +20,16 @@ for t in TA:
     if t['pasaj_id']:p=P[t['pasaj_id']];TP[p['peygamber']][int(p['sure_no'])].append(t)
 OZ={}
 for pe,su in TP.items():
-    D={}
+    D={};AS_={}  # sözlerin asılları ayrı dosyada durur, yalnız istenince iner
     for s,l in su.items():
         g=set();r=[]
         for t in sorted(l,key=lambda t:SK[t['katman']]):
             a=(t['kaynak_id'],t['turkce'])
             if a in g:continue
             g.add(a);r.append([EI.index(t['kaynak_id']),ey(t['yer'])+NS_.get(t['tanik_id'],''),duz(t['turkce']),YO[t['yon']],SK[t['katman']]])
+            if t['asil_metin'] and t['asil_metin']!=t['turkce']:AS_[f'{s}.{len(r)-1}']=t['asil_metin'];r[-1].append(KY[t['kaynak_id']]['dil'])
         D[s]=r;OZ[pe,s]=(len({t['kaynak_id'] for t in l}),len({kokle(t) for t in l}),len(r))
+    json.dump(AS_,open(C_+f'asil/{pe}.json','w'),ensure_ascii=False,separators=(',',':'))
     json.dump(D,open(C_+f'tanik/{pe}.json','w'),ensure_ascii=False,separators=(',',':'))
 def yuzyil(k):
     h=sayi(k['vefat_hicri'])

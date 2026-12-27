@@ -10,7 +10,7 @@ if subprocess.run([sys.executable, K + 'sistem/araclar/sistem.py', 'denetle'], s
     sys.exit('Veri denetimi hatalı. Ayrıntı: python3 sistem/araclar/sistem.py denetle')
 os.makedirs(G, exist_ok=True)
 shutil.rmtree(C, ignore_errors=True)
-for d in ('ayet', 'eser', 'tanik', 'harita', 'kayit'):
+for d in ('ayet', 'eser', 'tanik', 'harita', 'kayit', 'asil'):
     os.makedirs(C + d)
 subprocess.run([sys.executable, K + 'sistem/araclar/arka_plan.py', 'site', G + 'arka-plan.json'], check=True)
 os.chdir(S + 'metin')
