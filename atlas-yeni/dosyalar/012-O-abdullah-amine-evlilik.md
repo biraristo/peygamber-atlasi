@@ -172,4 +172,4 @@ Akrabalık çizgileri siyasî bir antlaşmanın varlığını göstermez. Işık
 
 ### Bağımsız denetçiye
 
-Öncelikle 01–03’teki özneyi, 172’de iki yolun nasıl birleştirildiğini ve 173’teki üç günün kapsamını kontrol edin. Bu dosyanın yazarı ChatGPT’dir. Bağımsız onay yoktur. Denetim tamamlanana kadar canlı yayına alınmamalı.
+Öncelikle 01–03’teki özneyi, 172’de iki yolun nasıl birleştirildiğini ve 173’teki üç günün kapsamını kontrol edin. Bu dosyanın yazarı ChatGPT’dir. Bağımsız onay yoktur. Denetim tamamlanana kadar yalnız [araştırma önizlemesi](../onizleme/olay-012-anababa.html) kullanılmalı.
