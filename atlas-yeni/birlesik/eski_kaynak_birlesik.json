@@ -1,7 +1,7 @@
 {
   "ozet": {
     "sistem_eser_sayisi": 208,
-    "atlas_yeni_birincil_ek": 33,
+    "atlas_yeni_birincil_ek": 34,
     "sistem_metin_sayisi": 1119,
     "yama_ile_kapatilan_acilmadi": 0,
     "kalan_acilmadi": 107,
@@ -462,6 +462,19 @@
       "farkli_yonler": "Ahikar'daki saray siyaseti ve çoktanrılı/dünyevi atasözleri Kur'an'da yer almaz; Lokmân'ın öğütlerinin merkezine doğrudan tevhid, şirkin reddi, namaz ve ahiret sorumluluğu konur.",
       "okuma_durumu": "ikincil_aktarim",
       "erisim_yolu": "https://quran.com/tr/lokman/31"
+    },
+    {
+      "id": "EK-guney-arabistan-merib-cih540-541",
+      "gelenek": "guney_arabistan_yazit",
+      "eser": "Me'rib Barajı Sebeî Yazıtları: CIH 540 (450 MS, Şurahbil Ya'fur) ve CIH 541 (548 MS, Ebrehe — DASI 2382 / Corpus Coranicum TUK_1259)",
+      "donem_tahmini": "MS 450 ve MS 548 (kesin tarihli taş yazıtlar)",
+      "yer": "DASI csai-epi-2381 (CIH 540) ve csai-epi-2382 (CIH 541); Corpus Coranicum TUK_1259",
+      "eski_metin_ozeti": "Şurahbil Ya'fur (450) ve Ebrehe (548) tarafından Me'rib Barajı'nın yıkılan bentlerinin onarımını belgeleyen uzun kraliyet yazıtlarıdır. Yazıtlarda baraj doğrudan 'ʿrmn / ʿrm Mrb' (Arim) adıyla anılır. CIH 541 'Raḥmānān, Mesih'i ve Kutsal Ruh' formülüyle başlar; ayrıca Bizans, Sâsânî, Habeş ve Gassânî elçilerini kaydederken Kur'an'daki 'rasūl' ve 'khalīfa' (khlft) kelimelerinin İslâm öncesi en erken epigrafik kökteşlerini barındırır.",
+      "kuran_karsiligi": "Sebe' 34:15–17 (Seylü'l-Arim) ve Fâtiha 1:1 (er-Rahmân kavram arka planı)",
+      "ortak_yonler": "Sebe' barajının 'Arim' adı, büyük yıkılış ve onarım krizleri, 6. yüzyıl Güney Arabistan'ında Raḥmānān tek tanrı kullanımı.",
+      "farkli_yonler": "Yazıtlar kralların siyasi başarılarını ve onarım maliyetlerini (un, hurma, et) kaydederken; Kur'an olayı ahlaki şükür-nankörlük ibretine dönüştürür.",
+      "okuma_durumu": "birincil_okundu",
+      "erisim_yolu": "https://corpuscoranicum.de/de/verse-navigator/sura/1/verse/1/intertexts/1259"
     }
   ],
   "sistem_eserler": [

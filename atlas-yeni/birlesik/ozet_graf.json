@@ -2,7 +2,7 @@
   "surum": "2.0",
   "olay_agaci": {
     "donem_sayisi": 8,
-    "ana_olay_sayisi": 36,
+    "ana_olay_sayisi": 47,
     "sistem_olay_sayisi": 56,
     "eslesen_sistem_olayi": 28,
     "bagimsiz_mikro_olay": 28,
@@ -51,7 +51,7 @@
   },
   "eski_kaynaklar": {
     "sistem_eser_sayisi": 208,
-    "atlas_yeni_birincil_ek": 33,
+    "atlas_yeni_birincil_ek": 34,
     "sistem_metin_sayisi": 1119,
     "yama_ile_kapatilan_acilmadi": 0,
     "kalan_acilmadi": 107,
@@ -64,5 +64,5 @@
     }
   },
   "tanik_sayisi": 3696,
-  "fts5_indekslenen_belge": 6118
+  "fts5_indekslenen_belge": 6135
 }
