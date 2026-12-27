@@ -82,7 +82,8 @@ for yol in sorted(glob.glob(K + 'devam/isler/metin/[0-9]*.md')):
                 continue
             x = next(x for x in olay if x['id'] == i.strip())
             onay += 1
-            CUMLE[x['id']] = a['CÜMLE']
+            if a.get('CÜMLE'):
+                CUMLE[x['id']] = a['CÜMLE']
             x['uz'] = [a.get('ANLATIM', ''), a.get('KAYNAK', ''), '' if a.get('ŞÜPHE', '').lower().startswith('yok') else a.get('ŞÜPHE', '')]
 
 ilk = lambda s: re.match(r'.*?[.!?](?=\s+[A-ZÇĞİÖŞÜÂÎÛ“]|$)(?<!\bb\.)(?<!\bHz\.)', s + ' ', re.S)
