@@ -17,8 +17,8 @@ Sıradaki derin olay: **#006 — `O-520-550-abdulmuttalib-zemzem-adak` (Abdülmu
 | **001** | `O-523-necran` | Necran Katliamı ve Ashâb-ı Uhdûd | 523 MS | **tamamlandı** | [`001-O-523-necran.md`](dosyalar/001-O-523-necran.md) (15 tanık) | **onaylandı (Ajan 2)** | pilot hazır (`olay-001-necran.html`) |
 | **002** | `O-450-548-merib-arim` | Me'rib Seddi'nin Yıkılışı ve Arim Seli | ~450–548–570 MS | **tamamlandı** | [`002-O-450-548-merib-arim.md`](dosyalar/002-O-450-548-merib-arim.md) (14 tanık) | **onaylandı (Ajan 2)** | bekliyor |
 | **003** | `O-552-571-fil` | Ebrehe'nin Kâbe Seferi ve Fil Olayı | 552 / 569–571 MS | **tamamlandı** | [`003-O-552-571-fil.md`](dosyalar/003-O-552-571-fil.md) (12 tanık) | **onaylandı (Ajan 2)** | bekliyor |
-| **004** | `O-400-480-kusay-darunnedve` | Kusay b. Kilâb'ın Mekke Düzeni ve Dârünnedve | ~440–480 MS | **tamamlandı** | [`004-O-400-480-kusay-darunnedve.md`](dosyalar/004-O-400-480-kusay-darunnedve.md) (8 tanık) | denetleniyor (Ajan 2) | bekliyor |
-| **005** | `O-500-560-kureys-ilaf` | Hâşim b. Abdümenâf ve Kureyş Îlâfı | ~490–550 MS | **tamamlandı** | [`005-O-500-560-kureys-ilaf.md`](dosyalar/005-O-500-560-kureys-ilaf.md) (7 tanık) | denetleniyor (Ajan 2) | bekliyor |
+| **004** | `O-400-480-kusay-darunnedve` | Kusay b. Kilâb'ın Mekke Düzeni ve Dârünnedve | ~440–480 MS | **tamamlandı** | [`004-O-400-480-kusay-darunnedve.md`](dosyalar/004-O-400-480-kusay-darunnedve.md) (8 tanık) | **onaylandı (Ajan 2)** | bekliyor |
+| **005** | `O-500-560-kureys-ilaf` | Hâşim b. Abdümenâf ve Kureyş Îlâfı | ~490–550 MS | **tamamlandı** | [`005-O-500-560-kureys-ilaf.md`](dosyalar/005-O-500-560-kureys-ilaf.md) (7 tanık) | **onaylandı (Ajan 2)** | bekliyor |
 | **006** | `O-520-550-abdulmuttalib-zemzem-adak` | Abdülmuttalib'in Zemzem'i Yeniden Kazması ve Adak | ~520–565 MS | **sıradaki** | — | — | — |
 
 *(Bölüm 1'in geri kalan 31 iskelet olayı `veri/olaylar.jsonl` içinde hazır olup aynı sırayla derinleştirilecektir.)*
