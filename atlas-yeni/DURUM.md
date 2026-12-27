@@ -3,8 +3,8 @@
 Son güncelleyen: Gemini  
 Tarih: 2026-12-27  
 Aktif çalışma düzeni: **Olay Bazlı Derin Kaynak Dosyaları (`atlas-yeni/dosyalar/<NNN>-<olay_id>.md` + `atlas-yeni/veri/taniklar.jsonl`)** — Şablon: [`dosyalar/SABLON.md`](dosyalar/SABLON.md)  
-Son tamamlanan derin olay: **#002 — `O-450-548-merib-arim` (Me'rib Seddi'nin Yıkılışı ve Arim Seli — 14 tanık)**  
-Sıradaki derin olay: **#003 — `O-552-571-fil` (Ebrehe'nin Kâbe Seferi ve Fil Olayı — `Ry 506`, `Murayghān 3`, `Fîl 105:1–5`)**
+Son tamamlanan derin olay: **#003 — `O-552-571-fil` (Ebrehe'nin Arabistan Seferleri ve Fil Olayı — 12 tanık)**  
+Sıradaki derin olay: **#004 — `O-kusay-mekke` (Kusay b. Kilâb'ın Mekke Düzeni, Kâbe Hizmetleri ve Dârünnedve)**
 
 ---
 
@@ -14,10 +14,10 @@ Sıradaki derin olay: **#003 — `O-552-571-fil` (Ebrehe'nin Kâbe Seferi ve Fil
 
 | # | Olay Kimliği | Olay Adı | Tarih | Durum | Dosya & Tanık | Denetim | Arayüz (Claude) |
 |---|---|---|---|---|---|---|---|
-| **001** | `O-523-necran` | Necran Katliamı ve Ashâb-ı Uhdûd | 523 MS | **tamamlandı** | [`001-O-523-necran.md`](dosyalar/001-O-523-necran.md) (15 tanık) | denetleniyor (Ajan 2) | pilot hazır (`olay-001-necran.html`) |
-| **002** | `O-450-548-merib-arim` | Me'rib Seddi'nin Yıkılışı ve Arim Seli | ~450–548–570 MS | **tamamlandı** | [`002-O-450-548-merib-arim.md`](dosyalar/002-O-450-548-merib-arim.md) (14 tanık) | sırada | bekliyor |
-| **003** | `O-552-571-fil` | Ebrehe'nin Kâbe Seferi ve Fil Olayı | 552 / 569–571 MS | **sıradaki** | — | — | — |
-| **004** | `O-kusay-mekke` | Kusay b. Kilâb'ın Mekke Düzeni ve Dârünnedve | ~5. yy ortası | bekliyor | — | — | — |
+| **001** | `O-523-necran` | Necran Katliamı ve Ashâb-ı Uhdûd | 523 MS | **tamamlandı** | [`001-O-523-necran.md`](dosyalar/001-O-523-necran.md) (15 tanık) | **onaylandı (Ajan 2)** | pilot hazır (`olay-001-necran.html`) |
+| **002** | `O-450-548-merib-arim` | Me'rib Seddi'nin Yıkılışı ve Arim Seli | ~450–548–570 MS | **tamamlandı** | [`002-O-450-548-merib-arim.md`](dosyalar/002-O-450-548-merib-arim.md) (14 tanık) | denetleniyor (Ajan 2) | bekliyor |
+| **003** | `O-552-571-fil` | Ebrehe'nin Kâbe Seferi ve Fil Olayı | 552 / 569–571 MS | **tamamlandı** | [`003-O-552-571-fil.md`](dosyalar/003-O-552-571-fil.md) (12 tanık) | denetleniyor (Ajan 2) | bekliyor |
+| **004** | `O-kusay-mekke` | Kusay b. Kilâb'ın Mekke Düzeni ve Dârünnedve | ~5. yy ortası | **sıradaki** | — | — | — |
 | **005** | `O-hasim-ilaf` | Hâşim b. Abdümenâf ve Kureyş Îlâfı | ~6. yy başı | bekliyor | — | — | — |
 | **006** | `O-abdulmuttalib-zemzem` | Abdülmuttalib'in Zemzem'i Yeniden Kazması ve Adak | ~540–569 MS | bekliyor | — | — | — |
 
