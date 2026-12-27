@@ -1,0 +1,3681 @@
+{
+  "toplam_peygamber": 31,
+  "toplam_pasaj": 439,
+  "peygamberler": [
+    {
+      "peygamber_id": "musa",
+      "ad": "Hz. Mûsâ",
+      "toplam_pasaj": 93,
+      "donem_sayisi": 5,
+      "evrim": [
+        {
+          "donem_id": "D2-erken-mekke",
+          "pasaj_sayisi": 10,
+          "ornek_pasajlar": [
+            "51:38-40",
+            "52:1-1",
+            "53:36-49",
+            "69:9-10",
+            "73:15-16",
+            "79:15-26",
+            "85:17-18",
+            "87:18-19"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              11
+            ],
+            [
+              "peygamber",
+              4
+            ],
+            [
+              "muminler",
+              3
+            ],
+            [
+              "belirsiz",
+              1
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnkârcıların sonu",
+              17
+            ],
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              15
+            ],
+            [
+              "Çağrı ve görevlendirme",
+              13
+            ],
+            [
+              "Yaratılış ve tek ilah anlatımı",
+              13
+            ],
+            [
+              "Ahiret ve kişisel sorumluluk",
+              12
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-616-hamza-omer"
+          ],
+          "arka_plan_eslesme": 15
+        },
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 19,
+          "ornek_pasajlar": [
+            "17:2-8",
+            "17:101-104",
+            "18:60-82",
+            "19:51-53",
+            "20:9-98",
+            "20:133-133",
+            "21:48-50",
+            "23:45-49"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              25
+            ],
+            [
+              "peygamber",
+              19
+            ],
+            [
+              "muminler",
+              9
+            ],
+            [
+              "ehl-i-kitap",
+              6
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnkârcılara çağrı ve tartışma",
+              77
+            ],
+            [
+              "Çağrı ve görevlendirme",
+              56
+            ],
+            [
+              "Ana çizginin dışındaki olay",
+              54
+            ],
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              50
+            ],
+            [
+              "İnkârcıların sonu",
+              43
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-616-hamza-omer",
+            "O-619-622-kureys-sorulari-kehf",
+            "O-622-hicret",
+            "O-624-bedir",
+            "O-bizans-yenilgisi",
+            "O-kitlik"
+          ],
+          "arka_plan_eslesme": 87
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 28,
+          "ornek_pasajlar": [
+            "6:84-90",
+            "6:91-92",
+            "6:146-146",
+            "6:154-154",
+            "6:155-157",
+            "7:103-171",
+            "10:75-93",
+            "10:94-95"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              27
+            ],
+            [
+              "peygamber",
+              25
+            ],
+            [
+              "muminler",
+              11
+            ],
+            [
+              "ehl-i-kitap",
+              7
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnanan topluluğun sabrı ve az oluşu",
+              62
+            ],
+            [
+              "Öncekilerle aynı mesaj",
+              61
+            ],
+            [
+              "Ana çizginin dışındaki olay",
+              51
+            ],
+            [
+              "İnkârcılara çağrı ve tartışma",
+              48
+            ],
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              39
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-619-620-taif-nahle",
+            "O-619-622-kureys-sorulari-kehf",
+            "O-622-hicret",
+            "O-kabe-saldirisi"
+          ],
+          "arka_plan_eslesme": 132
+        },
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 28,
+          "ornek_pasajlar": [
+            "2:40-48",
+            "2:49-74",
+            "2:83-86",
+            "2:87-91",
+            "2:92-93",
+            "2:108-108",
+            "2:122-123",
+            "2:135-141"
+          ],
+          "baskin_muhataplar": [
+            [
+              "ehl-i-kitap",
+              41
+            ],
+            [
+              "muminler",
+              21
+            ],
+            [
+              "peygamber",
+              12
+            ],
+            [
+              "karsi-cikanlar",
+              7
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "Elçinin kendi topluluğunun itaatsizliği",
+              68
+            ],
+            [
+              "Toplulukla ahit ve hükümler",
+              37
+            ],
+            [
+              "Öncekilerle aynı mesaj",
+              33
+            ],
+            [
+              "Topluluğa nimet hatırlatma",
+              22
+            ],
+            [
+              "Topluluğun sonradan ayrılığa düşmesi",
+              19
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-622-hicret",
+            "O-624-bedir",
+            "O-624-kible",
+            "O-625-uhud",
+            "O-628-hayber-mektuplar",
+            "O-631-necran-heyeti",
+            "O-en-sevgili-is",
+            "O-es-kirginligi",
+            "O-kaynuka-uyari",
+            "O-yahudi-konusmalari",
+            "O-zeyneb"
+          ],
+          "arka_plan_eslesme": 241
+        },
+        {
+          "donem_id": "D6-medine-olgunluk",
+          "pasaj_sayisi": 8,
+          "ornek_pasajlar": [
+            "5:12-13",
+            "5:20-26",
+            "5:41-43",
+            "5:44-45",
+            "5:60-60",
+            "5:66-68",
+            "9:111-111",
+            "48:29-29"
+          ],
+          "baskin_muhataplar": [
+            [
+              "ehl-i-kitap",
+              14
+            ],
+            [
+              "muminler",
+              7
+            ],
+            [
+              "peygamber",
+              4
+            ],
+            [
+              "munafiklar",
+              1
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "Elçinin kendi topluluğunun itaatsizliği",
+              16
+            ],
+            [
+              "Toplulukla ahit ve hükümler",
+              9
+            ],
+            [
+              "Topluluğun sonradan ayrılığa düşmesi",
+              6
+            ],
+            [
+              "Elçiye kitap ya da sayfa verilmesi",
+              6
+            ],
+            [
+              "Öncekilerle aynı mesaj",
+              3
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-621-622-akabe",
+            "O-627-hendek",
+            "O-628-hudeybiye",
+            "O-630-huneyn-tebuk",
+            "O-yahudi-davasi",
+            "O-yahudi-konusmalari"
+          ],
+          "arka_plan_eslesme": 55
+        }
+      ]
+    },
+    {
+      "peygamber_id": "ibrahim",
+      "ad": "Hz. İbrâhim",
+      "toplam_pasaj": 44,
+      "donem_sayisi": 5,
+      "evrim": [
+        {
+          "donem_id": "D2-erken-mekke",
+          "pasaj_sayisi": 5,
+          "ornek_pasajlar": [
+            "51:24-34",
+            "53:37-49",
+            "87:18-19",
+            "90:3-3",
+            "95:1-3"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              5
+            ],
+            [
+              "peygamber",
+              2
+            ],
+            [
+              "belirsiz",
+              1
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "Ailenin desteği",
+              7
+            ],
+            [
+              "Ana çizginin dışındaki olay",
+              7
+            ],
+            [
+              "Yaratılış ve tek ilah anlatımı",
+              7
+            ],
+            [
+              "Ahiret ve kişisel sorumluluk",
+              5
+            ],
+            [
+              "İnkârcıların sonu",
+              4
+            ]
+          ],
+          "bagli_olaylar": [],
+          "arka_plan_eslesme": 3
+        },
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 9,
+          "ornek_pasajlar": [
+            "15:51-60",
+            "19:41-50",
+            "19:58-59",
+            "20:133-133",
+            "21:51-73",
+            "26:69-104",
+            "37:83-113",
+            "38:45-47"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              10
+            ],
+            [
+              "karsi-cikanlar",
+              9
+            ],
+            [
+              "ehl-i-kitap",
+              4
+            ],
+            [
+              "muminler",
+              1
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnkârcılara çağrı ve tartışma",
+              43
+            ],
+            [
+              "Ailenin desteği",
+              21
+            ],
+            [
+              "Ahiret ve kişisel sorumluluk",
+              13
+            ],
+            [
+              "Ailede inanç ayrılığı",
+              10
+            ],
+            [
+              "Elçinin korkusu, darlığı ya da yalvarışı",
+              10
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-616-hamza-omer",
+            "O-619-622-kureys-sorulari-kehf"
+          ],
+          "arka_plan_eslesme": 20
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 11,
+          "ornek_pasajlar": [
+            "6:74-83",
+            "6:161-163",
+            "11:69-76",
+            "12:6-6",
+            "12:38-38",
+            "14:35-41",
+            "16:26-26",
+            "16:120-123"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              10
+            ],
+            [
+              "peygamber",
+              9
+            ],
+            [
+              "muminler",
+              4
+            ],
+            [
+              "ehl-i-kitap",
+              3
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "Elçinin korkusu, darlığı ya da yalvarışı",
+              11
+            ],
+            [
+              "İnkârcılara çağrı ve tartışma",
+              8
+            ],
+            [
+              "Ailenin desteği",
+              8
+            ],
+            [
+              "Öncekilerle aynı mesaj",
+              6
+            ],
+            [
+              "Yaratılış ve tek ilah anlatımı",
+              5
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-kissa-istegi"
+          ],
+          "arka_plan_eslesme": 25
+        },
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 16,
+          "ornek_pasajlar": [
+            "2:124-134",
+            "2:135-141",
+            "2:258-258",
+            "2:260-260",
+            "3:33-33",
+            "3:65-68",
+            "3:84-84",
+            "3:95-97"
+          ],
+          "baskin_muhataplar": [
+            [
+              "ehl-i-kitap",
+              26
+            ],
+            [
+              "karsi-cikanlar",
+              10
+            ],
+            [
+              "peygamber",
+              9
+            ],
+            [
+              "muminler",
+              6
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "Öncekilerle aynı mesaj",
+              22
+            ],
+            [
+              "Toplulukla ahit ve hükümler",
+              11
+            ],
+            [
+              "Elçinin korkusu, darlığı ya da yalvarışı",
+              4
+            ],
+            [
+              "Ahiret ve kişisel sorumluluk",
+              4
+            ],
+            [
+              "Topluluğun sonradan ayrılığa düşmesi",
+              4
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-622-hicret",
+            "O-624-bedir",
+            "O-624-kible",
+            "O-628-hudeybiye",
+            "O-631-necran-heyeti",
+            "O-omer-makam",
+            "O-yahudi-konusmalari",
+            "O-yahudi-kureys"
+          ],
+          "arka_plan_eslesme": 49
+        },
+        {
+          "donem_id": "D6-medine-olgunluk",
+          "pasaj_sayisi": 3,
+          "ornek_pasajlar": [
+            "9:70-70",
+            "9:113-114",
+            "60:4-6"
+          ],
+          "baskin_muhataplar": [
+            [
+              "muminler",
+              5
+            ],
+            [
+              "munafiklar",
+              2
+            ],
+            [
+              "peygamber",
+              2
+            ],
+            [
+              "karsi-cikanlar",
+              1
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "Ailede inanç ayrılığı",
+              2
+            ],
+            [
+              "İnanan topluluğun sabrı ve az oluşu",
+              2
+            ],
+            [
+              "İnkârcıların sonu",
+              1
+            ],
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              1
+            ],
+            [
+              "Toplulukla ahit ve hükümler",
+              1
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-619-huzun-yili",
+            "O-630-huneyn-tebuk",
+            "O-hatib-mektubu",
+            "O-istigfar-sorusu"
+          ],
+          "arka_plan_eslesme": 3
+        }
+      ]
+    },
+    {
+      "peygamber_id": "isa",
+      "ad": "Hz. Îsâ",
+      "toplam_pasaj": 38,
+      "donem_sayisi": 5,
+      "evrim": [
+        {
+          "donem_id": "D2-erken-mekke",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "95:1-3"
+          ],
+          "baskin_muhataplar": [
+            [
+              "belirsiz",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [],
+          "arka_plan_eslesme": 0
+        },
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 7,
+          "ornek_pasajlar": [
+            "17:56-57",
+            "19:16-40",
+            "21:91-94",
+            "21:98-103",
+            "23:50-50",
+            "38:7-7",
+            "43:57-65"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              11
+            ],
+            [
+              "peygamber",
+              4
+            ],
+            [
+              "ehl-i-kitap",
+              2
+            ],
+            [
+              "muminler",
+              2
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "Ana çizginin dışındaki olay",
+              12
+            ],
+            [
+              "Ailenin desteği",
+              11
+            ],
+            [
+              "Ahiret ve kişisel sorumluluk",
+              10
+            ],
+            [
+              "Yaratılış ve tek ilah anlatımı",
+              7
+            ],
+            [
+              "Çağrı ve görevlendirme",
+              7
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-619-huzun-yili",
+            "O-ebu-talib-basvuru",
+            "O-ibnuz-zibara",
+            "O-kitlik",
+            "O-mekke-hristiyan",
+            "O-necran-sorusu"
+          ],
+          "arka_plan_eslesme": 16
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 3,
+          "ornek_pasajlar": [
+            "6:84-90",
+            "6:155-157",
+            "42:13-13"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              2
+            ],
+            [
+              "karsi-cikanlar",
+              2
+            ],
+            [
+              "muminler",
+              1
+            ],
+            [
+              "birden-cok",
+              1
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "Öncekilerle aynı mesaj",
+              11
+            ]
+          ],
+          "bagli_olaylar": [],
+          "arka_plan_eslesme": 0
+        },
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 17,
+          "ornek_pasajlar": [
+            "2:87-87",
+            "2:135-141",
+            "2:253-253",
+            "3:3-4",
+            "3:42-63",
+            "3:79-80",
+            "3:84-84",
+            "3:187-187"
+          ],
+          "baskin_muhataplar": [
+            [
+              "ehl-i-kitap",
+              26
+            ],
+            [
+              "muminler",
+              16
+            ],
+            [
+              "peygamber",
+              9
+            ],
+            [
+              "karsi-cikanlar",
+              3
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "Öncekilerle aynı mesaj",
+              16
+            ],
+            [
+              "Topluluğun sonradan ayrılığa düşmesi",
+              11
+            ],
+            [
+              "Yaratılış ve tek ilah anlatımı",
+              6
+            ],
+            [
+              "Ahiret ve kişisel sorumluluk",
+              5
+            ],
+            [
+              "İnanan topluluğun sabrı ve az oluşu",
+              5
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-621-622-akabe",
+            "O-624-bedir",
+            "O-624-kible",
+            "O-631-necran-heyeti",
+            "O-en-sevgili-is",
+            "O-es-kirginligi",
+            "O-ifk",
+            "O-yahudi-konusmalari"
+          ],
+          "arka_plan_eslesme": 84
+        },
+        {
+          "donem_id": "D6-medine-olgunluk",
+          "pasaj_sayisi": 10,
+          "ornek_pasajlar": [
+            "5:14-14",
+            "5:17-17",
+            "5:46-47",
+            "5:66-68",
+            "5:72-77",
+            "5:78-79",
+            "5:110-120",
+            "9:30-31"
+          ],
+          "baskin_muhataplar": [
+            [
+              "ehl-i-kitap",
+              15
+            ],
+            [
+              "muminler",
+              9
+            ],
+            [
+              "peygamber",
+              3
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "Topluluğun sonradan ayrılığa düşmesi",
+              12
+            ],
+            [
+              "Elçinin kendi topluluğunun itaatsizliği",
+              7
+            ],
+            [
+              "Belge ve mucize",
+              5
+            ],
+            [
+              "Toplulukla ahit ve hükümler",
+              3
+            ],
+            [
+              "Yaratılış ve tek ilah anlatımı",
+              3
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-621-622-akabe",
+            "O-624-kible",
+            "O-628-hudeybiye",
+            "O-630-huneyn-tebuk",
+            "O-631-necran-heyeti",
+            "O-yahudi-konusmalari"
+          ],
+          "arka_plan_eslesme": 72
+        }
+      ]
+    },
+    {
+      "peygamber_id": "adem",
+      "ad": "Hz. Âdem",
+      "toplam_pasaj": 36,
+      "donem_sayisi": 5,
+      "evrim": [
+        {
+          "donem_id": "D2-erken-mekke",
+          "pasaj_sayisi": 4,
+          "ornek_pasajlar": [
+            "53:32-32",
+            "55:14-14",
+            "90:3-3",
+            "92:3-3"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              2
+            ],
+            [
+              "ehl-i-kitap",
+              1
+            ],
+            [
+              "muminler",
+              1
+            ],
+            [
+              "peygamber",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-613-617-iskence-yoksullar"
+          ],
+          "arka_plan_eslesme": 1
+        },
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 11,
+          "ornek_pasajlar": [
+            "15:26-44",
+            "17:61-65",
+            "17:70-70",
+            "18:50-50",
+            "19:58-59",
+            "20:115-123",
+            "23:12-12",
+            "36:60-62"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              15
+            ],
+            [
+              "peygamber",
+              3
+            ],
+            [
+              "muminler",
+              3
+            ],
+            [
+              "ehl-i-kitap",
+              2
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-616-hamza-omer",
+            "O-619-622-kureys-sorulari-kehf",
+            "O-620-621-isra-mirac",
+            "O-bizans-yenilgisi",
+            "O-ebu-talib-basvuru",
+            "O-kitlik"
+          ],
+          "arka_plan_eslesme": 19
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 13,
+          "ornek_pasajlar": [
+            "6:2-2",
+            "6:98-98",
+            "7:11-27",
+            "7:31-32",
+            "7:35-36",
+            "7:172-174",
+            "7:189-190",
+            "30:20-20"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              15
+            ],
+            [
+              "muminler",
+              2
+            ],
+            [
+              "ehl-i-kitap",
+              2
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-bizans-yenilgisi",
+            "O-kabe-saldirisi"
+          ],
+          "arka_plan_eslesme": 44
+        },
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 6,
+          "ornek_pasajlar": [
+            "2:30-39",
+            "3:33-33",
+            "3:59-59",
+            "4:1-1",
+            "22:5-5",
+            "33:72-73"
+          ],
+          "baskin_muhataplar": [
+            [
+              "ehl-i-kitap",
+              8
+            ],
+            [
+              "karsi-cikanlar",
+              4
+            ],
+            [
+              "peygamber",
+              2
+            ],
+            [
+              "birden-cok",
+              2
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-622-hicret",
+            "O-624-bedir",
+            "O-624-kible",
+            "O-631-necran-heyeti"
+          ],
+          "arka_plan_eslesme": 11
+        },
+        {
+          "donem_id": "D6-medine-olgunluk",
+          "pasaj_sayisi": 2,
+          "ornek_pasajlar": [
+            "5:27-32",
+            "49:13-13"
+          ],
+          "baskin_muhataplar": [
+            [
+              "muminler",
+              4
+            ],
+            [
+              "ehl-i-kitap",
+              3
+            ],
+            [
+              "peygamber",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-625-uhud",
+            "O-630-mekke-fethi",
+            "O-heyetler"
+          ],
+          "arka_plan_eslesme": 3
+        }
+      ]
+    },
+    {
+      "peygamber_id": "nuh",
+      "ad": "Hz. Nûh",
+      "toplam_pasaj": 34,
+      "donem_sayisi": 5,
+      "evrim": [
+        {
+          "donem_id": "D2-erken-mekke",
+          "pasaj_sayisi": 3,
+          "ornek_pasajlar": [
+            "51:46-46",
+            "53:52-52",
+            "69:11-12"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              3
+            ],
+            [
+              "peygamber",
+              2
+            ],
+            [
+              "muminler",
+              1
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnkârcıların sonu",
+              2
+            ],
+            [
+              "Elçinin ve inananların kurtuluşu",
+              2
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-616-hamza-omer"
+          ],
+          "arka_plan_eslesme": 7
+        },
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 13,
+          "ornek_pasajlar": [
+            "17:3-3",
+            "17:17-17",
+            "19:58-59",
+            "21:76-77",
+            "23:23-30",
+            "25:37-37",
+            "26:105-122",
+            "36:41-44"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              14
+            ],
+            [
+              "peygamber",
+              14
+            ],
+            [
+              "muminler",
+              4
+            ],
+            [
+              "ehl-i-kitap",
+              3
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnkârcılara çağrı ve tartışma",
+              23
+            ],
+            [
+              "Elçinin ve inananların kurtuluşu",
+              18
+            ],
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              17
+            ],
+            [
+              "İnkârcıların sonu",
+              16
+            ],
+            [
+              "Elçinin korkusu, darlığı ya da yalvarışı",
+              15
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-613-617-iskence-yoksullar",
+            "O-619-620-taif-nahle",
+            "O-619-622-kureys-sorulari-kehf",
+            "O-624-bedir",
+            "O-bizans-yenilgisi",
+            "O-kitlik"
+          ],
+          "arka_plan_eslesme": 23
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 11,
+          "ornek_pasajlar": [
+            "6:84-90",
+            "7:59-64",
+            "7:69-69",
+            "10:71-73",
+            "11:25-49",
+            "11:89-89",
+            "14:9-17",
+            "29:14-15"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              15
+            ],
+            [
+              "peygamber",
+              12
+            ],
+            [
+              "muminler",
+              6
+            ],
+            [
+              "ehl-i-kitap",
+              2
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnkârcılara çağrı ve tartışma",
+              17
+            ],
+            [
+              "İnkârcıların sonu",
+              13
+            ],
+            [
+              "Öncekilerle aynı mesaj",
+              9
+            ],
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              9
+            ],
+            [
+              "Elçinin ve inananların kurtuluşu",
+              7
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-613-617-iskence-yoksullar",
+            "O-622-hicret",
+            "O-kabe-saldirisi"
+          ],
+          "arka_plan_eslesme": 32
+        },
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 6,
+          "ornek_pasajlar": [
+            "3:33-33",
+            "4:163-165",
+            "22:42-44",
+            "33:7-8",
+            "57:26-26",
+            "66:10-10"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              5
+            ],
+            [
+              "ehl-i-kitap",
+              4
+            ],
+            [
+              "karsi-cikanlar",
+              3
+            ],
+            [
+              "birden-cok",
+              2
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "Öncekilerle aynı mesaj",
+              5
+            ],
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              2
+            ],
+            [
+              "Çağrı ve görevlendirme",
+              1
+            ],
+            [
+              "İnkârcıların sonu",
+              1
+            ],
+            [
+              "Elçiye kitap ya da sayfa verilmesi",
+              1
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-622-hicret",
+            "O-624-bedir",
+            "O-631-necran-heyeti",
+            "O-es-kirginligi",
+            "O-yahudi-konusmalari"
+          ],
+          "arka_plan_eslesme": 3
+        },
+        {
+          "donem_id": "D6-medine-olgunluk",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "9:70-70"
+          ],
+          "baskin_muhataplar": [
+            [
+              "munafiklar",
+              2
+            ],
+            [
+              "karsi-cikanlar",
+              1
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnkârcıların sonu",
+              1
+            ],
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              1
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-630-huneyn-tebuk"
+          ],
+          "arka_plan_eslesme": 1
+        }
+      ]
+    },
+    {
+      "peygamber_id": "lut",
+      "ad": "Hz. Lût",
+      "toplam_pasaj": 24,
+      "donem_sayisi": 5,
+      "evrim": [
+        {
+          "donem_id": "D2-erken-mekke",
+          "pasaj_sayisi": 3,
+          "ornek_pasajlar": [
+            "51:31-37",
+            "53:53-54",
+            "69:9-10"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              3
+            ],
+            [
+              "peygamber",
+              2
+            ],
+            [
+              "muminler",
+              1
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnkârcıların sonu",
+              9
+            ],
+            [
+              "Elçinin ve inananların kurtuluşu",
+              2
+            ],
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              2
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-616-hamza-omer"
+          ],
+          "arka_plan_eslesme": 7
+        },
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 11,
+          "ornek_pasajlar": [
+            "15:58-60",
+            "15:61-77",
+            "21:71-71",
+            "21:74-75",
+            "25:40-40",
+            "26:160-175",
+            "27:54-58",
+            "37:133-138"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              13
+            ],
+            [
+              "karsi-cikanlar",
+              12
+            ],
+            [
+              "muminler",
+              5
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnkârcıların sonu",
+              20
+            ],
+            [
+              "İnkârcılara çağrı ve tartışma",
+              16
+            ],
+            [
+              "Elçinin ve inananların kurtuluşu",
+              15
+            ],
+            [
+              "Tehdit, işkence, öldürme ya da sürme isteği",
+              9
+            ],
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              8
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-619-huzun-yili",
+            "O-622-hicret",
+            "O-624-bedir"
+          ],
+          "arka_plan_eslesme": 28
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 7,
+          "ornek_pasajlar": [
+            "6:84-90",
+            "7:80-84",
+            "11:70-74",
+            "11:77-83",
+            "11:89-89",
+            "29:26-26",
+            "29:28-35"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              7
+            ],
+            [
+              "karsi-cikanlar",
+              6
+            ],
+            [
+              "muminler",
+              6
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnkârcıların sonu",
+              8
+            ],
+            [
+              "Öncekilerle aynı mesaj",
+              7
+            ],
+            [
+              "İnkârcılara çağrı ve tartışma",
+              6
+            ],
+            [
+              "Elçinin ve inananların kurtuluşu",
+              4
+            ],
+            [
+              "Elçinin korkusu, darlığı ya da yalvarışı",
+              4
+            ]
+          ],
+          "bagli_olaylar": [],
+          "arka_plan_eslesme": 34
+        },
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 2,
+          "ornek_pasajlar": [
+            "22:43-44",
+            "66:10-10"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              3
+            ],
+            [
+              "peygamber",
+              2
+            ],
+            [
+              "birden-cok",
+              1
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              1
+            ],
+            [
+              "İnkârcıların sonu",
+              1
+            ],
+            [
+              "Ailede inanç ayrılığı",
+              1
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-622-hicret",
+            "O-es-kirginligi"
+          ],
+          "arka_plan_eslesme": 2
+        },
+        {
+          "donem_id": "D6-medine-olgunluk",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "9:70-70"
+          ],
+          "baskin_muhataplar": [
+            [
+              "munafiklar",
+              2
+            ],
+            [
+              "karsi-cikanlar",
+              1
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnkârcıların sonu",
+              1
+            ],
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              1
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-630-huneyn-tebuk"
+          ],
+          "arka_plan_eslesme": 2
+        }
+      ]
+    },
+    {
+      "peygamber_id": "salih",
+      "ad": "Hz. Sâlih",
+      "toplam_pasaj": 23,
+      "donem_sayisi": 5,
+      "evrim": [
+        {
+          "donem_id": "D2-erken-mekke",
+          "pasaj_sayisi": 6,
+          "ornek_pasajlar": [
+            "51:43-45",
+            "53:51-51",
+            "69:4-8",
+            "85:17-18",
+            "89:9-9",
+            "91:11-15"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              6
+            ],
+            [
+              "peygamber",
+              4
+            ],
+            [
+              "muminler",
+              3
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnkârcıların sonu",
+              7
+            ],
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              7
+            ],
+            [
+              "Servet ve güçle büyüklenme",
+              1
+            ],
+            [
+              "Belge ve mucize",
+              1
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-616-hamza-omer"
+          ],
+          "arka_plan_eslesme": 10
+        },
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 8,
+          "ornek_pasajlar": [
+            "15:80-84",
+            "17:59-59",
+            "25:38-39",
+            "26:141-159",
+            "27:45-53",
+            "38:12-15",
+            "50:12-12",
+            "54:23-32"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              11
+            ],
+            [
+              "peygamber",
+              8
+            ],
+            [
+              "muminler",
+              2
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              18
+            ],
+            [
+              "İnkârcılara çağrı ve tartışma",
+              13
+            ],
+            [
+              "İnkârcıların sonu",
+              12
+            ],
+            [
+              "Belge ve mucize",
+              5
+            ],
+            [
+              "Tehdit, işkence, öldürme ya da sürme isteği",
+              3
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-620-621-isra-mirac",
+            "O-624-bedir",
+            "O-safa-istegi"
+          ],
+          "arka_plan_eslesme": 11
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 7,
+          "ornek_pasajlar": [
+            "7:73-79",
+            "11:61-68",
+            "11:89-89",
+            "14:9-17",
+            "29:38-38",
+            "40:31-31",
+            "41:13-18"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              8
+            ],
+            [
+              "peygamber",
+              5
+            ],
+            [
+              "muminler",
+              4
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnkârcıların sonu",
+              11
+            ],
+            [
+              "İnkârcılara çağrı ve tartışma",
+              8
+            ],
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              6
+            ],
+            [
+              "Elçinin ve inananların kurtuluşu",
+              3
+            ],
+            [
+              "Belge ve mucize",
+              2
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-622-hicret",
+            "O-kabe-saldirisi",
+            "O-utbe"
+          ],
+          "arka_plan_eslesme": 12
+        },
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "22:42-44"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              2
+            ],
+            [
+              "karsi-cikanlar",
+              1
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              2
+            ],
+            [
+              "İnkârcıların sonu",
+              1
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-622-hicret"
+          ],
+          "arka_plan_eslesme": 1
+        },
+        {
+          "donem_id": "D6-medine-olgunluk",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "9:70-70"
+          ],
+          "baskin_muhataplar": [
+            [
+              "munafiklar",
+              3
+            ],
+            [
+              "karsi-cikanlar",
+              1
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnkârcıların sonu",
+              1
+            ],
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              1
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-630-huneyn-tebuk"
+          ],
+          "arka_plan_eslesme": 2
+        }
+      ]
+    },
+    {
+      "peygamber_id": "hud",
+      "ad": "Hz. Hûd",
+      "toplam_pasaj": 20,
+      "donem_sayisi": 5,
+      "evrim": [
+        {
+          "donem_id": "D2-erken-mekke",
+          "pasaj_sayisi": 4,
+          "ornek_pasajlar": [
+            "51:41-42",
+            "53:50-50",
+            "69:4-8",
+            "89:6-8"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              4
+            ],
+            [
+              "peygamber",
+              3
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnkârcıların sonu",
+              9
+            ],
+            [
+              "Servet ve güçle büyüklenme",
+              3
+            ],
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              1
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-616-hamza-omer"
+          ],
+          "arka_plan_eslesme": 8
+        },
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 5,
+          "ornek_pasajlar": [
+            "25:38-39",
+            "26:123-140",
+            "38:12-15",
+            "50:13-13",
+            "54:18-22"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              6
+            ],
+            [
+              "peygamber",
+              4
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnkârcılara çağrı ve tartışma",
+              12
+            ],
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              11
+            ],
+            [
+              "İnkârcıların sonu",
+              9
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-624-bedir"
+          ],
+          "arka_plan_eslesme": 8
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 9,
+          "ornek_pasajlar": [
+            "7:65-72",
+            "7:74-74",
+            "11:50-60",
+            "11:89-89",
+            "14:9-17",
+            "29:38-38",
+            "40:31-31",
+            "41:13-18"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              11
+            ],
+            [
+              "peygamber",
+              6
+            ],
+            [
+              "muminler",
+              2
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnkârcılara çağrı ve tartışma",
+              17
+            ],
+            [
+              "İnkârcıların sonu",
+              16
+            ],
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              7
+            ],
+            [
+              "Çağrı ve görevlendirme",
+              4
+            ],
+            [
+              "Elçinin ve inananların kurtuluşu",
+              4
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-619-huzun-yili",
+            "O-622-hicret",
+            "O-kabe-saldirisi",
+            "O-utbe"
+          ],
+          "arka_plan_eslesme": 14
+        },
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "22:42-44"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              2
+            ],
+            [
+              "karsi-cikanlar",
+              1
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              2
+            ],
+            [
+              "İnkârcıların sonu",
+              1
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-622-hicret"
+          ],
+          "arka_plan_eslesme": 1
+        },
+        {
+          "donem_id": "D6-medine-olgunluk",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "9:70-70"
+          ],
+          "baskin_muhataplar": [
+            [
+              "munafiklar",
+              2
+            ],
+            [
+              "karsi-cikanlar",
+              1
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnkârcıların sonu",
+              1
+            ],
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              1
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-630-huneyn-tebuk"
+          ],
+          "arka_plan_eslesme": 1
+        }
+      ]
+    },
+    {
+      "peygamber_id": "ishak",
+      "ad": "Hz. İshak",
+      "toplam_pasaj": 14,
+      "donem_sayisi": 3,
+      "evrim": [
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 4,
+          "ornek_pasajlar": [
+            "19:49-50",
+            "21:72-73",
+            "37:112-113",
+            "38:45-47"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              6
+            ],
+            [
+              "karsi-cikanlar",
+              4
+            ],
+            [
+              "ehl-i-kitap",
+              2
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [],
+          "arka_plan_eslesme": 5
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 6,
+          "ornek_pasajlar": [
+            "6:84-90",
+            "11:71-71",
+            "12:6-6",
+            "12:38-38",
+            "14:39-39",
+            "29:27-27"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              6
+            ],
+            [
+              "karsi-cikanlar",
+              6
+            ],
+            [
+              "muminler",
+              2
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-kissa-istegi"
+          ],
+          "arka_plan_eslesme": 5
+        },
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 4,
+          "ornek_pasajlar": [
+            "2:133-133",
+            "2:135-141",
+            "3:84-84",
+            "4:163-165"
+          ],
+          "baskin_muhataplar": [
+            [
+              "ehl-i-kitap",
+              10
+            ],
+            [
+              "karsi-cikanlar",
+              2
+            ],
+            [
+              "peygamber",
+              2
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-624-bedir",
+            "O-624-kible",
+            "O-631-necran-heyeti",
+            "O-yahudi-konusmalari"
+          ],
+          "arka_plan_eslesme": 0
+        }
+      ]
+    },
+    {
+      "peygamber_id": "yakub",
+      "ad": "Hz. Ya'kūb",
+      "toplam_pasaj": 14,
+      "donem_sayisi": 3,
+      "evrim": [
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 5,
+          "ornek_pasajlar": [
+            "19:6-6",
+            "19:49-50",
+            "19:58-59",
+            "21:72-73",
+            "38:45-47"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              5
+            ],
+            [
+              "karsi-cikanlar",
+              4
+            ],
+            [
+              "ehl-i-kitap",
+              3
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-619-622-kureys-sorulari-kehf"
+          ],
+          "arka_plan_eslesme": 5
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 4,
+          "ornek_pasajlar": [
+            "6:84-90",
+            "11:71-71",
+            "12:4-100",
+            "29:27-27"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              7
+            ],
+            [
+              "karsi-cikanlar",
+              5
+            ],
+            [
+              "muminler",
+              4
+            ],
+            [
+              "ehl-i-kitap",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-619-622-kureys-sorulari-kehf",
+            "O-619-huzun-yili",
+            "O-kissa-istegi"
+          ],
+          "arka_plan_eslesme": 8
+        },
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 5,
+          "ornek_pasajlar": [
+            "2:132-133",
+            "2:135-141",
+            "3:84-84",
+            "3:93-93",
+            "4:163-165"
+          ],
+          "baskin_muhataplar": [
+            [
+              "ehl-i-kitap",
+              13
+            ],
+            [
+              "peygamber",
+              2
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-624-bedir",
+            "O-624-kible",
+            "O-631-necran-heyeti",
+            "O-yahudi-konusmalari"
+          ],
+          "arka_plan_eslesme": 4
+        }
+      ]
+    },
+    {
+      "peygamber_id": "harun",
+      "ad": "Hz. Hârûn",
+      "toplam_pasaj": 14,
+      "donem_sayisi": 3,
+      "evrim": [
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 8,
+          "ornek_pasajlar": [
+            "19:28-28",
+            "19:53-53",
+            "20:29-94",
+            "21:48-50",
+            "23:45-49",
+            "25:35-36",
+            "26:12-48",
+            "37:114-122"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              11
+            ],
+            [
+              "karsi-cikanlar",
+              8
+            ],
+            [
+              "muminler",
+              4
+            ],
+            [
+              "ehl-i-kitap",
+              2
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-616-hamza-omer",
+            "O-ali-duasi",
+            "O-kitlik",
+            "O-necran-sorusu"
+          ],
+          "arka_plan_eslesme": 14
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 4,
+          "ornek_pasajlar": [
+            "6:84-90",
+            "7:111-151",
+            "10:75-89",
+            "28:34-35"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              5
+            ],
+            [
+              "karsi-cikanlar",
+              5
+            ],
+            [
+              "muminler",
+              5
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [],
+          "arka_plan_eslesme": 6
+        },
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 2,
+          "ornek_pasajlar": [
+            "2:248-248",
+            "4:163-165"
+          ],
+          "baskin_muhataplar": [
+            [
+              "muminler",
+              2
+            ],
+            [
+              "ehl-i-kitap",
+              2
+            ],
+            [
+              "peygamber",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-624-kible",
+            "O-yahudi-konusmalari"
+          ],
+          "arka_plan_eslesme": 3
+        }
+      ]
+    },
+    {
+      "peygamber_id": "davud",
+      "ad": "Hz. Dâvûd",
+      "toplam_pasaj": 11,
+      "donem_sayisi": 4,
+      "evrim": [
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 6,
+          "ornek_pasajlar": [
+            "17:55-55",
+            "21:78-80",
+            "21:105-105",
+            "27:15-16",
+            "38:17-26",
+            "38:30-30"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              7
+            ],
+            [
+              "karsi-cikanlar",
+              6
+            ],
+            [
+              "muminler",
+              3
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-619-huzun-yili",
+            "O-ebu-talib-basvuru"
+          ],
+          "arka_plan_eslesme": 16
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 2,
+          "ornek_pasajlar": [
+            "6:84-90",
+            "34:10-13"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              2
+            ],
+            [
+              "karsi-cikanlar",
+              2
+            ],
+            [
+              "muminler",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [],
+          "arka_plan_eslesme": 2
+        },
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 2,
+          "ornek_pasajlar": [
+            "2:251-251",
+            "4:163-165"
+          ],
+          "baskin_muhataplar": [
+            [
+              "muminler",
+              2
+            ],
+            [
+              "peygamber",
+              2
+            ],
+            [
+              "ehl-i-kitap",
+              2
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-624-kible",
+            "O-yahudi-konusmalari"
+          ],
+          "arka_plan_eslesme": 7
+        },
+        {
+          "donem_id": "D6-medine-olgunluk",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "5:78-79"
+          ],
+          "baskin_muhataplar": [
+            [
+              "ehl-i-kitap",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [],
+          "arka_plan_eslesme": 2
+        }
+      ]
+    },
+    {
+      "peygamber_id": "ismail",
+      "ad": "Hz. İsmâil",
+      "toplam_pasaj": 10,
+      "donem_sayisi": 3,
+      "evrim": [
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 4,
+          "ornek_pasajlar": [
+            "19:54-55",
+            "21:85-86",
+            "37:99-111",
+            "38:48-48"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              7
+            ],
+            [
+              "karsi-cikanlar",
+              3
+            ],
+            [
+              "ehl-i-kitap",
+              2
+            ],
+            [
+              "muminler",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-619-huzun-yili"
+          ],
+          "arka_plan_eslesme": 4
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 2,
+          "ornek_pasajlar": [
+            "6:84-90",
+            "14:37-39"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              2
+            ],
+            [
+              "karsi-cikanlar",
+              2
+            ],
+            [
+              "muminler",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [],
+          "arka_plan_eslesme": 2
+        },
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 4,
+          "ornek_pasajlar": [
+            "2:125-133",
+            "2:135-141",
+            "3:84-84",
+            "4:163-165"
+          ],
+          "baskin_muhataplar": [
+            [
+              "ehl-i-kitap",
+              11
+            ],
+            [
+              "karsi-cikanlar",
+              2
+            ],
+            [
+              "peygamber",
+              2
+            ],
+            [
+              "muminler",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-624-bedir",
+            "O-624-kible",
+            "O-631-necran-heyeti",
+            "O-omer-makam",
+            "O-yahudi-konusmalari"
+          ],
+          "arka_plan_eslesme": 3
+        }
+      ]
+    },
+    {
+      "peygamber_id": "adsiz",
+      "ad": "Kim olduğu söylenmeyen elçi",
+      "toplam_pasaj": 9,
+      "donem_sayisi": 4,
+      "evrim": [
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 4,
+          "ornek_pasajlar": [
+            "23:31-41",
+            "25:38-39",
+            "44:37-37",
+            "50:12-14"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              5
+            ],
+            [
+              "peygamber",
+              3
+            ],
+            [
+              "muminler",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-kitlik"
+          ],
+          "arka_plan_eslesme": 3
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 2,
+          "ornek_pasajlar": [
+            "7:175-177",
+            "16:112-113"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              5
+            ],
+            [
+              "peygamber",
+              1
+            ],
+            [
+              "muminler",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-kitlik"
+          ],
+          "arka_plan_eslesme": 0
+        },
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 2,
+          "ornek_pasajlar": [
+            "2:243-243",
+            "22:45-45"
+          ],
+          "baskin_muhataplar": [
+            [
+              "muminler",
+              2
+            ],
+            [
+              "peygamber",
+              2
+            ],
+            [
+              "ehl-i-kitap",
+              1
+            ],
+            [
+              "karsi-cikanlar",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-622-hicret",
+            "O-624-kible"
+          ],
+          "arka_plan_eslesme": 2
+        },
+        {
+          "donem_id": "D6-medine-olgunluk",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "5:101-102"
+          ],
+          "baskin_muhataplar": [
+            [
+              "muminler",
+              3
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-hac-sorusu",
+            "O-minber-sorulari"
+          ],
+          "arka_plan_eslesme": 0
+        }
+      ]
+    },
+    {
+      "peygamber_id": "suayb",
+      "ad": "Hz. Şuayb",
+      "toplam_pasaj": 9,
+      "donem_sayisi": 4,
+      "evrim": [
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 4,
+          "ornek_pasajlar": [
+            "15:78-79",
+            "26:176-191",
+            "38:12-15",
+            "50:14-14"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              5
+            ],
+            [
+              "peygamber",
+              3
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              11
+            ],
+            [
+              "İnkârcılara çağrı ve tartışma",
+              9
+            ],
+            [
+              "İnkârcıların sonu",
+              6
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-624-bedir"
+          ],
+          "arka_plan_eslesme": 2
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 3,
+          "ornek_pasajlar": [
+            "7:85-93",
+            "11:84-95",
+            "29:36-37"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              5
+            ],
+            [
+              "karsi-cikanlar",
+              4
+            ],
+            [
+              "muminler",
+              3
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnkârcılara çağrı ve tartışma",
+              13
+            ],
+            [
+              "Çağrı ve görevlendirme",
+              5
+            ],
+            [
+              "İnkârcıların sonu",
+              5
+            ],
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              3
+            ],
+            [
+              "Tehdit, işkence, öldürme ya da sürme isteği",
+              2
+            ]
+          ],
+          "bagli_olaylar": [],
+          "arka_plan_eslesme": 3
+        },
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "22:44-44"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              2
+            ],
+            [
+              "karsi-cikanlar",
+              1
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnkârcıların sonu",
+              1
+            ],
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              1
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-622-hicret"
+          ],
+          "arka_plan_eslesme": 1
+        },
+        {
+          "donem_id": "D6-medine-olgunluk",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "9:70-70"
+          ],
+          "baskin_muhataplar": [
+            [
+              "munafiklar",
+              2
+            ],
+            [
+              "karsi-cikanlar",
+              1
+            ]
+          ],
+          "baskin_motifler": [
+            [
+              "İnkârcıların sonu",
+              1
+            ],
+            [
+              "Yalanlama, alay, büyücü ya da deli deme",
+              1
+            ]
+          ],
+          "bagli_olaylar": [
+            "O-630-huneyn-tebuk"
+          ],
+          "arka_plan_eslesme": 1
+        }
+      ]
+    },
+    {
+      "peygamber_id": "suleyman",
+      "ad": "Hz. Süleyman",
+      "toplam_pasaj": 8,
+      "donem_sayisi": 3,
+      "evrim": [
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 3,
+          "ornek_pasajlar": [
+            "21:78-82",
+            "27:15-44",
+            "38:30-40"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              4
+            ],
+            [
+              "karsi-cikanlar",
+              4
+            ],
+            [
+              "muminler",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-619-huzun-yili",
+            "O-bizans-yenilgisi"
+          ],
+          "arka_plan_eslesme": 12
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 3,
+          "ornek_pasajlar": [
+            "6:84-90",
+            "34:12-14",
+            "34:15-21"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              3
+            ],
+            [
+              "peygamber",
+              2
+            ],
+            [
+              "muminler",
+              2
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-heyetler"
+          ],
+          "arka_plan_eslesme": 10
+        },
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 2,
+          "ornek_pasajlar": [
+            "2:102-102",
+            "4:163-165"
+          ],
+          "baskin_muhataplar": [
+            [
+              "ehl-i-kitap",
+              5
+            ],
+            [
+              "peygamber",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-624-kible",
+            "O-yahudi-konusmalari"
+          ],
+          "arka_plan_eslesme": 1
+        }
+      ]
+    },
+    {
+      "peygamber_id": "yunus",
+      "ad": "Hz. Yûnus",
+      "toplam_pasaj": 6,
+      "donem_sayisi": 4,
+      "evrim": [
+        {
+          "donem_id": "D2-erken-mekke",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "68:48-50"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              4
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-619-620-taif-nahle",
+            "O-622-hicret",
+            "O-625-uhud"
+          ],
+          "arka_plan_eslesme": 1
+        },
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 2,
+          "ornek_pasajlar": [
+            "21:87-88",
+            "37:139-148"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              3
+            ],
+            [
+              "muminler",
+              1
+            ],
+            [
+              "karsi-cikanlar",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-619-huzun-yili"
+          ],
+          "arka_plan_eslesme": 2
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 2,
+          "ornek_pasajlar": [
+            "6:84-90",
+            "10:98-98"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              2
+            ],
+            [
+              "karsi-cikanlar",
+              2
+            ],
+            [
+              "muminler",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [],
+          "arka_plan_eslesme": 2
+        },
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "4:163-165"
+          ],
+          "baskin_muhataplar": [
+            [
+              "ehl-i-kitap",
+              2
+            ],
+            [
+              "peygamber",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-yahudi-konusmalari"
+          ],
+          "arka_plan_eslesme": 0
+        }
+      ]
+    },
+    {
+      "peygamber_id": "uzeyr",
+      "ad": "Üzeyir",
+      "toplam_pasaj": 4,
+      "donem_sayisi": 3,
+      "evrim": [
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 2,
+          "ornek_pasajlar": [
+            "17:56-57",
+            "21:98-103"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              4
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-ibnuz-zibara",
+            "O-kitlik"
+          ],
+          "arka_plan_eslesme": 0
+        },
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "2:259-259"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              1
+            ],
+            [
+              "ehl-i-kitap",
+              1
+            ],
+            [
+              "muminler",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-624-kible"
+          ],
+          "arka_plan_eslesme": 1
+        },
+        {
+          "donem_id": "D6-medine-olgunluk",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "9:30-31"
+          ],
+          "baskin_muhataplar": [
+            [
+              "ehl-i-kitap",
+              2
+            ],
+            [
+              "muminler",
+              2
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-624-kible",
+            "O-630-huneyn-tebuk"
+          ],
+          "arka_plan_eslesme": 1
+        }
+      ]
+    },
+    {
+      "peygamber_id": "zekeriyya",
+      "ad": "Hz. Zekeriyyâ",
+      "toplam_pasaj": 4,
+      "donem_sayisi": 3,
+      "evrim": [
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 2,
+          "ornek_pasajlar": [
+            "19:2-11",
+            "21:89-90"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              3
+            ],
+            [
+              "ehl-i-kitap",
+              1
+            ],
+            [
+              "muminler",
+              1
+            ],
+            [
+              "karsi-cikanlar",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-619-huzun-yili"
+          ],
+          "arka_plan_eslesme": 2
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "6:84-90"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              1
+            ],
+            [
+              "karsi-cikanlar",
+              1
+            ],
+            [
+              "muminler",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [],
+          "arka_plan_eslesme": 0
+        },
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "3:35-41"
+          ],
+          "baskin_muhataplar": [
+            [
+              "ehl-i-kitap",
+              3
+            ],
+            [
+              "peygamber",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-624-bedir",
+            "O-631-necran-heyeti"
+          ],
+          "arka_plan_eslesme": 3
+        }
+      ]
+    },
+    {
+      "peygamber_id": "yahya",
+      "ad": "Hz. Yahyâ",
+      "toplam_pasaj": 4,
+      "donem_sayisi": 3,
+      "evrim": [
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 2,
+          "ornek_pasajlar": [
+            "19:7-15",
+            "21:89-90"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              3
+            ],
+            [
+              "ehl-i-kitap",
+              1
+            ],
+            [
+              "muminler",
+              1
+            ],
+            [
+              "karsi-cikanlar",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-619-huzun-yili"
+          ],
+          "arka_plan_eslesme": 3
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "6:84-90"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              1
+            ],
+            [
+              "karsi-cikanlar",
+              1
+            ],
+            [
+              "muminler",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [],
+          "arka_plan_eslesme": 0
+        },
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "3:39-39"
+          ],
+          "baskin_muhataplar": [
+            [
+              "ehl-i-kitap",
+              3
+            ],
+            [
+              "muminler",
+              1
+            ],
+            [
+              "peygamber",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-624-bedir",
+            "O-631-necran-heyeti"
+          ],
+          "arka_plan_eslesme": 2
+        }
+      ]
+    },
+    {
+      "peygamber_id": "eyyub",
+      "ad": "Hz. Eyyûb",
+      "toplam_pasaj": 4,
+      "donem_sayisi": 3,
+      "evrim": [
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 2,
+          "ornek_pasajlar": [
+            "21:83-84",
+            "38:41-44"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              3
+            ],
+            [
+              "muminler",
+              2
+            ],
+            [
+              "karsi-cikanlar",
+              2
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-619-huzun-yili"
+          ],
+          "arka_plan_eslesme": 2
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "6:84-90"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              1
+            ],
+            [
+              "karsi-cikanlar",
+              1
+            ],
+            [
+              "muminler",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [],
+          "arka_plan_eslesme": 0
+        },
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "4:163-165"
+          ],
+          "baskin_muhataplar": [
+            [
+              "ehl-i-kitap",
+              2
+            ],
+            [
+              "peygamber",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-yahudi-konusmalari"
+          ],
+          "arka_plan_eslesme": 0
+        }
+      ]
+    },
+    {
+      "peygamber_id": "yusuf",
+      "ad": "Hz. Yûsuf",
+      "toplam_pasaj": 3,
+      "donem_sayisi": 1,
+      "evrim": [
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 3,
+          "ornek_pasajlar": [
+            "6:84-90",
+            "12:3-111",
+            "40:34-34"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              8
+            ],
+            [
+              "karsi-cikanlar",
+              5
+            ],
+            [
+              "muminler",
+              5
+            ],
+            [
+              "ehl-i-kitap",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-619-622-kureys-sorulari-kehf",
+            "O-619-huzun-yili",
+            "O-622-hicret",
+            "O-630-mekke-fethi",
+            "O-bizans-yenilgisi",
+            "O-kabe-saldirisi",
+            "O-kissa-istegi",
+            "O-kitlik",
+            "O-nadr-oykuleri"
+          ],
+          "arka_plan_eslesme": 11
+        }
+      ]
+    },
+    {
+      "peygamber_id": "ilyas",
+      "ad": "Hz. İlyâs",
+      "toplam_pasaj": 2,
+      "donem_sayisi": 2,
+      "evrim": [
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "37:123-132"
+          ],
+          "baskin_muhataplar": [
+            [
+              "muminler",
+              2
+            ],
+            [
+              "peygamber",
+              1
+            ],
+            [
+              "karsi-cikanlar",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [],
+          "arka_plan_eslesme": 1
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "6:84-90"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              1
+            ],
+            [
+              "karsi-cikanlar",
+              1
+            ],
+            [
+              "muminler",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [],
+          "arka_plan_eslesme": 1
+        }
+      ]
+    },
+    {
+      "peygamber_id": "elyesa",
+      "ad": "Hz. Elyesa'",
+      "toplam_pasaj": 2,
+      "donem_sayisi": 2,
+      "evrim": [
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "38:48-48"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              1
+            ],
+            [
+              "karsi-cikanlar",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [],
+          "arka_plan_eslesme": 1
+        },
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "6:84-90"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              1
+            ],
+            [
+              "karsi-cikanlar",
+              1
+            ],
+            [
+              "muminler",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [],
+          "arka_plan_eslesme": 1
+        }
+      ]
+    },
+    {
+      "peygamber_id": "idris",
+      "ad": "Hz. İdrîs",
+      "toplam_pasaj": 2,
+      "donem_sayisi": 1,
+      "evrim": [
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 2,
+          "ornek_pasajlar": [
+            "19:56-57",
+            "21:85-86"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              3
+            ],
+            [
+              "karsi-cikanlar",
+              3
+            ],
+            [
+              "ehl-i-kitap",
+              1
+            ],
+            [
+              "muminler",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-619-622-kureys-sorulari-kehf",
+            "O-619-huzun-yili"
+          ],
+          "arka_plan_eslesme": 2
+        }
+      ]
+    },
+    {
+      "peygamber_id": "zulkifl",
+      "ad": "Hz. Zülkifl",
+      "toplam_pasaj": 2,
+      "donem_sayisi": 1,
+      "evrim": [
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 2,
+          "ornek_pasajlar": [
+            "21:85-86",
+            "38:48-48"
+          ],
+          "baskin_muhataplar": [
+            [
+              "peygamber",
+              3
+            ],
+            [
+              "karsi-cikanlar",
+              2
+            ],
+            [
+              "muminler",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-619-huzun-yili"
+          ],
+          "arka_plan_eslesme": 2
+        }
+      ]
+    },
+    {
+      "peygamber_id": "israil-peygamberi",
+      "ad": "Musa'dan sonraki adsız peygamber",
+      "toplam_pasaj": 1,
+      "donem_sayisi": 1,
+      "evrim": [
+        {
+          "donem_id": "D5-medine-kurulus",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "2:246-248"
+          ],
+          "baskin_muhataplar": [
+            [
+              "muminler",
+              2
+            ],
+            [
+              "peygamber",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-624-kible"
+          ],
+          "arka_plan_eslesme": 2
+        }
+      ]
+    },
+    {
+      "peygamber_id": "hizir",
+      "ad": "Musa'nın karşılaştığı bilge kul",
+      "toplam_pasaj": 1,
+      "donem_sayisi": 1,
+      "evrim": [
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "18:65-82"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              3
+            ],
+            [
+              "peygamber",
+              1
+            ],
+            [
+              "ehl-i-kitap",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-619-622-kureys-sorulari-kehf",
+            "O-bizans-yenilgisi"
+          ],
+          "arka_plan_eslesme": 1
+        }
+      ]
+    },
+    {
+      "peygamber_id": "zulkarneyn",
+      "ad": "Zülkarneyn",
+      "toplam_pasaj": 1,
+      "donem_sayisi": 1,
+      "evrim": [
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "18:83-98"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              3
+            ],
+            [
+              "muminler",
+              1
+            ],
+            [
+              "ehl-i-kitap",
+              1
+            ],
+            [
+              "peygamber",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-619-622-kureys-sorulari-kehf",
+            "O-bizans-yenilgisi",
+            "O-bizans-zaferi",
+            "O-yahudi-konusmalari"
+          ],
+          "arka_plan_eslesme": 3
+        }
+      ]
+    },
+    {
+      "peygamber_id": "lokman",
+      "ad": "Lokmân",
+      "toplam_pasaj": 1,
+      "donem_sayisi": 1,
+      "evrim": [
+        {
+          "donem_id": "D4-gec-mekke",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "31:12-19"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              4
+            ],
+            [
+              "muminler",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [
+            "O-nadr-oykuleri",
+            "O-sad-annesi"
+          ],
+          "arka_plan_eslesme": 1
+        }
+      ]
+    },
+    {
+      "peygamber_id": "yasin-elcileri",
+      "ad": "Şehre gönderilen üç elçi",
+      "toplam_pasaj": 1,
+      "donem_sayisi": 1,
+      "evrim": [
+        {
+          "donem_id": "D3-orta-mekke",
+          "pasaj_sayisi": 1,
+          "ornek_pasajlar": [
+            "36:13-32"
+          ],
+          "baskin_muhataplar": [
+            [
+              "karsi-cikanlar",
+              1
+            ],
+            [
+              "peygamber",
+              1
+            ],
+            [
+              "muminler",
+              1
+            ]
+          ],
+          "baskin_motifler": [],
+          "bagli_olaylar": [],
+          "arka_plan_eslesme": 1
+        }
+      ]
+    }
+  ]
+}

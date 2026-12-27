@@ -1,0 +1,68 @@
+{
+  "surum": "2.0",
+  "olay_agaci": {
+    "donem_sayisi": 8,
+    "ana_olay_sayisi": 36,
+    "sistem_olay_sayisi": 56,
+    "eslesen_sistem_olayi": 28,
+    "bagimsiz_mikro_olay": 28,
+    "site_olay_sayisi": 668
+  },
+  "sure_matrisi": {
+    "toplam_siralama_sistemi": 60,
+    "yuksek_tartismali_sureler": [
+      13,
+      22,
+      55,
+      76,
+      99
+    ]
+  },
+  "peygamber_evrimi": {
+    "toplam_peygamber": 31,
+    "toplam_pasaj": 439,
+    "en_cok_gecen_5": [
+      [
+        "Hz. Mûsâ",
+        93,
+        5
+      ],
+      [
+        "Hz. İbrâhim",
+        44,
+        5
+      ],
+      [
+        "Hz. Îsâ",
+        38,
+        5
+      ],
+      [
+        "Hz. Âdem",
+        36,
+        5
+      ],
+      [
+        "Hz. Nûh",
+        34,
+        5
+      ]
+    ]
+  },
+  "eski_kaynaklar": {
+    "sistem_eser_sayisi": 208,
+    "atlas_yeni_birincil_ek": 27,
+    "sistem_metin_sayisi": 1119,
+    "yama_ile_kapatilan_acilmadi": 0,
+    "kalan_acilmadi": 107,
+    "okuma_dagilimi": {
+      "asil-metinle-karsilastirildi": 395,
+      "yayindaki-ceviri": 318,
+      "acilmadi": 107,
+      "ingilizce-ceviriden": 296,
+      "asil-dilden": 3
+    }
+  },
+  "tanik_sayisi": 3696,
+  "fts5_indekslenen_belge": 6095
+}

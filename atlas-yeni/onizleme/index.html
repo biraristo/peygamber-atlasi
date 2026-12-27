@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Peygamber Atlası v2 — Birleşik Siyer, Vahiy ve Kaynak Grafiği Önizlemesi</title>
+  <style>
+    :root {
+      --bg: #f8f6f1;
+      --card: #ffffff;
+      --border: #e4dfd5;
+      --text: #1c242b;
+      --muted: #5a6570;
+      --primary: #175c55;
+      --primary-fg: #ffffff;
+      --secondary: #eef3f2;
+      --success: #166534;
+      --warning: #b45309;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+    .container { max-width: 1240px; margin: 0 auto; padding: 16px; display: grid; gap: 14px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+    .row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+    .tabs { display: flex; gap: 16px; border-top: 1px solid var(--border); padding-top: 10px; margin-top: 10px; overflow-x: auto; }
+    .tabs button { background: none; border: none; border-bottom: 2px solid transparent; padding: 6px 2px; cursor: pointer; font-size: 13px; color: var(--muted); white-space: nowrap; }
+    .tabs button.active { border-bottom-color: var(--primary); color: var(--text); font-weight: 700; }
+    .pills { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 2px; }
+    .pill { border: 1px solid var(--border); background: var(--bg); color: var(--muted); border-radius: 999px; padding: 5px 11px; font-size: 12px; cursor: pointer; white-space: nowrap; }
+    .pill.active { background: var(--primary); color: var(--primary-fg); border-color: var(--primary); }
+    .grid-main { display: grid; grid-template-columns: 380px 1fr; gap: 14px; align-items: start; }
+    @media (max-width: 900px) { .grid-main { grid-template-columns: 1fr; } }
+    .event-btn { width: 100%; text-align: left; background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 11px; margin-bottom: 8px; cursor: pointer; }
+    .event-btn.active { border-color: var(--primary); background: #edf6f4; }
+    .badge { display: inline-block; font-size: 11px; padding: 2px 8px; border-radius: 999px; background: var(--secondary); color: var(--primary); font-weight: 600; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px; }
+    .grid-5 { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; }
+    .box { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 12px; font-size: 13px; }
+    .bar-bg { height: 8px; background: #e5e7eb; border-radius: 99px; overflow: hidden; margin: 6px 0; }
+    .bar-fg { height: 100%; background: var(--primary); border-radius: 99px; }
+    table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+    th, td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { color: var(--muted); font-weight: 600; }
+    .hidden { display: none; }
+    input[type="search"], select { border: 1px solid var(--border); border-radius: 8px; padding: 6px 10px; font-size: 12.5px; background: var(--bg); color: var(--text); }
+    h1, h2, h3 { margin: 0; }
+    .muted { color: var(--muted); font-size: 12.5px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="card">
+      <div class="row">
+        <div>
+          <h1 style="font-size:20px;">Peygamber Atlası v2 <span class="badge">Birleşik Bilgi Grafiği</span></h1>
+          <div class="muted" style="margin-top:4px;">523 Necran'dan 632 Vefata · 36 Ana + 56 Mikro + 668 Site Olayı · 439 Pasaj · 3.696 Klasik Tanık · 60 Nüzul Sıralaması · 6.095 FTS5 Belgesi</div>
+        </div>
+      </div>
+      <nav class="tabs" id="main-tabs">
+        <button data-tab="atlas" class="active">1. Kronolojik Atlas (523–632)</button>
+        <button data-tab="evrim">2. Peygamber Evrim Matrisi (31 Peygamber)</button>
+        <button data-tab="sureler">3. 60 Sıralamalı Sure Motoru</button>
+      </nav>
+    </header>
+
+    <section id="tab-atlas" style="display:grid;gap:12px;">
+      <div class="card row">
+        <div class="pills" id="period-pills"></div>
+        <input id="event-search" type="search" placeholder="Olay, peygamber, yazıt ara (Yunus, Ry 506, Avesta)..." style="min-width:260px;" />
+      </div>
+      <div class="grid-main">
+        <aside class="card" style="max-height:660px;overflow-y:auto;" id="event-list"></aside>
+        <main class="card" id="event-detail"></main>
+      </div>
+    </section>
+
+    <section id="tab-evrim" class="card hidden">
+      <div class="row" style="margin-bottom:12px;">
+        <div>
+          <h2 style="font-size:17px;">Peygamber Kıssalarının 5 Dönemlik Evrimi</h2>
+          <div class="muted">439 gerçek Kur'an pasajı ve 2.718 motif etiketinden hesaplandı.</div>
+        </div>
+        <div class="pills" id="prophet-selector"></div>
+      </div>
+      <div id="prophet-detail"></div>
+    </section>
+
+    <section id="tab-sureler" class="card hidden">
+      <div class="row" style="margin-bottom:12px;">
+        <div>
+          <h2 style="font-size:17px;">60 Sıralamalı Dinamik Sure Kronolojisi</h2>
+          <div class="muted">Mısır/Ezher (1924), Nöldeke–Schwally ve 60 klasik/modern sıralamanın medyan karşılaştırması.</div>
+        </div>
+        <div style="display:flex;gap:8px;">
+          <select id="surah-sort">
+            <option value="medyan">60 Sıralama Medyanı</option>
+            <option value="misir">Mısır / Ezher (1924)</option>
+            <option value="mushaf">Mushaf (1–114)</option>
+          </select>
+          <select id="surah-filter">
+            <option value="all">Tümü (Kritik Sureler)</option>
+            <option value="tartismali">Yalnızca Tartışmalı Sureler</option>
+          </select>
+        </div>
+      </div>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead><tr><th>Sure</th><th>Ayet</th><th>Mısır</th><th>60 Sistem Medyan (Aralık)</th><th>Nöldeke</th><th>Mekki Uzlaşma</th><th>Siyer / Kıssa Bağlamı</th></tr></thead>
+          <tbody id="surah-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+<script>
+const PERIODS = [
+  { id: "ALL", label: "Tümü (523–632)" }, { id: "D0", label: "571 Öncesi" },
+  { id: "D2", label: "Erken Mekke" }, { id: "D4", label: "Geç Mekke" },
+  { id: "D5", label: "Medine Kuruluş" }, { id: "D6", label: "Medine Olgunluk" }
+];
+const EVENTS = [
+  { id: "O-523-necran", donem: "D0", tarih: "523 (Epigrafik)", yer: "Necran", ad: "Necran Hristiyan Katliamı (Ashâb-ı Uhdûd)", ozet: "Himyer kralı Zûnüvâs'ın Necran katliamı çağdaş Sebeî yazıtları (Ry 508, Ja 1028, Ry 507) ve Süryani mektuplarla belgelidir.", ayrilik: "Burûc 85:4–10'un doğrudan 523 Necran'a mı atıf yaptığı tefsirde tartışılır.", kopru: "O-631-necran-heyeti", kopruLabel: "108 yıl sonra: 631 Necran Heyeti →", kissalar: [["Burûc 85:4–10", "Ashâb-ı Uhdûd", "Zulme karşı sabır ve ilahî şahitlik."]], eski: [["Sebeî Yazıtlar (Ry 508, Ja 1028, Ry 507)", "523 Necran kuşatması ve kilise yakılması doğrulanır.", "Yazıtlar hendekten değil askerî seferden söz eder."]], klasik: ["İbn Hişâm — es-Sîre", "Taberî — Burûc 85"], akademik: ["Christian Robin (CNRS) — Himyar Yazıtları"] },
+  { id: "O-552-571-fil", donem: "D0", tarih: "552 (Ry 506) / 569–571", yer: "Mekke / Müreyğân", ad: "Ebrehe'nin Seferi ve Fil Olayı", ozet: "Klasik siyer 570/571'e tarihlerken, Ebrehe'nin kendi yazıtı (Ry 506) seferi 552'ye koyar.", ayrilik: "v2 çift tarihlemeyi yan yana şeffafça sunar.", kopru: null, kissalar: [["Fîl 105:1–5", "Fil Sahipleri", "Kâbe'nin korunması üzerinden Kureyş'e hatırlatma."]], eski: [["Ebrehe Ry 506 (552) & Murayghān 3 & Prokopios", "Ebrehe'nin kuzey seferi çağdaş yazıtla sabit.", "Yazıt 552 der; fil ve Mekke yıkımından söz etmez."]], klasik: ["İbn Hişâm — es-Sîre"], akademik: ["Robin & Tayran (2012) — Murayghān 3"] },
+  { id: "O-611-613-ilk-tepki-sabir", donem: "D2", tarih: "611–613", yer: "Mekke", ad: "İlk Tepkiler ve 'Balık Sahibi Gibi Olma' (Hz. Yûnus)", ozet: "İlk alay ve baskı başlarken Kur'an, Hz. Yûnus üzerinden Peygamber'e görevden kaçmama ve sabır uyarısı verir.", ayrilik: "Kalem Sûresi Mısır sıralamasında 2. suredir.", kopru: null, kissalar: [["Kalem 68:48–50", "Hz. Yûnus", "Kavmine öfkelenip görev yerini terk etme, sabret."], ["Müzzemmil 73:15–16", "Hz. Mûsâ & Firavun", "İlk Mûsâ–Firavun paraleli."]], eski: [["Tevrat Yunus 1–3 & Nusaybinli Efrem", "Görevden kaçış, balık ve tövbe motifi ortak.", "Kur'an olayı doğrudan peygamberlik sabrına odaklar."]], klasik: ["Taberî — Kalem 68:48", "İbn Atiyye — Müzzemmil 73:15"], akademik: ["Corpus Coranicum — Kalem 68"] },
+  { id: "O-619-622-kureys-sorulari-kehf", donem: "D4", tarih: "619–622", yer: "Mekke / Yesrib", ad: "Kureyş'in Üç Sorusu: Ashâb-ı Kehf ve Zülkarneyn", ozet: "Kureyş'in Yesrib bilginlerine danışıp sorduğu sınav sorularına Kehf Sûresi ile cevap verildi.", ayrilik: "Süryani Neṣḥānā metninin yazım tarihi (Reinink 629–630 vs. Tesei daha erken) tartışmalıdır.", kopru: null, kissalar: [["Kehf 18:9–26", "Ashâb-ı Kehf", "Baskı altında inancını koruyan gençler."], ["Kehf 18:83–99", "Zülkarneyn & Ye'cûc–Me'cûc", "Adil iktidar ve kıyamet uyarısı."]], eski: [["Süryani Neṣḥānā & Yakub Serûgî & Hezekiel 38–39", "İki boynuzlu hükümdar, kuzey seddi ve mağara gençleri.", "Kur'an isim vermez; tevhid ve adalet çerçevesine çeker."]], klasik: ["İbn Hişâm — Nadr b. Hâris", "Taberî — Kehf 18"], akademik: ["van Bladel (2008) & Tesei (2013/2023)"] },
+  { id: "O-622-medine-vesikasi", donem: "D5", tarih: "622–623", yer: "Medine", ad: "Medine Vesikası (Sahîfe) ve Yahudilerle İlk Temas", ozet: "Muhacirler, Ensar ve Medine Yahudi boyları ortak savunma ve din özgürlüğü temelinde yazılı sözleşmede birleşti.", ayrilik: "Mevcut sistem tablosunda eksikti; v2 ile Bakara 2:40–102 bağlamına oturtuldu.", kopru: null, kissalar: [["Bakara 2:40–93", "Mûsâ & İsrâiloğulları", "Medine'de ahit ve Altın Buzağı tenkidi."], ["Bakara 2:102", "Süleymân & Hârût–Mârût", "Süleymân'ın büyücülükten tenzihi."]], eski: [["Avesta (Haurvatāt–Ameretāt) & Çıkış 32–34 & Talmud Gittin 68a", "İsim etimolojisi ve Altın Buzağı tövbe emri.", "Avesta'da büyü/Bâbil yoktur; Kur'an Harun ve Süleymân'ı tenzih eder."]], klasik: ["İbn Hişâm — Sahîfe (47 madde)", "Taberî — Bakara 2:102"], akademik: ["Michael Lecker (2004)", "A. Sh. Shahbazi (Iranica)"] },
+  { id: "O-624-bedir", donem: "D5", tarih: "Mart 624", yer: "Bedir", ad: "Bedir Gazvesi ve Tâlût–Dâvûd–Câlût Kıssası", ozet: "313 Müslüman Kureyş'i yendi; tefsirler Bedir'i Bakara 2:249'daki 313 kişilik Tâlût ordusuyla paralel okudu.", ayrilik: "Savaşçı sayısı rivayetlerde 313–317 arasıdır.", kopru: null, kissalar: [["Bakara 2:246–251", "Tâlût & Dâvûd–Câlût", "Az topluluğun Allah'ın izniyle çok topluluğa galibiyeti."]], eski: [["Tevrat 1. Samuel 17 & Hakimler 7:1–8 (Gidyon)", "Su başında ~300 kişiye elenme ve Dâvûd–Golyat.", "Tevrat'ta su testi Gidyon'a aittir; Kur'an tek iman sınavında birleştirir."]], klasik: ["İbn Hişâm", "Vâkıdî — Meğâzî", "Taberî — Bakara 2:249"], akademik: ["Roth & Schmid (Corpus Coranicum)"] },
+  { id: "O-631-necran-heyeti", donem: "D6", tarih: "631", yer: "Medine", ad: "Necran Hristiyan Heyeti, Mübâhele ve Antlaşma", ozet: "Necran heyetiyle Hz. Îsâ tartışıldı; Mübâhele yerine din ve kilise özgürlüğü tanıyan barış antlaşması imzalandı.", ayrilik: "Mübâhele ve Ehl-i Beyt Sünnî/Şiî literatürde farklı ağırlıklarla yorumlanır.", kopru: "O-523-necran", kopruLabel: "← 108 yıl önce: 523 Necran Katliamı", kissalar: [["Âl-i İmrân 3:33–64", "Hz. Îsâ & Mübâhele", "Babasız doğum Âdem gibidir; ortak tevhid kelimesi."], ["Mâide 5:110–115", "Çamurdan Kuş & Sofra", "Tüm mucizeler yalnızca Allah'ın izniyledir."]], eski: [["Tomas'ın Çocukluk İncili (2. yy) & Matta 14/26", "Çamurdan kuş canlandırma ve havarilerle sofra.", "Kur'an mucizeyi 'bi-iznillâh' kaydıyla tevhid deliline dönüştürür."]], klasik: ["Buhârî 4380 & Müslim 2404", "Mukâtil b. Süleymân (v. 150)"], akademik: ["Gordon Nickel (2006) — Najrān in Muqātil"] }
+];
+const PROPHETS = [
+  { id: "musa", ad: "Hz. Mûsâ (93)", ozet: "Erken Mekke'de Firavun'un sonu → Orta Mekke'de tartışma → Geç Mekke'de azınlık sabrı → Medine'de kendi topluluğunun itaatsizliği ve ahit.", d: [["Erken Mekke",10,"İnkârcıların sonu (17)"],["Orta Mekke",19,"İnkârcılara çağrı (77)"],["Geç Mekke",28,"Azınlığın sabrı (62)"],["Medine Kuruluş",28,"Topluluğun itaatsizliği (68)"],["Medine Olgunluk",8,"Sefer/itaat uyarısı (16)"]] },
+  { id: "ibrahim", ad: "Hz. İbrâhim (44)", ozet: "Mekke'de putları kıran tevhid kahramanı → Medine'de Kâbe, Kıble ve Hanîf İslâm kimliğinin kurucusu.", d: [["Erken Mekke",5,"İlk sahifeler (Suhuf)"],["Orta Mekke",9,"Putlarla tartışma (43)"],["Geç Mekke",11,"Elçinin duası (11)"],["Medine Kuruluş",16,"Kâbe ve Kıble (22)"],["Medine Olgunluk",3,"Vefa ve dostluk sınırları"]] },
+  { id: "isa", ad: "Hz. Îsâ (38)", ozet: "Orta Mekke'de (Meryem 19) Habeşistan'da okunan yumuşak doğum kıssası → Medine'de (Âl-i İmrân 3, Mâide 5) Necran Kristoloji tartışması.", d: [["Erken Mekke",1,"Kısa silsile atfı"],["Orta Mekke",7,"Meryem'in iffeti, beşik"],["Geç Mekke",3,"Öncekilerle aynı mesaj"],["Medine Kuruluş",17,"Ayrılık ve çarmıh reddi"],["Medine Olgunluk",10,"Mübâhele, kuş & sofra"]] }
+];
+const SURAHS = [
+  { no:96, ad:"Alak", ayet:19, misir:1, medyan:1, min:1, max:5, n:"Erken Mekke", m:100, b:"610 İlk Vahiy" },
+  { no:68, ad:"Kalem", ayet:52, misir:2, medyan:3, min:2, max:18, n:"Erken Mekke", m:100, b:"Hz. Yûnus — Balık sahibi gibi olma" },
+  { no:105, ad:"Fîl", ayet:5, misir:19, medyan:19, min:9, max:35, n:"Erken Mekke", m:100, b:"552/570 Fil Olayı" },
+  { no:85, ad:"Burûc", ayet:22, misir:27, medyan:27, min:18, max:44, n:"Erken Mekke", m:100, b:"523 Necran (Ashâb-ı Uhdûd)" },
+  { no:55, ad:"Rahmân", ayet:78, misir:97, medyan:52, min:28, max:98, n:"Erken Mekke", m:54, b:"⚠ Tartışmalı (Mısır: Medeni / Nöldeke: Mekki)" },
+  { no:19, ad:"Meryem", ayet:98, misir:44, medyan:46, min:40, max:60, n:"Orta Mekke", m:100, b:"615–616 Habeşistan Necâşîsi" },
+  { no:18, ad:"Kehf", ayet:110, misir:69, medyan:68, min:58, max:76, n:"Orta Mekke", m:100, b:"Ashâb-ı Kehf & Zülkarneyn" },
+  { no:12, ad:"Yûsuf", ayet:111, misir:53, medyan:55, min:50, max:77, n:"Geç Mekke", m:100, b:"619 Hüzün Yılı / 630 Mekke Fethi (12:92)" },
+  { no:13, ad:"Ra'd", ayet:43, misir:96, medyan:88, min:70, max:98, n:"Geç Mekke", m:42, b:"⚠ Tartışmalı (Mısır: Medeni / Nöldeke: Mekki)" },
+  { no:2, ad:"Bakara", ayet:286, misir:87, medyan:87, min:85, max:92, n:"Medine", m:0, b:"Kıble, Tâlût–Câlût, Hârût–Mârût" },
+  { no:3, ad:"Âl-i İmrân", ayet:200, misir:89, medyan:90, min:88, max:97, n:"Medine", m:0, b:"Uhud & 631 Necran Mübâhelesi" },
+  { no:22, ad:"Hac", ayet:78, misir:103, medyan:98, min:65, max:107, n:"Medine", m:35, b:"⚠ Tartışmalı — İlk savunma izni" },
+  { no:5, ad:"Mâide", ayet:120, misir:112, medyan:112, min:108, max:114, n:"Medine", m:0, b:"Mûsâ (5:20), Îsâ Sofra (5:110), Veda (5:3)" }
+];
+
+let ap = "ALL", ae = "O-611-613-ilk-tepki-sabir", apr = "musa";
+document.querySelectorAll("#main-tabs button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("#main-tabs button").forEach(x => x.classList.remove("active"));
+  b.classList.add("active");
+  ["atlas","evrim","sureler"].forEach(id => document.getElementById("tab-"+id).classList.toggle("hidden", id !== b.dataset.tab));
+});
+function drawPeriods() {
+  const w = document.getElementById("period-pills");
+  w.innerHTML = PERIODS.map(p => `<button class="pill ${ap===p.id?'active':''}" data-p="${p.id}">${p.label}</button>`).join("");
+  w.querySelectorAll("button").forEach(b => b.onclick = () => { ap = b.dataset.p; drawPeriods(); drawEvents(); });
+}
+function drawEvents() {
+  const q = (document.getElementById("event-search").value||"").toLowerCase();
+  const fs = EVENTS.filter(e => (ap==="ALL"||e.donem===ap) && (!q || JSON.stringify(e).toLowerCase().includes(q)));
+  if (!fs.some(e => e.id===ae) && fs.length) ae = fs[0].id;
+  const l = document.getElementById("event-list");
+  l.innerHTML = fs.map(e => `<button class="event-btn ${e.id===ae?'active':''}" data-id="${e.id}"><div class="row"><strong style="color:var(--primary);font-size:12px;">${e.tarih}</strong><span class="badge">${e.donem}</span></div><div style="font-weight:700;margin-top:4px;">${e.ad}</div><div class="muted" style="margin-top:4px;">${e.ozet}</div></button>`).join("") || "<div class='muted'>Eşleşen olay yok.</div>";
+  l.querySelectorAll("button").forEach(b => b.onclick = () => { ae = b.dataset.id; drawEvents(); drawDetail(); });
+  drawDetail();
+}
+function drawDetail() {
+  const e = EVENTS.find(x => x.id===ae);
+  if (!e) return;
+  document.getElementById("event-detail").innerHTML = `
+    <div style="border-bottom:1px solid var(--border);padding-bottom:12px;margin-bottom:12px;">
+      <span class="badge">${e.tarih}</span> <span class="muted" style="margin-left:6px;">${e.yer}</span>
+      <h2 style="font-size:19px;margin-top:6px;">${e.ad}</h2>
+      <p style="font-size:14px;margin:8px 0;">${e.ozet}</p>
+      <div class="box"><strong>Kaynak Ayrılıkları:</strong> ${e.ayrilik}</div>
+      ${e.kopru ? `<button class="pill active" style="margin-top:8px;" id="jump-btn">${e.kopruLabel}</button>` : ""}
+    </div>
+    <h3 style="font-size:12px;color:var(--muted);text-transform:uppercase;margin-bottom:6px;">1. Kur'an Pasajları &amp; Kıssalar</h3>
+    <div class="grid-2" style="margin-bottom:12px;">${e.kissalar.map(k => `<div class="box"><strong style="color:var(--primary);">${k[0]}</strong><div style="font-weight:700;">${k[1]}</div><div class="muted">${k[2]}</div></div>`).join("")}</div>
+    <h3 style="font-size:12px;color:var(--muted);text-transform:uppercase;margin-bottom:6px;">2. Birincil Eski Metinler (Ortak / Farklı)</h3>
+    ${e.eski.map(s => `<div class="box" style="margin-bottom:12px;"><strong>${s[0]}</strong><div class="grid-2" style="margin-top:6px;"><div><strong style="color:var(--success);">Ortak:</strong> ${s[1]}</div><div><strong style="color:var(--warning);">Farklı:</strong> ${s[2]}</div></div></div>`).join("")}
+    <div class="grid-2">
+      <div class="box"><strong>3. Klasik İslâm Kaynakları</strong><ul style="margin:6px 0 0 18px;padding:0;">${e.klasik.map(x=>`<li>${x}</li>`).join("")}</ul></div>
+      <div class="box"><strong>4. Modern Akademi</strong><ul style="margin:6px 0 0 18px;padding:0;">${e.akademik.map(x=>`<li>${x}</li>`).join("")}</ul></div>
+    </div>`;
+  const jb = document.getElementById("jump-btn");
+  if (jb) jb.onclick = () => { ap = "ALL"; ae = e.kopru; drawPeriods(); drawEvents(); };
+}
+function drawProphets() {
+  const s = document.getElementById("prophet-selector");
+  s.innerHTML = PROPHETS.map(p => `<button class="pill ${apr===p.id?'active':''}" data-p="${p.id}">${p.ad}</button>`).join("");
+  s.querySelectorAll("button").forEach(b => b.onclick = () => { apr = b.dataset.p; drawProphets(); });
+  const p = PROPHETS.find(x => x.id===apr);
+  const mx = Math.max(...p.d.map(x=>x[1]), 1);
+  document.getElementById("prophet-detail").innerHTML = `<p style="margin-top:0;">${p.ozet}</p><div class="grid-5">${p.d.map(x=>`<div class="box"><div class="row"><strong>${x[0]}</strong><span>${x[1]} pasaj</span></div><div class="bar-bg"><div class="bar-fg" style="width:${Math.max(10,x[1]/mx*100)}%"></div></div><div class="muted">${x[2]}</div></div>`).join("")}</div>`;
+}
+function drawSurahs() {
+  const sb = document.getElementById("surah-sort").value, fb = document.getElementById("surah-filter").value;
+  let r = [...SURAHS];
+  if (fb === "tartismali") r = r.filter(x => x.m > 15 && x.m < 85);
+  r.sort((a,b) => sb==="misir" ? a.misir-b.misir : sb==="mushaf" ? a.no-b.no : a.medyan-b.medyan);
+  document.getElementById("surah-tbody").innerHTML = r.map(x => `<tr><td><strong>${x.no}. ${x.ad}</strong></td><td>${x.ayet}</td><td>#${x.misir}</td><td>${x.medyan} (${x.min}–${x.max})</td><td><span class="badge">${x.n}</span></td><td>${x.m}%</td><td class="muted">${x.b}</td></tr>`).join("");
+}
+document.getElementById("event-search").oninput = drawEvents;
+document.getElementById("surah-sort").onchange = drawSurahs;
+document.getElementById("surah-filter").onchange = drawSurahs;
+drawPeriods(); drawEvents(); drawProphets(); drawSurahs();
+</script>
+</body>
+</html>
