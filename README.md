@@ -6,7 +6,7 @@ Depo gizli tutulmalıdır, çünkü kayıtlarda telifli eserlerden alıntılar v
 
 ## 3.7 · Mûsâ ve Yûsuf dersleri
 
-`python3 harita/derle.py` ile üretilen `harita/index.html` dosyasını tarayıcıda açın. Kıssalar bölümünde Kasas 1–46 ile Yûsuf 1–111 yer alır. Ayetler bölümünde iniş rivayetlerini, Siyer bölümünde ek olayları ve kaynak karşılaştırmalarını arayabilirsiniz.
+`python3 harita/derle.py` ile üretilen `harita/index.html` dosyasını tarayıcıda açın. Kıssalar bölümünde Kasas 1–88 ile Yûsuf 1–111 yer alır. Ayetler bölümünde iniş rivayetlerini, Siyer bölümünde ek olayları ve kaynak karşılaştırmalarını arayabilirsiniz.
 
 [Örnek ders, kapsam ve kaynak sınırları](devam/atlas-37.md) · [Güncel devir](DEVAM.md)
 

@@ -1,7 +1,7 @@
 // Ders sırası coğrafi bir güzergâh veya yeni bir tarih önerisi değildir.
 const konular={
  '12':{ad:'Yûsuf',alt:'Rüyadan kavuşmaya',pasaj:'012-003-111-yusuf',iz:'Gömleğin izini sür',bag:[[18,'Kan'],[25,'Yırtık'],[93,'Müjde']]},
- '28':{ad:'Mûsâ',alt:'Medyen’den Tûr’a',pasaj:'028-003-046-musa',iz:'Suyun izini sür',bag:[[7,'Bebek'],[23,'Medyen'],[40,'Firavun']]}
+ '28':{ad:'Mûsâ',alt:'Medyen’den Kārûn’a',pasaj:'028-003-046-musa',diger:[[47,51,'028-047-051-musa'],[76,82,'028-076-082-musa']],iz:'Suyun izini sür',bag:[[7,'Bebek'],[23,'Medyen'],[40,'Firavun']]}
 };
 const dersYol=(s,n)=>'ders/'+(s==='12'?'':s+':')+n;
 function dersAdres(code){
@@ -37,7 +37,8 @@ function siyerDersi(s){
  if(s==='28')return p('Mûsâ’nın şehirden çıkışı ile Hz. Muhammed’in yurduna dönüşü arasında nasıl bir bağ kurulabilir? 7 ve 85. ayetlerdeki geri dönüş vaadini karşılaştırın.')+
   aylinks(['28:7','28:21','28:85'])+
   note(p('Bikāî iki anlatı arasında bağ kurar. Hicret yolculuğu hakkındaki rivayet ise 85. ayete ilişkindir. İlk 46 ayetin bu olay üzerine indiği gösterilemedi.'))+
-  ['BG-musa-0141','BG-musa-0142','BG-musa-0143'].map(bag).join('');
+  p('47–88 arasında Mekkelilerin Mûsâ hakkındaki itirazı ile Kārûn örneği öne çıkar. İbn Âşûr Kārûn’u Mekke’nin varlıklı önderlerine örnek sayar.')+
+  ['BG-musa-0141','BG-musa-0142','BG-musa-0143','BG-musa-0144','BG-musa-0145','BG-musa-0146'].map(bag).join('');
  return p('Sa‘d b. Ebû Vakkās’a dayandırılan bir haberde dinleyenlerin Hz. Muhammed’den bir kıssa istedikleri anlatılır. Derveze bu açıklamaya itiraz eder. Rivayet, neden Yûsuf’un seçildiğini açıklamaz.')+
   bag('BG-yusuf-0008');
 }
@@ -46,6 +47,7 @@ function ders(code){
  if(!a)throw Error('Ders aralık dışında');
  const {s,n,rows}=a,k=s+':'+n,r=D.ayet[k],t=r.notlar.find(v=>v.tur==='yakın okuma');
  const meta=konular[s],son=+rows.at(-1).son,num=i=>String(i+1).padStart(2,'0');
+ const pasaj=(meta.diger||[]).find(v=>n>=v[0]&&n<=v[1])?.[2]||meta.pasaj;
  const j=rows.findIndex(x=>n>=+x.bas&&n<=+x.son),x=rows[j];
  const git=i=>dersYol(s,i),aralik=x=>x.bas===x.son?x.bas:x.bas+'–'+x.son;
  const harita=locations(byPlace[k]||[]);
@@ -67,8 +69,8 @@ function ders(code){
  '<div class="ileri">'+(n>1?chip(git(n-1),'← Önceki'):'')+(n<son?chip(git(n+1),'Sonraki →',true):chip(git(1),'Başa dön',true))+harita+'</div>'+
  '<div class="sor"><b>Sınıfta tartışın</b>'+p(x.soru)+'</div>'+
  '<h3>Birlikte okuyun</h3>'+diger+
- '<h3>Kıssa ve siyer</h3>'+siyerDersi(s)+ln('s/'+meta.pasaj,'Tarih aralığı ve rivayetler','Siyerle karşılaştır')+
- chip('a/'+k,'Ayetin bütün kayıtları')+chip('p/'+meta.pasaj,'Pasaj')+
+ '<h3>Kıssa ve siyer</h3>'+siyerDersi(s)+ln('s/'+pasaj,'Tarih aralığı ve rivayetler','Siyerle karşılaştır')+
+ chip('a/'+k,'Ayetin bütün kayıtları')+chip('p/'+pasaj,'Pasaj')+
  small('Okuma notu · '+t.dayanak+' · Bu metin meal değildir.')+kaynakBag(k);
 }
 function dosyaDurum(i,bb){

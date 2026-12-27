@@ -72,7 +72,7 @@ def yukle():
     kaynak={r['kaynak_id']:{k:r[k] for k in ('ad','yazar','adres','okuma')} for r in a.v['kaynaklar']}
     kart={}
     dersler={}
-    for sure,ad,son in [('12','yusuf',111),('28','kasas',46)]:
+    for sure,ad,son in [('12','yusuf',111),('28','kasas',88)]:
         rows=list(oku(H/(ad+'.csv')))
         if [i for x in rows for i in range(int(x['bas']),int(x['son'])+1)]!=list(range(1,son+1)):
             raise ValueError(ad+' sahne aralığı')

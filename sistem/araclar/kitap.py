@@ -167,7 +167,7 @@ def eser(at,dosya):
     ek('giris','Ayet ve olay rehberi',
         p('27 Aralık 2026 · Araştırma baskısı')+
         p('114 sûrenin 6.236 ayeti için hazırlanan bu dizinde önce Arapça metin, ardından varsa inceleme, olay ve kaynak kayıtları yer alır. Metin depodaki simple.json dosyasından aynen alınmıştır. Bu bir araştırma dizinidir. Arapça metni basılı bir mushafla ayrıca kontrol edin.')+
-        p('Ders · '+link('kasas.xhtml','Mûsâ, Kasas 1–46 ve 12 ders sorusu'))+
+        p('Ders · '+link('kasas.xhtml','Mûsâ, Kasas 1–88 ve 23 ders sorusu'))+
         p('Ders · '+link('yusuf.xhtml','Yûsuf sûresi, 12 sahne ve 111 okuma notu'))+
         p('Kıssa · '+link('nuh.xhtml','Nûh kıssası ve altı kişinin uzaklaştırılması talebi'))+
         p('Siyer taraması okura kaynak yerini gösterir. İniş kalıbı bir bilgisayar eşleşmesidir. Ayetin bir aralığa girmesi her cümlenin tek tek o ayeti anlattığını göstermez.')+
@@ -176,7 +176,7 @@ def eser(at,dosya):
         p('M kodları tek bir derlemedeki kayıtların Türkçe konu başlıklarıdır. Bir başlık birden fazla ayete bağlanabilir. Metin benzerliği ve aynı haberi aktaran kitaplar bağımsız kanıt sayılmaz.')+
         p('Q kodu Quranpedia dosya numarasıdır. Yanındaki iki sayı cilt ve sayfayı gösterir. Arama izlerinde en fazla iki örnek gösterilir. “Nispet”, “ardından”, “sebep” ve “itiraz ihtimali” otomatik sözcük eşleşmeleridir. Bir sayfa başka bir ayete değinebilir. Bir iz bulunmaması olay olmadığı anlamına gelmez.')+
         p('Ayrıntılı veri, kaynak yerleri ve henüz incelenmemiş kayıtlar güncelleme paketindedir. '+link('nav.xhtml','İçindekiler')))
-    for ad,no,baslik,bag in [('kasas','28','Mûsâ · Medyen’den Tûr’a','BG-musa-0143'),
+    for ad,no,baslik,bag in [('kasas','28','Mûsâ · Medyen’den Kārûn’a','BG-musa-0143'),
                              ('yusuf','12','Yûsuf · Rüyadan kavuşmaya','BG-yusuf-0008')]:
         ders=[p('Bu sahneler ders için önerilmiş bir bölümlemedir. Okuma notları meal yerine geçmez.')]
         for j,x in enumerate(oku(D.parents[1]/('harita/'+ad+'.csv')),1):
