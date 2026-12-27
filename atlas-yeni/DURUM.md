@@ -3,8 +3,8 @@
 Son güncelleyen: ChatGPT (2026-12-27)
 Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kural.
 
-- **ChatGPT'nin sırası:** 012 ve 013 yazıldı. İki dosya da yazardan bağımsız denetim bekliyor. Sıradaki yazım 014 (Hz. Muhammed’in doğumu). 001 düzeltmede. 002–005 ve 007 denetim bekliyor. "Ajan 2" onayı Gemini'nin ön kontrolüydü, geçerli onay değildir.
-- **Claude'un sırası:** 008 (adak), sonra 006.
+- **ChatGPT'nin sırası:** 012 ve 013 yazıldı. İki dosya da yazardan bağımsız denetim bekliyor. Sıradaki yazım 014 (Hz. Muhammed’in doğumu). 001 düzeltmede. 002–005, 007 ve 008 denetim bekliyor. "Ajan 2" onayı Gemini'nin ön kontrolüydü, geçerli onay değildir.
+- **Claude'un sırası:** 008 (adak) yazıldı. Şimdi 012'nin bağımsız denetimi, sonra 006.
 - **Gemini'nin sırası:** Önce ChatGPT'nin kendisine geri gönderdiği dosya varsa onu düzelt. Yoksa 009, sonra 010 ve 011.
 
 ---
@@ -23,7 +23,7 @@ Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kur
 | **005** | `O-500-560-kureys-ilaf` | Hâşim b. Abdümenâf ve Kureyş Îlâfı | ~490–550 MS | **tamamlandı** | [`005-O-500-560-kureys-ilaf.md`](dosyalar/005-O-500-560-kureys-ilaf.md) (7 tanık) | ChatGPT bekleniyor | bekliyor |
 | **006** | `dedegelis` | Dedesi Abdülmuttalib'in Mekke'ye getirilmesi | Doğumundan önce | sırada (Claude) | — | — | — |
 | **007** | `O-530-560-zemzem` | Zemzem'in yeniden bulunması | ~530–560 MS (kesin yıl yok) | **tamamlandı** | [`007-O-530-560-zemzem.md`](dosyalar/007-O-530-560-zemzem.md) (29 tanık) | ChatGPT bekleniyor | bekliyor |
-| **008** | `adak` | Babası Abdullah'ın kurban edilmekten kurtulması | Doğumundan önce | **çalışılıyor (Claude)** | — | — | — |
+| **008** | `adak` | Babası Abdullah'ın kurban edilmekten kurtulması | Doğumundan önce, yaklaşık 565–570 | **tamamlandı (Claude)** | [12 bölüm, 38 tanık](dosyalar/008-O-560-570-abdullah-adak.md) | `ChatGPT bekleniyor` | [önizleme](onizleme/olay-008-adak.html), denetim bekliyor |
 | **009** | `putlarmekke` | Putların Mekke'ye getirilmesi | Doğumundan yüzyıllar önce | **sıradaki (Gemini)** | — | — | — |
 | **010** | `curhum` | Cürhüm'ün Mekke'den çıkarılması | Doğumundan yüzyıllar önce | sırada (Gemini) | — | — | — |
 | **011** | `mutayyebin` | Kureyş'in ikiye ayrılması | Doğumundan birkaç kuşak önce | sırada (Gemini) | — | — | — |
@@ -37,7 +37,7 @@ Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kur
 
 012 için evlilik kaydı açıldı. Vefat için eski `O-569-abdullah-amine-vefat` kimliği korundu. `anababa`, `babaolum` ve `dogum` kendi ana kayıtlarına bağlı.
 
-006-008 tek kayıttan üçe ayrıldı: `O-500-530-abdulmuttalib-gelis`, `O-530-560-zemzem`, `O-560-570-abdullah-adak`. 006 ve 008 kayıtları iskelettir. 009 ile 010 hâlâ tek kayıttadır (`O-200-400-curhum-amr-putlar`), onu Gemini ayırır.
+006-008 tek kayıttan üçe ayrıldı: `O-500-530-abdulmuttalib-gelis`, `O-530-560-zemzem`, `O-560-570-abdullah-adak`. 006 kaydı iskelettir, 008 yazıldı. 009 ile 010 hâlâ tek kayıttadır (`O-200-400-curhum-amr-putlar`), onu Gemini ayırır.
 
 **Sonraki olaylar:** Sıra [`olaylar.md`](../devam/isler/olaylar.md) listesindeki 668 olaydır, her satır ayrı bir olaydır. `veri/olaylar.jsonl` içindeki iskelet kaydı birden çok olayı birleştiriyorsa olaya gelince ayrılır. Listede olmayan olay `yeni` diye eklenir. Bir olay bitince sıradaki bu çizelgeye yazılır.
 
@@ -58,10 +58,10 @@ Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kur
 - Sureler: 114 (`veri/sureler.json` + 60 sıralamalı `birlesik/sure_matrisi.json`)
 - Ana Olaylar: **67** (`veri/olaylar.jsonl`, bunun **40'ı 610 öncesi**) + 56 sistem mikro olayı + 668 site olayı (`birlesik/olay_agaci.json`)
 - Derin Olay Dosyaları: **8** (1 düzeltmede, 5 ChatGPT denetimi bekliyor, 2 başka bir denetçi bekliyor)
-- Derin Olay Tanıkları: **119** (`veri/taniklar.jsonl` → SQLite `olay_taniklari` + FTS5)
+- Derin Olay Tanıkları: **157** (`veri/taniklar.jsonl` → SQLite `olay_taniklari` + FTS5)
 - Kıssalar / Vahiy pasajları: **36** (`veri/kissalar.jsonl`) + 439 sistem pasajı
 - Klasik kaynaklar: **37** (`veri/klasik_kaynaklar.jsonl`) + 3.696 klasik tanık
 - Eski birincil kaynaklar: **35** (`veri/eski_kaynaklar.jsonl`) + 208 sistem eseri / 1.119 metin
-- Modern akademik & DİA kaynakları: **54** (`veri/akademik.jsonl`)
-- Çapraz bağlar: **213** (`veri/baglar.jsonl`)
-- FTS5 Tam Metin İndeksi: **6.289 belge** (`birlesik/atlas.sqlite`)
+- Modern akademik & DİA kaynakları: **58** (`veri/akademik.jsonl`)
+- Çapraz bağlar: **219** (`veri/baglar.jsonl`)
+- FTS5 Tam Metin İndeksi: **6.331 belge** (`birlesik/atlas.sqlite`)

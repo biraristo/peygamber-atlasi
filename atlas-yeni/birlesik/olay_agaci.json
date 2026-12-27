@@ -336,20 +336,21 @@
           "donem_id": "D0-eski-arka-plan",
           "onem": "ana",
           "ad": "Abdullah'ın Kurban Edilmekten Kurtulması",
-          "tek_cumle": "Abdülmuttalib'in adağı için çekilen kura Abdullah'a çıktı, yerine yüz deve kesildi.",
-          "tarih": "560'lı yıllar (tahminî)",
+          "tek_cumle": "Abdülmuttalib'in adağı için çekilen kura oğlu Abdullah'a çıktı, sonunda onun yerine yüz deve kesildi.",
+          "tarih": "Yaklaşık 565-570 (tahminî)",
           "tarih_guven": "dusuk",
           "yer": "Mekke (Kâbe)",
           "koordinat": [
             21.4225,
             39.8262
           ],
-          "anlatim": "Yaygın rivayete göre Abdülmuttalib on oğlu olursa birini Kâbe yanında kurban etmeyi adadı. Kura Abdullah'a çıkınca Kureyş itiraz etti, kura yüz deveye ulaşana dek tekrarlandı ve develer kesildi. Bu kayıt iskelettir, ayrıntısı 008 numaralı dosyada yazılacaktır.",
+          "anlatim": "Abdülmuttalib, Zemzem'i tek oğluyla kazarken karşılaştığı baskı yüzünden on oğlu olursa birini Kâbe'nin yanında kurban etmeyi adadı. Oğulları yetişince Hübel'in önünde ok çektirdi, ok Abdullah'a çıktı. Kureyş, bunun âdet olmasından korkarak karşı çıktı. En erken bağlamı İbn Abbas'ın bir fetvası olan anlatımda seçim tek seferde Abdullah ile yüz deve arasında yapılır. İbn İshak'ın yaygın anlatımında ise Hayber'deki bir kâhin kadının sözüyle develer onar onar artırılır ve yüze varınca ok develere çıkar. Develer kesilip herkese bırakıldı.",
           "kisiler": [
             "Abdülmuttalib b. Hâşim",
-            "Abdullah b. Abdülmuttalib"
+            "Abdullah b. Abdülmuttalib",
+            "Muğîre b. Abdullah (Mahzûm)"
           ],
-          "kaynak_ayriliklari": "Yüz deve fidyesi klasik İslâm hukukunda diyet miktarının kökeni ve 'iki kurbanlığın oğlu' (İsmâil ve Abdullah) vurgusuyla anılır; modern araştırmacılar anlatının Hz. İbrâhim–İsmâil kurban tipolojisiyle paralelliğine dikkat çeker.",
+          "kaynak_ayriliklari": "Kâhin kadın yalnız İbn İshak hattındadır. Vâkıdî'de çıkışı Abdülmuttalib'in kızı gösterir, İkrime'de dayıları. Develerin onar onar artması İbn Abbas'ın, Zührî'nin, Belâzürî'nin ve Ya'kūbî'nin anlatımlarında yoktur. Vâkıdî olayı Fil'den beş yıl önceye, İbn İshak evliliğin hemen öncesine koyar. On oğul listesindeki Hamza ile Abbas bu tarihe göre daha doğmamıştır. 'İki kurbanlığın oğlu' haberinin senedini Zehebî çürük sayar. Olayı anlatan ayet ve çağdaş yazıt yoktur.",
           "eslesen_sistem_olaylari": []
         },
         {
