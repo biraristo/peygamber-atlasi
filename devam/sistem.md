@@ -9,8 +9,8 @@ Yöntemi ve veri altyapısını kurar, kıssaların kime söylendiğini (bağlar
 ## Bitenler
 
 - **Yöntem kitabı, şema, denetim aracı, sınama aracı, veritabanı** kuruldu.
-- **Bütün peygamberler:** 439 bölüm, 1.204 bağ. Hepsi yöntem kitabının 9. ve proje dosyasının 7. bölümünde anlatılıyor. O bölümlerde peygamber peygamber verilen sayılar ilk turun sayılarıdır; güncel sayı için `ozet.py` ve `karsilastir.py`.
-- **İkinci tur ve yeni kanıtlar:** `ikinci_tur.py`, `muhatap_tara.py`, `ek_tanik.py`, `ikinci_tur_ek.py`. Sonuç yöntem kitabının 9. bölümünde. **`pyaz.py` bir peygamberin bağlarını baştan yazar; ardından sırayla `ek_tanik.py`, `ikinci_tur_ek.py` ve `resim.py` çalıştırılmalı.**
+- **Bütün peygamberler:** 439 bölüm, 1.207 bağ. Hepsi yöntem kitabının 9. ve proje dosyasının 7. bölümünde anlatılıyor. O bölümlerde peygamber peygamber verilen sayılar ilk turun sayılarıdır; güncel sayı için `ozet.py` ve `karsilastir.py`.
+- **İkinci tur ve yeni kanıtlar:** `ikinci_tur.py`, `muhatap_tara.py`, `ek_tanik.py`, `ikinci_tur_ek.py`. Sonuç yöntem kitabının 9. bölümünde. **`pyaz.py` bir peygamberin bağlarını baştan yazar; ardından sırayla `ek_tanik.py`, `ikinci_tur_ek.py` ve `resim.py` çalıştırılmalı.** İkinci partinin düzeltmeleri doğrudan tabloda; bu betikler onları geri getirmez, [notundaki listeden](ikinci-tur-02.md) yeniden işlenir.
 - **Dönem resmi tablosu** (`donem_resmi.sistem.csv`): ayetler indiğinde neler yaşandığını, kıssayla ilgisi gösterilemeyenleri de katarak yazar. Bağı yazılan bütün peygamberler için dolu. Yûsuf'un satırları `yusuf_bag.py` içinde, ötekiler `resim.py <peygamber>` ile üretilir: sınanmış satırlar bağlardan, arka plan `sure_resmi.py` dosyasından gelir. Bağlar değişince yeniden çalıştır.
 - **Yan yana karşılaştırma:** `karsilastir.py` örtüşen bölümleri birleştirip sayar. Bağlar değişince yeniden çalıştır; proje dosyasının 7. bölümündeki sayıları ve tabloyu ona göre düzelt.
 - **Ortak ayetler:** `soy_ortak.py` aynı ayetin başka peygamberdeki hükmünü taşır. Kaynak bağ değişirse taşıyan peygamberler için `pyaz.py` yeniden çalıştırılmalı. Bağ numarasında tireli adların yalnız ilk parçası kullanılır (`BG-israil-…`, `BG-yasin-…`).
@@ -30,7 +30,7 @@ Yöntemi ve veri altyapısını kurar, kıssaların kime söylendiğini (bağlar
    - Âdem ve Lût'ta kalanlar:
      - Rashwani'nin aktardığı Bell görüşü (Mâide 27-30 savaş izninden önce) tanık olarak yazılmadı.
      - "Bulunamadi" kaydı yüzünden tanık yazılamayan sözler: Râzî 38:71 (amaç kıskançlık ve büyüklenmekten alıkoymak), İbn Âşûr 36:60 (müşriklere tanıklık), Ebû Hayyân 53:30 (teselli), Râzî 27:59 (müşrikleri susturma), İbn Atıyye 54:43 (Kureyş'e sesleniş), İbn Kesîr 15:72 (yemin Peygamber'e).
-     - Leyl suresindeki rivayetin (R-sistem-0024) zinciri ayrıca incelenmedi.
+     - Leyl suresindeki rivayetin (R-sistem-0024) zinciri ayrıca incelenmedi. Bağı ikinci kontrolde "gösterilemedi" oldu; zincir incelenirse yeniden bakılır.
    - Sâlih, Hûd ve Şuayb'da kalanlar:
      - "Bulunamadi" kaydı yüzünden `bag` tanığı yazılamayan sözler: İbn Atıyye 27:45 (Kureyş'e örnek), İbn Âşûr 46:21, Taberî 46:26, İbn Atıyye 46:27 (Kureyş'e sesleniş). Zemahşerî 7:86, Şinkītî 11:91 `kosul`, İbn Kesîr 26:187 `metin` katmanıyla yazıldı.
      - Şems 11-15'in dönem resmi boş: surenin ilk on ayeti o günlerden bir şey anlatmıyor.
@@ -42,7 +42,7 @@ Yöntemi ve veri altyapısını kurar, kıssaların kime söylendiğini (bağlar
    - Yûsuf'ta bakılmayanlar: fetihte 12:92'nin okunduğu rivayetin sıhhat hükmü (R-sistem-0019) ve Ali Akbar'ın 2022 tarihli Yûsuf makalesinin bağlara katılması.
 2. Mûsâ'da tek müfessire dayanan bağların tefsir metnini baştan sona oku (gerekçesinde "yalnız" geçenler).
 3. Derveze'nin ve yayın kolunun yeni tanıklarını bağlara kat. Mûsâ'nın 93 bölümünün hepsinde Derveze artık kayıtlı; önceki not ilk 64’ün işlendiğini bildiriyor. Sonraki turda altı bölümde sekiz eşleştirme yapıldı. Sıra numarasından tamamlanma sonucu çıkarma. DEVAM.md başındaki güncel işi izle.
-4. Uzman kontrolü. İkinci tur 65 bölümde yapıldı; istenirse kalan 374 bölüm için `ikinci_tur.py sec` başka tohumla yinelenir. Müminler ve dönem-olay en oynak iki başlık, uzman önce onlara bakmalı.
+4. Uzman kontrolü. İkinci tur 105 bölümde yapıldı ([son parti](ikinci-tur-02.md)). Kalan 334 bölümün bütünüyle yinelenmesi önerilmiyor; gerekçe aynı notta. Müminler ve dönem-olay en oynak iki başlık, uzman önce onlara bakmalı.
 
 ### Bir peygamber için sıra
 

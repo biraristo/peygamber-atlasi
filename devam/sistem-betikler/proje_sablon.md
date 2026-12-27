@@ -305,7 +305,7 @@ Yeri tartışmalı üç bölüm (Hac, Rahmân, İnsân) tabloda yok; oradaki iki
 | Önderler yoksul Müslümanların kovulmasını istiyordu | Kehf 50 | **Var, orta** | Râzî ile İbn Âşûr açıkça söyler; istek aynı surenin 28. ayetinde de var |
 | Medine'de Îsâ'nın kim olduğu tartışılıyordu | Âl-i İmrân 59 | **Var, orta** | Tartışmayı 61. ayet anar |
 | Medine'de Yahudilerle tartışılıyordu | Bakara 30-39, Mâide 27-32 | Var, düşük | Ayetler hemen ardından Yahudilere döner, ama klasik dayanak az kişi |
-| Ebû Bekir, Bilâl'i satın alıp azat etti | Leyl 3 | Var, düşük | Rivayet surenin başı içindir; sağlamlık hükmü bulunamadı |
+| Ebû Bekir, Bilâl'i satın alıp azat etti | Leyl 3 | Gösterilemedi | Rivayet surenin başı içindir; sağlamlık hükmü bulunamadı, ikinci bir anlatı başka olay gösterir |
 | Miraç haberi | İsrâ 61-65 | Gösterilemedi | Yalnız bir modern yazar söyler |
 | Bilâl'in fetihte okuduğu ezan | Hucurât 13 | Gösterilemedi | Rivayet kesik, ikinci bir anlatı başka olay gösterir |
 | Bir Yahudi topluluğunun Peygamber'i öldürmeye kalkması | Mâide 27-32 | Gösterilemedi | Benzerlik güçlü, ama bu ayetler için rivayet yok |
@@ -401,26 +401,26 @@ Toplam 160 bağ yazıldı. 63 bölümün hepsinde kime söylendiği arandı; 25'
 
 ### Hepsi yan yana: 439 bölümün sonucu
 
-Bütün bölümler sınandı: 439 bölüm, 1.204 bağ. Bölümlerin 222'sinde en güçlü muhatap ayette açık ya da ona yakın (yüksek), 189'unda orta, 28'inde düşük.
+Bütün bölümler sınandı: 439 bölüm, 1.207 bağ. Bölümlerin 222'sinde en güçlü muhatap ayette açık ya da ona yakın (yüksek), 189'unda orta, 28'inde düşük.
 
 Bir ayet birkaç peygamberin altında yer alabildiği için aşağıdaki oranlar bölümleri değil **ayrı yerleri** sayar. Örtüşen bölümler birleşince 272 ayrı yer kalıyor: 191'i Mekke, 74'ü Medine surelerinde, 7'si yeri tartışmalı surelerde.
 
 | Kime söylendi? | Mekke'de 191 yer | en az orta güvenli | Medine'de 74 yer | en az orta güvenli |
 |---|---|---|---|---|
 | Karşı çıkanlar | 178 (%93) | 151 | 17 (%23) | 8 |
-| Peygamber | 121 (%63) | 93 | 20 (%27) | 11 |
+| Peygamber | 121 (%63) | 93 | 22 (%30) | 13 |
 | Müminler | 62 (%32) | 15 | 35 (%47) | 24 |
 | Kitap ehli | 21 (%11) | 7 | 51 (%69) | 44 |
-| Münafıklar | 0 | 0 | 2 (%3) | 1 |
+| Münafıklar | 0 | 0 | 3 (%4) | 2 |
 
 Bir yer birden çok kişiye dönebilir, bu yüzden oranların toplamı yüzü aşar.
 
 | Hangi dönem ya da olay? | Mekke | Medine |
 |---|---|---|
 | Sınanan ayrı iddia | 116 | 103 |
-| Ayakta | 20 (%17) | 62 (%60) |
-| Gösterilemedi | 87 | 37 |
-| Çürüdü | 9 | 4 |
+| Ayakta | 19 (%16) | 62 (%60) |
+| Gösterilemedi | 87 | 35 |
+| Çürüdü | 10 | 6 |
 
 **Buradan çıkanlar:**
 
@@ -442,7 +442,8 @@ Bir yer birden çok kişiye dönebilir, bu yüzden oranların toplamı yüzü a�
 
 - **İlk turda müminler eksik yazılmıştı.** Fark çoğunlukla tek yöndeydi: ikinci tur müminleri daha çok görüyordu. Bunun üzerine bütün tanıklar tarandı, eksik muhatap bağları eklendi. Müminlerin Mekke'deki payı %16'dan %32'ye çıktı. Yeni bağların çoğu düşük güvenlidir, çünkü sözü yalnız Derveze söyler.
 - **Dönem ve olay hükümleri daha oynak.** 13 iddiada iki tur ayrıldı. Altısında neden aynıydı: rivayetin zinciri tartışmalı, ikinci turda bu görünmüyordu. Tek tek bakıldı, hiçbirinde ilk hüküm değişmedi.
-- **Bu tam bir bağımsızlık değildir.** İki turu da Claude yaptı. İki ayrı insanın uyuşması gibi okunmamalı.
+- **En zayıf 40 bölüm ayrıca kontrol edildi (27 Aralık 2026).** Bunlar rastgele değil, güveni en düşük ve en tartışmalı olanlardan seçildi. Beş bölümde kayıt düzeltildi: iki bölüme eksik muhatap eklendi, üç bölümde dönem ya da olay hükmü aşağı çekildi. Zayıf bir hüküm yukarı çıkmadı. Ayrıntı `devam/ikinci-tur-02.md` içinde.
+- **Bu tam bir bağımsızlık değildir.** Bütün turları Claude yaptı. İki ayrı insanın uyuşması gibi okunmamalı.
 
 Bu oranlar bizim kayıtlarımızı sayar. Bir yerde bir muhatabın yazılmaması, tefsirlerde öyle bir sözün taramada görülmediği anlamına gelir.
 
@@ -450,7 +451,7 @@ Bu oranlar bizim kayıtlarımızı sayar. Bir yerde bir muhatabın yazılmaması
 
 | Peygamber | Bölüm | Mekke | Medine |
 |---|---|---|---|
-| Mûsâ | 93 | 57: karşı çıkanlar 50, Peygamber 32, müminler 19, Kitap ehli 7 | 35: karşı çıkanlar 3, Peygamber 10, müminler 15, Kitap ehli 26, münafıklar 1 |
+| Mûsâ | 93 | 57: karşı çıkanlar 50, Peygamber 32, müminler 19, Kitap ehli 7 | 35: karşı çıkanlar 3, Peygamber 12, müminler 15, Kitap ehli 26, münafıklar 2 |
 | İbrâhim | 44 | 25: karşı çıkanlar 22, Peygamber 17, müminler 3, Kitap ehli 6 | 16: karşı çıkanlar 7, Peygamber 6, müminler 5, Kitap ehli 9, münafıklar 1 |
 | Îsâ | 38 | 11: karşı çıkanlar 9, Peygamber 4, müminler 2, Kitap ehli 2 | 27: karşı çıkanlar 3, Peygamber 9, müminler 14, Kitap ehli 21 |
 | Âdem | 36 | 26: karşı çıkanlar 23, Peygamber 4, müminler 4, Kitap ehli 3 | 7: karşı çıkanlar 2, Peygamber 2, müminler 3, Kitap ehli 4 |
@@ -645,7 +646,7 @@ Fikir yeni değil. Klasik müfessirler kıssaların Peygamber'in durumuna ne sö
 | Ayetler indiğinde neler yaşanıyordu? | Bütün peygamberler için yazıldı |
 | Sıralama listeleri | 60 liste sistemde, tarihler ve kayma bunlarla ölçüldü |
 | Kitap ve makale taraması | İlk tur tamam, tam metin okuması sürüyor |
-| İkinci kodlama turu | 65 bölümde yapıldı, sonuç 7. bölümde. Kalan 374 bölüm bir kez yargılandı |
+| İkinci kodlama turu | 105 bölümde yapıldı, sonuç 7. bölümde. Kalan 334 bölüm bir kez yargılandı |
 | 114 surenin tarih aralığı | Tamam. Mekke sureleri için yıl verilemiyor |
 | Uzman kontrolü | Başlamadı, bir tefsir uzmanı gerekli |
 

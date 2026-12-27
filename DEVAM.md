@@ -3,13 +3,13 @@
 ## Claude ve ChatGPT için güncel devir
 
 <!-- atlas-devir -->
-- Sıra = 21
+- Sıra = 23
 - Durum = açık
 - Yazan = Claude
-- İş = KASAS-47
-- Son kayıt = Kasas 47-88 dersi bitti: 42 okuma notu, 11 sahne. Tarih ve bağ kararlarına dokunulmadı.
-- Sıradaki adım = İkinci turda kalan 374 pasajı ilk hükümleri görmeden kodla ya da yeni bir ders suresi seç.
-- Dayanak = devam/kasas-47.md
+- İş = IKINCI-02
+- Son kayıt = En zayıf 40 bölüm yeniden değerlendirildi, 5'inde kayıt düzeltildi. İkinci tur 105/439 bölümde.
+- Sıradaki adım = Kalan 334 bölümü tek tek yineleme. Önce ayetin doğrudan seslendiği kişi yazılmamış mı diye bütün bölümleri tara.
+- Dayanak = devam/ikinci-tur-02.md
 <!-- atlas-devir -->
 
 [Devir kuralı](devam/ortak-calisma.md) · [Güncel tarama](devam/arastirma-denetimi.md) · [Güven geçmişi](devam/guven-gecmisi.csv)
@@ -28,7 +28,7 @@ Güncel durum [3.7 kullanım ve devir notunda](devam/atlas-37.md). Kaynakların 
 |---|---|---|
 | Sıralamalar | Bitti. 60 liste, sekiz soy | `devam/siralamalar.md`, `siralama/rapor.md` |
 | Kıssa verisi | 439 bölümün hepsi listede, bütün kollarda 3.696 tanık. Derveze'nin tefsiri ve 206 komşu rivayet işlendi | `devam/kissalar.md` |
-| Yöntem ve bağlar | **İlk tur bitti, ikinci tur 65 bölümde yapıldı.** 439 bölümün hepsi sınandı, 1.204 bağ yazıldı. Sırada uzman kontrolü var | `devam/sistem.md` |
+| Yöntem ve bağlar | **İlk tur bitti, ikinci tur 105 bölümde yapıldı.** 439 bölümün hepsi sınandı, 1.207 bağ yazıldı. Sırada uzman kontrolü var | `devam/sistem.md` |
 | Yayın taraması | Corpus Coranicum'un kalan sureleri okundu, bütün peygamberler için klasik ve modern görüşler karşılaştırıldı. Güncel sayılar ve açılamayan eserler notta | `devam/yayinlar.md`, `kaynak-taramasi/yayinlardan-sonuclar.md` |
 | Önceki dinlerin arka planı | İlk tarama bitti. 436 kayıt, 114 surenin hepsinde. Açılamayan 107 metin ve görülmeyen ayetler sırada | `devam/arka-plan.md`, `sistem/arka-plan/OKU.md` |
 | Uzman kontrolü | Başlamadı. Bir tefsir uzmanı gerekli | |
@@ -38,7 +38,7 @@ Güncel durum [3.7 kullanım ve devir notunda](devam/atlas-37.md). Kaynakların 
 
 1. `python3 sistem/araclar/sistem.py denetle` çalıştır. Bu not yazılırken 0 hata vardı.
 2. **Önceki araştırmaların sonuçlarını** her peygamberde önce topla, sonra bizim sınamamızla karşılaştır. Tablo proje dosyasının 8. bölümünde.
-3. **Bağları güçlendir:** birleşen kolların tanıkları eklendi, ikinci tur 65 bölümde yapıldı. Kalanların listesi `devam/sistem.md` içinde.
+3. **Bağları güçlendir:** birleşen kolların tanıkları eklendi, ikinci tur 105 bölümde yapıldı. Son parti ve kalan 334 bölüm için öneri [ikinci tur notunda](devam/ikinci-tur-02.md).
 4. `kaynak-taramasi/acik-tezler.md` içindeki tezleri oku. Tam sıra `devam/yayinlar.md` içinde.
 5. Müminler ile dönem ve olay bağlarını bir tefsir uzmanına göster; ikinci turda en oynak çıkan iki başlık bunlar.
 
@@ -63,7 +63,7 @@ Makale bir tefsiri aktarıyorsa önce `taniklar.veri.csv` içinde aynı ayet ve 
 - **Lût'ta uyarı somuttur:** Kureyş kervanları o yıkıntıların yanından geçiyordu (Sâffât 137-138). Kovma tehdidi ise bir yıla bağlanamadı.
 - **Sâlih, Hûd ve Şuayb Mekkelilerin tanıdığı yurtların elçileridir.** Semûd'un devesi, "Safâ'yı altın yap" diyenlere cevap olarak anılır (İsrâ 59, orta). Şuayb'ın kavmi gibi Kureyş de gelenleri elçiden uzak tutuyordu (A'râf 86, orta).
 - **Kıssaların işi şehirle birlikte değişiyor.** Örtüşen bölümler birleşince 272 ayrı yer kalıyor. Mekke'de bunların %93'ü karşı çıkanlara, %63'ü Peygamber'e, %32'si müminlere dönüyor; Medine'de %69'u Kitap ehline, %47'si müminlere.
-- **Mekke'de 116 dönem ve olay iddiasının 20'si, Medine'de 103'ün 62'si ayakta kaldı.** Hüzün Yılı, öldürme planı ve hicret hiçbir kıssa için sağlam biçimde gösterilemedi; hicretle ilgili tek ayakta kalan bağ düşük güvenli.
+- **Mekke'de 116 dönem ve olay iddiasının 19'u, Medine'de 103'ün 62'si ayakta kaldı.** Hüzün Yılı, öldürme planı ve hicret hiçbir kıssa için sağlam biçimde gösterilemedi; hicretle ilgili tek ayakta kalan bağ düşük güvenli.
 - **Yoksul inananların küçümsenmesi** Mekke'nin en çok yinelenen koşulu: Nûh, Âdem ve Sâlih'te dört ayrı yer.
 - **"İlk işaret edilen peygamber Yûnus'tur" sonucunu** yalnız rivayet listeleri veriyor.
 
