@@ -6,7 +6,7 @@ C-DONEM,"Önce tarih, sonra o yılların olayları gelir. Her dönemin görünü
 C-KART,"Kartta yalnız tarih, tek cümle ve yer kalır. “Ayet var” gibi etiketler kalkar. Önemli olaylar öne çıkar",Claude,bitti,Etiketler yalnız olayın ayrıntısında,site/
 C-AYRINTI,"Olaya dokununca eldeki her şey açılır: anlatım, ayetler, hadisler, kaynaklar, o günlerde örnek verilen peygamberler iniş sırasıyla",Claude,bitti,Ana olaylarda hiçbir kayıt dışarıda kalmaz,site/
 C-SURE,"Bant ve nokta gider, Vahiy++ sıralama sistemi gelir",Claude,bitti,Sureler Vahiy++ sıralamalarıyla dizilebilir,site/
-C-HARITA,"Harita daha çok uzaklaşır, daha geniş alan gösterir ve netleşir",Claude,çalışılıyor,Telefonda bulanıklık kalmaz,site/
+C-HARITA,"Harita daha çok uzaklaşır, daha geniş alan gösterir ve netleşir",Claude,bitti,Telefonda bulanıklık kalmaz,site/
 G-EKSIK,"Listede olmayan evlilik, çocuk, savaş ve kişi olaylarını bul",Gemini,bekliyor,Her eksik kaynağıyla yazılır,devam/isler/metin/eksik.md
 K-EKSIK,"Gemini’nin bulduğu eksik olayları kaynağından doğrula, listede olmadığını kontrol et",ChatGPT,bekliyor,Doğrulananlar tarihi ve kaynağıyla kayda girer,devam/isler/metin/eksik.md
 K-SIRA,"668 olayın tarihini ve sırasını denetle. Yılı bilinmeyenleri dayanağıyla bir döneme yerleştir, yerleşmeyeni gerekçesiyle belirt",ChatGPT,bekliyor,Her olayın dönemi ve sıra gerekçesi yazılı,devam/isler/metin/sira.csv

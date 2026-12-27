@@ -17,7 +17,7 @@ const RENK = {once: '#171b38', baslangic: '#4a3f75', baski: '#8a3b3a', kayip: '#
 const SOZ = {kesin: 'Yeri kesin', yaklasik: 'Yeri yaklaşık', tartismali: 'Yeri tartışmalı', gelenek: 'Gelenekte gösterilen yer'};
 const DERECE = ['kesin', 'yaklasik', 'gelenek', 'tartismali'];
 const HAZIR = {
-  hepsi: ['Hepsi', 10.6, 42.4, 25, 59.5], hicaz: ['Hicaz', 20.6, 28.6, 36.2, 42.4],
+  dunya: ['Dünya', -11.9, 61.9, 5, 75], hepsi: ['Hepsi', 10.6, 42.4, 25, 59.5], hicaz: ['Hicaz', 20.6, 28.6, 36.2, 42.4],
   mekke: ['Mekke', 21.4125, 21.4345, 39.813, 39.837], medine: ['Medine', 24.425, 24.512, 39.565, 39.655],
 };
 const NS = 'http://www.w3.org/2000/svg';
@@ -133,8 +133,10 @@ export async function haritaKur(kap, secenek = {}) {
   const acik = {o: true, p: true};
   let W = 0, H = 0, D = 1, b = {x: GW / 2, y: GH / 2, s: .1}, bitti = false, istek = 0, ucus = 0;
   const EN = 170;
-  const enAz = () => Math.max(W / GW, H / GH);
-  const kis = () => {b.s = sinirla(b.s, enAz(), EN); const w = W / 2 / b.s, h = H / 2 / b.s; b.x = sinirla(b.x, w, GW - w); b.y = sinirla(b.y, h, GH - h)};
+  // haritanın bütünü: Avrupa'dan Çin'e, Afrika'dan Rusya'ya. Ayrıntılı kareler Arap yarımadası ve çevresindedir
+  const U = A.dunya, D0 = X(U.lon0), D1 = X(U.lon1), D2 = Y(U.lat1), D3 = Y(U.lat0);
+  const enAz = () => Math.max(W / (D1 - D0), H / (D3 - D2));
+  const kis = () => {b.s = sinirla(b.s, enAz(), EN); const w = W / 2 / b.s, h = H / 2 / b.s; b.x = sinirla(b.x, D0 + w, D1 - w); b.y = sinirla(b.y, D2 + h, D3 - h)};
   const ekran = (x, y) => [(x - b.x) * b.s + W / 2, (y - b.y) * b.s + H / 2];
   const kutu = (k, g, ba, d, pay = .06) => {const x0 = X(ba), x1 = X(d), y0 = Y(k), y1 = Y(g), us = 60;
     const s = Math.min(W * (1 - pay * 2) / Math.max(x1 - x0, 1e-3), (H - us) * (1 - pay * 2) / Math.max(y1 - y0, 1e-3));
@@ -151,7 +153,7 @@ export async function haritaKur(kap, secenek = {}) {
     g.i.onerror = () => {g.hata = true};
     g.i.src = kok + ad;
     G.set(ad, g);
-    if (G.size > SINIR) for (const k of G.keys()) {if (G.size <= SINIR) break; if (k !== 'genel.webp') {G.get(k).i.src = ''; G.delete(k)}}
+    if (G.size > SINIR) for (const k of G.keys()) {if (G.size <= SINIR) break; if (k !== 'genel.webp' && k !== 'dunya.webp') {G.get(k).i.src = ''; G.delete(k)}}
     return null;
   };
   const koy = (ad, x, y, w, h) => {
@@ -160,22 +162,25 @@ export async function haritaKur(kap, secenek = {}) {
     const g = goruntu(ad);
     if (g) cx.drawImage(g, sx, sy, sw + .5, sh + .5);
   };
-  const kareler = (ad, x0, y0, birim, gw, gh) => {   // birim: bir pikselin harita birimi karşılığı
-    const u = A.t * birim, a0 = Math.max(0, Math.floor((b.x - W / 2 / b.s - x0) / u)), a1 = Math.min(Math.ceil(gw / A.t) - 1, Math.floor((b.x + W / 2 / b.s - x0) / u));
-    const c0 = Math.max(0, Math.floor((b.y - H / 2 / b.s - y0) / u)), c1 = Math.min(Math.ceil(gh / A.t) - 1, Math.floor((b.y + H / 2 / b.s - y0) / u));
+  const kareler = (ad, x0, y0, birim, gw, gh, t = A.t) => {   // birim: bir pikselin harita birimi karşılığı
+    const u = t * birim, a0 = Math.max(0, Math.floor((b.x - W / 2 / b.s - x0) / u)), a1 = Math.min(Math.ceil(gw / t) - 1, Math.floor((b.x + W / 2 / b.s - x0) / u));
+    const c0 = Math.max(0, Math.floor((b.y - H / 2 / b.s - y0) / u)), c1 = Math.min(Math.ceil(gh / t) - 1, Math.floor((b.y + H / 2 / b.s - y0) / u));
     for (let y = c0; y <= c1; y++) for (let x = a0; x <= a1; x++)
-      koy(`${ad}-${x}-${y}.webp`, x0 + x * u, y0 + y * u, Math.min(A.t, gw - x * A.t) * birim, Math.min(A.t, gh - y * A.t) * birim);
+      koy(`${ad}-${x}-${y}.webp`, x0 + x * u, y0 + y * u, Math.min(t, gw - x * t) * birim, Math.min(t, gh - y * t) * birim);
   };
   const HZ = A.hicaz, hb = A.res / HZ.res;
   const zemin = () => {
-    koy('genel.webp', 0, 0, GW, GH);
-    const p = b.s * Math.min(D, 2);
-    if (p > .09) {
+    const p = b.s * D;
+    koy('dunya.webp', D0, D2, D1 - D0, D3 - D2);
+    if (p > .035 && b.s < .5) kareler('w', D0, D2, A.res / U.res, ...U.boy, U.t);
+    if (p > .1) {
+      koy('genel.webp', 0, 0, GW, GH);
       const z = p > .62 ? 2 : p > .31 ? 1 : 0, k = 2 ** (2 - z);
       kareler('g' + z, 0, 0, k, GW >> (2 - z), GH >> (2 - z));
     }
     if (p > 1.2) kareler('h', X(HZ.lon0), Y(HZ.lat1), hb, ...HZ.boy);
-    if (p > 2.5) for (const r of A.bolgeler) if (!r.d.includes('sehir') || p > 14) koy(r.d, X(r.b), Y(r.k), X(r.do) - X(r.b), Y(r.g) - Y(r.k));
+    if (p > 2.6) for (const y of A.yakin) kareler(y.d, X(y.lon0), Y(y.lat1), A.res / y.res, ...y.boy, y.t);
+    if (p > 5) for (const r of A.bolgeler) if (!r.d.includes('sehir') || p > 14) koy(r.d, X(r.b), Y(r.k), X(r.do) - X(r.b), Y(r.g) - Y(r.k));
   };
 
   // ---- çizgiler ve yazılar
@@ -212,9 +217,13 @@ export async function haritaKur(kap, secenek = {}) {
     }
     cx.setLineDash([]);
   };
+  // uzaktan bakınca o çağın büyük ülkeleri ve denizleri
+  const UZAK = [['Bizans', 39.5, 31], ['Sâsânîler', 33.5, 55], ['Habeşistan', 11, 38.5], ['Arabistan', 23.5, 45.5], ['Mısır', 26.5, 29.5], ['Hindistan', 22, 79], ['Çin', 33, 111], ['Türk boyları', 46, 72], ['Avrupa', 49, 11], ['Afrika', 10, 14],
+    ['Akdeniz', 34.6, 18.5, 1], ['Hint Okyanusu', 3, 68, 1], ['Karadeniz', 43.2, 34.5, 1], ['Hazar denizi', 41.5, 50.8, 1]];
   const etiketler = engel => {
+    if (b.s < .11) for (const [ad, la, lo, su] of UZAK) yaz(ad, ...ekran(X(lo), Y(la)), {boy: su ? 13 : 15, kalin: su ? 500 : 600, egik: !!su, aralik: .6, renk: su ? '#eef5f7' : '#3a2c18', hale: su ? 'rgba(40,70,90,.55)' : undefined}, engel);
     for (const [ad, tur, la, lo, o] of C.etiket) {
-      if (b.s < [.05, .22, .5, 1.1][o] || b.s > [.9, 2.2, 4, 7][o]) continue;
+      if (b.s < [.11, .22, .5, 1.1][o] || b.s > [.9, 2.2, 4, 7][o]) continue;
       const [x, y] = ekran(X(lo), Y(la));
       const su = tur === 'deniz';
       yaz(ad, x, y, {boy: sinirla(17 - o * 2, 12, 17), egik: su, aralik: su || o < 2 ? 1.2 : 0, renk: su ? '#eef5f7' : tur === 'dag' ? '#5b3f22' : '#4a3a22', hale: su ? 'rgba(40,70,90,.55)' : undefined}, engel);
@@ -406,7 +415,7 @@ export async function haritaKur(kap, secenek = {}) {
 ${s({tur: 'o', derece: 'kesin', pay: {baski: 3, medine1: 4, medine2: 2}, sayi: 9, r: 15}, 'Birden çok olay. Renkler dönemleri gösterir.')}
 ${s({tur: 'p', derece: 'kesin', sayi: 1, r: 13}, 'Peygamberin yeri, kesin')}${s({tur: 'p', derece: 'gelenek', sayi: 1, r: 13}, 'Yalnız gelenekte gösterilen yer')}${s({tur: 'p', derece: 'tartismali', sayi: 1, r: 13}, 'Tartışmalı yer. Bütün adaylar haritadadır.')}</div>
 <p>Kesik çizgiler yollardır. Mekke'ye yaklaşınca Kureyş'in mahalleleri, kuyular ve dağ adları görünür. Mahallelerin sınırları yaklaşıktır.</p>
-<details><summary>Haritanın kaynağı</summary><p>Mekke, Medine ve Hicaz: Rıhle++ haritası (Copernicus uydu yüksekliği). Yemen, Irak, Anadolu ve Habeşistan: AWS Terrain Tiles (SRTM, GMTED2010, ETOPO1). Kıyılar, göller ve ırmaklar: Natural Earth. Kıyılar ve ırmak yatakları bugünküdür, o çağda farklı olabilir. Baraj gölleri çizilmedi.</p><p>Contains modified Copernicus data. © DLR e.V. 2010–2014, © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA.</p></details>`);
+<details><summary>Haritanın kaynağı</summary><p>Mekke, Medine ve Hicaz: Rıhle++ haritası (Copernicus uydu yüksekliği). Öteki yerler: AWS Terrain Tiles (SRTM, GMTED2010, ETOPO1). Kıyılar, göller ve ırmaklar: Natural Earth. Kıyılar ve ırmak yatakları bugünküdür, o çağda farklı olabilir. Baraj gölleri çizilmedi.</p><p>Contains modified Copernicus data. © DLR e.V. 2010–2014, © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA.</p></details>`);
   };
 
   // ---- etkileşim

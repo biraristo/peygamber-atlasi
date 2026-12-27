@@ -6,7 +6,7 @@ Yükseklik: AWS Terrain Tiles. Renkler var olan karelerden (g0) ölçülür, bö
 import http.client, json, math, os, sys, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw
 from scipy.ndimage import distance_transform_edt, gaussian_filter, map_coordinates
 
 KARE = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'kare/')
@@ -102,12 +102,17 @@ olcek = renk_olcegi()
 if sys.argv[1] == 'dunya':
     lon0, lon1, lat0, lat1, res = -20, 120, -12, 62, 40
     e = yukseklik(6, lon0, lon1, lat0, lat1, res)
-    lo = lon0 + np.arange(e.shape[1]) / KX / res
-    la = lat1 - np.arange(e.shape[0]) / res
-    LO, LA = np.meshgrid(lo, la)
-    hazar = (LO > 46.4) & (LO < 55) & (LA > 36.4) & (LA < 47.4)
-    kuru = ((LO > 3) & (LO < 8) & (LA > 51) & (LA < 53.8)) | ((LO > 24) & (LO < 31) & (LA > 28) & (LA < 30.6)) | ((LO > 34.9) & (LO < 36) & (LA > 30.5) & (LA < 33.2)) | ((LO > 87) & (LO < 91) & (LA > 41.5) & (LA < 44)) | ((LO > 46) & (LO < 50) & (LA > 47)) | ((LO > 39.5) & (LO < 42) & (LA > 10) & (LA < 15) & (e > -200))
-    su = np.where(hazar, e < -27.5, (e <= 0) & ~kuru)
+    maske = Image.new('L', (e.shape[1] * 2, e.shape[0] * 2), 1)
+    for ad, deger in (('ne_50m_land', 0), ('ne_50m_lakes', 1)):  # kıyılar Natural Earth'ten: deniz 1, kara 0
+        with urllib.request.urlopen(f'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/{ad}.geojson', timeout=60) as r:
+            for f in json.load(r)['features']:
+                if deger and f['properties']['scalerank'] > 2:
+                    continue
+                g = f['geometry']
+                for cok in g['coordinates'] if g['type'] == 'MultiPolygon' else [g['coordinates']]:
+                    for k, halka in enumerate(cok):
+                        ImageDraw.Draw(maske).polygon([((x - lon0) * KX * res * 2, (lat1 - y) * res * 2) for x, y, *_ in halka], fill=deger if not k else 1 - deger)
+    su = np.asarray(maske.resize((e.shape[1], e.shape[0]), Image.NEAREST)) > 0
     c, d = boya(e, res, olcek, 1.0, 10)
     im = kaydet(deniz_boya(c, su, d, 3.5), 'w', 82)
     im.resize((im.width // 4, im.height // 4), Image.LANCZOS).save(KARE + 'dunya.webp', quality=82, method=6)
