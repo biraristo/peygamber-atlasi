@@ -571,21 +571,24 @@
           "donem_id": "D1-mekke-oncesi",
           "ad": "Abdullah b. Abdülmuttalib’in Yesrib’de vefatı",
           "onem": "ana",
-          "tek_cumle": "Rivayetlere göre Abdullah ticaret yolculuğu dönüşünde Yesrib’de vefat etti.",
-          "tarih": "Hz. Muhammed’in doğumundan önce veya kısa süre sonra",
+          "tek_cumle": "Abdullah b. Abdülmuttalib Yesrib’de vefat etti. İbn Sa‘d’a göre o sırada Âmine, Hz. Muhammed’e hamileydi.",
+          "tarih": "Hz. Muhammed’in doğumundan önce veya çocukluğunun ilk yılları. Kesin yıl bilinmiyor.",
           "tarih_guven": "dusuk",
           "yer": "Yesrib (Medine)",
           "koordinat": [
             24.4672,
             39.6111
           ],
-          "anlatim": "Abdullah, ticaret kervanıyla Gazze/Şam'a gidip dönerken dayıları Neccâroğullarına uğradığı Yesrib'de hastalanıp genç yaşta vefat etti ve oraya defnedildi. Bu erken kayıp, Hz. Muhammed'in dünyaya yetim olarak gelmesine ve yıllar sonra Medine'ye hicretinde Neccâroğullarıyla kuracağı özel akrabalık bağına zemin hazırladı.",
+          "anlatim": "İbn Sa‘d’ın tercih ettiği haberde Abdullah, Gazze’den dönen kervanla Yesrib’e hasta ulaşır. Benî Adî b. Neccâr yanında bir ay kalır. Kervan Mekke’ye onsuz varınca Abdülmuttalib oğlu Hâris’i gönderir. Hâris geldiğinde Abdullah Dârünnâbiga’ya defnedilmiştir. Belâzürî ayrıca Zübeyr’in ölüm sırasında yanında olduğu bir haber aktarır. Duhâ 6, yetim kalıp barındırılmayı hatırlatır. Ayette tarih ve yer geçmez.",
           "kisiler": [
             "Abdullah b. Abdülmuttalib",
             "Âmine bint Vehb",
-            "Abdülmuttalib"
+            "Abdülmuttalib",
+            "Hâris b. Abdülmuttalib",
+            "Zübeyr b. Abdülmuttalib",
+            "Hz. Muhammed"
           ],
-          "kaynak_ayriliklari": "Çoğunluk rivayet (İbn İshâk, İbn Sa'd) Abdullah'ın Hz. Muhammed doğmadan önce vefat ettiğini söyler; azınlık bir rivayet doğumdan birkaç ay sonra vefat ettiğini aktarır.",
+          "kaynak_ayriliklari": "İbn Sa‘d ve Belâzürî doğum öncesini tercih eder. Ya‘kūbî iki ay sonrasını öne çıkarır ve bir yıl görüşünü de aktarır. Yedi ay ile yirmi sekiz ay diğer nakillerdir. Yolculuğun amacı Gazze ticareti, hurma temini veya akraba ziyareti olarak farklı anlatılır.",
           "site_kimligi": "babaolum",
           "eslesen_sistem_olaylari": []
         },

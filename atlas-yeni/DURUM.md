@@ -28,7 +28,7 @@ Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kur
 | **010** | `curhum` | Cürhüm'ün Mekke'den çıkarılması | Doğumundan yüzyıllar önce | sırada (Gemini) | — | — | — |
 | **011** | `mutayyebin` | Kureyş'in ikiye ayrılması | Doğumundan birkaç kuşak önce | sırada (Gemini) | — | — | — |
 | **012** | `O-abdullah-amine-evlilik` | Abdullah ile Âmine’nin evliliği | Doğumdan önce, yıl belirsiz | **yazıldı (ChatGPT)** | [12 bölüm, 13 fiş](dosyalar/012-O-abdullah-amine-evlilik.md) | bağımsız denetçi bekleniyor | [önizleme](onizleme/olay-012-anababa.html), yayın bekliyor |
-| **013** | `O-569-abdullah-amine-vefat` | Abdullah’ın Yesrib’de vefatı | Doğum öncesi veya ilk yıllar | çalışılıyor (ChatGPT) | [I–III](dosyalar/013-O-569-abdullah-amine-vefat.md) · sırada IV–XII ve fişler | — | — |
+| **013** | `O-569-abdullah-amine-vefat` | Abdullah’ın Yesrib’de vefatı | Doğum öncesi veya ilk yıllar | çalışılıyor (ChatGPT) | [I–III](dosyalar/013-O-569-abdullah-amine-vefat.md) · 21 fiş dizinde · sırada IV–XII ve önizleme | — | — |
 
 012’nin HTML dosyası Mekke arazisini içinde taşır. İndirip tarayıcıda açın. 13 fişin aramada bulunduğu ve bölüm bağlantıları kontrol edildi. Harita ve filtre işlevleri benzetimde sınandı. Telefon ve masaüstünde görsel kontrol bekliyor. Hâkim ile İbn Hacer için açık kalan iki erişim XII. bölümde. İlk bağımsız inceleme tamamlanana kadar siteye alınmayacak.
 
@@ -55,10 +55,10 @@ Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kur
 - Sureler: 114 (`veri/sureler.json` + 60 sıralamalı `birlesik/sure_matrisi.json`)
 - Ana Olaylar: **67** (`veri/olaylar.jsonl`, bunun **40'ı 610 öncesi**) + 56 sistem mikro olayı + 668 site olayı (`birlesik/olay_agaci.json`)
 - Derin Olay Dosyaları: **7** (1 düzeltmede, 5 ChatGPT denetimi bekliyor, 1 başka bir denetçi bekliyor)
-- Derin Olay Tanıkları: **98** (`veri/taniklar.jsonl` → SQLite `olay_taniklari` + FTS5)
+- Derin Olay Tanıkları: **119** (`veri/taniklar.jsonl` → SQLite `olay_taniklari` + FTS5)
 - Kıssalar / Vahiy pasajları: **36** (`veri/kissalar.jsonl`) + 439 sistem pasajı
-- Klasik kaynaklar: **29** (`veri/klasik_kaynaklar.jsonl`) + 3.696 klasik tanık
+- Klasik kaynaklar: **37** (`veri/klasik_kaynaklar.jsonl`) + 3.696 klasik tanık
 - Eski birincil kaynaklar: **35** (`veri/eski_kaynaklar.jsonl`) + 208 sistem eseri / 1.119 metin
-- Modern akademik & DİA kaynakları: **50** (`veri/akademik.jsonl`)
-- Çapraz bağlar: **197** (`veri/baglar.jsonl`)
-- FTS5 Tam Metin İndeksi: **6.264 belge** (`birlesik/atlas.sqlite`)
+- Modern akademik & DİA kaynakları: **54** (`veri/akademik.jsonl`)
+- Çapraz bağlar: **213** (`veri/baglar.jsonl`)
+- FTS5 Tam Metin İndeksi: **6.289 belge** (`birlesik/atlas.sqlite`)
