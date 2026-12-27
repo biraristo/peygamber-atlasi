@@ -131,6 +131,15 @@ def infer_donem_from_md_date(date_text: str) -> str:
 
 
 def build_event_tree(y_donemler, y_olaylar, s_siyer):
+    # Olayı yazan kişinin verdiği site kimliği, serbest tarih tahmininden önceliklidir.
+    site_kayitlari = {}
+    for olay in y_olaylar:
+        slug = olay.get("site_kimligi")
+        if not slug or slug == "yeni":
+            continue
+        if slug in site_kayitlari:
+            raise ValueError(f"Tekrarlanan site kimliği: {slug}")
+        site_kayitlari[slug] = olay
     # Parse devam/isler/olaylar.md
     md_events = []
     for idx, line in enumerate(OLAYLAR_MD.read_text(encoding="utf-8").splitlines(), 1):
@@ -141,15 +150,21 @@ def build_event_tree(y_donemler, y_olaylar, s_siyer):
         if len(parts) < 4:
             continue
         slug, ad, tarih, yer = parts[0], parts[1], parts[2], parts[3]
+        ana = site_kayitlari.get(slug)
         md_events.append({
             "id": f"MD-{slug}",
             "slug": slug,
             "ad": ad,
             "tarih": tarih,
             "yer": yer,
-            "donem_id": infer_donem_from_md_date(tarih),
+            "donem_id": ana["donem_id"] if ana else infer_donem_from_md_date(tarih),
+            **({"ust_olay_id": ana["id"]} if ana else {}),
             "kaynak_katman": "site_olaylar_md",
         })
+
+    eksik = set(site_kayitlari) - {e["slug"] for e in md_events}
+    if eksik:
+        raise ValueError(f"Site listesinde olmayan kimlikler: {sorted(eksik)}")
 
     # Attach sistem siyer_olaylari
     sistem_nodes = []
@@ -484,7 +499,7 @@ def build_sqlite(db_path: Path, y_donemler, y_olaylar, y_kissalar, y_klasik, y_e
     for me in event_tree["site_olaylari"]:
         cur.execute(
             "INSERT OR IGNORE INTO olaylar VALUES (?,?,?,?,?,?,?,?,?,?,?)",
-            (me["id"], me["donem_id"], "site_md", None, me["ad"], me["tarih"], me["yer"], "ayrinti", "orta", me["ad"], ""),
+            (me["id"], me["donem_id"], "site_md", me.get("ust_olay_id"), me["ad"], me["tarih"], me["yer"], "ayrinti", "orta", me["ad"], ""),
         )
         fts_rows.append(("olay_site", me["id"], me["ad"], f"{me['tarih']} {me['yer']}"))
 

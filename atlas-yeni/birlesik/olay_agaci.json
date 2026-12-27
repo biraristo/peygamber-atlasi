@@ -1,7 +1,7 @@
 {
   "ozet": {
     "donem_sayisi": 8,
-    "ana_olay_sayisi": 66,
+    "ana_olay_sayisi": 67,
     "sistem_olay_sayisi": 56,
     "eslesen_sistem_olayi": 28,
     "bagimsiz_mikro_olay": 28,
@@ -372,10 +372,36 @@
           ],
           "kaynak_ayriliklari": "Hums sisteminin tam başlangıç yılı Fil Olayı'nın tarihine (552 vs 570) bağlı olarak değişir; DergiPark (2024) ve TDV DİA ('Hums', Recep Uslu) bu yapının Mekke'nin dinî-ekonomik üstünlük stratejisi olduğunu vurgular.",
           "eslesen_sistem_olaylari": []
+        },
+        {
+          "id": "O-abdullah-amine-evlilik",
+          "site_kimligi": "anababa",
+          "donem_id": "D0-eski-arka-plan",
+          "ad": "Abdullah ile Âmine’nin evliliği",
+          "onem": "ana",
+          "tek_cumle": "Mekke’de Hâşimoğullarından Abdullah, Zühreoğullarından Âmine bint Vehb ile evlendi.",
+          "tarih": "Hz. Muhammed’in doğumundan önce, kesin yıl bilinmiyor",
+          "tarih_guven": "dusuk",
+          "yer": "Mekke (şehir düzeyi)",
+          "koordinat": [
+            21.4225,
+            39.82621
+          ],
+          "anlatim": "Abdülmuttalib, oğlu Abdullah için Benî Zühre’den Âmine’yi istedi. İbn İshak görüşülen kişiyi Âmine’nin babası Vehb olarak verir. İbn Sa‘d’ın Vâkıdî üzerinden aktardığı haberde ise Âmine amcası Vüheyb’in yanındadır. Bu rivayete göre Abdülmuttalib aynı mecliste kendisi için Vüheyb’in kızı Hâle’yi istedi. Ayrı bir haberde Abdullah’ın Âmine’nin yanında üç gün kaldığı anlatılır.",
+          "kisiler": [
+            "Abdullah b. Abdülmuttalib",
+            "Âmine bint Vehb",
+            "Abdülmuttalib",
+            "Vehb b. Abdümenâf",
+            "Vüheyb b. Abdümenâf",
+            "Hâle bint Vüheyb"
+          ],
+          "kaynak_ayriliklari": "Kızın babası ile amcasının rolleri farklı aktarılır. Aynı meclis ayrıntısı sadece belirli bir nakilde bulunur. Yer ve zaman ayrıntıları kesinleştirilemez.",
+          "eslesen_sistem_olaylari": []
         }
       ],
       "sistem_mikro_olaylar": [],
-      "site_olay_sayisi": 1
+      "site_olay_sayisi": 2
     },
     {
       "id": "D1-mekke-oncesi",
@@ -387,9 +413,9 @@
         {
           "id": "O-570-dogum",
           "donem_id": "D1-mekke-oncesi",
-          "ad": "Hz. Muhammed'in Doğumu ve Babası Abdullah'ın Vefatı",
+          "ad": "Hz. Muhammed’in doğumu",
           "onem": "ana",
-          "tek_cumle": "Hz. Muhammed, babası Abdullah'ın vefatının ardından 569–571 yılları arasında Mekke'de doğdu.",
+          "tek_cumle": "Hz. Muhammed Mekke’de doğdu. Tarih için 569–571 yılları arasında farklı teklifler vardır.",
           "tarih": "569–571 (yaygın gelenek: Rebîülevvel, pazartesi)",
           "tarih_guven": "orta",
           "yer": "Mekke",
@@ -407,6 +433,7 @@
           "kaynak_ayriliklari": "1) Yıl: 569, 570 ve 571 hesapları yanında Fil Olayı ile doğum arasında 23 veya 40 yıl olduğunu söyleyen erken rivayetler vardır. 2) Gün: 2, 8, 10, 12 (Sünnî yaygın) veya 17 (Şiî yaygın) Rebîülevvel. 3) Babasının vefatı: Çoğunluk doğumdan önce, azınlık doğumdan birkaç ay sonra der.",
           "onceki_olay": "O-552-571-fil",
           "sonraki_olay": "O-571-578-yetimlik-ebutalib",
+          "site_kimligi": "dogum",
           "eslesen_sistem_olaylari": []
         },
         {
@@ -542,23 +569,24 @@
         {
           "id": "O-569-abdullah-amine-vefat",
           "donem_id": "D1-mekke-oncesi",
-          "ad": "Abdullah b. Abdülmuttalib ile Âmine'nin Evliliği ve Abdullah'ın Yesrib'de Vefatı",
+          "ad": "Abdullah b. Abdülmuttalib’in Yesrib’de vefatı",
           "onem": "ana",
-          "tek_cumle": "Hz. Muhammed'in babası Abdullah, Zühreoğullarından Âmine bint Vehb ile evlendikten kısa süre sonra Şam ticaretinden dönerken Yesrib'de vefat etti.",
-          "tarih": "569–570",
-          "tarih_guven": "orta",
-          "yer": "Mekke → Yesrib (Medine)",
+          "tek_cumle": "Rivayetlere göre Abdullah ticaret yolculuğu dönüşünde Yesrib’de vefat etti.",
+          "tarih": "Hz. Muhammed’in doğumundan önce veya kısa süre sonra",
+          "tarih_guven": "dusuk",
+          "yer": "Yesrib (Medine)",
           "koordinat": [
             24.4672,
             39.6111
           ],
-          "anlatim": "Abdülmuttalib, yüz deve fidyesiyle kurtardığı oğlu Abdullah'ı Benî Zühre lideri Vehb'in kızı Âmine ile evlendirdi. Abdullah, ticaret kervanıyla Gazze/Şam'a gidip dönerken dayıları Neccâroğullarına uğradığı Yesrib'de hastalanıp genç yaşta vefat etti ve oraya defnedildi. Bu erken kayıp, Hz. Muhammed'in dünyaya yetim olarak gelmesine ve yıllar sonra Medine'ye hicretinde Neccâroğullarıyla kuracağı özel akrabalık bağına zemin hazırladı.",
+          "anlatim": "Abdullah, ticaret kervanıyla Gazze/Şam'a gidip dönerken dayıları Neccâroğullarına uğradığı Yesrib'de hastalanıp genç yaşta vefat etti ve oraya defnedildi. Bu erken kayıp, Hz. Muhammed'in dünyaya yetim olarak gelmesine ve yıllar sonra Medine'ye hicretinde Neccâroğullarıyla kuracağı özel akrabalık bağına zemin hazırladı.",
           "kisiler": [
             "Abdullah b. Abdülmuttalib",
             "Âmine bint Vehb",
             "Abdülmuttalib"
           ],
           "kaynak_ayriliklari": "Çoğunluk rivayet (İbn İshâk, İbn Sa'd) Abdullah'ın Hz. Muhammed doğmadan önce vefat ettiğini söyler; azınlık bir rivayet doğumdan birkaç ay sonra vefat ettiğini aktarır.",
+          "site_kimligi": "babaolum",
           "eslesen_sistem_olaylari": []
         },
         {
@@ -1773,7 +1801,7 @@
         "O-istigfar-sorusu",
         "O-ali-duasi"
       ],
-      "site_olay_sayisi": 51
+      "site_olay_sayisi": 50
     }
   ],
   "sistem_olaylari": [
@@ -2538,7 +2566,8 @@
       "ad": "Anne ve babasının evlenmesi",
       "tarih": "Doğumundan kısa süre önce",
       "yer": "Mekke",
-      "donem_id": "D7-donemsiz",
+      "donem_id": "D0-eski-arka-plan",
+      "ust_olay_id": "O-abdullah-amine-evlilik",
       "kaynak_katman": "site_olaylar_md"
     },
     {
@@ -2557,6 +2586,7 @@
       "tarih": "Doğumundan önce ya da hemen sonra",
       "yer": "Yesrib",
       "donem_id": "D1-mekke-oncesi",
+      "ust_olay_id": "O-569-abdullah-amine-vefat",
       "kaynak_katman": "site_olaylar_md"
     },
     {
@@ -2566,6 +2596,7 @@
       "tarih": "569 ya da 571",
       "yer": "Mekke",
       "donem_id": "D1-mekke-oncesi",
+      "ust_olay_id": "O-570-dogum",
       "kaynak_katman": "site_olaylar_md"
     },
     {
