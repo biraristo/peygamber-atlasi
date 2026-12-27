@@ -1,0 +1,7 @@
+// Hayatı ve kıssalar sitesi. main dalı her güncellendiğinde Cloudflare siteyi yeniden kurar.
+{
+  "name": "peygamber-atlasi",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": { "directory": "./site/cikti" }
+}

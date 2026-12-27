@@ -1,0 +1,360 @@
+#fil
+105:1-5 D Sure bu olayı anlatır: fil sahiplerinin planı boşa çıkar, üzerlerine kuşlar gönderilir.
+106:1-4 Y Olayı anlatmaz. Kureyş'in güvenlik içinde yolculuk edebilmesini hatırlatır, bu yüzden Fîl suresinin devamı gibi okunmuştur.
+#gogus
+94:1 V Kimi rivayet ayeti göğsün yarılmasıyla açıklar. Çoğu tefsir ise “gönlünü ferahlattık” diye anlar.
+#oksuz
+93:6 D Ayet, Peygamber'e yetim olduğunu ve barındırıldığını hatırlatır.
+#ebutalib
+93:6 D “Seni yetim bulup barındırmadı mı?” sözü, önce dedesinin sonra amcasının yanında büyümesine işaret eder.
+#hatice
+93:8 Y Ayet yoksulken geçiminin sağlandığını söyler. Tefsirler bunu çoğunlukla Hatice'nin malıyla açıklar.
+#zeydogul
+33:5 D Zeyd'e “Muhammed'in oğlu” deniyordu. Yıllar sonra inen bu ayet evlatlıkların kendi babalarının adıyla anılmasını ister.
+#hums
+2:199 D Kureyş Arafat'a çıkmaz, Müzdelife'de kalırdı. Ayet onlara “herkesin döndüğü yerden”, yani Arafat'tan dönmelerini söyler. Âdet eskidir, ayet yıllar sonra Medine'de inmiş ve onu kaldırmıştır.
+#vahiy
+96:1-5 D İnen ilk ayetler bunlardır.
+97:1 D Kur'an'ın Kadir gecesinde inmeye başladığını söyler.
+2:185 D Kur'an'ın ramazan ayında indiğini söyler.
+44:3 Y Kur'an'ın “mübarek bir gecede” indiğini söyler. Çoğu tefsir bunu Kadir gecesi sayar.
+#sihab
+72:8-9 D Cinler göğün artık bekçilerle ve alevlerle dolu olduğunu, dinleyemediklerini anlatır.
+#varaka
+96:1-5 D Varaka'ya anlatılan, bu ayetlerin inişidir.
+#fetret
+74:1-7 D “Beni örtün” dedikten sonra bu ayetler indi: Örtüsüne bürünen kişi kalkıp uyarmaya çağrılır.
+73:1-4 V Aynı “örtünen” seslenişiyle başlar. Kimi rivayet bunu da ilk günlere bağlar, içerik ise gece namazıdır.
+#ezber
+75:16-19 D “Acele edip dilini kımıldatma” der, toplanmasını ve okunmasını Allah'ın üstlendiğini bildirir.
+20:114 D Vahiy tamamlanmadan okumakta acele etmemesini söyler.
+87:6 D “Sana okutacağız, unutmayacaksın” diyerek unutma korkusunu giderir.
+#duha
+93:1-3 D “Rabbin seni bırakmadı, sana darılmadı” sözü doğrudan bu lafa cevaptır.
+#ilkler
+39:17-18 V Bir rivayet ayeti, Ebû Bekir'in çağrısıyla gelen ilk altı kişiye bağlar. Ayetin kendisi ad vermez.
+#gece
+73:1-4 D Gecenin büyük bölümünde kalkıp namaz kılmasını ister.
+73:20 D Uzun gece namazını hafifletir: “Kolayınıza geleni okuyun.”
+#velid
+74:11-26 D Ayetler ölçüp biçen, sonra “Bu bir büyüdür” diyen adamı anlatır. Rivayetler onun Velîd olduğunda birleşir.
+43:31 V “İki kentin büyüğü” sözündeki Mekkeli kişinin çoğunlukla Velîd olduğu söylenir. Büyü sözüyle ilgisi yoktur.
+68:10-15 V Çok yemin eden, söz taşıyan kişiyi anlatır. Velîd dışında Ahnes ve Esved'in adı da verilir.
+#yakinlar
+26:214 D Safâ'daki çağrıyı başlatan buyruk budur.
+#leheb
+111:1-5 D Sure, Ebû Leheb'in “Ellerin kurusun” sözüne aynı sözle karşılık verir ve karısını da anar.
+#acikdavet
+15:94-95 D “Sana buyrulanı açıkça söyle” der. Gizli dönemin bitişi bu ayete bağlanır.
+#alay
+52:29-31 D Kâhin, deli ve şair denmesine tek tek karşılık verir.
+69:41-42 D Kur'an'ın şair ya da kâhin sözü olmadığını söyler.
+15:6 D Mekkelilerin “Sen delisin” sözünü aktarır.
+37:36 D “Deli bir şair için tanrılarımızı mı bırakacağız?” sözünü aktarır.
+21:5 D “Karışık rüyalar, uydurdu, şairdir” suçlamalarını sıralar.
+38:4 D “Bu bir büyücü, yalancı” sözünü aktarır.
+#alaycilar
+15:95 D “Alay edenlere karşı biz sana yeteriz” der. Rivayetler bu önderlerin adlarını sayar.
+25:41 D “Allah bunu mu elçi gönderdi?” diye alay etmelerini aktarır.
+21:36 D Onu görünce “Tanrılarınızı diline dolayan bu mu?” demelerini aktarır.
+#azap
+8:32-33 D Sözü aktarır ve Peygamber aralarındayken azap edilmeyeceğini söyler.
+70:1-2 D “Birisi gelecek azabı istedi” diye başlar. Rivayetler isteyenin Nadr olduğunu söyler.
+#humeze
+104:1-3 V Malına güvenip insanları çekiştiren kişiyi anlatır. Ayette ad yoktur, rivayetler birbirinden ayrılır.
+#maun
+107:1-3 V Yetimi itip kakan kişiyi anlatır. Ayette ad yoktur, rivayetler birbirinden ayrılır.
+#duhan
+44:49 D “Tat bakalım, hani sen güçlüydün” sözü onun övünmesini kendisine çevirir.
+75:34-35 D Peygamber'in Ebû Cehil'e söylediği “Yazık sana” sözünün sonra ayet olarak indiği anlatılır.
+#adi
+75:3 D Sorunun kendisini aktarır: “İnsan, kemiklerini toplayamayacağımızı mı sanıyor?”
+#ahnes2
+11:5 V İçindekini gizlemek için göğsünü bükenleri anlatır. Ahnes bir rivayettir, Buhârî başka bir açıklama aktarır.
+#gizlisoz
+41:22-23 D Kulakların ve gözlerin tanıklığından saklanamayacaklarını söyler. İbn Mes'ûd ayetin bu konuşma üzerine indiğini anlatır.
+#tekasur
+102:1-2 D “Çoklukla övünmek sizi mezarlara varana kadar oyaladı” der.
+#ebter
+108:1-3 D Son ayet sözü geri çevirir: “Asıl soyu kesik olan, sana kin duyandır.”
+#namaz
+96:9-19 D “Namaz kılan kulu engelleyeni gördün mü?” diye sorar ve “Ona uyma, secde et” der.
+#boguldu
+40:28 Y Ebû Bekir'in söylediği söz, Mûsâ'yı savunan inanmış adamın bu ayetteki sözüdür.
+#ukbe
+25:27-29 D “Keşke falancayı dost edinmeseydim” pişmanlığını anlatır. Rivayetler bunu Ukbe ile Übey'e bağlar.
+#kemik
+36:77-79 D “Çürümüş kemikleri kim diriltecek?” sözünü aktarır, “İlk yaratan” diye cevap verir.
+16:4 V Bir damladan yaratılan insanın Rabbine karşı çıkmasını anlatır. Kimi tefsir aynı kemik olayını burada da anar.
+19:66 V “Öldükten sonra mı diriltileceğim?” sözünü aktarır. Kimi rivayet yine Übey'i anar.
+#habbab
+19:77-80 D “Bana mal ve çocuk verilecek” diye böbürlenen kişiyi anlatır. Habbâb ayetin bu alacak üzerine indiğini anlatır.
+#iskence
+29:2-3 D “İnandık demekle sınanmadan bırakılacaklarını mı sandılar?” der. İşkence görenler için indiği anlatılır.
+16:110 D Eziyet gördükten sonra göç edip dayananlara bağışlanma bildirir.
+85:10 Y İnananlara işkence edenleri uyarır. Hendek halkının öyküsünden sonra gelir, belli bir olayı anmaz.
+#eziyetgoc
+28:57 D Söylenen özrü olduğu gibi aktarır ve güvenli Harem'i hatırlatır.
+#omersabir
+45:14 V İnananların bağışlamasını ister. Ömer bir rivayettir, başka olaylar da anlatılır.
+17:53 V En güzel sözün söylenmesini ister. Ömer bir rivayettir.
+#ammar
+16:106 D “Kalbi inançla dolu olduğu halde zorlanan” kişiyi ayrı tutar. Rivayetler Ammâr'da birleşir.
+#bilal
+92:5-7 D Verenin yolunun kolaylaştırılacağını söyler. Ebû Bekir'in köle azat etmesine bağlanır.
+92:17-21 D “Kimseden karşılık beklemeden veren” kişiyi över. Bilâl'in azadına bağlanır.
+#sadanne
+29:8 D Ana babaya iyi davranmayı, ama ortak koşmaya zorlarlarsa uymamayı söyler. Sa'd ayetin kendisi için indiğini anlatır.
+31:14-15 D Aynı ölçüyü verir: Onlara uyma, ama dünyada iyi geçin.
+#ebubekiranne
+46:15 V Kırk yaşında şükreden insanı genel olarak anlatır. Ebû Bekir bir rivayettir.
+#osmanb
+16:90 D Osman'ın anlattığı, bu ayetin inişine tanık olmasıdır. Taranan beş tefsirde iniş rivayeti diye görülmedi.
+#ummi
+80:1-10 D Ayetler olayı anlatır ve Peygamber'i uyarır.
+#yoksul
+6:52-53 D “Sabah akşam Rablerine yakaranları kovma” der.
+18:28 D Aynı kişilerle birlikte olmasını ister. Kimi rivayet isteği Medine'deki önderlere bağlar.
+#ahnes
+6:33 D “Onlar seni yalanlamıyor, Allah'ın ayetlerini inkâr ediyorlar” sözü bu itirafla örtüşür.
+#gizlidinle
+17:47 D Onu dinlerken aralarında fısıldaştıklarını söyler.
+6:25 D Onu dinleyip anlamayanları ve “Eskilerin masalları” deyişlerini anlatır.
+#utbe
+41:1-5 D Utbe'ye cevap olarak okuduğu bölümün başıdır.
+#kafirun
+109:1-6 D Teklifi kesin olarak geri çevirir: “Sizin dininiz size, benim dinim bana.”
+39:64 D “Bana Allah'tan başkasına tapmamı mı söylüyorsunuz?” diye karşılık verir.
+#mucize
+17:90-93 D İstekleri tek tek sayar ve “Ben yalnız insan olan bir elçiyim” dedirtir.
+25:7-8 D “Yemek yiyen elçi mi olur, yanına melek inseydi” itirazlarını aktarır.
+6:7-8 D Elleriyle tutacakları bir kitap inse de inanmayacaklarını söyler.
+#melekelci
+10:2 D “İçlerinden bir adama vahyetmemiz şaşırtıcı mı?” diye sorar.
+16:43 D Önceki elçilerin de insan olduğunu söyler.
+17:94 D “Allah bir insanı mı elçi gönderdi?” sözünü aktarır.
+#baskakuran
+10:15 D İsteği aktarır: “Onu kendiliğimden değiştiremem” cevabını verdirir.
+#velidelci
+43:31-32 D Sözü aktarır ve “Rabbinin rahmetini onlar mı paylaştırıyor?” der.
+28:68 D Seçimin insanlara değil Allah'a ait olduğunu söyler.
+#itiraf
+6:19 D “En büyük tanık kim? Allah benimle sizin aranızda tanıktır” cevabını verir.
+#safa
+17:59 D Mucizenin niçin gönderilmediğini açıklar: Öncekiler görüp yine yalanladı.
+6:109 D “Mucize gelirse inanırız” yeminlerini aktarır.
+#dag
+13:31 D İsteklerin aynısını sayar: dağların yürütülmesi, yerin yarılması, ölülerin konuşturulması.
+#ay
+54:1-2 D “Ay yarıldı” der ve “Süregelen bir büyü” deyişlerini aktarır.
+#nadr
+31:6 D Boş sözleri satın alıp insanları saptıranı anlatır. Rivayetler Nadr'ı anar.
+25:5 D “Eskilerin masalları, ona yazdırılmış” sözünü aktarır.
+83:13 D Ayetler okununca “Eskilerin masalları” diyeni anlatır.
+#kole
+16:103 D “Ona bir insan öğretiyor” sözünü aktarır, o kişinin dilinin yabancı olduğunu söyler.
+#vahsiumut
+39:53 D “Allah'ın rahmetinden umut kesmeyin” der.
+25:68-70 D Öldürme ve zinadan dönenleri ayrı tutar.
+#zakkum
+17:60 D Kur'an'da lanetlenen ağacın onlar için bir sınama olduğunu söyler.
+44:43-46 D Zakkumun günahkârların yiyeceği olduğunu söyler. Alay edilen anlatım budur.
+37:62-65 D Zakkumu anlatır ve onu “zalimler için bir sınama” diye anar.
+#ondokuz
+74:30-31 D On dokuz sayısının neden verildiğini açıklar.
+#zibara
+21:98-101 D İtiraz ilk ayete yapıldı, son ayet “Kendilerine iyilik yazılmış olanlar uzak tutulur” diye cevap verdi.
+43:57-59 D Meryem oğlu örnek verilince bağrışmalarını anlatır.
+#sova
+6:108 D Başkalarının taptıklarına sövmeyi yasaklar, karşılığında Allah'a sövülmesin diye.
+#ihlas
+112:1-4 D Soruya cevaptır: Allah tektir, doğmamış ve doğurmamıştır.
+#kader
+54:47-49 D “Biz her şeyi bir ölçüyle yarattık” der.
+#saat
+7:187 D Soruyu aktarır ve bilgisinin yalnız Allah'ta olduğunu söyler.
+79:42-44 D Aynı soruyu ve aynı cevabı verir.
+#rahman
+17:110 D “İster Allah deyin, ister Rahmân deyin” der.
+25:60 D “Rahmân da neymiş?” sözünü aktarır.
+#sesli
+17:110 D Ayetin sonu okuyuşu ayarlar: Ne sesini çok yükselt ne de çok kıs.
+41:26 D “Bu Kur'an'ı dinlemeyin, gürültü yapın” sözünü aktarır.
+#tartisma
+6:121 D Allah'ın adı anılmadan kesileni yasaklar ve “Sizinle tartışsınlar diye fısıldarlar” der.
+#nurun
+16:38 D Yemini aktarır ve karşılık verir.
+#nesih
+16:101 D Suçlamayı aktarır: “Sen ancak uyduruyorsun.”
+#velidnecm
+53:33-35 D Yüz çevirip az veren, sonra kesen kişiyi anlatır.
+#rum
+30:1-6 D Yenilgiyi ve birkaç yıl içinde yeneceklerini bildirir.
+#hamzaebucehil
+28:61 V İki kişiyi karşılaştırır ama ad vermez.
+#kitlik
+44:10-16 D İbn Mes'ûd, açlıktan gözlerin dumanlı görmesini bu ayetlerle açıklar. Başka görüş dumanı kıyamet belirtisi sayar.
+23:76 D Azaba uğrayıp yine boyun eğmediklerini söyler. Kıtlıkla açıklanır.
+#kissaistegi
+12:3 D “Sana kıssaların en güzelini anlatıyoruz” diyerek isteğe karşılık verir.
+39:23 D Aynı rivayetin öteki yarısıdır: “Bize söz söyle” isteğine “sözlerin en güzeli” cevabı.
+#darlik
+20:131 D Başkalarına verilen dünya süsüne göz dikmemesini söyler.
+3:196 V İnkârcıların rahat dolaşmasına aldanmamayı söyler. Medine suresindendir, konu aynıdır.
+#yesrib
+18:1 Y Soruların cevabını taşıyan sure bu ayetle başlar.
+18:9-26 D Birinci sorunun, mağara gençlerinin cevabıdır.
+18:83 D İkinci sorunun cevabı başlar: “Sana Zülkarneyn'i soruyorlar.”
+17:85 V Üçüncü sorunun cevabıdır: “Ruh Rabbimin işindendir.” Buhârî ise sorunun Medine'de sorulduğunu aktarır.
+#insallah
+18:23-24 D “Allah dilerse” demeden yarın yapacağım dememesini söyler.
+19:64 D Meleğin cevabıdır: “Biz ancak Rabbinin buyruğuyla ineriz.”
+#tavaf
+7:31-32 D Her ibadet yerinde giyinmeyi ister ve Allah'ın verdiği süsü kimsenin yasaklayamayacağını söyler.
+7:26-28 D Âdem'in giysisini hatırlatır, “Atalarımızı böyle bulduk” sözünü geri çevirir.
+#yol
+16:24-25 D “Rabbiniz ne indirdi?” diye soranlara “Eskilerin masalları” dediklerini anlatır.
+15:90-91 V Kur'an'ı parça parça edip ayıranları anlatır. Bir görüş bunları yolları paylaşan Mekkeliler sayar.
+#nazar
+68:51-52 V Onu neredeyse gözleriyle devireceklerini söyler. Kimi tefsir bunu göz değmesi, kimi kinle bakış diye anlar.
+#garanik
+53:19-23 Y Putların “yalnız birer ad” olduğunu söyler. Sureyi dinleyenler bu bölümü duydu.
+53:62 D Surenin son ayetidir, “Allah'a secde edin” der. Dinleyenler burada secde etti.
+22:52 V Şeytanın elçilerin okuyuşuna karışmaya çalıştığını söyler. Tartışmalı rivayet ayeti bu olaya bağlar.
+#habes1
+16:41 D Zulme uğradıktan sonra göç edenlere iyi bir yurt vaat eder.
+39:10 D “Allah'ın yeryüzü geniştir” der. Kimi rivayet Habeşistan'a gidenler için indiğini söyler.
+#hamza
+6:122 V “Ölüyken diriltip ışık verdiğimiz kişi”yi anlatır. Hamza dışında Ömer ve Ammâr da anılır.
+39:22 V Göğsü İslam'a açılan kişiyi anlatır. Hamza ve Ali bir rivayettir.
+#omer
+8:64 V “Allah sana ve sana uyanlara yeter” der. Bir rivayet Ömer'in katılmasıyla indiğini söyler, sure ise Medine'de inmiştir.
+20:1-8 Y Kız kardeşinin evinde okuduğu ayetlerdir. O gün inmedi, daha önce inmişti.
+#habesheyet
+28:52-55 D Dinleyince inanmalarını ve boş söze “Size selam” deyip geçmelerini anlatır.
+#habes2
+5:82-85 V Hristiyanların dinlerken ağladığını anlatır. Rivayetler Necâşî'yi ya da onun gönderdiği heyeti anar, ayet Medine'de inmiştir.
+3:199 X Kitap ehlinden inananları anlatır. Göçle değil, yıllar sonra Necâşî'nin ölümüyle bağlanır, orada gösteriliyor.
+#habeselci
+3:68 V İbrâhim'e en yakın olanları anlatır. Bir rivayet, Necâşî'nin önünde “İbrâhim'in dostları” sözü geçtiği için bağlar.
+#sikayet
+38:1-8 D “Bütün tanrıları tek tanrı mı yaptı?” diyerek kalkıp giden önderleri anlatır.
+#ebutalibolum
+28:56 D “Sen sevdiğini doğru yola getiremezsin” der. Buhârî ve Müslim bu olayla birlikte aktarır.
+9:113 D Ortak koşanlar için bağışlanma dilemeyi yasaklar. Peygamber'in “Senin için dileyeceğim” sözüne bağlanır, sure Medine'de inmiştir.
+6:26 V Başkasını ondan uzak tutup kendisi de uzak kalanları anlatır. Bir görüş Ebû Tâlib'i, başkası bütün müşrikleri anlar.
+#nahle
+46:29-32 D Cinlerin dinleyip kavimlerine dönmesini anlatır.
+72:1-2 D “Cinlerden bir topluluk dinledi” haberini verir.
+#isra
+17:1 D Geceleyin Mescid-i Harâm'dan Mescid-i Aksâ'ya götürülmesini anlatır.
+53:1-18 V Meleği ve “Sidretü'l-müntehâ”yı görmesini anlatır. Çoğu tefsir bir bölümünü Mi'râc sayar.
+17:60 D “Sana gösterdiğimiz görüntü” sözü İsrâ gecesiyle açıklanır.
+#buas
+3:103 Y Yıllar sonra bu düşmanlığı hatırlatır: “Düşmandınız, kalplerinizi birleştirdi.”
+#akabe1
+60:12 Y Bu biat için inmedi. Yıllar sonra inen ayetteki söz verme maddeleri buradakilerle aynıdır.
+#akabe2
+9:111 V Canlarını ve mallarını cennet karşılığı verenleri anlatır. Bir rivayet ayeti bu geceye bağlar, sure geç dönemdendir.
+5:7 V “İşittik ve uyduk” sözünü hatırlatır. Kimi tefsir bunun Akabe'deki söz olduğunu söyler.
+#medinegoc
+16:41 V Zulümden sonra göç edenleri över. Habeşistan için de Medine için de anlatılır.
+29:56 D “Yeryüzüm geniştir” diyerek ibadet edilebilen yere göçü gösterir.
+4:97-99 D Göç edebilecekken Mekke'de kalanları uyarır, güçsüzleri ayrı tutar.
+#damre
+4:100 D Göç yolunda ölenin karşılığını Allah'ın vereceğini söyler.
+#suheyb
+2:207 D “Allah'ın hoşnutluğu için kendini satan” kişiyi över. Rivayetler Suheyb'i anar.
+#ayyas
+39:53 V Umut kesmemeyi söyler. Ömer'in bu ayeti Mekke'de alıkonan arkadaşlarına yazdığı anlatılır.
+29:10 V İnandığını söyleyip eziyet görünce dönenleri anlatır. Ayyâş bir rivayettir.
+#plan
+8:30 D Kararı anlatır: hapsetmek, öldürmek ya da çıkarmak.
+36:9 Y Evden çıkarken bu ayetleri okuduğu anlatılır. O gece inmedi.
+17:76 V Onu yurdundan çıkarmak için sıkıştırmalarını anlatır. Yurdun Mekke ya da Medine olduğu tartışılır.
+#cikis
+47:13 D “Seni çıkaran kentten daha güçlü nice kent” der. Yolda indiği anlatılır.
+17:80 D “Beni doğrulukla girdir, doğrulukla çıkar” duasıdır. Çoğu tefsir Medine'ye giriş ve Mekke'den çıkış der.
+28:85 D “Seni dönülecek yere döndürecek” der. Yolda Cuhfe'de indiği anlatılır.
+#magara
+9:40 D Mağarayı, yanındaki arkadaşını ve “Üzülme, Allah bizimle” sözünü anlatır.
+#kuba
+9:108 D “İlk günden saygı üzerine kurulan mescit” der. Kubâ ya da Peygamber'in Medine'deki mescidi olduğu söylenir.
+#selam
+46:10 V “İsrailoğullarından bir tanık” der. Çoğu rivayet Abdullah b. Selâm'ı anar, sure Mekke'de indiği için karşı çıkanlar da vardır.
+3:113-114 D Kitap ehli içinde geceleri ibadet eden doğru bir topluluğu anlatır.
+3:199 X Çoğu rivayet bu ayeti Necâşî'ye bağlar, orada gösteriliyor.
+#selman
+2:62 D Selmân'ın eski arkadaşlarını sorması üzerine indiği anlatılır.
+#kardeslik
+8:72 D Göç edenlerle onları barındıranları birbirinin dostu sayar.
+8:75 D Kardeşlikten doğan mirası bitirir: Akrabalar birbirine daha yakındır.
+33:6 D Aynı hükmü yineler, mirası akrabaya bırakır.
+59:9 Y Medinelilerin göç edenleri kendilerine tercih etmesini över.
+4:33 D “Yeminle bağlandıklarınız” sözünü İbn Abbas bu kardeşlikle açıklar.
+#suffe
+2:273 D Kendini Allah yoluna adamış, istemekten utanan yoksulları anlatır. Suffe'dekilerle açıklanır.
+42:27 D Rızkın ölçüyle verildiğini söyler. Suffe'dekilerin bolluk istemesi üzerine indiği anlatılır, sure ise Mekke'dendir.
+#ezan
+5:58 D Namaza çağrıyı alaya alanları anlatır.
+62:9 Y Cuma ezanı okununca işi bırakmayı ister. Ezanın başlamasını anlatmaz.
+#tarti
+83:1-3 D Alırken tam, verirken eksik ölçenleri uyarır.
+#yahudi
+2:40-44 D İsrailoğullarına “Verdiğiniz sözü tutun, gerçeği gizlemeyin” der.
+2:89-91 D Bekledikleri elçi gelince tanımamalarını anlatır.
+2:97-98 D “Cebrâil düşmanımızdır” demelerine cevap verir.
+2:80 D “Ateş bize sayılı gün dokunur” sözünü aktarır.
+2:135 D “Yahudi ya da Hristiyan olun” çağrısına İbrâhim'in yoluyla cevap verir.
+3:23 D Aralarında kitabın hüküm vermesine çağrılınca yüz çevirenleri anlatır.
+3:183 D “Ateşin yiyeceği bir kurban getirsin” şartını aktarır.
+4:153 D Gökten kitap indirme isteğini aktarır, Mûsâ'dan daha büyüğünü istediklerini söyler.
+#gizletme
+2:159 D İndirilen açık bilgiyi gizleyenleri uyarır.
+2:174 D Kitaptan bir şeyi gizleyip az para alanları uyarır.
+3:187 D Kitabı gizlemeyeceklerine dair verdikleri sözü hatırlatır.
+#recm
+3:72 D Düzeni olduğu gibi aktarır: “Sabah inanın, akşam inkâr edin.”
+#tevrathaber
+2:102 D “Süleymân inkâr etmedi” diyerek suçlamayı geri çevirir.
+#yemin
+3:77 D Yeminini az bir bedele satanı uyarır. Eş'as ayetin kendi davası üzerine indiğini anlatır.
+#muslumandonme
+2:109 D Birçok Kitap ehlinin onları inançtan döndürmek istediğini söyler.
+3:69 D Bir grubun onları saptırmak istediğini söyler.
+3:111 D “Size incitmekten başka zarar veremezler” der.
+#hukumfitne
+5:49 D “Seni şaşırtmalarından sakın” der, isteklerine uymamasını söyler.
+#cimrilik
+4:37 D Cimrilik edip başkasına da cimriliği öğütleyenleri anlatır.
+#munafik
+2:8-20 D İnandık deyip içinden inanmayanları iki örnekle anlatır.
+2:14 X Üstteki bölümün içindedir, ayrıca saymaya gerek yok.
+4:60-61 D Hüküm için başkasına gitmek isteyenleri anlatır.
+63:1-4 D Dilleriyle tanıklık edip yalan söyleyenleri anlatır.
+#nebtel
+9:61 D “O bir kulaktır” sözünü aktarır ve cevap verir.
+58:14 V Başka bir toplulukla dost olup yalan yemin edenleri anlatır. Kimi rivayet İbn Nebtel'i anar.
+#bisr
+24:48-50 D Hüküm için çağrılınca, haksızsa yüz çevirenleri anlatır.
+#dostluk
+3:118 D Kendileri dışındakileri sırdaş edinmemelerini söyler.
+3:28 D İnananları bırakıp başkalarını dost edinmemelerini söyler.
+#fitne
+3:100-103 D “Ayrılmayın, düşmandınız, kalplerinizi birleştirdi” der.
+#finhas
+3:181 D Sözü olduğu gibi aktarır.
+#izin
+22:39-40 D Saldırıya ve haksızlığa uğrayanlara savaş izni verir.
+#nahlebatn
+2:217-218 D “Haram ayda savaşmayı soruyorlar” diye başlar, insanları yurdundan çıkarmanın daha ağır olduğunu söyler.
+#kible
+2:142-150 D Yönün Kâbe'ye çevrilmesini ve itirazları anlatır.
+2:115 V “Nereye dönerseniz Allah oradadır” der. Kıble değişimi dışında yolculukta namaz için de anlatılır.
+2:177 D İyiliğin yüzü doğuya ya da batıya çevirmek olmadığını söyler.
+3:96 D İnsanlar için kurulan ilk evin Mekke'deki olduğunu söyler. Hangi yönün üstün olduğu tartışmasına bağlanır.
+#oruc
+2:183-185 D Ramazan orucunu buyurur.
+2:187 D Oruç gecelerini kolaylaştırır.
+#safamerve
+2:158 D Arada yürümekte sakınca olmadığını söyler.

@@ -1,0 +1,31 @@
+musa|Kur'an'da en çok anlatılan peygamber. İlk Mekke surelerinde birkaç sözle geçer: sayfaları, Firavun'un ordusu ve sonu. Orta Mekke yıllarında kıssa açılır; ateş, görev, korku, büyücüler ve deniz ayrıntısıyla anlatılır. Son Mekke surelerinde Medyen'e kaçışı ve kavminin sıkıntıları ayrıntılanır. Medine'de ağırlık Firavun'dan kendi kavmine kayar: buzağı, bozulan söz, savaştan geri durma. Karşısındaki dinleyici artık Yahudilerdir.
+ibrahim|İlk surelerde yalnız adı ve sayfaları vardır. Orta ve son Mekke yıllarında putlara karşı çıkan, babasından ve kavminden ayrılan kişi olarak anlatılır; konuklar, ateş ve oğul müjdesi bu dönemdedir. Medine'de öne çıkan yönü değişir: Kâbe'yi yapan, haccı başlatan, ne Yahudi ne Hristiyan olan ata.
+isa|Mekke'de kıssanın ağırlığı Meryem ve doğumdadır. Bir sure de onun üzerine çıkan itiraza cevap verir. Medine'de konu genişler: mucizeler, havariler, çarmıh iddiası ve ilah sayılmasının reddi. Bu değişim, Hristiyanlarla süren konuşmaların yıllarına denk gelir.
+adem|İlk anışlar yaratılışın kendisidir. Orta Mekke'den başlayarak İblis'in secde etmeyişi tekrar tekrar anlatılır; öne çıkan konu büyüklenmedir. Tâhâ ve A'râf surelerinde ağaç, pişmanlık ve iniş eklenir. Medine'de meleklerle konuşma ve iki oğlunun kıssası gelir.
+nuh|Kısa anışlarla başlar. Kamer suresinde “deli” denen ve “yenildim” diye yakaran elçidir. Sonraki surelerde itirazlar ayrıntılanır: “Sana aşağı tabaka uydu.” Hûd suresinde oğlunu kaybetmesi, Ankebût'ta dokuz yüz elli yıllık sabrı eklenir. Medine'de yalnız listelerde ve karısının örneğinde geçer.
+lut|Önce altüst edilen kentler anılır, Lût'un kendisi sonradan konuşmaya başlar. Orta Mekke'den sonra kavmine itirazı, konukları ve gece kurtuluşu anlatılır. Kavminin onu kentten çıkarmak istemesi, Peygamber'in de yurdundan çıkarılmasının konuşulduğu yıllara yakın surelerde geçer. Medine'de yalnız kavmi ve karısı anılır.
+salih|Mekke'nin en erken kıssalarındandır. Semûd ve kesilen deve önce birkaç ayetle anılır. Sonra deve, üç günlük süre ve çığlık ayrıntılanır. Neml suresinde dokuz kişinin onu gece öldürme yemini eklenir. Bu sahne Kureyş'in öldürme planını andırır, ama surenin tarihi kesin değildir.
+hud|Âd kavmi en eski surelerden başlayarak güç ve sonuyla anılır. Hûd'un kavmiyle konuşması sonraki surelerde açılır: “Seni beyinsiz görüyoruz.” Bütün uzun anlatımlar Mekke'dedir. Medine'de yalnız kavmi listelerde geçer.
+harun|Hep Mûsâ'nın yanında geçer. Mekke'de yardımcı olarak istenir ve verilir. Tâhâ ve A'râf surelerinde buzağı günü kavmini tutamaması anlatılır. Yükün tek kişiye bırakılmadığını gösterir.
+ishak|Kendi kıssası yoktur. İbrâhim'e gelen müjde ve armağan olarak anılır. Medine'de adı, “onlar Yahudi ya da Hristiyandı” sözüne verilen cevapta geçer.
+yakub|Çoğu yerde İbrâhim'e verilen armağanlardan biridir. Yûsuf suresinde oğlunu yitiren ve “güzel sabır” diyen baba olarak konuşur. Bakara'da ölüm anında oğullarına neye tapacaklarını sorar.
+ismail|Mekke'de sabırlı ve sözünde duran kişi olarak anılır, kurban sahnesi Sâffât suresindedir. Medine'de babasıyla birlikte Kâbe'yi yükseltir.
+davud|Sâd suresinde “Söylediklerine sabret, güçlü kulumuz Dâvûd'u an” diye doğrudan Peygamber'e hatırlatılır. Dağların ve kuşların ona katılması, davası ve Zebûr Mekke'dedir. Câlût'u yenmesi Medine'de, savaş yıllarında anlatılır.
+suayb|Ölçü ve tartıda hile yapan bir kavme gönderildi. Mekke bir ticaret kentiydi. Uzun anlatımlarda kavmi onu taşlamakla ve kentten çıkarmakla tehdit eder.
+suleyman|Mekke surelerinde rüzgâr, kuş dili, karınca ve Sebe kraliçesiyle büyük bir hükümdardır, ama şükreden bir kul olarak anlatılır. Medine'de tek yerde, ona büyücü diyenlere cevap olarak geçer.
+yunus|Listelere göre en erken anılan peygamberlerdendir ve mesaj doğrudan Peygamber'e gelir: Balık sahibi gibi olma. Kaçış ve balık Sâffât'ta, karanlıktaki duası Enbiyâ'da, kavminin inanıp kurtulması Yûnus suresinde anlatılır. Uyarıyla başlayan kıssa umutla tamamlanır.
+yusuf|Kıssası tek surede, baştan sona anlatılır. Kardeşlerinin kötülüğü, zindan ve sonunda bağışlama vardır. Fetih günü Peygamber'in Mekkelilere Yûsuf'un sözüyle seslendiği aktarılır.
+eyyub|Kısa anılır: hastalık, yakarış ve kurtuluş. Sıkıntıda sabrın örneğidir.
+zekeriyya|Yaşlılıkta gelen çocuk müjdesidir. Mekke'de Meryem suresini açar, Medine'de Meryem'e bakan kişi olarak yeniden anlatılır.
+yahya|Zekeriyyâ'nın duasına verilen cevaptır. Çocukken hikmet verildiği ve doğduğu gün selamlandığı söylenir.
+ilyas|Ba'l'e tapan kavmine itiraz eder. Yalnız Sâffât suresinde konuşur, En'âm'da listede geçer.
+elyesa|Yalnız adı, seçkin kulların arasında geçer.
+idris|Doğru sözlü, sabreden ve yüce bir makama yükseltilen kişi diye iki kısa yerde anılır.
+zulkifl|Yalnız adı, sabredenlerin ve seçkinlerin arasında geçer.
+uzeyr|Adı tek yerde, Medine'de geçer. Öteki yerlerin ona ait olması rivayete dayanır.
+hizir|Kur'an adını vermez, “kullarımızdan biri” der. Mûsâ'nın bilgisinin bir sınırı olduğunu gösteren yolculukta geçer.
+zulkarneyn|Yahudilerin sordurduğu sorulardan birinin cevabı olduğu aktarılır. Yalnız Kehf suresindedir.
+lokman|Oğluna verdiği öğütlerle anılır. Peygamber olup olmadığı tartışılmıştır.
+yasin-elcileri|Adları verilmez. Bir kente gelen üç elçi ve onlara koşan adam, Mekkelilere örnek olarak anlatılır.
+israil-peygamberi|Adı verilmez. Tâlût'u hükümdar olarak bildirir. Medine'de, savaşa hazırlanan Müslümanlara anlatılır.
+adsiz|Adı verilmeyen elçiler ve kavimler. Mekkelilere, kendilerinden önce de böyle toplulukların geçtiğini hatırlatır.

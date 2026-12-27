@@ -1,0 +1,116 @@
+yer;tur;duzey;harita_id;enlem;boylam;kesinlik;dayanak;not
+Mekke;sehir;sehir;hicaz:mekke;;;kesin;İrem'in haritası;Kaynak yalnız “Mekke” diyorsa nokta şehrin tamamını gösterir, Kâbe'yi değil.
+Medine;sehir;sehir;hicaz:medine;;;kesin;İrem'in haritası;Kaynak yalnız “Medine” diyorsa nokta şehrin tamamını gösterir, mescidi değil.
+Mekke çevresi;bolge;bolge;hicaz:mekke;;;yaklasik;İrem'in haritası;Olayın Mekke yakınındaki yeri kaynakta belirli değil.
+Medine çevresi;bolge;bolge;hicaz:medine;;;yaklasik;İrem'in haritası;Olayın Medine çevresindeki yeri kaynakta belirli değil.
+Kâbe;kutsal;nokta;mekke:kabe;;;kesin;Ölçülmüş konum;
+Hacerülesved;kutsal;nokta;mekke:hacer;;;kesin;Kâbe'nin doğu köşesi;
+Hicr;kutsal;nokta;mekke:hatim;;;kesin;Kâbe'nin bitişiği, TDV “Hicr”;
+Makâm-ı İbrâhîm;kutsal;nokta;mekke:makam;;;yaklasik;Ezrakî, TDV “Makâm-ı İbrâhim”;Eskiden Kâbe'nin duvarına yakındı. Haritadaki yer temsilîdir.
+Dârünnedve;yapi;nokta;mekke:nedve;;;yaklasik;Ezrakî s. 635;
+Safâ;tepe;nokta;mekke:safa;;;kesin;Ölçülmüş konum;
+Merve;tepe;nokta;mekke:merve;;;kesin;Ölçülmüş konum;
+Erkam'ın evi;ev;nokta;mekke-atlas:erkam;;;yaklasik;Ezrakî s. 649;Safâ yakınındaydı. Ev bugün yok.
+Doğum yeri;ev;nokta;mekke:mevlid;;;yaklasik;Ezrakî s. 616, TDV “Mevlid”;Gelenekte gösterilen ev.
+İbn Cüd'ân'ın evi;ev;nokta;mekke-atlas:cedan;;;yaklasik;İbn Hişâm, TDV “Hilfü'l-fudûl”;
+Ebû Tâlib mahallesi;mahalle;nokta;mekke:sib;;;yaklasik;İbn Hişâm, TDV “Şi'b-i Ebû Tâlib”;
+Hacûn;mezarlik;nokta;mekke:mualla;;;kesin;TDV “Cennetü'l-Muallâ”;
+Muhassir;vadi;nokta;mekke:muhassir;;;yaklasik;TDV “Muhassir”;
+Minâ;vadi;nokta;mekke:mina;;;kesin;Ölçülmüş konum;
+Müzdelife;vadi;nokta;mekke:muzdelife;;;kesin;Ölçülmüş konum;
+Arafat;vadi;nokta;mekke:rahme;;;kesin;Ölçülmüş konum;
+Akabe;gecit;nokta;hicaz:akabe;;;kesin;TDV “Akabe Biatları”;
+Hira;dag;nokta;mekke:hiramagara;;;kesin;Ölçülmüş konum;
+Sevr;dag;nokta;mekke:sevrmagara;;;kesin;Ölçülmüş konum;
+Ukâz;panayir;nokta;hicaz:ukaz;;;yaklasik;TDV “Ukâz”;
+Mecenne;panayir;nokta;hicaz:mecenne;;;yaklasik;TDV “Mecenne”;
+Zülmecâz;panayir;nokta;hicaz:zulmecaz;;;yaklasik;TDV “Zülmecâz”;
+Hudeybiye;olay;nokta;hudeybiye:kuyu;;;yaklasik;TDV “Hudeybiye”;Nokta İrem'in haritasındaki yerdir, Kâbe'ye kuş uçuşu 22 km. TDV 17 km, başka bir kaynak 40 km verir. Eski konak yerinin tam noktası bilinmiyor.
+Hudeybiye anlaşma yeri;olay;nokta;hudeybiye:antlasma;;;yaklasik;TDV “Hudeybiye Antlaşması”;Hudeybiye içindeki yeri temsilîdir.
+Rıdvân ağacı;olay;nokta;hudeybiye:secere;;;yaklasik;TDV “Hudeybiye Antlaşması”;TDV “Bey‘atürrıdvân” iki rivayet verir: ağaç sonradan bulunamadı ya da Hz. Ömer kestirdi. Bugün o yerde bir mescit olduğu söylenir. Nokta temsilîdir.
+Hudeybiye konak yeri;olay;nokta;hudeybiye:kamp;;;yaklasik;TDV “Hudeybiye Antlaşması”;Hudeybiye içindeki yeri temsilîdir.
+Ci'râne;olay;nokta;hicaz:cirane;;;yaklasik;Vikipedi “Al-Ju'ranah” (21°34′K 39°57′D); GeoNames vadiyi daha da batıda verir;Haritadaki eski nokta yaklaşık 8 km doğudaydı, düzeltildi.
+Huneyn;savas;nokta;hicaz:huneyn;;;tartismali;TDV “Huneyn Gazvesi”;TDV yerin kesin belirlenemediğini söyler. Vikipedi 21.43 K, 40.35 D verir.
+Tâif;sehir;sehir;hicaz:taif;;;kesin;Ölçülmüş konum;
+Tâif bağı;bahce;nokta;taif:bag;;;yaklasik;İbn Hişâm;Utbe ile Şeybe'nin bağı. Yeri temsilîdir.
+Tâif surları;yapi;nokta;taif:sur;;;yaklasik;TDV “Tâif”;
+Tâif ordugâhı;olay;nokta;taif:ordugah;;;yaklasik;İbn Hişâm;
+Nahle;vadi;nokta;hicaz:nahle;;;yaklasik;TDV “Batn-ı Nahle”;Mekke ile Tâif arasındaki vadi. Uzunluğu yüzünden nokta yaklaşıktır.
+Nahle ve çevresi;vadi;nokta;hicaz:nahle;;;yaklasik;TDV “Batn-ı Nahle”;
+Usfân;durak;nokta;hicaz:usfan;;;kesin;TDV “Usfân”;
+Gurân;vadi;nokta;hicaz:lihyan;;;yaklasik;Vâkıdî;Lihyân'ın yurdu. Usfân ile Emec arasında.
+Recî';olay;nokta;hicaz:reci;;;yaklasik;TDV “Recî‘ Vak‘ası”;TDV Mekke ile Usfân arasında, Usfân'a 15 km kala der.
+Kedîd;durak;nokta;;22.15;39.4;yaklasik;TDV: Mekke-Medine yolunda;
+Kudeyd;durak;nokta;hicaz:kudeyd;;;yaklasik;TDV “Ümmü Ma‘bed”: Kudeyd bölgesi;Haritadaki eski nokta vadinin kıyıdaki ağzıydı. Yolun geçtiği iç kesime alındı.
+Mekke-Medine yolu;durak;nokta;hicaz:kudeyd;;;yaklasik;Kudeyd bölgesi;
+Râbiğ;durak;nokta;hicaz:rabig;;;kesin;TDV “Râbiğ”;
+Gadîrihum;durak;nokta;hicaz:gadir;;;yaklasik;WikiShia: Cuhfe'ye yaklaşık 4 km;
+Ebvâ;durak;nokta;hicaz:ebva;;;yaklasik;TDV “Ebvâ”: Râbiğ'e bağlı köy;
+Müreysî';olay;nokta;hicaz:murey;;;yaklasik;İbn Hişâm;
+Serif;durak;nokta;hicaz:serif;;;yaklasik;TDV “Meymûne”: bugünkü Nüveyriye;
+Merruzzahrân;vadi;nokta;hicaz:merruzzahran;;;kesin;TDV “Merrüzzahrân”: Vâdî Fâtıma;
+Cidde;liman;nokta;hicaz:cidde;;;kesin;Ölçülmüş konum;
+Şuaybe;liman;nokta;hicaz:suayba;;;yaklasik;TDV “Şuaybe”;
+Urene;vadi;nokta;;21.3635;39.9481;yaklasik;Beth Qaṭraye Gazetteer;
+Bedir;savas;nokta;bedir:kuyular;;;kesin;Ölçülmüş konum;
+Uhud;savas;nokta;medine:sehitlik;;;kesin;Uhud şehitliği;Savaş dağın güney eteğinde oldu.
+Okçular Tepesi;tepe;nokta;medine:rumat;;;kesin;TDV “Uhud Gazvesi”;
+Uhud yolu;olay;nokta;;24.485;39.61;yaklasik;Medine ile Uhud arası;Dönüş yeri kaynaklarda Şevt diye geçer, konumu kesin değil.
+Mescid-i Nebevî;kutsal;nokta;medine:mescid;;;kesin;Ölçülmüş konum;
+Suffe;yapi;nokta;medine:suffe;;;yaklasik;Semhûdî;
+Peygamber'in odaları;ev;nokta;medine:hucreler;;;kesin;Mescidin doğu bitişiği;
+Ebû Eyyûb'un evi;ev;nokta;medine:eyyub;;;yaklasik;Semhûdî;
+Bakī';mezarlik;nokta;medine:baki;;;kesin;TDV “Bakī‘”;
+Medine çarşısı;carsi;nokta;medine:carsi;;;yaklasik;Semhûdî;
+Benî Sâide gölgeliği;yapi;nokta;medine-atlas:sakife;;;yaklasik;İbn Hişâm, Semhûdî;
+Beyruhâ bahçesi;bahce;nokta;medine-atlas:biruha;;;yaklasik;Buhârî Zekât 44, Semhûdî;
+Kubâ;mahalle;nokta;medine:kuba;;;kesin;Ölçülmüş konum;
+Hendek;savas;nokta;medine:hendek;;;yaklasik;TDV “Hendek Gazvesi”;
+Selimeoğulları mahallesi;mahalle;nokta;medine:kibleteyn;;;yaklasik;Kıbleteyn Mescidi, Semhûdî;
+Kıbleteyn;kutsal;nokta;medine:kibleteyn;;;kesin;TDV “Mescid-i Kıbleteyn”;
+Avâlî;mahalle;nokta;medine-atlas:avali;;;yaklasik;Semhûdî, TDV “Mâriye”;
+Seniyyetülvedâ;gecit;nokta;medine:seniyye;;;yaklasik;Semhûdî;
+Zülhuleyfe;durak;nokta;medine:zulhuleyfe;;;kesin;Ölçülmüş konum;
+Hamrâülesed;olay;nokta;hicaz:hamraulesed;;;yaklasik;TDV “Hamrâülesed Gazvesi”: Mekke yolunda 8 mil;
+Yesrib;sehir;sehir;hicaz:medine;;;kesin;İrem'in haritası;Medine'nin eski adı.
+Hayber;sehir;nokta;hicaz:hayber;;;kesin;Ölçülmüş konum;
+Fedek;sehir;nokta;hicaz:fedek;;;yaklasik;TDV “Fedek”;
+Vâdilkurâ;vadi;nokta;hicaz:vadilkura;;;yaklasik;TDV “Vâdilkurâ”;Uzun bir vadi. Nokta orta kesimi gösterir.
+Buvât;olay;nokta;hicaz:buvat;;;tartismali;TDV “Buvât Gazvesi”: Medine'nin yaklaşık 80 km kuzeybatısı, Suriye yolu üzerinde;Haritadaki eski nokta güneybatıdaydı, düzeltildi. Tam yeri bilinmiyor.
+Uşeyre;olay;nokta;hicaz:useyre;;;yaklasik;İbn Hişâm: Yenbû çevresi;
+Îs;bolge;nokta;;25.07;38.11;yaklasik;Cüheyne toprağı, Suriye yolu üzerinde;
+Kızıldeniz kıyısı;bolge;bolge;;24.6;37.5;yaklasik;TDV “Sîfülbahr”: Medine'nin batısındaki kıyı;
+Kudr;olay;nokta;hicaz:kudr;;;tartismali;TDV: Medine'ye 8 berîd;Bu uzaklık yaklaşık 170 km eder, haritadaki nokta 96 km uzaktadır.
+Bahrân;bolge;bolge;;23.35;39.75;tartismali;TDV “Bahrân Gazvesi”: Hicaz'da Süleymoğulları toprağında maden havzası;TDV Medine'ye yaklaşık 200 km der, yön vermez. Nokta atlasın eski noktasıdır ve 125 km uzaktadır. Asıl yer daha güneyde olabilir.
+Karde;olay;nokta;;25.4;42.9;yaklasik;TDV: Rebeze ile Gamre arası;
+Katan;dag;nokta;;26.02;42.304;yaklasik;Vikipedi “Qetn Mountains”, yükseklik verisiyle doğrulandı;
+Gamr;olay;nokta;;26.7;42.4;yaklasik;TDV: Necid, Esed toprağı;
+Zülkassa;olay;nokta;;24.62;40.05;yaklasik;TDV: Medine'ye 24 mil;
+Bi'rimaûne;olay;nokta;hicaz:maune;;;yaklasik;TDV: Âmir ile Süleym toprakları arası;
+Zâtürrikā';olay;nokta;hicaz:zaturrika;;;yaklasik;TDV: Nahl yakını;
+Zâtüatlâh;olay;nokta;;30.0;36.3;yaklasik;TDV: Belkā yakını;
+Zâtüsselâsil;olay;nokta;hicaz:zatusselasil;;;yaklasik;TDV “Zâtüsselâsil Seriyyesi”: Vâdilkurâ yakını;
+Hadıra;bolge;bolge;;25.3;40.95;yaklasik;Vâkıdî: Necid'de Gatafân toprağı;Yerin kendisini veren bir kaynak bulunamadı. Nokta Gatafân kabilesinin bölgesini gösterir.
+Dûmetülcendel;sehir;nokta;hicaz:dume;;;kesin;Ölçülmüş konum;
+Mûte;savas;nokta;hicaz:mute;;;kesin;Ölçülmüş konum;
+Meân;sehir;nokta;;30.2;35.733;kesin;Vikipedi “Ma'an”;
+Tebük;sehir;nokta;hicaz:tebuk;;;kesin;Ölçülmüş konum;
+Tebük yolu;bolge;bolge;;27.4;37.6;yaklasik;Medine ile Tebük arası;Yolun hangi kesimi olduğu bilinmiyor.
+Hicr (Semûd);harabe;nokta;hicaz:hicr;;;kesin;Ölçülmüş konum;
+Busrâ;sehir;nokta;hicaz:busra;;;kesin;Ölçülmüş konum;
+Kudüs;kutsal;nokta;hicaz:kudus;;;kesin;Ölçülmüş konum;
+Necid;bolge;bolge;;25.2;41.8;yaklasik;Geniş bölge;Nokta Medine'nin doğusunda bir yeri gösterir.
+Benî Sa'd yurdu;bolge;bolge;;21.0;40.6;tartismali;Kabile toprağı;Yerel araştırmacılar Tâif'in kuzeyi ile güneyi arasında ayrılıyor.
+Tay yurdu;bolge;bolge;;27.5;41.7;yaklasik;Hâil çevresi;
+Yemen;bolge;bolge;;15.35;44.2;yaklasik;San'a;Nokta San'a'yı gösterir.
+Yemen yolu;olay;nokta;;19.998;42.23;tartismali;Vikipedi “Dhu al-Khalasa”: Tebâle;TDV Tebâle yanında Ablâ görüşünü de verir.
+Necran;sehir;nokta;;17.4917;44.1322;kesin;Vikipedi “Najran”;
+Yemâme;bolge;bolge;;24.15;47.3;yaklasik;Merkezi Hacr ile Harc çevresi;
+Habeşistan;bolge;bolge;;14.1208;38.7278;yaklasik;Vikipedi “Axum”;Göç edenlerin kaldığı yer bilinmiyor, nokta başkent Aksum'u gösterir.
+Ecyâd;mahalle;nokta;mekke-atlas:ecyad;;;yaklasik;Ezrakî s. 642;
+Ten'îm;durak;nokta;mekke:tenim;;;kesin;Ölçülmüş konum;
+Kurayza yurdu;mahalle;bolge;;24.4355;39.6345;yaklasik;TDV “Kurayza (Benî Kurayza)”: şehrin güneydoğusundaki ova. Diyanet Kutsal Topraklar Rehberi: Avâlî;Nokta Avâlî'nin doğu yanında bir bölgeyi gösterir. Kalelerin tam yeri belirlenemedi.
+Nadîr yurdu;mahalle;bolge;;24.4265;39.6310;yaklasik;Diyanet Kutsal Topraklar Rehberi: Kubâ Mescidi'ne yaklaşık 2 km. TDV “Nadîr (Benî Nadîr)”: şehrin dış tarafı, Hatme mezarlığı yanı;Uzaklık kaynaktan, yön (güneydoğu) bugün gösterilen kale kalıntısından alındı. Bir haber kalıntıyı hem güneydoğuda hem güneybatıda gösterir.
+Buâs;savas;bolge;;24.3970;39.6880;yaklasik;TDV “Buâs”: Medine'nin güneydoğusunda, 2 fersah uzakta, Kurayza toprağında bir vaha;Nokta bu uzaklık ve yönden hesaplandı, ölçülmüş yer değildir.
+Zervân kuyusu;kuyu;bolge;;24.4643;39.6084;yaklasik;Yâkūt, Mu'cemü'l-büldân: Zürayk oğullarının evleri arasında;Nokta Zürayk oğulları mescidi için bugün verilen yerdir. Kuyu mescit genişletmelerinde kayboldu. Yâkūt, Zû Ervân adını şehirden bir saat uzakta başka bir yere veren görüşü de aktarır.
+Zûtuvâ;vadi;nokta;mekke-atlas:tuva;;;yaklasik;EZ s. 600; Saudipedia "Tuwa Well";Bugünkü Tuvâ kuyusunun çevresi.
