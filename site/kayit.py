@@ -1,0 +1,67 @@
+"""Bölüm denetiminin kayıtları, sure sure: sınanan bağlar, rivayet hükümleri, tarih sözleri ve iniş listeleri."""
+import csv, json
+from collections import defaultdict
+from ortam import C, K
+
+
+def tablo(ad):
+    with open(f'{K}sistem/veri/{ad}.csv', encoding='utf-8-sig', newline='') as f:
+        return list(csv.DictReader(f))
+
+
+def tablolar(ad, *kollar):
+    return [x for kol in kollar for x in tablo(f'{ad}.{kol}')]
+
+
+SONUC = {'ayakta': 'Dayanağı bulundu', 'gosterilemedi': 'Dayanağı gösterilemedi', 'curudu': 'Çürütüldü'}
+GUVEN = {'yuksek': 'güçlü', 'orta': 'orta', 'dusuk': 'zayıf'}
+SIHHAT = {'sahih': 'Sahih', 'hasen': 'Hasen', 'zayif': 'Zayıf', 'ihtilafli': 'Hükmü tartışmalı', 'hukum-bulunamadi': 'Hüküm bulunamadı'}
+ZINCIR = {'kesintisiz': 'zinciri kesintisiz', 'kesik': 'zinciri kopuk', 'zincirsiz': 'zinciri verilmemiş'}
+
+pasaj = {x['pasaj_id']: x for x in tablo('pasajlar.veri')}
+birim = {x['birim_id']: x for x in tablo('nuzul_birimleri.veri')}
+eser = {x['kaynak_id']: ', '.join(filter(None, (x['yazar'], x['ad']))) for x in tablolar('kaynaklar', 'veri', 'sistem', 'yayin', 'siralama')}
+tanik = tablolar('taniklar', 'veri', 'sistem', 'yayin')
+sureler = {n: dict(b=[], r=[], t=[], l=[]) for n in range(1, 115)}
+
+
+def yer(x):
+    y = pasaj.get(x['pasaj_id']) or birim[x['birim_id']]
+    return int(y['sure_no']), int(y['ayet_bas']), int(y['ayet_son'])
+
+
+for x in tablo('baglar.sistem'):
+    n, b, e = yer(x)
+    if x['ayet_bas']:
+        b, e = int(x['ayet_bas']), int(x['ayet_son'] or x['ayet_bas'])
+    durum = SONUC[x['sonuc']]
+    if x['sonuc'] == 'ayakta':
+        durum += ', güveni ' + GUVEN.get(x['guven'], x['guven'])
+    sureler[n]['b'].append([b, e, x['iddia'], durum, x['gerekce'].replace('; kendim sayarak doğruladım', ''), x['rakip_aciklama']])
+
+rivayet = {x['rivayet_id']: x for x in tablolar('rivayetler', 'veri', 'sistem')}
+konum = defaultdict(set)
+for x in tanik:
+    if x['kok'] in rivayet:
+        konum[x['kok']].add(yer(x))
+    if x['katman'] == 'tarih':
+        n, b, e = yer(x)
+        sureler[n]['t'].append([b, e, eser[x['kaynak_id']], x['yer'], x['turkce']])
+for i, x in rivayet.items():
+    hukum = ', '.join(filter(None, (SIHHAT[x['sihhat']], ZINCIR.get(x['isnad']))))
+    for n, b, e in sorted(konum[i]):
+        sureler[n]['r'].append([b, e, x['ozet'], x['ilk_soyleyen'], hukum, x['hukmu_veren']])
+
+liste = {x['siralama_id']: x for x in tablo('siralamalar.siralama')}
+sira = defaultdict(list)
+for x in tablo('sira_degerleri.siralama'):
+    if x['sira']:
+        sira[int(x['sure_no']), x['siralama_id']].append((float(x['sira']), x['sira']))
+for (n, i), l in sira.items():
+    sureler[n]['l'].append([liste[i]['ad'], liste[i]['sahibi'], liste[i]['yil'], ', '.join(dict.fromkeys(s for _, s in sorted(l))) + ('. sıra, mushaf tertibi' if liste[i]['tur'] == 'mushaf-tertibi' else '. sıra')])
+
+for n, x in sureler.items():
+    x['l'].sort(key=lambda z: z[2])
+    with open(f'{C}kayit/{n}.json', 'w', encoding='utf-8') as f:
+        json.dump(x, f, ensure_ascii=False, separators=(',', ':'))
+print('kayıt:', {k: sum(len(x[k]) for x in sureler.values()) for k in 'brtl'}, 'yeri bulunmayan rivayet', [i for i in rivayet if not konum[i]])
