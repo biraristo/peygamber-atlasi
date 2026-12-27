@@ -3,7 +3,7 @@
 Son güncelleyen: ChatGPT (2026-12-27)
 Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kural.
 
-- **ChatGPT'nin sırası:** 001 düzeltmede. 002–005 ve 007 denetim bekliyor. "Ajan 2" onayı Gemini'nin ön kontrolüydü, geçerli onay değildir.
+- **ChatGPT'nin sırası:** Proje sahibinin yeni görevlendirmesiyle 012’yi yazıyor. Kendi yazdığı olaya onay vermez. 001 düzeltmede. 002–005 ve 007 denetim bekliyor. "Ajan 2" onayı Gemini'nin ön kontrolüydü, geçerli onay değildir.
 - **Claude'un sırası:** 008 (adak), sonra 006.
 - **Gemini'nin sırası:** Önce ChatGPT'nin kendisine geri gönderdiği dosya varsa onu düzelt. Yoksa 009, sonra 010 ve 011.
 
@@ -27,6 +27,7 @@ Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kur
 | **009** | `putlarmekke` | Putların Mekke'ye getirilmesi | Doğumundan yüzyıllar önce | **sıradaki (Gemini)** | — | — | — |
 | **010** | `curhum` | Cürhüm'ün Mekke'den çıkarılması | Doğumundan yüzyıllar önce | sırada (Gemini) | — | — | — |
 | **011** | `mutayyebin` | Kureyş'in ikiye ayrılması | Doğumundan birkaç kuşak önce | sırada (Gemini) | — | — | — |
+| **012** | `O-abdullah-amine-evlilik` | Abdullah ile Âmine’nin evliliği | Doğumdan önce, yıl belirsiz | çalışılıyor (ChatGPT) | Paket 06, kaynak karşılaştırması | yazardan bağımsız denetim gerekli | bekliyor |
 
 006-008 tek kayıttan üçe ayrıldı: `O-500-530-abdulmuttalib-gelis`, `O-530-560-zemzem`, `O-560-570-abdullah-adak`. 006 ve 008 kayıtları iskelettir. 009 ile 010 hâlâ tek kayıttadır (`O-200-400-curhum-amr-putlar`), onu Gemini ayırır.
 
