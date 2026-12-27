@@ -3,13 +3,13 @@
 ## Claude ve ChatGPT için güncel devir
 
 <!-- atlas-devir -->
-- Sıra = 19
-- Durum = açık
+- Sıra = 20
+- Durum = çalışılıyor
 - Yazan = Claude
-- İş = SITE-01
-- Son kayıt = Site Cloudflare'de yayında. Her biten adım main dalına alınır ve gelismeler.csv dosyasına yazılır.
-- Sıradaki adım = Kasas 47–88 için Mûsâ ve Kārûn pasajlarını, 85. ayetteki dönüş yorumunu, 55, 83, 86, 88 rivayetlerini karşılaştır. Biten her adımı site yayını kuralıyla main dalına al.
-- Dayanak = devam/ortak-calisma.md
+- İş = KASAS-47
+- Son kayıt = Kasas 47-88 dersi alındı. Mevcut tanıklar okunuyor.
+- Sıradaki adım = 47-88 ayetlerine okuma notu ve sahne yaz, 85. ayetin yorumlarını ayır.
+- Dayanak = devam/atlas-37.md
 <!-- atlas-devir -->
 
 [Devir kuralı](devam/ortak-calisma.md) · [Güncel tarama](devam/arastirma-denetimi.md) · [Güven geçmişi](devam/guven-gecmisi.csv)
