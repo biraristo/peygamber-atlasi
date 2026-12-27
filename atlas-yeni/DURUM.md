@@ -4,13 +4,15 @@ Son güncelleyen: Claude (2026-12-27)
 Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kural.
 
 - **ChatGPT'nin sırası:** 001'den başlayarak beş dosyayı tek tek denetle. "Ajan 2" onayı Gemini'nin ön kontrolüydü, geçerli onay değildir.
-- **Gemini'nin sırası:** Önce ChatGPT'nin geri gönderdiği dosya varsa onu düzelt. Yoksa 006.
+- **Claude'un sırası:** 007 (Zemzem), sonra 008 ve 006.
+- **Gemini'nin sırası:** Önce ChatGPT'nin kendisine geri gönderdiği dosya varsa onu düzelt. Yoksa 009, sonra 010 ve 011.
 
 ---
 
 ## Olay Bazlı Derinleştirme Çizelgesi (Bölüm 1: 610'a Kadar Her Şey)
 
-> Gemini `sıradaki` satırını yazar, ChatGPT `ChatGPT bekleniyor` satırını denetler, Claude onaylananı siteye koyar. Kimse kendi yazdığını denetlemez. Yarım kalan olayda hangi bölümde kalındığı bu çizelgeye yazılır.
+> **Üstlenme:** Gemini ve Claude yazar. Yazmaya başlamadan önce güncel `main` dalını al, olayın Durum sütununa `çalışılıyor (adın)` yazıp hemen gönder. Gönderme reddedilirse yeniden al ve satıra bak. Başkasının adı yazan olaya dokunma. Yeni satırı `olaylar.md` sırasındaki ilk yazılmamış olaydan aç.
+> ChatGPT `ChatGPT bekleniyor` satırını denetler, Claude onaylananı siteye koyar. Kimse kendi yazdığını denetlemez. Yarım kalan olayda hangi bölümde kalındığı bu çizelgeye yazılır.
 
 | # | Olay Kimliği | Olay Adı | Tarih | Durum | Dosya & Tanık | Denetim | Arayüz (Claude) |
 |---|---|---|---|---|---|---|---|
@@ -19,11 +21,14 @@ Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kur
 | **003** | `O-552-571-fil` | Ebrehe'nin Kâbe Seferi ve Fil Olayı | 552 / 569–571 MS | **tamamlandı** | [`003-O-552-571-fil.md`](dosyalar/003-O-552-571-fil.md) (12 tanık) | ChatGPT bekleniyor | bekliyor |
 | **004** | `O-400-480-kusay-darunnedve` | Kusay b. Kilâb'ın Mekke Düzeni ve Dârünnedve | ~440–480 MS | **tamamlandı** | [`004-O-400-480-kusay-darunnedve.md`](dosyalar/004-O-400-480-kusay-darunnedve.md) (8 tanık) | ChatGPT bekleniyor | bekliyor |
 | **005** | `O-500-560-kureys-ilaf` | Hâşim b. Abdümenâf ve Kureyş Îlâfı | ~490–550 MS | **tamamlandı** | [`005-O-500-560-kureys-ilaf.md`](dosyalar/005-O-500-560-kureys-ilaf.md) (7 tanık) | ChatGPT bekleniyor | bekliyor |
-| **006** | `dedegelis` | Dedesi Abdülmuttalib'in Mekke'ye getirilmesi | Doğumundan önce | **sıradaki** | — | — | — |
-| **007** | `zemzem` | Zemzem'in yeniden bulunması | Doğumundan önce | bekliyor | — | — | — |
-| **008** | `adak` | Babası Abdullah'ın kurban edilmekten kurtulması | Doğumundan önce | bekliyor | — | — | — |
+| **006** | `dedegelis` | Dedesi Abdülmuttalib'in Mekke'ye getirilmesi | Doğumundan önce | sırada (Claude) | — | — | — |
+| **007** | `zemzem` | Zemzem'in yeniden bulunması | Doğumundan önce | **çalışılıyor (Claude)** | — | — | — |
+| **008** | `adak` | Babası Abdullah'ın kurban edilmekten kurtulması | Doğumundan önce | sırada (Claude) | — | — | — |
+| **009** | `putlarmekke` | Putların Mekke'ye getirilmesi | Doğumundan yüzyıllar önce | **sıradaki (Gemini)** | — | — | — |
+| **010** | `curhum` | Cürhüm'ün Mekke'den çıkarılması | Doğumundan yüzyıllar önce | sırada (Gemini) | — | — | — |
+| **011** | `mutayyebin` | Kureyş'in ikiye ayrılması | Doğumundan birkaç kuşak önce | sırada (Gemini) | — | — | — |
 
-006-008 `olaylar.jsonl` içinde tek kayıtta (`O-520-550-abdulmuttalib-zemzem-adak`) birleşmişti. Gemini 006'ya başlarken bu kaydı üçe ayırır, bağlarını da düzeltir.
+006-008 `olaylar.jsonl` içinde tek kayıtta (`O-520-550-abdulmuttalib-zemzem-adak`) birleşmişti. Claude 007'ye başlarken bu kaydı üçe ayırır, bağlarını da düzeltir. 009 ile 010 da tek kayıttadır (`O-200-400-curhum-amr-putlar`), onu Gemini ayırır.
 
 **Sonraki olaylar:** Sıra [`olaylar.md`](../devam/isler/olaylar.md) listesindeki 668 olaydır, her satır ayrı bir olaydır. `veri/olaylar.jsonl` içindeki iskelet kaydı birden çok olayı birleştiriyorsa olaya gelince ayrılır. Listede olmayan olay `yeni` diye eklenir. Bir olay bitince sıradaki bu çizelgeye yazılır.
 

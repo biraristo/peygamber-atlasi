@@ -5,7 +5,7 @@ Her oturumun başında DEVAM.md ile güncel uzak dalı ve varsa daha yeni `ara/`
 
 ## İş bölümü
 
-Proje sahibi 27 Aralık 2026'da işleri böldü: Gemini araştırır ve yazar, ChatGPT denetler, Claude arayüzü yapar. Olaylar tek tek, [şablondaki](atlas-yeni/dosyalar/SABLON.md) ana ilke ve beş kuralla, en ayrıntılı biçimde yazılır. İş asla basite kaçırılmaz. Sıra [atlas-yeni/DURUM.md](atlas-yeni/DURUM.md) içinde. Kendi işini [iş listesinden](devam/isler/isler.csv) al, kuralları [devam/isler/README.md](devam/isler/README.md) içinde oku. Bu bölümdeki işler DEVAM.md başlığındaki tek yazıcı sırasını beklemez, çünkü dosyaları ayrıdır.
+Proje sahibi 27 Aralık 2026'da işleri böldü: Gemini ve Claude araştırıp yazar, ChatGPT denetler, Claude arayüzü yapar. Yazan, olayı önce çizelgede üstlenir. Olaylar tek tek, [şablondaki](atlas-yeni/dosyalar/SABLON.md) ana ilke ve beş kuralla, en ayrıntılı biçimde yazılır. İş asla basite kaçırılmaz. Sıra [atlas-yeni/DURUM.md](atlas-yeni/DURUM.md) içinde. Kendi işini [iş listesinden](devam/isler/isler.csv) al, kuralları [devam/isler/README.md](devam/isler/README.md) içinde oku. Bu bölümdeki işler DEVAM.md başlığındaki tek yazıcı sırasını beklemez, çünkü dosyaları ayrıdır.
 
 ## Her adım siteye çıkar
 

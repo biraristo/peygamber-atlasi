@@ -16,7 +16,7 @@ Proje sahibinin 27 Aralık 2026 kararı: **Amaç her şeyi bir anda bitirmek de�
 
 ## Zorunlu beş kural (v2.1)
 
-1. **Denetim ayrıdır.** Yazan kendi işini onaylayamaz. Gemini'nin alt ajanları ve "Ajan 2" de yazan sayılır, onların kontrolü yalnız ön kontroldür. Onayı ChatGPT verir. Dosyanın sonuna `DENETİM: ChatGPT, YYYY-AA-GG, onaylandı` satırını ve altına hangi bilgiyi hangi kaynağı açarak kontrol ettiğini yazar. Bu satır yoksa olay siteye çıkmaz ve `dogrula.py` hata verir.
+1. **Denetim ayrıdır.** Yazan kendi işini onaylayamaz. Gemini'nin ya da Claude'un alt ajanları ve "Ajan 2" de yazan sayılır, onların kontrolü yalnız ön kontroldür. Onayı ChatGPT verir. Dosyanın sonuna `DENETİM: ChatGPT, YYYY-AA-GG, onaylandı` satırını ve altına hangi bilgiyi hangi kaynağı açarak kontrol ettiğini yazar. Bu satır yoksa olay siteye çıkmaz ve `dogrula.py` hata verir.
 2. **Asıl kaynak açılır.** Olayın dayandığı temel ayet, hadis, siyer, tarih, tefsir ve yazıt metni açılıp okunur. Bir makaledeki dipnottan görülen eser `ikincil_aktarim` olur ve hangi makalede görüldüğü yazılır. Açılamayan temel kaynak XII. bölümde "okunmadı" diye, nedeniyle listelenir. Okunmamış eserden Arapça metin, cilt ya da sayfa aktarılmaz.
 3. **Her tanığın yeri bellidir.** Bağlantısı ya da yayınevi, yıl, cilt ve sayfasıyla tam künyesi olur. Bağlantı, adı yazılan eserin kendisine gider. Başka bir makaleye gidiyorsa bu söylenir. Vikipedi kaynak sayılmaz.
 4. **Bağımsız kol dardır.** Kol yalnız olayı anlatan ve başka bir koldan almayan eski tanıktır. Modern kitap ve makale kol değildir. Olayı anmayan yazıt ya da ayet kanıt değil, `arka plan` sayılır. Aynı kişiye dayanan haberler tek koldur.
@@ -146,8 +146,8 @@ Her kayıt tek satır JSON olarak yazılır ve `python3 atlas-yeni/araclar/dogru
 
 ## 5. Ekip İş Bölümü ve Kota Kesintisi Devir Protokolü
 
-1. **Gemini (Araştırma & Monografi Yazımı):**
-   - [`atlas-yeni/DURUM.md`](../DURUM.md) içindeki `sıradaki` olayı alır.
+1. **Gemini ve Claude (Araştırma & Monografi Yazımı):**
+   - [`atlas-yeni/DURUM.md`](../DURUM.md) içinde kendisine ayrılmış ilk olayı alır, `çalışılıyor (adı)` yazıp yazmadan önce gönderir.
    - Olayın `devam/isler/paket/` içindeki kaynak kayıtlarını başlangıç olarak okur, onlarla yetinmez.
    - Birincil kaynakları (Kur'an, hadis, siyer, tefsir, epigrafi, eski metinler, DİA/DergiPark, uluslararası akademi) doğrular.
    - `<NNN>-<olay_id>.md` + `taniklar.jsonl` kayıtlarını yazar.
@@ -155,7 +155,7 @@ Her kayıt tek satır JSON olarak yazılır ve `python3 atlas-yeni/araclar/dogru
    - `DURUM.md` çizelgesinde denetimi `ChatGPT bekleniyor` yapar, onay yazmaz ve hemen `origin/main` dalına push eder.
 2. **ChatGPT (Kaynak & Rivayet Denetimi):**
    - `DURUM.md`'de `ChatGPT bekleniyor` olan en küçük numaralı olayı alır.
-   - Arapça harekeleri, hadis numaralarını, isnadları, cilt/sayfa künyelerini ve `okuma_durumu` dürüstlüğünü denetler; hata varsa düzeltir. Dosyanın sonuna birinci kuraldaki `DENETİM:` satırını yazar, çizelgeyi `onaylandı (ChatGPT)` yapar. Doğrulanamıyorsa `geri gönderildi: neden` yazar, Gemini önce onu düzeltir.
+   - Arapça harekeleri, hadis numaralarını, isnadları, cilt/sayfa künyelerini ve `okuma_durumu` dürüstlüğünü denetler; hata varsa düzeltir. Dosyanın sonuna birinci kuraldaki `DENETİM:` satırını yazar, çizelgeyi `onaylandı (ChatGPT)` yapar. Doğrulanamıyorsa `geri gönderildi: neden` yazar, yazan önce onu düzeltir.
 3. **Claude (Canlı Site & Arayüz Uygulaması):**
    - ChatGPT'nin onayladığı ve `Arayüz: bekliyor` olan olayı alır; [`../onizleme/olay-001-necran.html`](../onizleme/olay-001-necran.html) Altın Standart tasarımını ve `site/harita/` haritasını kullanarak canlı Cloudflare Workers sitesine (`https://peygamber-atlasi.bunyaminatalay07.workers.dev`) entegre eder.
 4. **Kota Kesintisi Kuralı:** Yarım kalan olay `çalışılıyor` diye, hangi bölümde kalındığı yazılarak gönderilir. Her tekil olay tamamlandığında beklenmeden `origin/main`'e gönderilir. Sıradaki asistan `git pull` sonrası `atlas-yeni/DURUM.md` tablosuna bakarak tam kaldığı olay numarasından devam eder.

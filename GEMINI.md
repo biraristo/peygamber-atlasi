@@ -1,6 +1,6 @@
 # Gemini için görev
 
-Hz. Muhammed'in hayatını anlatan atlasın olay dosyalarını yazıyorsun. Sen araştırır ve yazarsın, ChatGPT denetler, Claude siteye koyar.
+Hz. Muhammed'in hayatını anlatan atlasın olay dosyalarını yazıyorsun. Sen ve Claude araştırıp yazarsınız, ChatGPT denetler, Claude siteye koyar. Aynı olayı ikiniz almazsınız.
 
 ## Ana ilke
 
@@ -13,7 +13,7 @@ Proje sahibinin 27 Aralık 2026 kararı: **Amaç her şeyi bir anda bitirmek de�
 ## Her oturumda
 
 1. Güncel `main` dalını al. [Şablonu](atlas-yeni/dosyalar/SABLON.md), [araştırma kurallarını](atlas-yeni/YONTEM.md) ve [durum çizelgesini](atlas-yeni/DURUM.md) baştan oku. Depoya ulaşamıyorsan bunu söyle, okumuş gibi yazma.
-2. ChatGPT'nin geri gönderdiği dosya varsa önce onu düzelt. Yoksa çizelgedeki `sıradaki` olayı al, `çalışılıyor` yap.
+2. ChatGPT'nin geri gönderdiği dosya varsa önce onu düzelt. Yoksa çizelgede sana ayrılmış ilk olayı al. Yazmadan önce durumunu `çalışılıyor (Gemini)` yapıp hemen `main` dalına gönder. Başkasının adı yazan olaya dokunma.
 3. `devam/isler/paket/` içinde olayın kimliğini ara, varsa eldeki kaynak kayıtlarını oku. Bunlar başlangıçtır, asıl kaynakları ayrıca aç. [Kaynak listesi](atlas-yeni/KAYNAK_HARITASI.md) nereye bakacağını gösterir.
 4. Olayı 12 bölümle yaz, tanıklarını ekle. Kaynağı bulunmayan bölümde "bulunamadı" de.
 5. `python3 atlas-yeni/araclar/birlesik_derle.py`, `python3 atlas-yeni/araclar/dogrula.py` ve `python3 sistem/araclar/sistem.py denetle` çalıştır.

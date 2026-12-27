@@ -10,11 +10,11 @@ Proje sahibinin 27 Aralık 2026 kararı: **Amaç her şeyi bir anda bitirmek de�
 
 | Kim | İşi | Yazdığı yer |
 |---|---|---|
-| Gemini | Olayları tek tek araştırır, 12 bölümle yazar | `atlas-yeni/dosyalar/`, `atlas-yeni/veri/` |
+| Gemini ve Claude | Olayları tek tek araştırır, 12 bölümle yazar. Olayı önce çizelgede üstlenir | `atlas-yeni/dosyalar/`, `atlas-yeni/veri/` |
 | ChatGPT | Yazılan olayı kaynaklarını açarak denetler, düzeltir, onaylar ya da geri gönderir | `atlas-yeni/dosyalar/`, `atlas-yeni/veri/taniklar.jsonl` |
 | Claude | Onaylanan olayı siteye koyar | `site/` |
 
-Olayların sırası [DURUM.md](../../atlas-yeni/DURUM.md), kurallar [SABLON.md](../../atlas-yeni/dosyalar/SABLON.md), öteki işler [isler.csv](isler.csv) içinde. İş almadan önce güncel `main` dalını çek, satırı `çalışılıyor` yapıp hemen gönder. Başkasının elindeki olaya yazma.
+Olayların sırası [DURUM.md](../../atlas-yeni/DURUM.md), kurallar [SABLON.md](../../atlas-yeni/dosyalar/SABLON.md), öteki işler [isler.csv](isler.csv) içinde. İş almadan önce güncel `main` dalını çek, satırı `çalışılıyor (adın)` yapıp hemen gönder. Başkasının elindeki olaya yazma.
 
 `paket/` klasörü artık iş listesi değildir. Olayların eldeki kaynak kayıtlarını tutar, yazan ve denetleyen buradan başlar. Eski kısa metin görevi 27 Aralık 2026'da kalktı.
 
