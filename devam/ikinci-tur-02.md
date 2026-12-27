@@ -35,9 +35,39 @@ Hadîd 16'nın Îsâ altındaki aynı iki iddiası da düzeltildi (BG-isa-0084, 
 - Tübba' ve çok soru soranlar gibi adsız elçiler içinde BG-adsiz-0012'nin ilk hükmü turdan önce görülmüştü. O satır kör sayılmaz.
 - Örneklem en zayıflardan seçildi. Oranlar bütün tabloya genellenemez.
 
+## Sesleniş kontrolü (SESLENIS-01): bütün 439 bölüm
+
+Bu, yukarıdaki tam ikinci kontrolden ayrı ve dar bir iştir. Yalnız "ayet kime sesleniyor, bu yazılmış mı?" soruldu. Hükümler, güven notları ve olay iddiaları yeniden yargılanmadı.
+
+| Kontrol | Bölüm |
+|---|---|
+| Tam ikinci kontrol + sesleniş kontrolü | 105 |
+| Yalnız sesleniş kontrolü | 334 |
+
+Hangi bölümün hangisinden geçtiği, eklenen bağlar ve eklenmeyenlerin nedeni [bölüm bölüm listede](seslenis-kontrolu.csv).
+
+**Sonuç:** 439 bölümün 121'inde eksik olabilecek bir sesleniş bulundu ve okundu. 19'unda gerçekten eksikti; hepsinde muhatap Peygamber'di. Bağların 8'i yüksek, 11'i orta güvenli.
+
+| Yer | Güven | Ayetteki söz | Kayıt |
+|---|---|---|---|
+| Âl-i İmrân 3-4 | orta | 3. ayet 'Kitabı sana indirdi' der. Amaç tartışanlara cevap olabilir, bu yüzden orta. | BG-isa-0108, BG-musa-0256 |
+| Âl-i İmrân 35-41 | orta | 44. ayet az önce anlatılanlar için 'Bunlar sana vahyettiğimiz gayb haberlerindendir; sen yanlarında değildin' der. Söz bölümün dışında, birkaç ayet sonradır. | BG-zekeriyya-0013 |
+| Âl-i İmrân 39 | orta | 44. ayet az önce anlatılanlar için 'Bunlar sana vahyettiğimiz gayb haberlerindendir; sen yanlarında değildin' der. Söz bölümün dışında, birkaç ayet sonradır. | BG-yahya-0014 |
+| Âl-i İmrân 59 | orta | Hemen ardındaki ayet: 'Gerçek Rabbindendir, kuşkulananlardan olma' (60). | BG-adem-0076 |
+| Mâide 46-47 | orta | Tevrat (44) ve İncil (46-47) dizisi hemen ardından ona varır: 'Kitabı sana da indirdik; aralarında onunla hükmet' (48). | BG-isa-0109 |
+| En'âm 91-92 | yüksek | 'Allah de, sonra onları bırak' (91); 'kentlerin anasını uyarman için' (92). | BG-musa-0260 |
+| En'âm 146 | orta | Hemen ardındaki ayet: 'Seni yalanlarlarsa de ki: Rabbinizin rahmeti geniştir' (147). | BG-musa-0261 |
+| A'râf 175-177 | orta | 'Onlara … kişinin haberini oku' (175), 'Bu kıssayı anlat, belki düşünürler' (176). Asıl uyarılanlar dinleyenlerdir, bu yüzden orta. | BG-adsiz-0025 |
+| Hûd 17 | yüksek | Ayet: 'Ondan kuşkun olmasın, o Rabbinden gelen gerçektir.' | BG-musa-0259 |
+| Nahl 124 | orta | Önü ve ardı ona seslenir: 'Sana, İbrâhim'in dinine uy diye vahyettik' (123), 'Rabbinin yoluna hikmetle çağır' (125). | BG-musa-0262 |
+| İsrâ 55 | orta | Hemen önündeki ayet ona seslenir: 'Seni onlara vekil göndermedik' (54); 55. ayet 'Rabbin' diye sürer. | BG-davud-0028 |
+| Kehf 83-98 | orta | Ayet: 'Sana Zülkarneyn'i soruyorlar. De ki: Size ondan bir haber okuyacağım' (83). Cevap soranlara gider, bu yüzden orta. | BG-zulkarneyn-0006 |
+| Şuarâ 192-197 | yüksek | 194. ayet: 'Uyaranlardan olman için onu senin kalbine indirdi.' | BG-musa-0258 |
+| Kasas 47-51 | yüksek | 50. ayet: 'Sana cevap vermezlerse bil ki yalnız heveslerine uyuyorlar.' | BG-musa-0257 |
+| Şûrâ 13 | yüksek | Ayet 'sana vahyettiğimiz' der ve 'onları çağırdığın şey' diye sürer (13); 15. ayet 'Buna çağır, buyrulduğun gibi dosdoğru ol' der. | BG-ibrahim-0121, BG-isa-0107, BG-musa-0255, BG-nuh-0095 |
+
+**Sınırlar:** Arama Arapça sesleniş sözleriyle, bir önceki ve bir sonraki ayete kadar yapıldı. "Sana anlatıyoruz", "sabret", "üzülme" gibi sözler ayrıca dört ayet öteye kadar arandı; Âl-i İmrân 44 böyle bulundu. Seslenişi başka sözle kuran bir ayet gözden kaçmış olabilir. "Siz" diyen ama topluluğun adını vermeyen ayetler, yalnız hiçbir topluluk yazılmamışsa incelendi. Tefsirler yeniden okunmadı.
+
 ## Kalan 334 bölüm için öneri
 
-Hepsini tek tek yeniden yargılatmak önerilmiyor. En zayıf 40 bölümde bile değişen beş kaydın ikisi kural taramasıyla, ikisi ayetin seslenişine bakarak bulunabilirdi. Daha az kotayla daha çok şey bulacak yol:
-
-1. Bütün bölümlerde "ayet kime sesleniyor?" taraması: "Ey Elçi", "sen", "Ey inananlar", "Ey Kitap ehli" sözleri olup o muhatap yazılmamışsa yalnız o bölüme bak.
-2. Bir tefsir uzmanına önce müminler ile dönem ve olay bağlarını göster.
+Baştan yargılama önerilmiyor. Sıradaki en yararlı iş bir tefsir uzmanının görüşü: önce müminlere ilişkin bağlar ile dönem ve olay bağları.

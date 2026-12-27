@@ -1,6 +1,6 @@
 # Araştırma denetimi
 
-439 bölüm · 1207 bağ · 3696 tanık · 227 rivayet
+439 bölüm · 1226 bağ · 3696 tanık · 227 rivayet
 
 ## Hangi bağlar tek bir esere duyarlı?
 
@@ -26,7 +26,7 @@ Kökü çözülmemiş 295 tanık var. Bunların 114 tanesi ayakta kalan bağlar�
 
 ## Aynı ayet ve hedef, farklı değerlendirme
 
-Farklı peygamberler altında ayet aralığı örtüşen ve hedefi aynı olan 1209 bağ çifti karşılaştırıldı. 39 çiftte güven veya sonuç farklı. Birden çok çift aynı yere ait olabilir. Ayrı iddialar meşru biçimde farklı sonuçlanabilir.
+Farklı peygamberler altında ayet aralığı örtüşen ve hedefi aynı olan 1218 bağ çifti karşılaştırıldı. 40 çiftte güven veya sonuç farklı. Birden çok çift aynı yere ait olabilir. Ayrı iddialar meşru biçimde farklı sonuçlanabilir.
 
 | Yer | Hedef | İki kayıt | Fark |
 |---|---|---|---|
@@ -34,6 +34,7 @@ Farklı peygamberler altında ayet aralığı örtüşen ve hedefi aynı olan 12
 | 2:133 | Karşı çıkanlar | BG-ishak-0040, BG-ismail-0002 | güven |
 | 2:135–141 | Müminler | BG-ibrahim-0112, BG-musa-0033 | güven |
 | 2:140 | Müminler | BG-ibrahim-0112, BG-isa-0004 | güven |
+| 3:59 | Peygamber | BG-adem-0076, BG-isa-0014 | güven |
 | 7:74 | Karşı çıkanlar | BG-hud-0004, BG-salih-0001 | güven |
 | 10:87 | Müminler | BG-harun-0013, BG-musa-0230 | güven |
 | 12:4–100 | Peygamber | BG-yakub-0019, BG-yusuf-0004 | güven |
@@ -41,7 +42,6 @@ Farklı peygamberler altında ayet aralığı örtüşen ve hedefi aynı olan 12
 | 12:6 | Karşı çıkanlar | BG-ishak-0017, BG-yakub-0021 | güven |
 | 12:6 | Peygamber | BG-ibrahim-0050, BG-yakub-0020 | güven |
 | 12:6 | Peygamber | BG-ibrahim-0050, BG-yusuf-0004 | güven |
-| 12:6 | Peygamber | BG-ishak-0016, BG-yakub-0020 | güven |
 
 ## Öncelik sırası ne kadar dayanıklı?
 
