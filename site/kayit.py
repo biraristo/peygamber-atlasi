@@ -1,5 +1,5 @@
 """Bölüm denetiminin kayıtları, sure sure: sınanan bağlar, rivayet hükümleri, tarih sözleri ve iniş listeleri."""
-import csv, json
+import csv, json, re
 from collections import defaultdict
 from ortam import C, K
 
@@ -84,3 +84,37 @@ for n, x in asil.items():
     with open(f'{C}asil/k{n}.json', 'w', encoding='utf-8') as f:
         json.dump(x, f, ensure_ascii=False, separators=(',', ':'))
 print('kayıt:', {k: sum(len(x[k]) for x in sureler.values()) for k in 'brtsl'}, 'yeri bulunmayan rivayet', [i for i in rivayet if not konum[i]])
+
+# Sureler sayfası: her sıralama listesinin sureleri kendi sırasıyla dizilir
+dizi, donemler = {}, defaultdict(set)
+for x in tablo('sira_degerleri.siralama'):
+    donemler[x['siralama_id']].add('Medine' if 'Medin' in x['donem'] else 'Mekke' if 'Mekke' in x['donem'] else '')
+
+
+def yeri(x):
+    """0 Mekke, 1 Medine, 2 listede yazmıyor. Yalnız Medine'yi adıyla ayıran listede öteki adlı dönemler Mekke'dir."""
+    d = x['donem']
+    if 'Medin' in d or 'Mekke' in d:
+        return int('Medin' in d)
+    if y := re.fullmatch(r'(6\d\d)-(6\d\d)', d):
+        return 0 if int(y[2]) <= 622 else 1 if int(y[1]) >= 622 else 2
+    return 0 if d and d != 'belirsiz' and donemler[x['siralama_id']] == {'Medine', ''} else 2
+
+
+for x in tablo('sira_degerleri.siralama'):
+    if x['sira']:
+        dizi.setdefault(x['siralama_id'], []).append((float(x['sira']), int(x['sure_no']), yeri(x)))
+tertip = []
+for i, l in dizi.items():
+    x, gor, cikti = liste[i], set(), []
+    for _, n, d in sorted(l, key=lambda z: z[0]):
+        if n not in gor:
+            gor.add(n)
+            cikti.append([n, d])
+    if len(cikti) > 40:
+        tertip.append({'id': i, 'ad': x['ad'], 'sahip': x['sahibi'], 'yil': int(x['yil']), 'tur': 'mushaf' if x['tur'] == 'mushaf-tertibi' else 'eski' if int(x['yil']) < 1800 else 'yeni', 'd': cikti,
+                       'p': len(l) > len(gor), 'e': len({z[0] for z in l}) < len(gor) * .7})
+tertip.sort(key=lambda t: t['yil'])
+with open(C + 'tertip.json', 'w', encoding='utf-8') as f:
+    json.dump(tertip, f, ensure_ascii=False, separators=(',', ':'))
+print('sıralama', len(tertip), 'az sureli olduğu için dışarıda', len(dizi) - len(tertip))
