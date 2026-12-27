@@ -27,3 +27,4 @@ Site depodaki verilerden kurulur: `python3 site/derle.py`. Çıktı `site/cikti/
 | `kaynak-taramasi/siyer/`, `olaylar/` | Olayların altındaki kaynak sözleri |
 | `kaynak-taramasi/siyer/yeni-olaylar/olaylar-yeni.json` ve `site/metin/` | Hayatı çizgisindeki olaylar |
 | `kaynak-taramasi/ayet-inis/` | Ayet sayfasındaki iniş rivayetleri |
+| `sistem/veri/` içindeki gerekçeler, rivayet hükümleri, tarih sözleri ve 60 sıralama listesi | `kayit.py` ile ayet sayfasındaki “Denetim kayıtları” ve sure sayfasındaki sıralama bölümü |
