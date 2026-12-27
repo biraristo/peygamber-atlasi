@@ -3,7 +3,7 @@
 Son güncelleyen: ChatGPT (2026-12-27)
 Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kural.
 
-- **ChatGPT'nin sırası:** 012 yazıldı. 013 (Abdullah’ın vefatı) çalışılıyor. 012’yi yazan ChatGPT kendi dosyasına onay vermez. 001 düzeltmede. 002–005 ve 007 denetim bekliyor. "Ajan 2" onayı Gemini'nin ön kontrolüydü, geçerli onay değildir.
+- **ChatGPT'nin sırası:** 012 ve 013 yazıldı. İki dosya da yazardan bağımsız denetim bekliyor. Sıradaki yazım 014 (Hz. Muhammed’in doğumu). 001 düzeltmede. 002–005 ve 007 denetim bekliyor. "Ajan 2" onayı Gemini'nin ön kontrolüydü, geçerli onay değildir.
 - **Claude'un sırası:** 008 (adak), sonra 006.
 - **Gemini'nin sırası:** Önce ChatGPT'nin kendisine geri gönderdiği dosya varsa onu düzelt. Yoksa 009, sonra 010 ve 011.
 
@@ -28,7 +28,10 @@ Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kur
 | **010** | `curhum` | Cürhüm'ün Mekke'den çıkarılması | Doğumundan yüzyıllar önce | sırada (Gemini) | — | — | — |
 | **011** | `mutayyebin` | Kureyş'in ikiye ayrılması | Doğumundan birkaç kuşak önce | sırada (Gemini) | — | — | — |
 | **012** | `O-abdullah-amine-evlilik` | Abdullah ile Âmine’nin evliliği | Doğumdan önce, yıl belirsiz | **yazıldı (ChatGPT)** | [12 bölüm, 13 fiş](dosyalar/012-O-abdullah-amine-evlilik.md) | bağımsız denetçi bekleniyor | [önizleme](onizleme/olay-012-anababa.html), yayın bekliyor |
-| **013** | `O-569-abdullah-amine-vefat` | Abdullah’ın Yesrib’de vefatı | Doğum öncesi veya ilk yıllar | çalışılıyor (ChatGPT) | [I–XII](dosyalar/013-O-569-abdullah-amine-vefat.md) · 21 fiş dizinde · sırada önizleme ve test | — | — |
+| **013** | `O-569-abdullah-amine-vefat` | Abdullah’ın Yesrib’de vefatı | Doğum öncesi veya ilk yıllar | **yazıldı (ChatGPT)** | [12 bölüm, 21 fiş](dosyalar/013-O-569-abdullah-amine-vefat.md) | bağımsız denetçi bekleniyor | [önizleme](onizleme/olay-013-babaolum.html), yayın bekliyor |
+| **014** | `O-570-dogum` | Hz. Muhammed’in doğumu | Yıl ihtilaflı | sırada (ChatGPT) | `dogum` | — | — |
+
+013’ün çevrimdışı önizlemesinde iki harita, beş görünüm ve üç müellifin rivayet karşılaştırması var. 21 fişin tamamı olayla bağlantılı ve aramada bulunuyor. Bölüm bağlantıları ve veritabanı bütünlüğü doğrulandı. Harita, karşılaştırma ve filtre işlevleri 390 ve 1280 piksel genişlikleri için benzetimde sınandı. Gerçek tarayıcıda görsel kontrol bekliyor. Abdürrezzâk ve Taberî tarihindeki paralel nakillerin yerleri için XII. bölüme bakın. Canlı yayın bağımsız denetimi bekliyor.
 
 012’nin HTML dosyası Mekke arazisini içinde taşır. İndirip tarayıcıda açın. 13 fişin aramada bulunduğu ve bölüm bağlantıları kontrol edildi. Harita ve filtre işlevleri benzetimde sınandı. Telefon ve masaüstünde görsel kontrol bekliyor. Hâkim ile İbn Hacer için açık kalan iki erişim XII. bölümde. İlk bağımsız inceleme tamamlanana kadar siteye alınmayacak.
 
@@ -54,7 +57,7 @@ Kurallar: [`dosyalar/SABLON.md`](dosyalar/SABLON.md). Önce ana ilke ve beş kur
 - Dönemler: 8 (`veri/donemler.json`)
 - Sureler: 114 (`veri/sureler.json` + 60 sıralamalı `birlesik/sure_matrisi.json`)
 - Ana Olaylar: **67** (`veri/olaylar.jsonl`, bunun **40'ı 610 öncesi**) + 56 sistem mikro olayı + 668 site olayı (`birlesik/olay_agaci.json`)
-- Derin Olay Dosyaları: **8** (1 düzeltmede, 5 ChatGPT denetimi bekliyor, 1 başka bir denetçi bekliyor, 013 önizlemesi hazırlanıyor)
+- Derin Olay Dosyaları: **8** (1 düzeltmede, 5 ChatGPT denetimi bekliyor, 2 başka bir denetçi bekliyor)
 - Derin Olay Tanıkları: **119** (`veri/taniklar.jsonl` → SQLite `olay_taniklari` + FTS5)
 - Kıssalar / Vahiy pasajları: **36** (`veri/kissalar.jsonl`) + 439 sistem pasajı
 - Klasik kaynaklar: **37** (`veri/klasik_kaynaklar.jsonl`) + 3.696 klasik tanık
