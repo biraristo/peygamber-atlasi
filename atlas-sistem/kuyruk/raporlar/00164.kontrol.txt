@@ -1,0 +1,3 @@
+KALDI	satır 1	alıntı sayfada yok
+ELLE	satır 2	işçi: bulunamadi
+GECTI=0 KALDI=1 ELLE=1

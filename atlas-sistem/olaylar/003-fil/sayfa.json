@@ -1,0 +1,264 @@
+{
+ "sekme": "Fil Olayı",
+ "cikti": "fil-yolculuk.html",
+ "devam": "Yol buradan Hz. Peygamber’in doğduğu yıllara uzanır.",
+ "once": [
+  {
+   "yil": "523’ten sonra",
+   "baslik": "Ebrehe Yemen’in başına nasıl geçti?",
+   "adet": 2,
+   "kenar": [
+    "`ʾbrh Zybmn` ve `el-Eşrem`"
+   ]
+  }
+ ],
+ "sahneler": [
+  {
+   "yil": "547–548 ve 552",
+   "baslik": "Taşa yazılan baraj ve Halibân seferi",
+   "kisa": "552 Yazıt",
+   "bak": [
+    44.3,
+    19.4,
+    12.5
+   ],
+   "vurgu": [
+    "Me’rib",
+    "Bi’r Murayğan",
+    "Halibân"
+   ],
+   "yalniz": true,
+   "ek": "Bi’r Murayğan yazıtın bulunduğu yerdir. Aradaki yol bilinmediği için çizgi çizilmedi."
+  },
+  {
+   "yil": "Tarihsiz yazıtlar ve Kasım 558",
+   "baslik": "Yesrib’in adı da taşta",
+   "kisa": "Yesrib adı",
+   "bak": [
+    42.6,
+    20,
+    14.5
+   ],
+   "vurgu": [
+    "Me’rib",
+    "Bi’r Murayğan",
+    "Yesrib"
+   ],
+   "yalniz": true,
+   "ek": "Yesrib yazıtta adı geçen yerdir. Yazıt, ordunun oraya vardığını söylemez."
+  },
+  {
+   "yil": "Rivayet, yılı tartışmalı",
+   "baslik": "San’a’daki kilise ve öfke",
+   "kisa": "San’a",
+   "bak": [
+    44,
+    16.2,
+    5
+   ],
+   "vurgu": [
+    "San’a"
+   ],
+   "yalniz": true,
+   "adet": 2,
+   "kenar": [
+    "`el-Kulleys` / `qls¹` Kelimesi"
+   ]
+  },
+  {
+   "yil": "Rivayet, kuzeye yürüyüş",
+   "baslik": "Ordu Mekke’ye doğru",
+   "kisa": "Yürüyüş",
+   "bak": [
+    42,
+    18,
+    11.5
+   ],
+   "vurgu": [
+    "San’a",
+    "Tâif",
+    "Mekke"
+   ],
+   "yalniz": true,
+   "ek": "El-Muğammis’in yeri doğrulanmadığı için çizgi Mekke’den önce biter.",
+   "kenar": [
+    "Fil Sayısı ve İbn Kesîr'deki İki Ayrı Komutan Haberi"
+   ]
+  },
+  {
+   "yil": "Rivayet, Mekke’nin önünde",
+   "baslik": "Abdülmuttalib develerini istiyor",
+   "kisa": "Görüşme",
+   "bak": [
+    39.8262,
+    21.4225,
+    0.09
+   ],
+   "vurgu": [
+    "Mekke"
+   ],
+   "yalniz": true,
+   "adet": 4
+  },
+  {
+   "yil": "Ertesi sabah",
+   "baslik": "Fil çöktü, ordu dağıldı",
+   "kisa": "Bozgun",
+   "bak": [
+    39.8262,
+    21.4225,
+    0.012
+   ],
+   "vurgu": [
+    "Kâbe"
+   ],
+   "yalniz": true,
+   "kenar": [
+    "`Ebâbîl` ve `Siccîl` (`سنك وكل`) Filolojisi"
+   ]
+  }
+ ],
+ "sonra": [
+  {
+   "yil": "Yemen’de",
+   "baslik": "Ebrehe’nin oğulları ve Sâsânîler"
+  },
+  {
+   "yil": "628 ve 630",
+   "baslik": "Filin hatırası Peygamber’in sözlerinde",
+   "kenar": [
+    "`Fîl 105` ve `Kureyş 106` İlişkisindeki İhtilaf"
+   ]
+  }
+ ],
+ "harita": {
+  "tarif": "Yemen’den Mekke’ye Arabistan haritası",
+  "katman": [
+   "bolge",
+   "mekke-bolge",
+   "mekke-sehir"
+  ],
+  "yerler": {
+   "San’a": {
+    "b": 44.191,
+    "e": 15.3694,
+    "sessiz": true,
+    "sol": true
+   },
+   "Me’rib": {
+    "b": 45.336,
+    "e": 15.427,
+    "sessiz": true
+   },
+   "Bi’r Murayğan": {
+    "b": 43.7803,
+    "e": 19.0535,
+    "sessiz": true
+   },
+   "Halibân": {
+    "b": 44.3683,
+    "e": 23.4813,
+    "sessiz": true
+   },
+   "Yesrib": {
+    "b": 39.6111,
+    "e": 24.4712,
+    "sessiz": true
+   },
+   "Tâif": {
+    "b": 40.4158,
+    "e": 21.2703,
+    "sessiz": true
+   },
+   "Mekke": {
+    "b": 39.8262,
+    "e": 21.4225,
+    "sessiz": true,
+    "sol": true
+   },
+   "Kâbe": {
+    "b": 39.8262,
+    "e": 21.4225,
+    "sessiz": true,
+    "sol": true
+   }
+  },
+  "yollar": [
+   {
+    "sahne": [
+     3
+    ],
+    "kesik": true,
+    "yol": [
+     "San’a",
+     "Tâif",
+     [
+      40.2,
+      21.33
+     ]
+    ]
+   }
+  ]
+ },
+ "orta": {
+  "ad": "Âyet",
+  "baslik": "Fîl suresi 105:1–5",
+  "alt": "Surenin tamamı ortada. Solda ihtilaflar, sağda âyet notları.",
+  "ipucu": "Bir âyete dokunun, ona bağlı notlar belirginleşsin.",
+  "satirlar": [
+   {
+    "kim": "105:1",
+    "ar": "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَـٰبِ ٱلْفِيلِ",
+    "tr": "Fil sahiplerine Rabbinin ne ettiğini görmedin mi?"
+   },
+   {
+    "kim": "105:2",
+    "ar": "أَلَمْ يَجْعَلْ كَيْدَهُمْ فِى تَضْلِيلٍ",
+    "tr": "Onların düzenlerini boşa çıkarmadı mı?"
+   },
+   {
+    "kim": "105:3–4",
+    "ar": "وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ ٤ تَرْمِيهِم بِحِجَارَةٍ مِّن سِجِّيلٍ",
+    "tr": "Onların üzerine, sert taşlar atan sürülerle kuşlar gönderdi."
+   },
+   {
+    "kim": "105:5",
+    "ar": "فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُولٍۭ",
+    "tr": "Sonunda onları, yenilmiş ekin gibi yaptı."
+   }
+  ],
+  "sol": {
+   "baslik": "Kaynaklar nerede ayrılıyor?",
+   "notlar": [
+    {
+     "bolum": "6.3",
+     "a": [
+      "1",
+      "2",
+      "1",
+      "1",
+      "3,4"
+     ]
+    }
+   ]
+  },
+  "sag": {
+   "baslik": "Âyet notları",
+   "notlar": [
+    {
+     "bolum": "5.4",
+     "sira": [
+      1,
+      2,
+      3
+     ],
+     "a": [
+      "1",
+      "2",
+      "3,4"
+     ]
+    }
+   ]
+  }
+ }
+}

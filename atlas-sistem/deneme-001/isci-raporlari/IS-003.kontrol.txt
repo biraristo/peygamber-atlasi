@@ -1,0 +1,9 @@
+GECTI	satır 1	alıntı sayfada var, anlamını kalfa okur
+GECTI	satır 2	alıntı sayfada var, anlamını kalfa okur
+GECTI	satır 3	alıntı sayfada var, anlamını kalfa okur
+GECTI	satır 4	alıntı sayfada var, anlamını kalfa okur
+GECTI	satır 5	alıntı sayfada var, anlamını kalfa okur
+GECTI	satır 6	alıntı sayfada var, anlamını kalfa okur
+KALDI	satır 7	alıntı sayfada yok
+ELLE	satır 8	sayfa açılamadı
+GECTI=6 KALDI=1 ELLE=1

@@ -1,0 +1,223 @@
+{
+ "sekme": "Necran 523",
+ "cikti": "necran-yolculuk.html",
+ "ornek": ["02", "30"],
+ "devam": "Yol buradan Ebrehe’nin seferlerine ve Fil Olayı’na uzanır.",
+ "once": [
+  {
+   "yil": "4. yüzyıldan 6. yüzyıla",
+   "baslik": "Kızıldeniz’in iki yakasında iki güç"
+  },
+  {
+   "yil": "Yaklaşık 519",
+   "baslik": "Boşalan taht ve Yûsuf’un yükselişi"
+  }
+ ],
+ "sahneler": [
+  {
+   "yil": "522–523",
+   "baslik": "Başkentte kilise yakıldı, boğaz kapatıldı",
+   "kisa": "522 Zafâr",
+   "bak": [43.4727, 13.417, 5.183],
+   "vurgu": ["Zafâr", "el-Muhâ", "Bâbü’l-Mendeb"]
+  },
+  {
+   "yil": "523",
+   "baslik": "Söz verildi, şehir açıldı, söz bozuldu",
+   "kisa": "523 Kuşatma",
+   "bak": [44.2909, 15.8644, 7.774],
+   "vurgu": ["Necran", "Zafâr", "Bi’r Himâ"]
+  },
+  {
+   "yil": "523",
+   "baslik": "Necran’ın önderleri öldürüldü",
+   "kisa": "523 Necran",
+   "bak": [44.2909, 16.9442, 4.751],
+   "vurgu": ["Necran"]
+  },
+  {
+   "yil": "524",
+   "baslik": "Haber kuzeye ulaştı",
+   "kisa": "524 Ramla",
+   "bak": [44.2909, 22.9906, 21.595],
+   "vurgu": ["Ramla", "Necran"],
+   "yalniz": true,
+   "ek": "İskenderiye ve Konstantinopolis bu haritanın kuzeybatısında, sınırların dışında kalır."
+  },
+  {
+   "yil": "525",
+   "baslik": "Aksum ordusu denizi geçti",
+   "kisa": "525 Yemen",
+   "bak": [41.6727, 14.3528, 8.062],
+   "vurgu": ["Aksum", "Adulis", "el-Muhâ", "Zafâr"]
+  }
+ ],
+ "sonra": [
+  {
+   "baslik": "Peygamber’in hayatına uzanan iki iz"
+  },
+  {
+   "baslik": "Ayet ile Necran arasındaki bağ"
+  }
+ ],
+ "harita": {
+  "tarif": "Kızıldeniz ve Arabistan haritası",
+  "katman": ["bolge"],
+  "yerler": {
+   "Ramla": {
+    "b": 44.3727,
+    "e": 31.8876
+   },
+   "Bi’r Himâ": {
+    "b": 44.4545,
+    "e": 18.2542,
+    "sessiz": true
+   },
+   "Necran": {
+    "b": 44.1764,
+    "e": 17.4768
+   },
+   "Zafâr": {
+    "b": 44.4055,
+    "e": 14.2088
+   },
+   "el-Muhâ": {
+    "b": 43.2436,
+    "e": 13.3163,
+    "sol": true,
+    "sessiz": true
+   },
+   "Bâbü’l-Mendeb": {
+    "b": 43.3255,
+    "e": 12.654,
+    "sol": true,
+    "sessiz": true
+   },
+   "Adulis": {
+    "b": 39.66,
+    "e": 15.2598
+   },
+   "Aksum": {
+    "b": 38.7273,
+    "e": 14.1225,
+    "sol": true
+   }
+  },
+  "yollar": [
+   {
+    "sahne": [0],
+    "yol": [
+     "Zafâr",
+     [43.9636, 13.489],
+     "el-Muhâ",
+     [43.1127, 12.9852],
+     "Bâbü’l-Mendeb"
+    ]
+   },
+   {
+    "sahne": [1, 2],
+    "yol": [
+     "Zafâr",
+     [43.6364, 15.9364],
+     "Necran",
+     [44.4545, 17.8079],
+     "Bi’r Himâ"
+    ]
+   },
+   {
+    "sahne": [3],
+    "yol": [
+     "Necran",
+     [45.9273, 24.8622],
+     "Ramla"
+    ]
+   },
+   {
+    "sahne": [4],
+    "yol": [
+     "Aksum",
+     [39.0545, 14.7847],
+     "Adulis",
+     [41.1818, 13.777],
+     "el-Muhâ",
+     [43.9636, 13.489],
+     "Zafâr"
+    ]
+   }
+  ]
+ },
+ "orta": {
+  "ad": "Ayet",
+  "baslik": "Hendek sahipleri kimdi?",
+  "alt": "Ayet ortada, on dört yüzyılın cevapları çevresinde.",
+  "tablo": "5.1",
+  "ek": "85:%s",
+  "sol": {
+   "baslik": "Beş klasik görüş",
+   "notlar": [
+    {
+     "bolum": "6.3",
+     "tur": "tablo",
+     "bas": "1,2",
+     "a": "4,5,6,7"
+    },
+    {
+     "bolum": "6.3",
+     "sira": [4],
+     "a": "4"
+    }
+   ]
+  },
+  "sag": {
+   "baslik": "Dil ve tefsir notları",
+   "notlar": [
+    {
+     "bolum": "5.3",
+     "a": ["4", "4", "1,2,3,4", "10"]
+    },
+    {
+     "bolum": "6.3",
+     "sira": [1, 2, 3],
+     "a": "4"
+    }
+   ]
+  }
+ },
+ "akis": {
+  "kart": [
+   ["Ẓafār", "Kilisenin yakılması ve Habeşlilerin öldürülmesi"],
+   ["Necran (523)", "Kuşatma, yemin bozma ve katliam"],
+   ["Ramla / el-Hîre", "Himyer elçisinin mektubu (Ocak sonu–Şubat başı 524); el-Münzir ve Simeon"],
+   ["İskenderiye & Konstantinopolis", "Simeon’un mektubu; İslam geleneğinde Devs Zû Sa‘lebân’ın ya da Necranlı bir kaçağın yardım arayışı"],
+   ["Adulis / Aksum", "Müdahale çağrısı; Kral Kâleb / Elesbaan"],
+   ["Ẓafār (525)", "Aksum’un deniz seferi"]
+  ],
+  "ek": "Harekâtın iki yan kolu: Ẓafār’dan güney Kızıldeniz kıyısına savunma, Necran’dan Bi’r Ḥimā’ya (Ja 1028 / Ry 507 / Ry 508 yazıtları)."
+ },
+ "kollar": {
+  "kart": [
+   [
+    "1. Himyer yazıtları (523)",
+    ["Komutan Şarah'îl Yaqbul Zû Yaz'an", "Ja 1028, Ry 507, Ry 508", "522–523 seferi, Zafâr, Mendeb, Necran ablukası"]
+   ],
+   [
+    "2. Süryani mektupları (524)",
+    ["Himyer elçisinin mektubu ve Necran haberleri", "Beyt Arşamlı Simeon, Birinci Mektup", "Zachariah VIII.3 ve Witakowski", "Sonraki, bağımlılığı tartışmalı: 2. Mektup, Himyarites, Martyrium"]
+   ],
+   [
+    "3. Bizans tarihçileri (6. yy)",
+    ["Procopius I.20", "John Malalas 18", "Necran’ı anmazlar; katliama kol sayılmazlar"]
+   ],
+   [
+    "4. İbn İshâk kolu (8. yy)",
+    ["Vehb, Kurazî ve Necranlılar", "İbn İshâk", "İbn Hişâm · Taberî · İbn Kesîr"]
+   ],
+   [
+    "5. İbnü’l-Kelbî kolu (ö. 819)",
+    ["Hişâm b. Muhammed el-Kelbî", "Taberî, Târîh c. 1, s. 545", "Yanmış İncil ve Bizans gemileri"]
+   ]
+  ],
+  "arka_baslik": "Paralel / arka plan tanıkları (doğrudan Necran’ı anmaz)",
+  "arka": ["Burûc 85:4–10, Suheyb hadisi ve Habbâb hadisi: Necran adı geçmez", "Cosmas II: 518/519 mu, yaklaşık 525 mi, tartışmalı", "RIE 191, CIH 621, Ist 7608 bis, CIH 541 ve Daniel 3"]
+ }
+}

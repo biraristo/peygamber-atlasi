@@ -1,0 +1,210 @@
+{
+ "sekme": "Zemzem’in yeniden bulunması",
+ "cikti": "zemzem-yolculuk.html",
+ "devam": "Yol buradan Abdülmuttalib’in adağına ve oğlu Abdullah’a uzanır.",
+ "once": [
+  {
+   "yil": "Kazıdan önce",
+   "baslik": "Suyu dışarıdan taşınan şehir"
+  },
+  {
+   "yil": "Daha eski günler",
+   "baslik": "Yeri örtülen kuyu"
+  }
+ ],
+ "sahneler": [
+  {
+   "yil": "Yaklaşık 530–560",
+   "baslik": "Dört gece süren rüya",
+   "kisa": "Rüya",
+   "adet": 3,
+   "bak": [
+    39.8262,
+    21.4225,
+    0.012
+   ],
+   "vurgu": [
+    "Kâbe"
+   ]
+  },
+  {
+   "yil": "Yaklaşık 530–560",
+   "baslik": "Baba kazdı, oğul toprağı taşıdı",
+   "kisa": "Kazı",
+   "adet": 2,
+   "bak": [
+    39.82635,
+    21.42253,
+    0.007
+   ],
+   "vurgu": [
+    "Zemzem kuyusu"
+   ]
+  },
+  {
+   "yil": "Kazının ardından",
+   "baslik": "Çölde su bitti, kimse kâhine varmadı",
+   "kisa": "Çöl yolu",
+   "adet": 2,
+   "bak": [
+    38,
+    25.2,
+    13.5
+   ],
+   "vurgu": [
+    "Mekke",
+    "Maân"
+   ],
+   "yalniz": true,
+   "ek": "Kesik çizgi yalnız Vâkıdî yolundaki Maân yönünü gösterir. Dönüş yeri bilinmediği için çizgi yarıda kalır. Ali haberi yalnız Şam tarafını söyler."
+  },
+  {
+   "yil": "Kuyu açılınca",
+   "baslik": "Altın ceylanlar ve kılıçlar için kura çekildi",
+   "kisa": "Gömü",
+   "adet": 3,
+   "bak": [
+    39.82635,
+    21.42253,
+    0.007
+   ],
+   "vurgu": [
+    "Kâbe",
+    "Zemzem kuyusu"
+   ]
+  },
+  {
+   "yil": "Sonrası",
+   "baslik": "Bir adak ve bozulan havuz",
+   "kisa": "Adak, havuz",
+   "adet": 2,
+   "bak": [
+    39.8262,
+    21.4225,
+    0.012
+   ],
+   "vurgu": [
+    "Zemzem kuyusu"
+   ]
+  }
+ ],
+ "sonra": [
+  {
+   "baslik": "Dededen toruna kalan görev"
+  },
+  {
+   "baslik": "Haberi bize kim ulaştırdı?"
+  }
+ ],
+ "harita": {
+  "tarif": "Mekke ve Hicaz haritası",
+  "katman": [
+   "bolge",
+   "mekke-bolge",
+   "mekke-sehir"
+  ],
+  "yerler": {
+   "Mekke": {
+    "b": 39.826167,
+    "e": 21.4225,
+    "sessiz": true
+   },
+   "Kâbe": {
+    "b": 39.826167,
+    "e": 21.4225,
+    "sol": true,
+    "sessiz": true
+   },
+   "Zemzem kuyusu": {
+    "b": 39.826524,
+    "e": 21.422568,
+    "sessiz": true
+   },
+   "Maân": {
+    "b": 35.733333,
+    "e": 30.193333,
+    "sessiz": true
+   }
+  },
+  "yollar": [
+   {
+    "sahne": [
+     2
+    ],
+    "kesik": true,
+    "yol": [
+     "Mekke",
+     [
+      37.7,
+      26.1
+     ]
+    ]
+   }
+  ]
+ },
+ "orta": {
+  "ad": "Rivayet",
+  "baslik": "Rivayetler ne söylüyor?",
+  "alt": "Kazıyı anlatan ayet yoktur. Ortada eski kitaplardaki sözler, çevresinde notlar var.",
+  "ipucu": "Bir söze dokunun, onunla ilgili notlar işaretlensin.",
+  "satirlar": [
+   {
+    "kim": "Rüyanın sözleri · Ali haberi",
+    "ar": "قال: لا تنزف أبدا ولا تذم، تسقي الحجيج الأعظم، وهي بين الفرث والدم، عند نقرة الغراب الأعصم، عند قرية النمل",
+    "tr": "\"Hiç tükenmez, suyu azalmaz. Büyük hacı topluluğuna içirir. İşkembe ile kanın arasında, ak işaretli karganın gagaladığı yerde, karınca yuvasının yanındadır.\""
+   },
+   {
+    "kim": "Rüyanın sözleri · Zührî",
+    "ar": "احفر زمزم، خبيئة الشيخ الأعظم",
+    "tr": "\"Zemzem'i kaz, ulu ihtiyarın sakladığını.\""
+   },
+   {
+    "kim": "Kureyş’in isteği · Ali haberi",
+    "ar": "إنها بئر أبينا إسماعيل، وإن لنا فيها حقا فأشركنا معك فيها",
+    "tr": "\"Bu, atamız İsmâil'in kuyusudur; onda hakkımız var, bizi ona ortak et.\""
+   },
+   {
+    "kim": "Davanın bitişi · Ali haberi",
+    "ar": "إن الذي سقاك هذا الماء بهذه الفلاة لهو الذي سقاك زمزم",
+    "tr": "\"Bu çölde sana bu suyu içiren, Zemzem'i de sana içirendir.\""
+   },
+   {
+    "kim": "Kura sonucu · İbn İshâk",
+    "ar": "فخرج الأصفران على الغزالين للكعبة، وخرج الأسودان على الأسياف، والأدراع لعبد المطلب، وتخلف قدحا قريش",
+    "tr": "\"İki sarı ok ceylanlarda Kâbe'ye, iki siyah ok kılıç ve zırhlarda Abdülmuttalib'e çıktı; Kureyş'in iki oku geride kaldı.\""
+   },
+   {
+    "kim": "Kuyunun başındaki ilan · Zührî",
+    "ar": "اللهم إني لا أحلها لمغتسل، ولكن هي لشارب حل وبل",
+    "tr": "\"Allah'ım, onu yıkanana helal etmiyorum; içene helal ve serbesttir.\""
+   }
+  ],
+  "sol": {
+   "baslik": "Anlatılar nerede ayrılıyor?",
+   "notlar": [
+    {
+     "bolum": "9.1",
+     "a": [
+      "1,3,4",
+      "4,5",
+      "5"
+     ]
+    }
+   ]
+  },
+  "sag": {
+   "baslik": "Açık kalan sorular",
+   "notlar": [
+    {
+     "bolum": "11.3",
+     "a": [
+      "3",
+      "2",
+      "4",
+      "5"
+     ]
+    }
+   ]
+  }
+ }
+}

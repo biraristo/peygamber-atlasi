@@ -1,0 +1,7 @@
+GECTI	satır 1	alıntı sayfada var, anlamını kalfa okur
+GECTI	satır 2	alıntı sayfada var, anlamını kalfa okur
+ELLE	satır 3	site robotları engelliyor, sayfayı kalfa açıp okur
+ELLE	satır 4	sayfada okunur metin az
+ELLE	satır 5	sayfada okunur metin az
+ELLE	satır 6	işçi: bulunamadi
+GECTI=2 KALDI=0 ELLE=4

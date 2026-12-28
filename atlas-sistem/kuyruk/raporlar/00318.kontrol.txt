@@ -1,0 +1,4 @@
+KALDI	satır 1	alıntı sayfada yok
+GECTI	satır 2	alıntı sayfada var, anlamını kalfa okur
+ELLE	satır 3	sayfa açılamadı
+GECTI=1 KALDI=1 ELLE=1

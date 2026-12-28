@@ -1,0 +1,38 @@
+{
+ "sekme": "Abdullah’ın vefatı",
+ "cikti": "babaolum-yolculuk.html",
+ "devam": "Yol buradan Hz. Muhammed’in doğumuna uzanır.",
+ "once": [],
+ "sahneler": [
+  {"yil":"VI. yüzyılın ikinci yarısı","baslik":"Kervan Mekke’ye onsuz döndü","kisa":"Kervan","adet":2,"bak":[37.8,25.2,17],"vurgu":["Gazze","Yesrib","Mekke"],"yalniz":true,"ek":"Düz çizgi Abdullah’ın Yesrib’e kadar gelişini, kesik çizgi arkadaşlarının Mekke’ye devam edişini gösterir. Ara duraklar bilinmiyor."},
+  {"yil":"Bir ay süren hastalık","baslik":"Neden Yesrib’de kaldı?","kisa":"Yesrib","adet":2,"bak":[39.6,24.2,5],"vurgu":["Yesrib"],"kenar":["Kenar notu · Dayılar kimin akrabaları?"]},
+  {"yil":"Başka bir anlatı","baslik":"Bir yük hurma için","kisa":"Hurma","adet":2,"bak":[39.7,22.2,5.8],"vurgu":["Mekke","Yesrib"],"yalniz":true,"ek":"Bu anlatıda Gazze yoktur. Çizgi yalnız iki şehri bağlar."},
+  {"yil":"Ölüm haberi","baslik":"Aynı ev, iki farklı varış","kisa":"Haber","adet":3,"bak":[39.7,22.2,5.8],"vurgu":["Mekke","Yesrib"],"yalniz":true,"ek":"Çizgi Hâris’in Mekke’den gidip dönüşünü gösterir. Mezarın yeri bilinmediği için işaretlenmedi."},
+  {"yil":"Doğumdan önce mi, sonra mı?","baslik":"Bu sırada Âmine hamile miydi?","kisa":"Âmine","adet":2,"bak":[39.7,22.2,5.8],"vurgu":["Mekke","Yesrib"],"yalniz":true,"kenar":["Kenar notu · “Babasını hiç görmedi” cümlesi"]}
+ ],
+ "sonra": [
+  {"baslik":"Evde kalanlar","adet":2},
+  {"baslik":"Yetimliği hatırlamak"}
+ ],
+ "harita": {
+  "tarif":"Gazze, Yesrib ve Mekke haritası",
+  "katman":["genel","bolge"],
+  "yerler":{
+   "Gazze":{"b":34.459722,"e":31.5075},
+   "Yesrib":{"b":39.61,"e":24.47},
+   "Mekke":{"b":39.826111,"e":21.4225}
+  },
+  "yollar":[
+   {"sahne":[0],"yol":["Gazze","Yesrib"]},
+   {"sahne":[0],"kesik":true,"yol":["Yesrib","Mekke"]},
+   {"sahne":[2,3],"kesik":true,"yol":["Mekke","Yesrib"]}
+  ]
+ },
+ "orta": {
+  "tablo":"V#1","ek":"93:%s","ad":"Âyet","baslik":"Duhâ sûresi 6–9",
+  "alt":"Âyetler ortada. Solda altıncı âyeti açıklayan tefsirler, sağda babasının ne zaman öldüğüne dair süreler var.",
+  "ipucu":"Bir âyete dokunun, ona bağlı notlar belirginleşsin.",
+  "sol":{"baslik":"Tefsirler ne diyor?","notlar":[{"bolum":"V#2","tur":"baslikli","a":["6,9","6","6","6","6"]}]},
+  "sag":{"baslik":"“İki ay” hangi andan sayılıyor?","notlar":[{"bolum":"“İki ay” hangi andan sayılıyor?","tur":"tablo","bas":"1,2","a":"6"}]}
+ }
+}
