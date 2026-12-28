@@ -1,5 +1,7 @@
 # İş defteri
 
+> **DURDURULDU (28 Aralık 2026, 21:54).** Patron bu düzendeki bütün işleri durdurdu, yeni düzene geçilecek. Yazım, denetim, düzeltme ve kaynak taramasına başlama. Sıradaki işler bölümleri yalnız kayıttır. Patronun yeni talimatını bekle.
+
 Bu dosyayı yalnız Atlas değiştirir. Son güncelleme: 28 Aralık 2026.
 Kaynak: `depo-okuma/` (GitHub `dcf961a` sürümünün salt okunur kopyası). Çıktı: `olaylar/<no>-<ad>/`.
 

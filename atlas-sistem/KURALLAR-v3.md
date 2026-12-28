@@ -1,5 +1,7 @@
 # Peygamber Atlası: Birleşik Kurallar (v3)
 
+> **DURDURULDU (28 Aralık 2026, 21:54).** Patron bu düzendeki bütün işleri durdurdu, yeni düzene geçilecek. Yazım, denetim, düzeltme ve kaynak taramasına başlama. Sıradaki işler bölümleri yalnız kayıttır. Patronun yeni talimatını bekle.
+
 **Durum:** Yerel çalışmada geçerli (27 Aralık 2026). `KURALLAR.md` ile çelişirse bu dosya önce gelir. Depoya konmadı, depodaki `SABLON.md` v2.1 silinmedi.
 **Tasarım:** [TASARIM.md](TASARIM.md). **Kim ne yapıyor:** [DEFTER.md](DEFTER.md).
 **Kaynağı:** v2.1 şablonu, çalışma düzeni ve Necran'ın iki metninde görülen gerçek hatalar.

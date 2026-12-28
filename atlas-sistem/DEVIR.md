@@ -1,5 +1,7 @@
 # Devir notu (Atlas, yeni sohbet buradan başlar)
 
+> **DURDURULDU (28 Aralık 2026, 21:54).** Patron bu düzendeki bütün işleri durdurdu, yeni düzene geçilecek. Yazım, denetim, düzeltme ve kaynak taramasına başlama. Sıradaki işler bölümleri yalnız kayıttır. Patronun yeni talimatını bekle.
+
 Yazıldığı an: 27 Aralık 2026, 22:15 civarı. Güncel durum her zaman DEFTER.md ve kuyruk `durum` çıktısıdır.
 
 ## Düzen
