@@ -1,0 +1,3 @@
+ELLE	satır 1	sayfada okunur metin az
+ELLE	satır 2	sayfa açılamadı
+GECTI=0 KALDI=0 ELLE=2

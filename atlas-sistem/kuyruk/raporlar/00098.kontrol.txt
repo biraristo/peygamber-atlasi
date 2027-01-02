@@ -1,0 +1,4 @@
+ELLE	satır 1	işçi: bulunamadi
+ELLE	satır 2	sayfa açılamadı
+ELLE	satır 3	sayfa açılamadı
+GECTI=0 KALDI=0 ELLE=3

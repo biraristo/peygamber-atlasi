@@ -1,0 +1,6 @@
+ELLE	satır 1	işçi: bulunamadi
+ELLE	satır 2	işçi: bulunamadi
+ELLE	satır 3	işçi: bulunamadi
+ELLE	satır 4	işçi: bulunamadi
+GECTI	satır 5	alıntı sayfada var, anlamını kalfa okur
+GECTI=1 KALDI=0 ELLE=4

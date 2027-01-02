@@ -1,0 +1,244 @@
+{
+ "sekme": "Abdullah’ın kurban edilmekten kurtulması",
+ "cikti": "adak-yolculuk.html",
+ "sema_al": 2,
+ "devam": "Yol buradan Abdullah ile Âmine’nin evliliğine uzanır.",
+ "once": [
+  {
+   "yil": "Zemzem kazılırken",
+   "baslik": "Tek oğulla kazılan kuyu",
+   "adet": 2
+  },
+  {
+   "yil": "Aynı söz, farklı anlar",
+   "baslik": "Sözün neden verildiği",
+   "adet": 6
+  }
+ ],
+ "sahneler": [
+  {
+   "yil": "Yaklaşık 565–570",
+   "baslik": "On ok, on ad",
+   "kisa": "Kura",
+   "adet": 5,
+   "bak": [
+    39.8262,
+    21.4225,
+    0.012
+   ],
+   "vurgu": [
+    "Kâbe"
+   ],
+   "kenar": [
+    "Okların sayısı aynı, yazıları farklı",
+    "Oku kurmak"
+   ]
+  },
+  {
+   "yil": "Kuradan sonra",
+   "baslik": "“İnsanlar buna nasıl dayanır?”",
+   "kisa": "İtiraz",
+   "adet": 4,
+   "bak": [
+    39.8262,
+    21.4225,
+    0.007
+   ],
+   "vurgu": [
+    "Kâbe"
+   ],
+   "kenar": [
+    "Yüzdeki iz"
+   ]
+  },
+  {
+   "yil": "Yalnız İbn İshak hattında",
+   "baslik": "Kâhin kadının cevabı",
+   "kisa": "Kâhin",
+   "adet": 4,
+   "bak": [
+    39.6,
+    23.2,
+    7.4
+   ],
+   "vurgu": [
+    "Mekke",
+    "Medine (Yesrib)",
+    "Hayber"
+   ],
+   "yalniz": true,
+   "kenar": [
+    "İbn İshak'ın kuşkusu",
+    "Kadının adı"
+   ],
+   "ek": "Kesik çizgi, yolculuğu yalnız İbn İshak hattının anlattığını gösterir. Kadının Hayber’de bulunduğu bilgisi “iddialarına göre” kaydıyla gelir."
+  },
+  {
+   "yil": "Yıllar sonra, Medine",
+   "baslik": "Bir fetvanın içindeki kısa hikâye",
+   "kisa": "Fetva",
+   "adet": 4,
+   "bak": [
+    39.61,
+    24.47,
+    0.09
+   ],
+   "vurgu": [
+    "Medine"
+   ],
+   "yalniz": true
+  },
+  {
+   "yil": "Kurtuluştan sonra",
+   "baslik": "Kimsenin kovulmadığı sofra",
+   "kisa": "Develer",
+   "adet": 3,
+   "bak": [
+    39.8283,
+    21.4226,
+    0.009
+   ],
+   "vurgu": [
+    "Kâbe",
+    "Safâ ile Merve arası"
+   ],
+   "kenar": [
+    "Aynı motif başka bir davada"
+   ],
+   "ek": "İşaret Vâkıdî’nin verdiği yerdir. Ezrakī vadileri ve dağ başlarını söyler, onlara nokta konamaz."
+  }
+ ],
+ "sonra": [
+  {
+   "baslik": "Ertesi adım: evlilik",
+   "adet": 3
+  }
+ ],
+ "harita": {
+  "tarif": "Mekke, Medine ve Hayber haritası",
+  "katman": [
+   "bolge",
+   "mekke-bolge",
+   "mekke-sehir",
+   "medine-bolge",
+   "medine-sehir"
+  ],
+  "yerler": {
+   "Mekke": {
+    "b": 39.8262,
+    "e": 21.4225,
+    "sessiz": true
+   },
+   "Kâbe": {
+    "b": 39.8262,
+    "e": 21.4225,
+    "sol": true,
+    "sessiz": true
+   },
+   "Safâ ile Merve arası": {
+    "b": 39.8272,
+    "e": 21.4236,
+    "sessiz": true
+   },
+   "Medine (Yesrib)": {
+    "b": 39.61,
+    "e": 24.47,
+    "sessiz": true
+   },
+   "Medine": {
+    "b": 39.61,
+    "e": 24.47,
+    "sessiz": true
+   },
+   "Hayber": {
+    "b": 39.293,
+    "e": 25.699,
+    "sessiz": true
+   }
+  },
+  "yollar": [
+   {
+    "sahne": [
+     2
+    ],
+    "kesik": true,
+    "yol": [
+     "Mekke",
+     "Medine (Yesrib)",
+     "Hayber"
+    ]
+   }
+  ]
+ },
+ "orta": {
+  "ad": "Rivayet",
+  "baslik": "Rivayetler ne söylüyor?",
+  "alt": "Bu olayı anlatan ayet yoktur. Ortada eski kitaplardaki sözler, çevresinde notlar var.",
+  "ipucu": "Bir söze dokunun, onunla ilgili notlar işaretlensin.",
+  "satirlar": [
+   {
+    "kim": "Kuradan önceki dua · Zührî",
+    "ar": "اللهم إني كنت نذرت لك نحر أحدهم، وإني أقرع بينهم، فأصب بذلك من شئت",
+    "tr": "\"Allah'ım, sana birini kesmeyi adamıştım. Aralarında kura çekiyorum, dilediğine isabet ettir.\""
+   },
+   {
+    "kim": "Kureyş’in itirazı · İbn İshak",
+    "ar": "والله لا تذبحه أبدا حتى تعذر فيه. لئن فعلت هذا لا يزال الرجل يأتي بابنه حتى يذبحه، فما بقاء الناس على هذا",
+    "tr": "\"Vallahi, bir özür yolu bulmadan onu asla kesemezsin. Bunu yaparsan adamlar oğullarını getirip kesmeyi sürdürür. İnsanlar buna nasıl dayanır?\""
+   },
+   {
+    "kim": "Kızlarının sözü · Vâkıdî",
+    "ar": "فبكى بنات عبد المطلب. وكن قياما. وقالت إحداهن لأبيها: أعذر فيه بأن تضرب في إبلك السوائم التي في الحرم",
+    "tr": "\"Abdülmuttalib'in kızları ayakta ağlaştı. Biri babasına, 'Harem'de otlayan develerin üzerine ok çektirerek ona bir özür yolu bul' dedi.\""
+   },
+   {
+    "kim": "Kâhinin sorusu · İbn İshak",
+    "ar": "كم الدية فيكم؟ قالوا: عشر من الإبل، وكانت كذلك",
+    "tr": "\"'Sizde diyet ne kadar?' 'On deve' dediler. O gün öyleydi.\""
+   },
+   {
+    "kim": "Tek kura · İbn Abbas’ın fetvası",
+    "ar": "فقال عبد المطلب: اللهم هو أو مائة من الإبل، ثم أقرع بينه وبين الإبل، فطارت القرعة على المائة من الإبل",
+    "tr": "\"Abdülmuttalib, 'Allah'ım, o ya da yüz deve' dedi. Sonra onunla develer arasında kura çekti, kura yüz deveye çıktı.\""
+   },
+   {
+    "kim": "Etin dağıtılması · Belâzürî",
+    "ar": "اللهم، أهو أم مائة من تلاد إبلي؟ فأقرع بينه وبين مائة من إبله، فوقعت القرعة على المائة. فنحرها، فاقتسمها في فقراء مكة ومن ورد من الأعراب",
+    "tr": "\"'Allah'ım, o mu, yoksa atadan kalma yüz devem mi?' Onunla yüz devesi arasında kura çekti, kura yüze çıktı. Kesti, Mekke yoksullarına ve gelen bedevîlere paylaştırdı.\""
+   }
+  ],
+  "sol": {
+   "baslik": "Anlatılar nerede ayrılıyor?",
+   "notlar": [
+    {
+     "bolum": "6.15",
+     "tur": "tablo",
+     "a": [
+      "1",
+      "4,5,6",
+      "3,4",
+      "2,3",
+      "1",
+      "5,6",
+      "6"
+     ]
+    }
+   ]
+  },
+  "sag": {
+   "baslik": "Açık kalan sorular",
+   "notlar": [
+    {
+     "bolum": "Açık sorular",
+     "a": [
+      "4",
+      "4,5",
+      "5",
+      "1",
+      "1"
+     ]
+    }
+   ]
+  }
+ }
+}

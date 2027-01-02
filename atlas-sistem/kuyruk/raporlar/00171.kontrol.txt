@@ -1,0 +1,3 @@
+ELLE	satır 1	site robotları engelliyor, sayfayı kalfa açıp okur
+ELLE	satır 2	işçi: bulunamadi
+GECTI=0 KALDI=0 ELLE=2

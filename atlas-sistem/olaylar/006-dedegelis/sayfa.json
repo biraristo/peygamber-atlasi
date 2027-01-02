@@ -1,0 +1,268 @@
+{
+ "sekme": "Dedesinin Mekke’ye getirilmesi",
+ "cikti": "dedegelis-yolculuk.html",
+ "devam": "Yol buradan Abdülmuttalib’in Zemzem’i yeniden bulmasına uzanır.",
+ "once": [
+  {
+   "yil": "Çocuk doğmadan önce",
+   "baslik": "Bir kervan, bir evlilik",
+   "adet": 4
+  }
+ ],
+ "sahneler": [
+  {
+   "yil": "Evlilikten sonra",
+   "baslik": "Hâşim Gazze’de ölür",
+   "kisa": "Gazze",
+   "bak": [
+    37.8,
+    25.2,
+    17
+   ],
+   "vurgu": [
+    "Mekke",
+    "Yesrib (Medine)",
+    "Gazze"
+   ],
+   "yalniz": true,
+   "ek": "Çizgi şematiktir. Kaynaklar yolun duraklarını vermez.",
+   "adet": 3
+  },
+  {
+   "yil": "Şeybe yedi sekiz yaşında",
+   "baslik": "Haber Mekke’ye ulaşır",
+   "kisa": "Haber",
+   "bak": [
+    39.7,
+    22.2,
+    5.8
+   ],
+   "vurgu": [
+    "Mekke",
+    "Yesrib (Medine)"
+   ],
+   "yalniz": true
+  },
+  {
+   "yil": "Yaklaşık 497–506",
+   "baslik": "Anne izin verdi mi?",
+   "kisa": "Anne",
+   "bak": [
+    39.61,
+    24.47,
+    0.09
+   ],
+   "vurgu": [
+    "Yesrib"
+   ],
+   "yalniz": true,
+   "ek": "İşaret kent noktasıdır. Selmâ’nın evinin yeri bilinmiyor.",
+   "adet": 10
+  },
+  {
+   "yil": "Mekke’ye giriş",
+   "baslik": "“Abdülmuttalib” adı",
+   "kisa": "Yeni ad",
+   "bak": [
+    39.7,
+    22.2,
+    5.8
+   ],
+   "vurgu": [
+    "Mekke",
+    "Yesrib (Medine)"
+   ],
+   "yalniz": true,
+   "ek": "Çizgi şematiktir. Yalnız Yesrib’den Mekke’ye gidişi gösterir.",
+   "adet": 9
+  },
+  {
+   "yil": "Yıllar sonra",
+   "baslik": "Avlular ve dayılar",
+   "kisa": "Avlular",
+   "bak": [
+    39.8262,
+    21.4225,
+    0.012
+   ],
+   "vurgu": [
+    "Kâbe"
+   ],
+   "ek": "Avluların yeri bilinmiyor. İşaret, Ziyâd yolunda görüşmenin yapıldığı Kâbe’dir.",
+   "adet": 11
+  },
+  {
+   "yil": "Dayıların gelişinden sonra",
+   "baslik": "Huzâa ile sözleşme",
+   "kisa": "Sözleşme",
+   "bak": [
+    39.8262,
+    21.4225,
+    0.007
+   ],
+   "vurgu": [
+    "Kâbe"
+   ],
+   "adet": 11
+  }
+ ],
+ "sonra": [
+  {
+   "baslik": "Redmân ve sonrası",
+   "adet": 2
+  },
+  {
+   "baslik": "Uzun gölge",
+   "adet": 2
+  }
+ ],
+ "harita": {
+  "tarif": "Mekke, Medine ve Gazze haritası",
+  "katman": [
+   "bolge",
+   "mekke-bolge",
+   "mekke-sehir",
+   "medine-bolge",
+   "medine-sehir"
+  ],
+  "yerler": {
+   "Mekke": {
+    "b": 39.826167,
+    "e": 21.4225,
+    "sessiz": true
+   },
+   "Kâbe": {
+    "b": 39.826167,
+    "e": 21.4225,
+    "sol": true,
+    "sessiz": true
+   },
+   "Yesrib (Medine)": {
+    "b": 39.61,
+    "e": 24.47,
+    "sessiz": true
+   },
+   "Yesrib": {
+    "b": 39.61,
+    "e": 24.47,
+    "sessiz": true
+   },
+   "Gazze": {
+    "b": 34.459722,
+    "e": 31.5075,
+    "sessiz": true
+   }
+  },
+  "yollar": [
+   {
+    "sahne": [
+     0
+    ],
+    "kesik": true,
+    "yol": [
+     "Mekke",
+     "Yesrib (Medine)",
+     "Gazze"
+    ]
+   },
+   {
+    "sahne": [
+     3
+    ],
+    "kesik": true,
+    "yol": [
+     "Yesrib (Medine)",
+     "Mekke"
+    ]
+   }
+  ]
+ },
+ "orta": {
+  "ad": "Rivayet",
+  "baslik": "Rivayetler ne söylüyor?",
+  "alt": "Bu olayı anlatan ayet bilinmiyor. Ortada eski kitaplardaki sözler, çevresinde notlar var.",
+  "ipucu": "Bir söze dokunun, onunla ilgili notlar işaretlensin.",
+  "satirlar": [
+   {
+    "kim": "Selmâ’nın şartı · İbn İshâk",
+    "ar": "حتى يشترطوا لها أن أمرها بيدها",
+    "tr": "ayrılma hakkı kendisinde olmadan evlenmeyen bir kadındır"
+   },
+   {
+    "kim": "Gazze ağıtı · Matrûd’a atfedilir",
+    "ar": "اودى بغزة هاشم لا يبعد",
+    "tr": "\"Hâşim Gazze'de göçüp gitti, adı uzak düşmesin\""
+   },
+   {
+    "kim": "Ölüm döşeği sözü · Halebî’de geç aktarım",
+    "ar": "أدرك عبدك",
+    "tr": "\"kuluna yetiş\""
+   },
+   {
+    "kim": "Annenin izni · İbn İshâk",
+    "ar": "لست بمفارقها إلا أن تأذن لي",
+    "tr": "Şeybe, annesi izin vermedikçe ayrılmayacağını söyler"
+   },
+   {
+    "kim": "Selmâ’nın sitemi · Belâzürî",
+    "ar": "كنا ولاة حمه ورمه * حتى إذا قام على أتمه \nانتزعوه غيلة من أمه * وغلب الأخوال حق عمه",
+    "tr": "\"Onun her işine biz bakardık. Tam boy atınca annesinden gizlice kopardılar; dayıların hakkını amcanınki bastırdı.\""
+   },
+   {
+    "kim": "Yardım şiiri · Belâzürî",
+    "ar": "يا طول ليلي لأحزاني وأشغالي * هل من رسول إلى النجار أخوالي",
+    "tr": "\"Kederden ve dertten gecem ne uzun! Dayılarım Neccâr'a haber götürecek kimse yok mu?\""
+   },
+   {
+    "kim": "Görevin devri · Fâkihî, ek bölüm",
+    "ar": "ولي السقاية والرفادة بعد المطلب بن عبد مناف عبد المطلب بن هاشم",
+    "tr": "sikâye ve rifâde Muttalib'den sonra Abdülmuttalib'e geçer"
+   },
+   {
+    "kim": "Hâcir’in rüyası · Münammak",
+    "ar": "رأيت كأن بني عبد المطلب يمشون فوق رؤس نخل يثرب ويطرحون التمر إلى الناس",
+    "tr": "\"Abdülmuttalib'in oğullarını Yesrib'in hurma ağaçlarının tepesinde yürür ve insanlara hurma atar gördüm.\""
+   },
+   {
+    "kim": "Hicrette dayılar · Müslim",
+    "ar": "أنزل على بني النجار، أخوال عبد المطلب، أكرمهم بذلك",
+    "tr": "Abdülmuttalib'in dayıları Benî Neccâr'a ineceğim, onları bununla onurlandırayım"
+   }
+  ],
+  "sol": {
+   "baslik": "Anlatılar nerede ayrılıyor?",
+   "notlar": [
+    {
+     "bolum": "IX#1",
+     "tur": "baslikli",
+     "a": [
+      "1",
+      "1",
+      "2",
+      "4",
+      "4,5",
+      "3",
+      "6"
+     ]
+    }
+   ]
+  },
+  "sag": {
+   "baslik": "Açık kalan sorular",
+   "notlar": [
+    {
+     "bolum": "Açık Sorular",
+     "a": [
+      "2",
+      "6",
+      "6,9",
+      "3",
+      "7",
+      "1",
+      "8"
+     ]
+    }
+   ]
+  }
+ }
+}

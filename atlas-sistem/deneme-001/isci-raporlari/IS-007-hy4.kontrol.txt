@@ -1,0 +1,4 @@
+ELLE	satır 1	site robotları engelliyor, sayfayı kalfa açıp okur
+GECTI	satır 2	alıntı sayfada var, anlamını kalfa okur
+ELLE	satır 3	site robotları engelliyor, sayfayı kalfa açıp okur
+GECTI=1 KALDI=0 ELLE=2

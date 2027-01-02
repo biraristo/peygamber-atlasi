@@ -1,0 +1,7 @@
+ELLE	satır 1	işçi: bulunamadi
+ELLE	satır 2	işçi: bulunamadi
+ELLE	satır 3	işçi: bulunamadi
+ELLE	satır 4	işçi: bulunamadi
+ELLE	satır 5	PDF, elle bak
+ELLE	satır 6	PDF, elle bak
+GECTI=0 KALDI=0 ELLE=6

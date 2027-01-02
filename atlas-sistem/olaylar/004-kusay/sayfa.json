@@ -1,0 +1,216 @@
+{
+ "sekme": "Kusay ve Dârünnedve",
+ "cikti": "kusay-yolculuk.html",
+ "devam": "Yol buradan Kusay’ın torunu Hâşim’e ve Kureyş’in ticaret yollarına uzanır.",
+ "once": [
+  {
+   "yil": "Kusay’dan önce",
+   "baslik": "Kâbe Huzâa’nın yönetimindeydi"
+  }
+ ],
+ "sahneler": [
+  {
+   "yil": "Çocukluk",
+   "baslik": "Kuzeye giden küçük Zeyd",
+   "kisa": "Çocukluk",
+   "bak": [
+    38.6,
+    24.6,
+    14
+   ],
+   "vurgu": [
+    "Mekke"
+   ],
+   "yalniz": true,
+   "ek": "Kaynaklar gidilen yer için Serğ, Tebük veya Yermük çevresi der. Tam yer bilinmediği için çizgi yarım kalır."
+  },
+  {
+   "yil": "Gençlik",
+   "baslik": "Gerçek soyunu öğrenip Mekke’ye dönüyor",
+   "kisa": "Dönüş",
+   "bak": [
+    39.2,
+    23,
+    8
+   ],
+   "vurgu": [
+    "Mekke"
+   ],
+   "yalniz": true
+  },
+  {
+   "yil": "Yönetimin el değiştirmesi",
+   "baslik": "Dört ayrı rivayet",
+   "kisa": "Dört rivayet",
+   "bak": [
+    39.8262,
+    21.4225,
+    0.09
+   ],
+   "vurgu": [
+    "Mekke"
+   ],
+   "yalniz": true,
+   "adet": 2
+  },
+  {
+   "yil": "5. yüzyıl, kesin yılı yok",
+   "baslik": "Şehir kuruluyor, meclis açılıyor",
+   "kisa": "Meclis",
+   "bak": [
+    39.8262,
+    21.4225,
+    0.012
+   ],
+   "vurgu": [
+    "Kâbe"
+   ],
+   "yalniz": true,
+   "adet": 4,
+   "ek": "Dârünnedve Kâbe’nin kuzey cephesindeydi. Tam yeri işaretlenmedi."
+  },
+  {
+   "yil": "Kusay’ın vefatından sonra",
+   "baslik": "Görevler kime kaldı?",
+   "kisa": "Bölüşüm",
+   "bak": [
+    39.8262,
+    21.4225,
+    0.007
+   ],
+   "vurgu": [
+    "Kâbe"
+   ],
+   "yalniz": true,
+   "adet": 2
+  }
+ ],
+ "sonra": [
+  {
+   "yil": "630’a ve sonrasına",
+   "baslik": "Görevlerin kuşak kuşak devri",
+   "adet": 2
+  },
+  {
+   "baslik": "Peygamber’in hayatındaki yeri"
+  }
+ ],
+ "harita": {
+  "tarif": "Hicaz ve Mekke haritası",
+  "katman": [
+   "bolge",
+   "mekke-bolge",
+   "mekke-sehir"
+  ],
+  "yerler": {
+   "Mekke": {
+    "b": 39.8262,
+    "e": 21.4225,
+    "sessiz": true
+   },
+   "Kâbe": {
+    "b": 39.8262,
+    "e": 21.4225,
+    "sessiz": true,
+    "sol": true
+   }
+  },
+  "yollar": [
+   {
+    "sahne": [
+     0
+    ],
+    "kesik": true,
+    "yol": [
+     "Mekke",
+     [
+      37.9,
+      26.2
+     ]
+    ]
+   },
+   {
+    "sahne": [
+     1
+    ],
+    "kesik": true,
+    "yol": [
+     "Mekke",
+     [
+      38.6,
+      25.2
+     ]
+    ]
+   }
+  ]
+ },
+ "orta": {
+  "ad": "Rivayet",
+  "baslik": "Rivayetler ne söylüyor?",
+  "alt": "Kur’an’da Kusay’ın ve Dârünnedve’nin adı geçmez. Ortada eski kitaplardaki sözler, çevresinde notlar var.",
+  "ipucu": "Bir söze dokunun, onunla ilgili notlar işaretlensin.",
+  "satirlar": [
+   {
+    "kim": "Kusay’ın yönetimi · İbn Hişâm",
+    "ar": "فَكَانَ قُصَيٌّ أَوَّلَ بَنِي كَعْبِ بْنِ لُؤَيٍّ أَصَابَ مُلْكًا أَطَاعَ لَهُ بِهِ قَوْمُهُ",
+    "tr": "kavminin kendisine itaat edip lider (*melik*) tanıdığı ilk kişi olarak anılır"
+   },
+   {
+    "kim": "Kırk yaş kuralı · Ezrakî",
+    "ar": "ولَمْ يَكُنْ يَدْخُلُهَا مِنْ قُرَيْشٍ مِنْ غَيْرِ وَلَدِ قُصَيٍّ إِلَّا ابْنُ أَرْبَعِينَ سَنَةً لِلْمَشُورَةِ",
+    "tr": "Kusay'ın kendi soyu ve müttefikleri dışındaki Kureyşlilerden yalnızca **kırk yaşını doldurmuş** olanlar danışma için girebilirdi"
+   },
+   {
+    "kim": "Görevlerin bölüşümü · Ezrakî",
+    "ar": "فَأَعْطَى عَبْدَ الدَّارِ السِّدَانَةَ وهِيَ الْحِجَابَةُ ودَارَ النَّدْوَةِ، واللواء، وأَعْطَى عَبْدَ مَنَافٍ السِّقَايَةَ، والرِّفَادَةَ، والْقِيَادَةَ",
+    "tr": "**Abdüddâr**'a *Sidâne/Hicâbe, Dârünnedve ve Livâ*'yı; **Abdümenâf**'a ise *Sikâye, Rifâde ve Kıyâde*'yi verdi"
+   },
+   {
+    "kim": "Hâşim’e çıkan kura · Belâzürî",
+    "ar": "واقترع بنو عبد مناف على الرفادة والسقاية، فصارتا لهاشم بن عبد مناف",
+    "tr": "aralarında çekilen **kura** sonucunda **Hâşim** üstlendi"
+   },
+   {
+    "kim": "Fetih hutbesi · Ebû Dâvûd",
+    "ar": "أَلاَ إِنَّ كُلَّ مَأْثُرَةٍ كَانَتْ فِي الْجَاهِلِيَّةِ تُذْكَرُ وَتُدْعَى مِنْ دَمٍ أَوْ مَالٍ تَحْتَ قَدَمَىَّ إِلاَّ مَا كَانَ مِنْ سِقَايَةِ الْحَاجِّ وَسِدَانَةِ الْبَيْتِ",
+    "tr": "Cahiliye övünçlerini kaldırırken **yalnız Sikâye ve Sidâne**'yi istisna etti"
+   },
+   {
+    "kim": "Zemzem başında · Buhârî",
+    "ar": "اعْمَلُوا، فَإِنَّكُمْ عَلَى عَمَلٍ صَالِحٍ",
+    "tr": "Çalışın, siz salih bir iş üzeresiniz"
+   }
+  ],
+  "sol": {
+   "baslik": "Anlatılar nerede ayrılıyor?",
+   "notlar": [
+    {
+     "bolum": "9.1",
+     "tur": "baslikli",
+     "a": [
+      "1",
+      "1,2",
+      "3",
+      "3",
+      "4,5,6",
+      "2"
+     ]
+    }
+   ]
+  },
+  "sag": {
+   "baslik": "Açık kalan sorular",
+   "notlar": [
+    {
+     "bolum": "11.3",
+     "a": [
+      "1",
+      "1",
+      "3",
+      "4,5"
+     ]
+    }
+   ]
+  }
+ }
+}

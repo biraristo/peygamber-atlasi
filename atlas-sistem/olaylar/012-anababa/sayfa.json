@@ -1,0 +1,230 @@
+{
+ "sekme": "Abdullah ile Âmine’nin evliliği",
+ "cikti": "anababa-yolculuk.html",
+ "devam": "Yol buradan Abdullah’ın Yesrib’de vefatına uzanır.",
+ "once": [],
+ "sahneler": [
+  {
+   "yil": "VI. yüzyılın ikinci yarısı",
+   "baslik": "Babasıyla yola çıkan genç",
+   "kisa": "Yol",
+   "adet": 3,
+   "bak": [
+    39.8262,
+    21.4225,
+    0.012
+   ],
+   "vurgu": [
+    "Kâbe"
+   ],
+   "kenar": [
+    "Kenar notu · İsimleri ayırmak"
+   ],
+   "ek": "Kâbe, yoldaki karşılaşmanın yeridir. Nikâhın kıyıldığı ev bilinmiyor."
+  },
+  {
+   "yil": "Vâkıdî’nin anlatısı",
+   "baslik": "İkinci anlatıda aynı meclise iki evlilik sığıyor",
+   "kisa": "Tek meclis",
+   "adet": 3,
+   "bak": [
+    39.8262,
+    21.4225,
+    0.05
+   ],
+   "vurgu": [
+    "Mekke"
+   ],
+   "kenar": [
+    "Kenar notu · Kaynağı bölmek"
+   ],
+   "ek": "Evin yeri bilinmiyor, bu yüzden haritada yalnız Mekke işaretli."
+  },
+  {
+   "yil": "Belâzürî’nin anlatısı",
+   "baslik": "Önce Hâle mi evlendi?",
+   "kisa": "Hâle",
+   "adet": 2,
+   "bak": [
+    39.8262,
+    21.4225,
+    0.05
+   ],
+   "vurgu": [
+    "Mekke"
+   ],
+   "kenar": [
+    "Vâkıdî neye itiraz ediyor?"
+   ]
+  },
+  {
+   "yil": "Zincirsiz bir av hikâyesi",
+   "baslik": "Teklifin yönü değişince",
+   "kisa": "Teklif",
+   "adet": 2,
+   "bak": [
+    39.8262,
+    21.4225,
+    0.05
+   ],
+   "vurgu": [
+    "Mekke"
+   ]
+  },
+  {
+   "yil": "Kura ile nikâh arasında",
+   "baslik": "Kurada hangi kardeşler vardı?",
+   "kisa": "Kura",
+   "adet": 3,
+   "bak": [
+    39.8262,
+    21.4225,
+    0.012
+   ],
+   "vurgu": [
+    "Kâbe"
+   ]
+  },
+  {
+   "yil": "Nikâhtan sonra",
+   "baslik": "Üç günün anlattığı",
+   "kisa": "Üç gün",
+   "adet": 2,
+   "bak": [
+    39.8262,
+    21.4225,
+    0.05
+   ],
+   "vurgu": [
+    "Mekke"
+   ],
+   "ek": "Evin yeri bilinmiyor, bu yüzden haritada yalnız Mekke işaretli."
+  },
+  {
+   "yil": "Kâbe’nin yanındaki karşılaşma",
+   "baslik": "Işığı gören kadın kimdi?",
+   "kisa": "Işık",
+   "adet": 4,
+   "bak": [
+    39.8262,
+    21.4225,
+    0.012
+   ],
+   "vurgu": [
+    "Kâbe"
+   ],
+   "kenar": [
+    "Bir yorumun sınırı"
+   ]
+  }
+ ],
+ "sonra": [
+  {
+   "baslik": "Zühreoğullarının hatırlanan yakınlığı",
+   "adet": 2
+  }
+ ],
+ "harita": {
+  "tarif": "Mekke haritası",
+  "katman": [
+   "bolge",
+   "mekke-bolge",
+   "mekke-sehir"
+  ],
+  "yerler": {
+   "Mekke": {
+    "b": 39.8262,
+    "e": 21.4225,
+    "sessiz": true
+   },
+   "Kâbe": {
+    "b": 39.8262,
+    "e": 21.4225,
+    "sol": true,
+    "sessiz": true
+   }
+  },
+  "yollar": []
+ },
+ "orta": {
+  "ad": "Rivayet",
+  "baslik": "Rivayetler ne söylüyor?",
+  "alt": "Bu evliliği anlatan âyet yoktur. Ortada eski kitaplardaki sözler, çevresinde notlar var.",
+  "ipucu": "Bir söze dokunun, onunla ilgili notlar işaretlensin.",
+  "satirlar": [
+   {
+    "kim": "Vehb’in kızı · İbn Hişâm",
+    "ar": "فزوجه ابنته آمنة بنت وهب",
+    "tr": "“Kızı Âmine bint Vehb’i onunla evlendirdi.”"
+   },
+   {
+    "kim": "Amcanın himayesi · İbn Sa‘d",
+    "ar": "في حجر عمها وهيب بن عبد مناف",
+    "tr": "“Amcası Vüheyb b. Abdümenâf’ın himayesinde.”"
+   },
+   {
+    "kim": "Amcanın adı Üheyb · Belâzürî",
+    "ar": "وكانت في حجر عمها أهيب بن عبد مناف",
+    "tr": "“Amcası Üheyb b. Abdümenâf’ın himayesindeydi.”"
+   },
+   {
+    "kim": "Önce Hamza’nın doğumu · Belâzürî",
+    "ar": "بأربع سنين أو نحوها. ثم زوج عبد المطلب ابنه عبد الله",
+    "tr": "“Dört yıl kadar önce. Sonra Abdülmuttalib oğlu Abdullah’ı evlendirdi.”"
+   },
+   {
+    "kim": "Tek meclis · Taberî’de Vâkıdî",
+    "ar": "فتزوجا في مجلس واحد",
+    "tr": "“İkisi tek mecliste evlendi.”"
+   },
+   {
+    "kim": "İlk kalış · İbn Sa‘d",
+    "ar": "أقام عندها ثلاثا",
+    "tr": "“Onun yanında üç gün kaldı.”"
+   },
+   {
+    "kim": "Öteki eş · İshak b. Yesâr",
+    "ar": "امرأة كانت له مع آمنة بنت وهب",
+    "tr": "“Âmine bint Vehb ile birlikte nikâhında bulunan bir kadın.”"
+   },
+   {
+    "kim": "Nikâhtan doğuma · Ya‘kūbî",
+    "ar": "عشرة أشهر، وقال بعضهم سنة وثمانية أشهر",
+    "tr": "“On ay. Bazıları ise bir yıl sekiz ay dedi.”"
+   }
+  ],
+  "sol": {
+   "baslik": "Kaynaklar nerede ayrılıyor?",
+   "notlar": [
+    {
+     "bolum": "IX#1",
+     "tur": "baslikli",
+     "a": [
+      "1",
+      "1,2,3",
+      "4,5",
+      "6",
+      "6",
+      "6",
+      "4",
+      "8"
+     ]
+    }
+   ]
+  },
+  "sag": {
+   "baslik": "Açık kalan sorular",
+   "notlar": [
+    {
+     "bolum": "Açık sorular",
+     "a": [
+      "1,2,3",
+      "4,5",
+      "6",
+      "7"
+     ]
+    }
+   ]
+  }
+ }
+}

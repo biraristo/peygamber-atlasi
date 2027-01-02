@@ -1,0 +1,10 @@
+- al | Bağımsız eski monografi yok. olaylar.md satır 15 ve atlas-yeni/veri/olaylar.jsonl içindeki O-570-dogum kaydından kimlik, dönem ve şehir merkezi.
+- düzelt | Paket 01 dogum ve veri özetinde Kâbe ziyaretiyle ad verme birleşmiş. Dua, anneye telkin ve ziyafeti ayır.
+- al | 012 evlilik, 013 ölümde hamilelik tercihi ve diğer yaşlar. 015 ve 018 için sadece geçiş.
+- düzelt | 003 ile ortak Fil yılı rivayetini yazıttaki seferden ayır. 569 ve 571 hesap, 570 kimlikteki yaklaşık yıl.
+- al | Paketin 2, 8, 10, 12 ve diğer günleri, Kays, pazartesi ve Fil aralıklarını okunan metinlerle sınayarak kullan.
+- at: Ya‘kūbî’nin salı ve Makrîzî’nin üç kaydı doğrudan doğrulanmadı. Astronomik üç ayrı tutuldu.
+- düzelt | Havuzdaki Şâmile bağlantılarında sayfa kayması var. İbn Sa‘d 80, İbn Hişâm 158 ve İbn Habîb 8 ile başlayan gerçek ekran numaralarını kullan.
+- at: Beyhakî 7478/217 ekranı 84. sayfa. Nur için bu bağlantı kullanılamaz. Müsned ve Tabakāt üzerinden oku.
+- at: Macoraba eşlemesi, tutulmanın kesin günü ve 558 üst sınırı burada ayrıca doğrulanmadı.
+- al | Arslan ve Purwanto–Mujab PDF metinleri. Iceman IS-014-K iki satır geçti, çevre metin okundu.

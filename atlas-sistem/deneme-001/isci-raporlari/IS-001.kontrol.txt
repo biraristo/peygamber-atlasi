@@ -1,0 +1,8 @@
+ELLE	satır 1	site robotları engelliyor, sayfayı kalfa açıp okur
+ELLE	satır 2	site robotları engelliyor, sayfayı kalfa açıp okur
+ELLE	satır 3	site robotları engelliyor, sayfayı kalfa açıp okur
+ELLE	satır 4	site robotları engelliyor, sayfayı kalfa açıp okur
+ELLE	satır 5	site robotları engelliyor, sayfayı kalfa açıp okur
+ELLE	satır 6	site robotları engelliyor, sayfayı kalfa açıp okur
+ELLE	satır 7	site robotları engelliyor, sayfayı kalfa açıp okur
+GECTI=0 KALDI=0 ELLE=7

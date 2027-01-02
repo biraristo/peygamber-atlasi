@@ -1,0 +1,2 @@
+GECTI	satır 1	alıntı sayfada var, anlamını kalfa okur
+GECTI=1 KALDI=0 ELLE=0

@@ -1,0 +1,2 @@
+ELLE	satır 1	sayfa açılamadı
+GECTI=0 KALDI=0 ELLE=1
