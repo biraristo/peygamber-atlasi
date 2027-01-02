@@ -1,5 +1,7 @@
 # Gemini için görev
 
+> **Durduruldu (2 Ocak 2027).** Bu iş bölümü artık geçerli değil; yeni olay alma. Geçerli düzen [KURALLAR.md](KURALLAR.md) içinde. Aşağısı eski düzenin kaydıdır.
+
 Hz. Muhammed'in hayatını anlatan atlasın olay dosyalarını yazıyorsun. Sen ve Claude araştırıp yazarsınız, ChatGPT denetler, Claude siteye koyar. Aynı olayı ikiniz almazsınız.
 
 ## Ana ilke

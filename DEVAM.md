@@ -1,5 +1,23 @@
 # Devam notu
 
+## Güncel durum · 2 Ocak 2027
+
+Şu an çalışan iş yok. Yeni iş proje sahibinin isteğiyle başlar. Kurallar: [KURALLAR.md](KURALLAR.md). Kararların nedeni: [karar geçmişi](devam/karar-gecmisi.md).
+
+| İş | Nerede kaldı? | Sıradaki adım |
+|---|---|---|
+| Mûsâ makalesi | Antik Mısır bölümü yazıldı ve denetlendi. Çevre halklar yazılıyor, denetlenmedi. 9 bölümün yalnız kısa ilk metni var, 12 bölüm yazılmadı | Mezopotamya kısmını bitir, bölümü denetle, sonra 1. bölüm |
+| Hızır makalesi | Yazıldı | 908 modern alıntının kontrolü, 97 eksik sayfa numarası |
+| Siyer makaleleri | 948 başlık yazıldı; 30 Aralık sayımında 696'sı ayrı gözle denetlenmişti | 252 denetim, 357 derinlik kontrolü |
+| Kıssa bağları (bu depo) | 439 bölüm değerlendirildi, 105'inde ikinci kontrol yapıldı | Uzman kontrolü |
+| Öteki peygamberler | 27 kişi için genel hasat hazır | Her biri için ayrıntılı hasat, sonra makale |
+
+Makaleler, eserler ve hasat veritabanları büyüklükleri, telif durumu ve yayımlanmamış olmaları nedeniyle bu depoda değil, proje sahibinin bilgisayarındadır.
+
+---
+
+Buradan sonrası 27 Aralık 2026'ya kadarki kayıttır.
+
 ## Claude ve ChatGPT için güncel devir
 
 <!-- atlas-devir -->

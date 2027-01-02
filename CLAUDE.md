@@ -1,19 +1,16 @@
 # Peygamber atlası: çalışma kuralları
+
+## Geçerli düzen (2 Ocak 2027)
+
+Önce [KURALLAR.md](KURALLAR.md) ve [DEVAM.md](DEVAM.md) okunur. Proje sahibi bütün eski iş bölümünü durdurdu: aynı anda yalnız bir ajan çalışır, yeni iş onun isteğiyle başlar. 27 Aralık 2026 tarihli "Gemini ve Claude yazar, ChatGPT denetler" bölüşümü ve "biten her adım hemen siteye çıkar" izni artık geçerli değildir. Siteye çıkacak değişiklik için onay alınır. Site: https://peygamber-atlasi.bunyaminatalay07.workers.dev
+
+Aşağıdaki kurallar KURALLAR.md ile çelişirse KURALLAR.md geçerlidir.
+
 ## Kesintiye karşı kayıt
 
-Her oturumun başında DEVAM.md ile güncel uzak dalı ve varsa daha yeni `ara/` dallarını karşılaştır. [Ara kayıt düzenini](devam/ortak-calisma.md#ara-kayit) uygula. İşi alır almaz düzenleyeceğin kaynaklarda yerel izlemeyi başlat. Her küçük adımı bitirince sonucu ve sıradaki adımı kaydet, doğrulayıp yetkili ortak GitHub dalına hemen gönder ve uzak kaydı doğrula. Oturum sonunu bekleme. Kota kesintisinde yalnızca karşı tarafa ulaşmış kayıtlar diğer asistan tarafından görülebilir.
+Her oturumun başında DEVAM.md ile güncel uzak dalı ve varsa daha yeni `ara/` dallarını karşılaştır. [Ara kayıt düzenini](devam/ortak-calisma.md#ara-kayit) uygula. İşi alır almaz düzenleyeceğin kaynaklarda yerel izlemeyi başlat. Her küçük adımı bitirince sonucu ve sıradaki adımı kaydet, doğrulayıp çalışma dalına gönder ve uzak kaydı doğrula. Oturum sonunu bekleme. Kota kesintisinde yalnızca karşı tarafa ulaşmış kayıtlar diğer asistan tarafından görülebilir.
 
 Önce `python3 devam/devir.py` çalıştır ve `devam/ortak-calisma.md` içindeki ortak devir düzenini uygula. `DEVAM.md` dosyasını oku: durum, kalan işler ve sıradaki adım orada. Sonra `vahiy-zaman-cizgisi-proje.md` ve `sistem/yontem/yontem.md`.
-
-## İş bölümü
-
-Proje sahibi 27 Aralık 2026'da işleri böldü: Gemini ve Claude araştırıp yazar, ChatGPT denetler, Claude arayüzü yapar. Yazan, olayı önce çizelgede üstlenir. Olaylar tek tek, [şablondaki](atlas-yeni/dosyalar/SABLON.md) ana ilke ve beş kuralla, en ayrıntılı biçimde yazılır. İş asla basite kaçırılmaz. Sıra [atlas-yeni/DURUM.md](atlas-yeni/DURUM.md) içinde. Kendi işini [iş listesinden](devam/isler/isler.csv) al, kuralları [devam/isler/README.md](devam/isler/README.md) içinde oku. Bu bölümdeki işler DEVAM.md başlığındaki tek yazıcı sırasını beklemez, çünkü dosyaları ayrıdır.
-
-## Her adım siteye çıkar
-
-Proje sahibinin kalıcı isteği (27 Aralık 2026): Claude ve ChatGPT bitirdiği her adımı hemen `main` dalına alır. Proje sahibi gelişmeyi canlı sitede görür: https://peygamber-atlasi.bunyaminatalay07.workers.dev
-
-Adımları [site yayını kuralında](devam/ortak-calisma.md#site-yayini) oku ve uygula.
 
 ## Proje
 
@@ -26,7 +23,7 @@ Bu projede Kur'an'daki peygamber kıssalarını iniş sırasına göre inceliyor
 - Makalelerin kullandığı kaynaklar da araştırma verisi sayılır, kaynakçaları incele.
 - Bütün içerik Türkçe olacak. Sade yaz. Olay dosyaları ayrıntılıdır, öteki notlar kısa kalır.
 - Konuyla ilgili kitapları okuyup yararlı olanı sisteme ekle. Eksik kitapları proje sahibinden isteme, onda yok ve satın alamıyor. Yasal açık kopyalarını sen ara. Sci-Hub gibi yasal olmayan yollar kullanılmaz.
-- Site onun isteğiyle yayında. Bitirilen her içerik adımı siteye çıkar. Görünümü o istemeden değiştirme.
+- Site onun isteğiyle yayında. İçerik ve görünüm değişikliği onun onayıyla çıkar.
 
 ## Araştırma kuralları
 

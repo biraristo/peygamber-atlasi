@@ -33,6 +33,8 @@ python3 devam/ara.py ChatGPT --izle harita/kasas.csv harita/birlikte.csv sistem/
 <a id="site-yayini"></a>
 ## Site yayını
 
+> **Değişti (2 Ocak 2027).** Aşağıdaki kalıcı yayın izni artık geçerli değil. Siteye çıkacak her değişiklik için proje sahibinin onayı alınır ([KURALLAR.md](../KURALLAR.md)). Kurma ve sınama adımları geçerlidir.
+
 Proje sahibi 27 Aralık 2026'da şunu istedi: iki asistan da bütün gelişmeleri anlık olarak siteye ekler, o da canlı görür. Bu istek, denetimi geçen her adımı `main` dalına almak için kalıcı izindir. Adım başına yeniden sorma.
 
 Bir adım, sonucu okunabilen en küçük iştir: bir ders sahnesi, bir grup ayet notu, bir kaynak taraması. Her adımda:

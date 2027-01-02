@@ -1,57 +1,62 @@
-# Peygamber atlası
+# Peygamber Atlası
 
-Kur'an'daki peygamber kıssalarını iniş sırasına göre inceleyen bir araştırma projesi. Her kıssa için şu soru sorulur: **Bu kıssa indiği gün kime ne söylüyordu, o sırada ne yaşanıyordu?**
+Hz. Muhammed'in hayatını olay olay ve Kur'an'daki peygamber kıssalarını iniş sırasına göre inceleyen bir araştırma projesi.
 
-Depo gizli tutulmalıdır, çünkü kayıtlarda telifli eserlerden alıntılar var.
+**Ana soru:** Bu kıssa indiği gün kime ne söylüyordu, o sırada ne yaşanıyordu?
 
-## 3.7 · Mûsâ ve Yûsuf dersleri
+**Site:** https://peygamber-atlasi.bunyaminatalay07.workers.dev
 
-`python3 harita/derle.py` ile üretilen `harita/index.html` dosyasını tarayıcıda açın. Kıssalar bölümünde Kasas 1–88 ile Yûsuf 1–111 yer alır. Ayetler bölümünde iniş rivayetlerini, Siyer bölümünde ek olayları ve kaynak karşılaştırmalarını arayabilirsiniz.
+## Durum (2 Ocak 2027)
 
-[Örnek ders, kapsam ve kaynak sınırları](devam/atlas-37.md) · [Güncel devir](DEVAM.md)
+Çalışma yeni bir düzene geçti, yeni iş proje sahibinin isteğiyle başlar. Ayrıntı: [DEVAM.md](DEVAM.md).
 
-## 3.6 · Yûsuf dersleri ve siyer haritası
+| İş | Durum |
+|---|---|
+| Mushaf ve iniş sıralamaları | 60 liste karşılaştırıldı |
+| Kıssa bölümleri | 439 bölüm, 1.226 bağ değerlendirmesi, 3.696 tanık. İkinci kontrol 105 bölümde tamam, uzman kontrolü yapılmadı |
+| Siyer olayları | 668 kayıt bu depoda. Genişletilmiş liste ve makaleler proje sahibinin bilgisayarında |
+| Olay dosyaları | 16 olay üzerinde çalışıldı, 9'u onaylı (biri sınırlı): [atlas-sistem](atlas-sistem/README.md) |
+| Peygamber makaleleri | Hızır yazıldı, Mûsâ sürüyor. Yayımlanmadığı için burada yok |
 
-Haritayı `python3 harita/derle.py` ile üretin. `harita/index.html` dosyasında Kıssalar sekmesinden Yûsuf dersini açın. 111 ayetin okuma notları 12 sahnede incelenebilir. [3.6 kullanım ve devir notu](devam/atlas-36.md) · [Kaynak denetimi](devam/kaynak-07.md)
+## Önce bunları oku
 
-[Siyer taraması](kaynak-taramasi/siyer/OKU.md), [256 yeni olay](kaynak-taramasi/siyer/yeni-olaylar/OKU.md), [iniş sebebi notları](kaynak-taramasi/ayet-inis/OKU.md) ve [olay kaynakları](kaynak-taramasi/olaylar/OKU.md) ayrı dizinlerdir. Haritadaki 56 çekirdek olayla aynı kapsamda sayılmazlar.
-
-## 3.5 kıssa ve siyer haritası
-
-`python3 harita/derle.py` ile tarayıcıda açılabilir harita/index.html üretilir. [Kullanım ve kaynaklar](devam/harita-35.md) · [Mekân ve ayet bağlantıları](harita/baglar.txt)
-
-## 3.4 araştırma baskısı
-
-[İçerik ve yeniden üretim](devam/atlas-34.md) · [Nûh ve yoksul inananlar](devam/nuh-06.md) · [Otuz atfın kontrolü](devam/nispet-34.md)
-
-## Claude ve ChatGPT ile sırayla çalışma
-
-Güncel kopyada `python3 devam/devir.py` çalıştır. [Tek devir kaydı](DEVAM.md) · [Kesinti ve bağlantısız aktarım](devam/ortak-calisma.md) · [Araştırma denetimi](devam/arastirma-denetimi.md) · [Ayet ve kaynak sorguları](sistem/yontem/inceleme.md)
-
-İlk mesaj olarak “Güncel devir kaydını oku, ortak çalışma düzenine göre sıradaki işi üstlen ve sürdür” yeterlidir. Bu yalnızca en güncel dosyaları gören oturumda geçerlidir.
+| Dosya | İçinde ne var? |
+|---|---|
+| [KURALLAR.md](KURALLAR.md) | Geçerli çalışma, araştırma, makale ve tasarım kuralları |
+| [DEVAM.md](DEVAM.md) | Durum, kalan işler, eski devir kayıtları |
+| [devam/karar-gecmisi.md](devam/karar-gecmisi.md) | Hangi karar ne zaman, neden alındı |
+| [devam/makale-yazim-kilavuzu.md](devam/makale-yazim-kilavuzu.md) | Makale nasıl yazılır |
+| [vahiy-zaman-cizgisi-proje.md](vahiy-zaman-cizgisi-proje.md) | Projenin fikri, yöntemi ve ilk sonuçları |
 
 ## Nerede ne var?
 
 | Yer | İçinde ne var? |
 |---|---|
-| `DEVAM.md` | Projenin şu anki durumu, kalan işler ve sıradaki adım |
-| `CLAUDE.md` | Claude'un uyacağı kurallar |
-| `vahiy-zaman-cizgisi-proje.md` | Projenin ana dosyası: fikir, yöntem, sonuçlar |
-| `sistem/veri/` | Bütün kayıtlar, birbirine bağlı CSV tabloları |
-| `sistem/yontem/yontem.md` | Bir bağın ne zaman kabul, ne zaman reddedileceği |
-| `sistem/sema/sema.md` | Tabloların ve sütunların açıklaması |
+| `sistem/veri/` | Kayıtlar, birbirine bağlı CSV tabloları ([açıklaması](sistem/sema/sema.md)) |
+| `sistem/yontem/` | [Bir bağ ne zaman kabul edilir](sistem/yontem/yontem.md), [ayet ve kaynak sorguları](sistem/yontem/inceleme.md) |
 | `sistem/araclar/` | Denetim ve sınama araçları |
-| `siralama/` | İniş listelerinin raporu, karşılaştırma tablosu, betikleri |
-| `kaynak-taramasi/` | Kitap, makale ve site taraması, temin listesi |
-| `kaynak-taramasi/olaylar/` | Siyer olaylarının hadis, tefsir ve araştırma karşılıkları |
-| `veri/` | Kıssa envanterinin ek dosyaları ve çalışma betikleri |
-| `devam/` | Her iş kolunun kendi ayrıntılı devam notu |
+| `siralama/` | İniş listelerinin raporu ve karşılaştırması |
+| `kaynak-taramasi/` | Kitap, makale ve site taraması: [siyer](kaynak-taramasi/siyer/OKU.md), [yeni olaylar](kaynak-taramasi/siyer/yeni-olaylar/OKU.md), [iniş sebepleri](kaynak-taramasi/ayet-inis/OKU.md), [olay kaynakları](kaynak-taramasi/olaylar/OKU.md) |
+| `harita/` | Kıssa ve siyer haritası, Kasas ve Yûsuf dersleri |
+| `site/` | Siteyi kuran kod ([açıklaması](site/README.md)) |
+| `atlas-yeni/` | İlk olay şablonu ve dosyaları (eski düzen) |
+| `atlas-sistem/` | 27–28 Aralık olay yazım kaydı ve Necran tasarımı (eski düzen) |
+| `veri/` | Kıssa envanterinin ek dosyaları |
+| `devam/` | Her iş kolunun ayrıntılı notu |
 | `arsiv/` | Proje dosyasının ilk hâli |
+
+Sürüm notları: [3.4](devam/atlas-34.md) · [3.5](devam/harita-35.md) · [3.6](devam/atlas-36.md) · [3.7](devam/atlas-37.md)
 
 ## Araçlar
 
-Yalnız Python 3 gerekir.
+Python 3.12 ya da üstü yeter.
 
     python3 sistem/araclar/sistem.py denetle    # bütün kayıtları kurallara göre denetler
     python3 sistem/araclar/sistem.py durum      # neyin ne kadarı dolu
-    python3 sistem/araclar/sistem.py kur        # tabloları tek veritabanında toplar (sistem/atlas.sqlite)
+    python3 sistem/araclar/sistem.py kur        # tabloları tek veritabanında birleştirir
+    python3 harita/derle.py                     # harita/index.html dosyasını üretir
+    python3 site/derle.py                       # siteyi site/cikti içine kurar
+
+## Açık depo
+
+Depo herkese açıktır. Kitapların tam metni, kişisel bilgi, anahtar ve yayımlanmamış makale konmaz. Kayıtlarda telifli eserlerden alıntılar kaynağıyla birlikte yer alır.
